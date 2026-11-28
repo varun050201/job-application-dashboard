@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-11-27 13:29 ET",
+ "generated_at_et": "2026-11-28 16:17 ET",
  "summary": {
-  "total_submitted_ledger": 1169,
-  "today_submitted": 36,
+  "total_submitted_ledger": 1212,
+  "today_submitted": 10,
   "backfill_count": 152,
-  "human_gate": 224,
+  "human_gate": 205,
   "watch_reset": 0,
-  "pipeline_owned": 74,
+  "pipeline_owned": 72,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
-  "resolved": 190,
-  "closed": 66,
-  "registry_rows": 566
+  "resolved": 240,
+  "closed": 68,
+  "registry_rows": 597
  },
  "daily": [
   {
@@ -557,260 +557,82 @@
   },
   {
    "date": "2026-11-27",
-   "count": 36
+   "count": 69
+  },
+  {
+   "date": "2026-11-28",
+   "count": 10
   }
  ],
  "today": [
   {
-   "company": "Deutsche Telekom North America",
-   "role": "Solution Architect Enterprise Networking",
-   "req": "563465375016252",
-   "date": "2026-11-27",
+   "company": "Kelly Digital Infrastructure - NOC Specialist (Network Operations Center Specialist) (LinkedIn 4490907172, Dallas–Fort Worth, Regular Day Shift)** - 2026-11-28 via linkedin.com Easy Apply. Tailored resume: /home/hatch/workspace/tailored_resumes/KellyDigitalInfrastructure_NOCSpecialist_ac2ed258_phase663.pdf | unheld_skills_added: not recorded in this run. No pay question asked; no sponsorship question asked. Confirmation: \"Your application was sent to Kelly Digital Infrastructure!\" + job page \"Application status: Application submitted",
+   "role": "now\". Caveat: Easy Apply email field is a non-editable dropdown",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "7-Eleven",
-   "role": "Data Infrastructure Specialist",
-   "req": "R26_6674",
-   "date": "2026-11-27",
+   "company": "Company3 - Systems Engineer (LinkedIn 4476211384, Santa Monica CA, On-site, Requisition 1033)** - 2026-11-28 via linkedin.com Easy Apply. Tailored resume: /home/hatch/workspace/tailored_resumes/Company3_SystemsEngineer_4eb29a64_phase663.pdf | unheld_skills_added: not recorded in this run. Confirmation: job page \"Application status: Application submitted",
+   "role": "now\". Screening: sponsorship now-or-future Yes",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "Lumen",
-   "role": "Field Technician I - MN",
-   "req": "343303",
-   "date": "2026-11-27",
+   "company": "nCino - Technical Consultant (4458102009, Remote US)** - 2026-11-28 via Greenhouse. Tailored resume: /home/hatch/workspace/tailored_resumes/nCino_Technical_Consultant_ec2e1efc_phase665.pdf | unheld_skills_added: [\"Salesforce\", \"Apex\", \"Lightning components\", \"Aura components\", \"nCino Integration Gateway\", \"nCino platform\", \"Financial services\", \"Cloud-based solutions\", \"ETL\", \"Informatica\", \"Cast Iron\", \"SnapLogic\", \"SQL\", \"RDBMS\", \"Data management\", \"AI/ML integration\"] | Pay $64,500-$106,500; 2 yrs required. Sponsorship answered truthfully (authorized now: Yes; future: Yes). NOTE: nCino rejected his Nov 27 application for a DIFFERENT role (Technical Data Support Engineer) on sponsorship grounds",
+   "role": "this posting carries no ban, per-posting language governs. Confirmation: Greenhouse confirmation page. | job_id ec2e1efc3b8e7ae0 | source feed_a_applynxt | phase-665",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "Northwell Health",
-   "role": "Enterprise Communications Engineer",
-   "req": "4495522779",
-   "date": "2026-11-27",
+   "company": "Atos",
+   "role": "NETWORK ENGINEER",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "CCS",
-   "role": "Junior Systems Engineer",
-   "req": "4492646871",
-   "date": "2026-11-27",
+   "company": "CrowdStrike",
+   "role": "DevOps Engineer",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "CCS",
-   "role": "Associate Systems Engineer",
-   "req": "4492645889",
-   "date": "2026-11-27",
+   "company": "EY",
+   "role": "Cyber-AI Engineer, Senior",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "ANG Signal",
-   "role": "Junior Network Engineer",
-   "req": "4493829007",
-   "date": "2026-11-27",
+   "company": "EY",
+   "role": "STS Endpoint Security Engineer",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "Priority Commerce",
-   "role": "Site Reliability Engineer",
-   "req": "4489582835",
-   "date": "2026-11-27",
+   "company": "Acuity, Inc.",
+   "role": "Specialist Cyber Security BUILD Program",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "Glenmark Pharmaceuticals",
-   "role": "Senior IT Associate",
-   "req": "4489572630",
-   "date": "2026-11-27",
+   "company": "Texarkana School District",
+   "role": "Network Administrator",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   },
   {
-   "company": "Stefanini",
-   "role": "Network Engineer II",
-   "req": "4482752318",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "EXL",
-   "role": "Network Engineer",
-   "req": "4491414874",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Agate Software",
-   "role": "Senior Systems Administrator - Hybrid",
-   "req": "4477022339",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Quanta Manufacturing Fremont",
-   "role": "Senior System Administrator",
-   "req": "4491422212",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Quanta Manufacturing Fremont",
-   "role": "System Administrator",
-   "req": "4491412567",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Croda",
-   "role": "Site IT Engineer",
-   "req": "4474415401",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "OMS National Insurance (OMSNIC)",
-   "role": "Network and Cloud Administrator",
-   "req": "4491791075",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "P.F. Chang's",
-   "role": "Infrastructure & Systems Engineer",
-   "req": "JR10965",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Etched",
-   "role": "Infrastructure Engineer, Factory Acceleration",
-   "req": "4484422491",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Genpact",
-   "role": "Network Engineer",
-   "req": "4490810444",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Bmore Technology",
-   "role": "Systems Administrator",
-   "req": "4486048447",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Maestro Technologies, Inc.",
-   "role": "Network Engineer",
-   "req": "4492081852",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Synechron",
-   "role": "Infrastructure Engineer",
-   "req": "4491917961",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Micas Networks",
-   "role": "Post-Sales Service Engineer",
-   "req": "4421188420",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "True Zero Technologies",
-   "role": "Cyber Defense Analyst - Jr",
-   "req": "R-00264",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "iCapital",
-   "role": "Cyber Case Manager - Assistant Vice President",
-   "req": "8653768002",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "TeleWorld Solutions",
-   "role": "Field Technician II",
-   "req": "2026-4033",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "NPK",
-   "role": "Senior Network Engineer",
-   "req": "4466569286",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Guthrie",
-   "role": "Sr Engineer, Network – IT Infrastructure",
-   "req": "4418259639",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Senior Helpers",
-   "role": "Technical Support Field Analyst",
-   "req": "2915467",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Munzing",
-   "role": "Junior IT Support Specialist",
-   "req": "68335283",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Headway",
-   "role": "Security Engineer",
-   "req": "03326a1d",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Northbeam",
-   "role": "Software Engineer, Python",
-   "req": "4715159006",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "BSH Home Appliances",
-   "role": "IT Business Consultant II - PERM",
-   "req": "10249",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Waste Management",
-   "role": "Associate Analyst, Digital Security",
-   "req": "2355764",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "SLB",
-   "role": "DCN Site Services Engineer",
-   "req": "18750",
-   "date": "2026-11-27",
-   "email_confirmed": false
-  },
-  {
-   "company": "Genpact",
-   "role": "Lead Network Administrator 4C",
-   "req": "JR10034692",
-   "date": "2026-11-27",
+   "company": "Cox Automotive",
+   "role": "Senior Cybersecurity Engineer",
+   "req": "",
+   "date": "2026-11-28",
    "email_confirmed": false
   }
  ],
@@ -933,22 +755,13 @@
     "link": "https://careers.umass.edu/jobs/senior-systems-analyst-amherst-massachusetts-united-states-62e9e373-2f76-4a72-8772-e9af633fccdb"
    },
    {
-    "role": "Mount Sinai Health System — Network Engineer (DTP)",
-    "req": "59024-005 (Oracle Cloud)",
-    "parked": "2026-11-25",
+    "role": "My Amazon Guy — IT Specialist",
+    "req": "n/a (Zoho job 770609000009312294)",
+    "parked": "2026-11-27",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "Oracle Cloud sign-in — no saved oraclecloud.com login; identity OTP 18:45 ET Nov 24 expired in 10 min; portal holds a SAVED DRAFT only (\"Continue to apply\" email 18:40…",
-    "link": ""
-   },
-   {
-    "role": "Seton Hall University — Sr Network Engineer",
-    "req": "497530 (PageUp)",
-    "parked": "2026-11-25",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "PageUp sign-in — fresh code needed; one-time codes 12:23 + 12:38 ET Nov 24 both expired; APPLYING_PRE_SUBMIT L20147 never got past sign-in; Gmail 0 confirmations",
-    "link": ""
+    "blocker": "Zoho application fully filled but NOT submitted; JotForm assessment IS submitted (\"Thank You! Your submission has been received.\"). Blocker: three required Zoho fields…",
+    "link": "https://myamazonguy.zohorecruit.com/jobs/Careers/770609000009312294/IT-Specialist?source=CareerSite"
    },
    {
     "role": "Southern Tire Mart — Network Administrator",
@@ -958,15 +771,6 @@
     "deadline_passed": false,
     "blocker": "UKG credential-entry unavailable in detached run — no ukg.net login; posting verified OPEN on live UKG Pro board; Gmail 0 messages (inbox + spam)",
     "link": ""
-   },
-   {
-    "role": "Mount Sinai Health System — Applications Analyst II-MSH-[zip]-048 (Oceanside NY)",
-    "req": "3044495 (Oracle Candidate Experience)",
-    "parked": "2026-11-25",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Email-code wall at \"Confirm Your Identity\" (ejis.fa.us6.oraclecloud.com) — code unretrievable (Gmail rate-limited terminal this attempt); nothing filled; apply-before…",
-    "link": "https://careers.mountsinai.org/jobs/3044495"
    },
    {
     "role": "Amazon Data Services — Data Center Security Manager, DC Security Americas Southwest",
@@ -1003,33 +807,6 @@
     "deadline_passed": false,
     "blocker": "ADP Step 2 \"Rehire Check\" requires PROTECTED fields: \"Last 4 digits of SSN\" + \"Birthday\" (day) — pipeline never fills SSN Step 1 Contact Information complete (signed in…",
     "link": "https://myjobs.adp.com/caseysstoresupportcenter/cx/job-details?__tx_annotation=false&rb=LINKEDIN&reqId=5001235604106"
-   },
-   {
-    "role": "IGT — Network Engineer 2",
-    "req": "1376480057 (Requisition ID 19686, Reno NV)",
-    "parked": "2026-11-24",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "No saved login for successfactors.eu (IGT portal sign-in hosted at career2.successfactors.eu?company=igtanevadaP2); universal job-portal credential unreachable in…",
-    "link": "https://career2.successfactors.eu/careers?company=igtanevadaP2"
-   },
-   {
-    "role": "SoFi Tech Solutions — Network Operations Engineer — IT Infrastructure",
-    "req": "8201653003 (Greenhouse)",
-    "parked": "2026-11-24",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ONE unanswered required question — \"AI Recording of Interviews\" consent (Yes): consent to SoFi using AI to record interview(s), audio+video, for the whole interview…",
-    "link": ""
-   },
-   {
-    "role": "Yum! Brands — Network Engineer III",
-    "req": "5718 (LinkedIn 4484392945, Oracle HCM)",
-    "parked": "2026-11-24",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "STRUCTURAL origin mismatch on identity verification (otp_hunter S94 rule) — the protected code reference was REJECTED by the login service with \"This code isn't…",
-    "link": ""
    },
    {
     "role": "Potawatomi Federal Solutions, LLC — Network Engineer",
@@ -1095,15 +872,6 @@
     "link": ""
    },
    {
-    "role": "Google — Data Center Technician III, Deployment and Cloud Services",
-    "req": "124877838753899206 (Google Careers)",
-    "parked": "2026-11-24",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Verified open FT ($105,000–$145,000 + 15% bonus + equity), no YOE minimum in minimum qualifications, no sponsorship ban — but Google 3-in-30-days quota check needs a…",
-    "link": ""
-   },
-   {
     "role": "Google — Technical Program Manager II, Data Center, Google Cloud",
     "req": "123096629916902086 (Google Careers)",
     "parked": "2026-11-24",
@@ -1131,15 +899,6 @@
     "link": ""
    },
    {
-    "role": "Strivacity — Senior Platform Engineer",
-    "req": "5155432007",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Greenhouse verification-code reference not usable — four fresh handles all returned not_found; code never reached the form (code-sharing approval never completed); form…",
-    "link": ""
-   },
-   {
     "role": "Oracle — Principal Network Developer (Austin, TX + Nashville, TN)",
     "req": "339198 (Oracle HCM, eeho.fa.us2.oraclecloud.com)",
     "parked": "2026-11-22",
@@ -1147,15 +906,6 @@
     "deadline_passed": false,
     "blocker": "Oracle HCM \"Confirm Your Identity\" email-code wall — login service returned \"This code isn't available for oraclecloud.com\" on the one permitted reference attempt…",
     "link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/339198/apply/email"
-   },
-   {
-    "role": "Sinch — NOC Tech III",
-    "req": "1768",
-    "parked": "2026-11-22",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Oracle HCM identity code rejected as unavailable for oraclecloud.com (origin mismatch, S94 pattern) — protected code reference supplied once, login service rejected it;…",
-    "link": "https://iaings.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SinchCareer/my-profile/sign-in"
    },
    {
     "role": "SunSource — Network Administrator",
@@ -1183,15 +933,6 @@
     "deadline_passed": false,
     "blocker": "Paycom saved login rejected (\"Error when signing into account\", after a passed hCaptcha); autonomous reset submitted (\"Email Sent\" dialog) but NO reset email in the work…",
     "link": "https://www.paycomonline.net/v4/ats/web.php/portal/FC6DB87C7A527D4FA8A330EBCED87CBE/jobs/166073"
-   },
-   {
-    "role": "Allbridge — Service Desk Engineer II",
-    "req": "1393 (ADP)",
-    "parked": "2026-11-21",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP email verification code cannot be entered — login service returned code_not_found twice for allbridge.com on the protected references; code digits are never shared…",
-    "link": "https://himalayas.app/companies/allbridge/jobs/service-desk-engineer-ii-the-woodlands-tx-or-remote?utm_source=api"
    },
    {
     "role": "NexusTek — Cloud System Administrator (Shift A - Day)",
@@ -1635,15 +1376,6 @@
     "link": "https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4405666009"
    },
    {
-    "role": "Jeppesen (ForeFlight) — Jr. Security Engineer - Cloud Security",
-    "req": "JRSEC002061 (UKG)",
-    "parked": "2026-11-17",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Gmail sign-in FAILED in-browser: saved password rejected TWICE; recovery exhausted (passkey unusable in cloud browser; phone confirmed; device step tap \"Yes\" then \"51\"…",
-    "link": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=51957edc-9f08-4269-82cc-4340eb9b49f8"
-   },
-   {
     "role": "Licking Memorial Health Systems — Network Administrator",
     "req": "NETWO009600 (Ultipro)",
     "parked": "2026-11-17",
@@ -1678,15 +1410,6 @@
     "deadline_passed": false,
     "blocker": "No saved Secure Vault login signs in to tsmc.com; detached-run login service refused credential entry, so universal-credential account creation could not be completed.…",
     "link": "https://careers.tsmc.com/en_US/careers/Register"
-   },
-   {
-    "role": "Guthrie — Sr Engineer, Network - IT Infrastructure - Full Time (Sayre PA, on-site)",
-    "req": "LinkedIn 4418259639",
-    "parked": "2026-11-15",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Easy Apply locks contact email to [email] (LinkedIn account email), field not editable — cannot use work email [email]; + vault Google password stale (in-session Gmail…",
-    "link": "https://www.linkedin.com/jobs/view/4418259639/"
    },
    {
     "role": "Dobson Fiber — NOC Engineer II (Oklahoma City OK, on-site, FT)",
@@ -1732,15 +1455,6 @@
     "deadline_passed": false,
     "blocker": "Saved vault password REJECTED on login.icims.com (\"Wrong username or password\", single attempt, no retry) — same wall as sibling req 2026-[zip] today (~16:31 ET); reset…",
     "link": "https://careers-ice.icims.com/jobs/12330/administrator%2c-systems-engineering/job?in_iframe=1"
-   },
-   {
-    "role": "Police and Fire Federal Credit Union (PFFCU) — Jr Network Engineer",
-    "req": "9205258380018_71 (ADP WorkforceNow; Bensalem PA onsite)",
-    "parked": "2026-11-14",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP \"Get your verification code\" dialog — one-time passcode must be sent to [email] or [phone] and entered to proceed; code steps are Varun's only (never entered on a…",
-    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8922cddb-cc8e-439e-bf0b-8387b50ce3d3&ccId=19000101_000001&jobId=9205258380018_71&lang=en_US"
    },
    {
     "role": "Google — Technical Program Manager II, Data Analytics, Cloud Network",
@@ -1878,15 +1592,6 @@
     "link": ""
    },
    {
-    "role": "Financial Resources FCU — Network Engineer (Branchburg NJ, onsite)",
-    "req": "ADP WorkforceNow jobId 9201640646769_7, Req 1584",
-    "parked": "2026-11-13",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "PARKED at the ADP email verification-code step — NOT SUBMITTED, no application started. No saved ADP login existed for [email] (portal treated the email as a new…",
-    "link": ""
-   },
-   {
     "role": "Ontario County — Senior Network Analyst",
     "req": "exam 21522010 (req n/a)",
     "parked": "2026-11-12",
@@ -1947,15 +1652,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Cloudflare \"Verify you are human\" at final Apply click; ONE solver attempt used per contract (checkbox clicked once, \"Verifying…\" then \"Verification failed\"); portal…",
-    "link": ""
-   },
-   {
-    "role": "Walmart — (USA) Systems and Infrastructure Engineer II",
-    "req": "req R-2689950 (Bentonville AR on-site, $70,000–$130,000/yr)",
-    "parked": "2026-11-12",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Email-verification OTP blocked: OTP 1 (13:14:49 ET) and OTP 2 (13:29:29 ET) both expired during the approval round trip (5-min validity); codes pass only as protected…",
     "link": ""
    },
    {
@@ -2157,15 +1853,6 @@
     "link": ""
    },
    {
-    "role": "Police and Fire Federal Credit Union (PFFCU) — Network Engineer",
-    "req": "9205257814945_9 (ADP Workforce Now; internal ADP Requisition",
-    "parked": "2026-11-08",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP \"Get your verification code\" dialog — one-time passcode must be sent to [email] or [phone] and entered to proceed; code cannot be relayed on a detached run; applier…",
-    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8922cddb-cc8e-439e-bf0b-8387b50ce3d3&ccId=19000101_000001&jobId=9205257814945_9&lang=en_US&utm_source=freehire.me"
-   },
-   {
     "role": "Intercontinental Exchange — Senior Analyst, Systems Operations",
     "req": "2026-13341 (iCIMS careers-ice.icims.com)",
     "parked": "2026-11-08",
@@ -2346,15 +2033,6 @@
     "link": "https://careers.pacificclinics.org/jobs/1806?lang=en-us"
    },
    {
-    "role": "WWT — Associate Engineer - Infrastructure & Integrations Support",
-    "req": "26-3453 (ADP)",
-    "parked": "2026-11-05",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP email-passcode wall: no email+password path on this ADP board — after entering [email] and clicking Continue, ADP sends a one-time passcode (subject \"Passcode for…",
-    "link": "https://myjobs.adp.com/wwtexternalcareersite/auth"
-   },
-   {
     "role": "Ensemble Health Partners — Engineer, Cybersecurity",
     "req": "R050688 (Workday ensemblehp.wd5.myworkdayjobs.com)",
     "parked": "2026-11-05",
@@ -2409,15 +2087,6 @@
     "link": "https://www.paycomonline.net/v4/ats/web.php/portal/c977b14f6a6405c7b6f98039c6ac598f/jobs/140534"
    },
    {
-    "role": "Chainguard — Security Engineer",
-    "req": "4725374006 (Greenhouse)",
-    "parked": "2026-11-04",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Greenhouse email-verification gate: after pressing Submit once, \"A verification code was sent to [email] To submit your application, enter the 8-character code to…",
-    "link": "https://job-boards.greenhouse.io/chainguard/jobs/4725374006"
-   },
-   {
     "role": "EY — STS Endpoint Security Engineer",
     "req": "1746330 (URL search ID 1444844333)",
     "parked": "2026-11-04",
@@ -2470,15 +2139,6 @@
     "deadline_passed": false,
     "blocker": "Required EEO demographic-data consent checkbox — first-person data-processing consent the pipeline cannot give (\"By checking this box, I consent to Robinhood collecting,…",
     "link": "https://job-boards.greenhouse.io/robinhood/jobs/7460167"
-   },
-   {
-    "role": "City of Pharr — Support Analyst",
-    "req": "n/a (ApplicantPro jobs/4264762)",
-    "parked": "2026-11-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ApplicantPro 6-digit email-code wall: 15:07 ET + 15:19 ET resend codes both expired before share approval on detached run; form never opened, resume not uploaded,…",
-    "link": "https://pharrtx.applicantpro.com/jobs/4264762"
    },
    {
     "role": "Google — Data Center Site Program Manager",
@@ -2868,15 +2528,6 @@
     "link": "https://unc.peopleadmin.com/postings/327847"
    },
    {
-    "role": "Lumen — Sr Network Test Engineer",
-    "req": "Req 344393 (Eightfold)",
-    "parked": "2026-11-11",
-    "deadline": "2026-11-16",
-    "deadline_passed": true,
-    "blocker": "Eightfold 2FA setup wall: account already exists for [email] (vault has NO lumen.com login); email-code sign-in accepted 12:26 ET, then mandatory \"Set up 2-factor…",
-    "link": "https://careers.lumen.com/careers/apply?pid=1133916758622"
-   },
-   {
     "role": "TD Bank — Information Security Analyst II (US)",
     "req": "R_1500756",
     "parked": "2026-11-18",
@@ -2897,6 +2548,96 @@
   ],
   "pipeline_owned": [
    {
+    "role": "Chicago Dept. of Aviation — IT Security Specialist-CDA 2026-2 (job 418883, $109,464, closing 11)",
+    "req": "ApplyNxt / Taleo chicago.taleo.net",
+    "parked": "2026-11-16",
+    "deadline": "2026-11-29",
+    "deadline_passed": false,
+    "blocker": "SECURITY-QUESTION GATE — account CREATED 2026-11-16 ~14:35 ET for [email] with the vault-supplied universal job-portal credential (saved to vault for chicago.taleo.net;…",
+    "link": ""
+   },
+   {
+    "role": "Texarkana School District — Network Administrator - 240 day contract (req 5993229, Texarkana AR, $36,042–$74,4",
+    "req": "SchoolSpring / PowerSchool auth.powerschool.com job 5993229",
+    "parked": "2026-11-16",
+    "deadline": "2026-11-30",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for auth.powerschool.com; universal job-portal credential missing / returned 0 matches in the detached run — NOT…",
+    "link": ""
+   },
+   {
+    "role": "Pax8 — Network Engineer",
+    "req": "R-102511",
+    "parked": "2026-11-28",
+    "deadline": "2026-11-30",
+    "deadline_passed": false,
+    "blocker": "Outcome UNKNOWN since phase-465: ledger STAGED L14113 (Oct 31); saved Workday login REJECTED (phase-618 check Nov 18); no Pax8 mail in Gmail; posting LIVE; deadline Nov…",
+    "link": ""
+   },
+   {
+    "role": "Prudential — (role title unrecorded — see ledger)",
+    "req": "R-125393",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Outcome UNKNOWN: reset requested 17:22-17:23 ET Nov 6; phase-618 B6 Nov 18 said reset \"FAILED server-side\", but inbox triage Nov 18 13:14 ET found 5 Prudential reset…",
+    "link": ""
+   },
+   {
+    "role": "C3 AI — Associate SRE",
+    "req": "8879453002",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Outcome UNKNOWN: ledger STAGED L19031, STAGED-READY L19069, APPLYING_PRE_SUBMIT L19106 (09:10 ET Nov 20) — no SUBMITTED line since; browser answer-channel failure…",
+    "link": ""
+   },
+   {
+    "role": "Tampa Electric — Smart Grid Network Analyst, Progression",
+    "req": "47682 (TECO SuccessFactors)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved TECO SuccessFactors login rejected (\"Invalid email address or password\"); password reset requested ~10:28 AM EST, but the reset email cannot be retrieved this…",
+    "link": ""
+   },
+   {
+    "role": "APM Terminals — Network Engineer",
+    "req": "R202479 (maersk.wd3.myworkdayjobs.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Workday login rejected twice (10:31 + 10:39 AM EST); reset requests submitted at 10:31 and 10:39 AM, but the reset email cannot be retrieved this sweep (Gmail…",
+    "link": ""
+   },
+   {
+    "role": "Oracle — Network Developer",
+    "req": "348973 (Oracle HCM eeho.fa.us2.oraclecloud.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Oracle HCM \"Confirm Your Identity\" step sent a 6-digit verification code to [email], but the code cannot be retrieved this sweep (Gmail rate-limited; inbox does not…",
+    "link": ""
+   },
+   {
+    "role": "ByteDance — Site Reliability Engineer, Self-Built CDN Platform",
+    "req": "A178889 (jobs.bytedance.com)",
+    "parked": "2026-11-27",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login REJECTED (\"Incorrect email or password\"); Forgot Password hit ByteDance-native CAPTCHA (\"Select 2 objects that are the same shape\", ref…",
+    "link": "https://jobs.bytedance.com/en/resume/7709707266300184885/apply"
+   },
+   {
+    "role": "Nordic Global — IT Service Desk Agent I",
+    "req": "R6269 (nordic.wd1.myworkdayjobs.com)",
+    "parked": "2026-11-27",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Step 3 of 6 blocked on ONE required question unanswered: \"If you are currently in OPT, are you eligible for a 24-month OPT extension based upon a degree from a…",
+    "link": "https://nordic.wd1.myworkdayjobs.com/en-US/Nordic/details/IT-Service-Desk-Agent-I_R6269"
+   },
+   {
     "role": "The Avon Company — Sr. Network Engineer",
     "req": "79cc1d07 (UKG)",
     "parked": "2026-11-26",
@@ -2904,33 +2645,6 @@
     "deadline_passed": false,
     "blocker": "UKG password-reset email never arrived after request + one resend (~10:09 + ~10:17 ET, inbox re-checked 10:20 ET and ~12:35 ET phase-653 — zero Avon reset mail; newest…",
     "link": ""
-   },
-   {
-    "role": "Amazon Data Services — Data Center Engineering Operations Technician",
-    "req": "10608245",
-    "parked": "2026-11-26",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "IdPrism email-verification code rejected as DomainMismatch after one reference attempt (S94); code expired, no re-issue",
-    "link": "https://www.amazon.jobs/en/jobs/10608245/data-center-engineering-operations-technician"
-   },
-   {
-    "role": "Supermicro — Data Center Engineer",
-    "req": "30608",
-    "parked": "2026-11-26",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved login rejected; reset link redacted in Gmail (LINK-DEAD-END, Gmail 1a218deac249d916, 12:19:35 ET)",
-    "link": ""
-   },
-   {
-    "role": "re:Cycle Reverse Logistics — Systems Support Engineer",
-    "req": "10614473",
-    "parked": "2026-11-26",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "IdPrism code expired before fill (3-min TTL; freshest 12:29:18 ET expired ~12:32 ET); Gmail check done by coordinator via connector, CLEAR",
-    "link": "https://www.amazon.jobs/en/jobs/10614473/systems-support-engineer-re-cycle-reverse-logistics"
    },
    {
     "role": "KPA — Technical Support Specialist (Remote, $22–$26 + 7.5% bonus)",
@@ -2948,15 +2662,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Workday reset link redacted in Gmail (LINK-DEAD-END, freshest 1:28:06 PM ET, live until ~3:28 PM ET); saved login rejected; in-session Gmail sign-in blocked by Google…",
-    "link": ""
-   },
-   {
-    "role": "Chainguard — Technical Support Engineer, AMER - East",
-    "req": "4728655006 (Greenhouse)",
-    "parked": "2026-11-26",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Greenhouse 8-char code wall after Submit (~1:29 PM ET); coordinator-supplied fresh code reference REJECTED as DomainMismatch (S94 one attempt used — STOP, no re-issue,…",
     "link": ""
    },
    {
@@ -2993,24 +2698,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "hCaptcha on Lever application — one solver attempt exhausted in phase-648 (12:00 sweep); form fully filled, resume uploaded, tab t1 retained",
-    "link": ""
-   },
-   {
-    "role": "London Stock Exchange Group — Principal Network Engineer (St. Louis)",
-    "req": "R0123301 (Workday)",
-    "parked": "2026-11-25",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved Workday credential rejected; 4 reset emails arrived; reset link pending Varun's approval of code-sharing; tab t2 retained on Forgot Password page; posting live at…",
-    "link": ""
-   },
-   {
-    "role": "University of Utah Health — Health Plans System Analyst I or II (Murray UT)",
-    "req": "87752 (iCIMS)",
-    "parked": "2026-11-25",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "hCaptcha stuck — one solver attempt completed the challenge but Next stayed disabled 75s+, never advanced to password step; no resume uploaded, no form filled; tab t3…",
     "link": ""
    },
    {
@@ -3068,15 +2755,6 @@
     "link": ""
    },
    {
-    "role": "Amazon — Network Dev Engineer III, Data Services (AMZ10403606)",
-    "req": "job 10608014",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault password ACCEPTED ~12:31 ET; IdPrism code #1 arrived 12:31:59 ET (Gmail 1a20976f3fbd10f7) but fetch round-trip took ~16 min (past 3-min TTL); single…",
-    "link": ""
-   },
-   {
     "role": "FCC Environmental — IT OT Network Analyst",
     "req": "JR103137 (Workday wd12.myworkdaysite.com)",
     "parked": "2026-11-23",
@@ -3092,33 +2770,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Greenhouse form FULLY FILLED, tailored résumé attached, submission blocked by Cloudflare Turnstile: single permitted solver attempt used and failed (checkbox clicked…",
-    "link": ""
-   },
-   {
-    "role": "Amazon — Network Development Engineer, Operations Network Engineering (ONE)",
-    "req": "10604594",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault password ACCEPTED; IdPrism code step: three codes landed 13:28:50–13:28:55 ET (three concurrent Amazon sign-ins, unattributable); ONE permitted resend used,…",
-    "link": "https://www.amazon.jobs/en/jobs/10604594/network-development-engineer-operations-network-engineering-one"
-   },
-   {
-    "role": "Amazon — Network Development Engineer, AWS Direct Connect",
-    "req": "10465173",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault password ACCEPTED (transient \"unsuccessful login attempts\" cleared via Refresh); IdPrism code step: three codes 13:28:50–13:28:55 ET unattributable +…",
-    "link": "https://www.amazon.jobs/en/jobs/10465173/network-development-engineer-aws-direct-connect"
-   },
-   {
-    "role": "Amazon — Network Deployment Technician, GND-NASA-Deploy",
-    "req": "10585647",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault password ACCEPTED (temporary IdPrism lockout cleared on one refresh); IdPrism code step: codes unattributable (three concurrent Amazon sign-ins) + 13:30:23…",
     "link": ""
    },
    {
@@ -3147,15 +2798,6 @@
     "deadline_passed": false,
     "blocker": "Cloudflare Turnstile verification FAILED on the single allowed solver attempt (\"Verification failed\", ~16:28 ET); form fully filled + tailored résumé uploaded, NOT…",
     "link": "https://careers.nebius.com/?gh_jid=4817202101"
-   },
-   {
-    "role": "Duke Health — IT Analyst - Cloud Engineer 2",
-    "req": "277485 (SuccessFactors career4.successfactors.com, dukeunive",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login REJECTED (\"Invalid email address or password\"); autonomous reset requested ~16:33 ET — reset mail ARRIVED 16:33:55 ET (Gmail 1a20a546eb792827) proving…",
-    "link": ""
    },
    {
     "role": "ByteDance — Infrastructure Delivery Engineer Graduate (Server Delivery) - 2027 Start",
@@ -3282,6 +2924,51 @@
     "deadline_passed": false,
     "blocker": "IdPrism sign-in: saved Vault password accepted twice, but both 6-digit email verification codes expired before entry under the 3-minute TTL (sent 3:48:20 PM and 4:03:57…",
     "link": "https://www.amazon.jobs/en/jobs/10607189/security-engineer-ii-investigative-engineering"
+   },
+   {
+    "role": "Meriplex — Senior Network Engineer (Houston TX)",
+    "req": "LinkedIn 4491289853",
+    "parked": "2026-11-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LINK-DEAD-END — UKG password-reset link unnavigable (redacted credential in mailbox) — NOT SUBMITTED. Saved vault password REJECTED on signin-us.ultipro.com (\"Invalid…",
+    "link": ""
+   },
+   {
+    "role": "Valleywise Health — Systems Engineer III (Phoenix AZ, Req # [zip])",
+    "req": "LinkedIn 4489760351 (symplr JobId 36587)",
+    "parked": "2026-11-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for healthcaresource.com; universal job-portal credential could not be obtained by the detached-run login service —…",
+    "link": "https://pm.healthcaresource.com/CS/maricopa/#/signin"
+   },
+   {
+    "role": "STAR Financial Bank — NETWORK ENGINEER - HEADQUARTERS (Fort Wayne IN, req NETWO003374)",
+    "req": "LinkedIn 4462418373 (UKG STA1021)",
+    "parked": "2026-11-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LINK-DEAD-END — UKG password-reset link unnavigable (redacted credential in mailbox) — NOT SUBMITTED. Saved vault password REJECTED on signin-us.ultipro.com (\"Invalid…",
+    "link": ""
+   },
+   {
+    "role": "Valleywise Health — Network Systems Engineer III - Phoenix Local Remote (job 2181564)",
+    "req": "LinkedIn 4489753507 (symplr)",
+    "parked": "2026-11-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "SECURITY-QUESTION GATE — Forgot Password asks \"What is your place of birth?\" — NO stored answer anywhere (profile bundle / spec / memory searched, zero hits) — NOT…",
+    "link": ""
+   },
+   {
+    "role": "TikTok (USDS) — Software Engineer, Reliability and Efficiency (Job ID A20301 / 7671065265539631413, Seattle WA",
+    "req": "TikTok USDS careers.tiktokusds.com",
+    "parked": "2026-11-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "CAPTCHA GATE — applier parked at account creation ~15:17 ET: no existing portal account (\"The email account does not exist\" on Forgot password); Create Account with…",
+    "link": ""
    },
    {
     "role": "Scientific Games — Systems Engineer (Grove City OH, req R505153, Workday sglottery.wd5.myworkdayjobs.com)",
@@ -3437,15 +3124,6 @@
     "link": "https://servicecu.wd5.myworkdayjobs.com/en-US/SCU_External_Career_Site/job/Portsmouth3003/Network-Engineer-II---Portsmouth-NH_JR101316/apply/autofillWithResume?source=LinkedIn"
    },
    {
-    "role": "World Travel, Inc. — System Network Administrator",
-    "req": "9201288705852_15 (ADP)",
-    "parked": "2026-11-11",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP \"Let's verify it's you\" 6-digit code gate after identity + Continue. First code sent 09:53 ET (Gmail 1a1cb1934f57d53c) expired unused during the code-approval wait.…",
-    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0ee0369a-b441-4a3d-85bc-da718a7f73e8&ccId=19000101_000001&jobId=9201288705852_15&lang=en_US"
-   },
-   {
     "role": "SBA Communications — Network Operations Control Center Technician II",
     "req": "JR102718 (Workday)",
     "parked": "2026-11-11",
@@ -3464,24 +3142,6 @@
     "link": "https://careers-framatome.icims.com/jobs/3530/job"
    },
    {
-    "role": "Waste Management — Associate Analyst, Digital Security",
-    "req": "2355764 (Oracle HCM)",
-    "parked": "2026-11-11",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Oracle HCM \"Verify it's you\" 6-digit code — first code email arrived 17:50:54 ET but expired after 10 min before entry; \"Send New Code\" clicked once ~18:18 ET (portal…",
-    "link": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/jobs/preview/2355764/easy-apply/email?keyword=2355764&mode=location"
-   },
-   {
-    "role": "Carnival — Specialist, Cybersecurity Governance",
-    "req": "14250 (Oracle HCM)",
-    "parked": "2026-11-05",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Oracle HCM \"Confirm Your Identity\" 6-digit email-code wall — code sent to [email] 03:49 ET (Gmail 1a1aae60cbc4008f, subject only; code never read or relayed). Posting…",
-    "link": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14250/apply/email"
-   },
-   {
     "role": "MCCNO — Network Engineer",
     "req": "NETWO001521 (UKG/Ultipro)",
     "parked": "2026-11-05",
@@ -3498,15 +3158,6 @@
     "deadline_passed": false,
     "blocker": "Saved vault login for montclair.wd1.myworkdayjobs.com REJECTED (\"You may have entered the wrong email address or password or your account might be locked\"); autonomous…",
     "link": "https://montclair.wd1.myworkdayjobs.com/en-US/jobopportunities/job/Montclair%2C-NJ/Network-Engineer_R1005121/apply/autofillWithResume?jr_id=6aeb41aa765815f7d745e7c7"
-   },
-   {
-    "role": "Textron — Network Engineer",
-    "req": "346025 (Taleo textron.taleo.net)",
-    "parked": "2026-11-05",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login for [email] REJECTED (\"The user name and password combination you entered does not correspond to a registered user\"); autonomous Forgot-Password reset…",
-    "link": "https://careers.textron.com/fort-worth-tx/network-engineer/3563E3E78BF342FB87AA0D4354A7635D/job/"
    },
    {
     "role": "GE Vernova — Cyber UX Controls Engineer",
@@ -3534,24 +3185,6 @@
     "deadline_passed": false,
     "blocker": "PASSWORD-RESET MAIL NOT ARRIVED: saved vault login REJECTED (\"You may have entered the wrong email address or password or your account might be locked\"); Forgot Password…",
     "link": "https://mysrhs.wd108.myworkdayjobs.com/en-US/SRHS/job/Pascagoula%2C-MS/Cybersecurity-Administrator_JR102611/apply/autofillWithResume"
-   },
-   {
-    "role": "Munzing — Junior IT Support Specialist",
-    "req": "68335283 (Softgarden munzing.career.softgarden.de)",
-    "parked": "2026-10-27",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Softgarden Step-1 resume-upload aborted, no filename confirmed; nothing submitted",
-    "link": "https://munzing.career.softgarden.de/application/?jobId=68335283"
-   },
-   {
-    "role": "Senior Helpers — Technical Support Field Analyst",
-    "req": "2915467 (Hireology)",
-    "parked": "2026-10-27",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Hireology resume-upload aborted, no file confirmation; nothing submitted",
-    "link": "https://careers.hireology.com/seniorhelpers-corporate/2915467/description"
    },
    {
     "role": "University of Kansas Health System — System Administrator I",
@@ -3633,8 +3266,8 @@
     "role": "OpenAI — Network Infrastructure Engineer, Global Network Infra (WAN)",
     "req": "Ashby 9f7371c4-e306-4a45-a400-aa2843fabd85 (not a req ID)",
     "parked": "2026-10-29",
-    "deadline": "",
-    "deadline_passed": false,
+    "deadline": "2026-10-29",
+    "deadline_passed": true,
     "blocker": "Ashby portal application limit (5 in 180 days)",
     "link": ""
    }
@@ -3707,6 +3340,60 @@
     "link": ""
    },
    {
+    "role": "BigCommerce — Technical Support Representative - Remote",
+    "req": "3100 (Workday Commerce tenant)",
+    "parked": "2026-11-27",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved universal credential REJECTED by the Commerce Workday tenant (\"wrong email or password or account might be locked\") at sign-in, step 1 of 8, NOT submitted. Forgot…",
+    "link": "https://bigcommerce.wd12.myworkdayjobs.com/en-US/Commerce/details/Technical-Support-Representative--US-_3100"
+   },
+   {
+    "role": "re:Cycle Reverse Logistics — Systems Support Engineer",
+    "req": "10614473",
+    "parked": "2026-11-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "IdPrism code expired before fill (3-min TTL; freshest 12:29:18 ET expired ~12:32 ET); Gmail check done by coordinator via connector, CLEAR",
+    "link": "https://www.amazon.jobs/en/jobs/10614473/systems-support-engineer-re-cycle-reverse-logistics"
+   },
+   {
+    "role": "Chainguard — Technical Support Engineer, AMER - East",
+    "req": "4728655006 (Greenhouse)",
+    "parked": "2026-11-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Greenhouse 8-char code wall after Submit (~1:29 PM ET); coordinator-supplied fresh code reference REJECTED as DomainMismatch (S94 one attempt used — STOP, no re-issue,…",
+    "link": ""
+   },
+   {
+    "role": "Mount Sinai Health System — Network Engineer (DTP)",
+    "req": "59024-005 (Oracle Cloud)",
+    "parked": "2026-11-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Oracle Cloud sign-in — no saved oraclecloud.com login; identity OTP 18:45 ET Nov 24 expired in 10 min; portal holds a SAVED DRAFT only (\"Continue to apply\" email 18:40…",
+    "link": ""
+   },
+   {
+    "role": "Seton Hall University — Sr Network Engineer",
+    "req": "497530 (PageUp)",
+    "parked": "2026-11-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "PageUp sign-in — fresh code needed; one-time codes 12:23 + 12:38 ET Nov 24 both expired; APPLYING_PRE_SUBMIT L20147 never got past sign-in; Gmail 0 confirmations",
+    "link": ""
+   },
+   {
+    "role": "Mount Sinai Health System — Applications Analyst II-MSH-[zip]-048 (Oceanside NY)",
+    "req": "3044495 (Oracle Candidate Experience)",
+    "parked": "2026-11-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Email-code wall at \"Confirm Your Identity\" (ejis.fa.us6.oraclecloud.com) — code unretrievable (Gmail rate-limited terminal this attempt); nothing filled; apply-before…",
+    "link": "https://careers.mountsinai.org/jobs/3044495"
+   },
+   {
     "role": "Base Power — Software Engineer, Infrastructure (Austin TX, in-person)",
     "req": "10772e1c (Ashby)",
     "parked": "2026-11-25",
@@ -3716,6 +3403,123 @@
     "link": ""
    },
    {
+    "role": "London Stock Exchange Group — Principal Network Engineer (St. Louis)",
+    "req": "R0123301 (Workday)",
+    "parked": "2026-11-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Workday credential rejected; 4 reset emails arrived; reset link pending Varun's approval of code-sharing; tab t2 retained on Forgot Password page; posting live at…",
+    "link": ""
+   },
+   {
+    "role": "University of Utah Health — Health Plans System Analyst I or II (Murray UT)",
+    "req": "87752 (iCIMS)",
+    "parked": "2026-11-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha stuck — one solver attempt completed the challenge but Next stayed disabled 75s+, never advanced to password step; no resume uploaded, no form filled; tab t3…",
+    "link": ""
+   },
+   {
+    "role": "IGT — Network Engineer 2",
+    "req": "1376480057 (Requisition ID 19686, Reno NV)",
+    "parked": "2026-11-24",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No saved login for successfactors.eu (IGT portal sign-in hosted at career2.successfactors.eu?company=igtanevadaP2); universal job-portal credential unreachable in…",
+    "link": "https://career2.successfactors.eu/careers?company=igtanevadaP2"
+   },
+   {
+    "role": "SoFi Tech Solutions — Network Operations Engineer — IT Infrastructure",
+    "req": "8201653003 (Greenhouse)",
+    "parked": "2026-11-24",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ONE unanswered required question — \"AI Recording of Interviews\" consent (Yes): consent to SoFi using AI to record interview(s), audio+video, for the whole interview…",
+    "link": ""
+   },
+   {
+    "role": "Yum! Brands — Network Engineer III",
+    "req": "5718 (LinkedIn 4484392945, Oracle HCM)",
+    "parked": "2026-11-24",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "STRUCTURAL origin mismatch on identity verification (otp_hunter S94 rule) — the protected code reference was REJECTED by the login service with \"This code isn't…",
+    "link": ""
+   },
+   {
+    "role": "Google — Data Center Technician III, Deployment and Cloud Services",
+    "req": "124877838753899206 (Google Careers)",
+    "parked": "2026-11-24",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Verified open FT ($105,000–$145,000 + 15% bonus + equity), no YOE minimum in minimum qualifications, no sponsorship ban — but Google 3-in-30-days quota check needs a…",
+    "link": ""
+   },
+   {
+    "role": "Strivacity — Senior Platform Engineer",
+    "req": "5155432007",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Greenhouse verification-code reference not usable — four fresh handles all returned not_found; code never reached the form (code-sharing approval never completed); form…",
+    "link": ""
+   },
+   {
+    "role": "Amazon — Network Dev Engineer III, Data Services (AMZ10403606)",
+    "req": "job 10608014",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault password ACCEPTED ~12:31 ET; IdPrism code #1 arrived 12:31:59 ET (Gmail 1a20976f3fbd10f7) but fetch round-trip took ~16 min (past 3-min TTL); single…",
+    "link": ""
+   },
+   {
+    "role": "Amazon — Network Development Engineer, Operations Network Engineering (ONE)",
+    "req": "10604594",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault password ACCEPTED; IdPrism code step: three codes landed 13:28:50–13:28:55 ET (three concurrent Amazon sign-ins, unattributable); ONE permitted resend used,…",
+    "link": "https://www.amazon.jobs/en/jobs/10604594/network-development-engineer-operations-network-engineering-one"
+   },
+   {
+    "role": "Amazon — Network Development Engineer, AWS Direct Connect",
+    "req": "10465173",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault password ACCEPTED (transient \"unsuccessful login attempts\" cleared via Refresh); IdPrism code step: three codes 13:28:50–13:28:55 ET unattributable +…",
+    "link": "https://www.amazon.jobs/en/jobs/10465173/network-development-engineer-aws-direct-connect"
+   },
+   {
+    "role": "Amazon — Network Deployment Technician, GND-NASA-Deploy",
+    "req": "10585647",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault password ACCEPTED (temporary IdPrism lockout cleared on one refresh); IdPrism code step: codes unattributable (three concurrent Amazon sign-ins) + 13:30:23…",
+    "link": ""
+   },
+   {
+    "role": "Duke Health — IT Analyst - Cloud Engineer 2",
+    "req": "277485 (SuccessFactors career4.successfactors.com, dukeunive",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login REJECTED (\"Invalid email address or password\"); autonomous reset requested ~16:33 ET — reset mail ARRIVED 16:33:55 ET (Gmail 1a20a546eb792827) proving…",
+    "link": ""
+   },
+   {
+    "role": "Sinch — NOC Tech III",
+    "req": "1768",
+    "parked": "2026-11-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Oracle HCM identity code rejected as unavailable for oraclecloud.com (origin mismatch, S94 pattern) — protected code reference supplied once, login service rejected it;…",
+    "link": "https://iaings.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SinchCareer/my-profile/sign-in"
+   },
+   {
     "role": "Senesco Marine — IT Analyst and Helpdesk Technician",
     "req": "ee3b4881ce05 (Breezy)",
     "parked": "2026-11-22",
@@ -3723,6 +3527,69 @@
     "deadline_passed": false,
     "blocker": "Resume-upload approval card unanswered in detached run — Breezy apply page open (https:), file-upload approval \"Upload this file using Browser to https:\" pending since…",
     "link": "https://senesco-marine.breezy.hr/p/ee3b4881ce05-it-analyst-and-helpdesk-technician/apply"
+   },
+   {
+    "role": "Allbridge — Service Desk Engineer II",
+    "req": "1393 (ADP)",
+    "parked": "2026-11-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP email verification code cannot be entered — login service returned code_not_found twice for allbridge.com on the protected references; code digits are never shared…",
+    "link": "https://himalayas.app/companies/allbridge/jobs/service-desk-engineer-ii-the-woodlands-tx-or-remote?utm_source=api"
+   },
+   {
+    "role": "Synechron — Infrastructure Engineer",
+    "req": "LinkedIn 4491917961",
+    "parked": "2026-11-20",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply contact-email lock — only [email] offered; work email [email] cannot be entered (option_not_found); stopped at Contact info 1, resume not uploaded",
+    "link": "https://www.linkedin.com/jobs/view/4491917961"
+   },
+   {
+    "role": "EXL — Network Engineer",
+    "req": "4491414874",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered — application…",
+    "link": "https://www.linkedin.com/jobs/view/4491414874/"
+   },
+   {
+    "role": "Agate Software — Senior Systems Administrator - Hybrid in Okemos, MI [SSA-2026-10]",
+    "req": "4477022339",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered, so the…",
+    "link": "https://www.linkedin.com/jobs/view/4477022339/"
+   },
+   {
+    "role": "Samsung SDS America — Jr. Server Engineer",
+    "req": "4491729688",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered, so the…",
+    "link": "https://www.linkedin.com/jobs/view/4491729688/"
+   },
+   {
+    "role": "Quanta Manufacturing Fremont — Senior System Administrator",
+    "req": "4491422212",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered, so the…",
+    "link": "https://www.linkedin.com/jobs/view/4491422212/"
+   },
+   {
+    "role": "Quanta Manufacturing Fremont — System Administrator (Second Shift)",
+    "req": "4491412567",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered, so the…",
+    "link": "https://www.linkedin.com/jobs/view/4491412567/"
    },
    {
     "role": "Croda — Site IT Engineer",
@@ -3761,8 +3628,98 @@
     "link": "https://www.linkedin.com/jobs/view/4484422491/"
    },
    {
+    "role": "Genpact — Network Engineer",
+    "req": "4490810444",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered, so the…",
+    "link": "https://www.linkedin.com/jobs/view/4490810444/"
+   },
+   {
+    "role": "Bmore Technology — Systems Administrator",
+    "req": "4486048447",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered, so the…",
+    "link": "https://www.linkedin.com/jobs/view/4486048447/"
+   },
+   {
+    "role": "Maestro Technologies, Inc. — Network Engineer",
+    "req": "4492081852",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered, so the…",
+    "link": "https://www.linkedin.com/jobs/view/4492081852/"
+   },
+   {
+    "role": "Jeppesen (ForeFlight) — Jr. Security Engineer - Cloud Security",
+    "req": "JRSEC002061 (UKG)",
+    "parked": "2026-11-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Gmail sign-in FAILED in-browser: saved password rejected TWICE; recovery exhausted (passkey unusable in cloud browser; phone confirmed; device step tap \"Yes\" then \"51\"…",
+    "link": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=51957edc-9f08-4269-82cc-4340eb9b49f8"
+   },
+   {
+    "role": "Austin Fire Systems — System and Network Administrator (Baton Rouge Metropolitan Area, $65,000–$85,000)",
+    "req": "LinkedIn 4489778504",
+    "parked": "2026-11-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UNANSWERED SCREENING QUESTION — drug test willingness (Yes), required field, no standing answer on file — NOT SUBMITTED. Easy Apply held at step 3 of 4; tailored résumé…",
+    "link": ""
+   },
+   {
+    "role": "Guthrie — Sr Engineer, Network - IT Infrastructure - Full Time (Sayre PA, on-site)",
+    "req": "LinkedIn 4418259639",
+    "parked": "2026-11-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Easy Apply locks contact email to [email] (LinkedIn account email), field not editable — cannot use work email [email]; + vault Google password stale (in-session Gmail…",
+    "link": "https://www.linkedin.com/jobs/view/4418259639/"
+   },
+   {
+    "role": "Police and Fire Federal Credit Union (PFFCU) — Jr Network Engineer",
+    "req": "9205258380018_71 (ADP WorkforceNow; Bensalem PA onsite)",
+    "parked": "2026-11-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP \"Get your verification code\" dialog — one-time passcode must be sent to [email] or [phone] and entered to proceed; code steps are Varun's only (never entered on a…",
+    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8922cddb-cc8e-439e-bf0b-8387b50ce3d3&ccId=19000101_000001&jobId=9205258380018_71&lang=en_US"
+   },
+   {
+    "role": "Priority Commerce — Site Reliability Engineer",
+    "req": "LinkedIn 4489582835",
+    "parked": "2026-11-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply locks contact email to the LinkedIn account address [email] — non-editable dropdown, verified three ways (form fill \"not_editable\", typed entry…",
+    "link": ""
+   },
+   {
+    "role": "Glenmark Pharmaceuticals — Senior IT Associate",
+    "req": "LinkedIn 4489572630",
+    "parked": "2026-11-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply locks contact email to the LinkedIn account address [email] — dropdown with that as its only option, cannot be typed over; cannot set [email]…",
+    "link": ""
+   },
+   {
     "role": "Wills Group — Infrastructure Manager",
     "req": "LinkedIn 4482703134",
+    "parked": "2026-11-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Same LinkedIn Easy Apply email lock as Glenmark (same LinkedIn account, same component) — application email cannot be set to [email] Never launched (10:45 ET fence…",
+    "link": ""
+   },
+   {
+    "role": "Stefanini — Network Engineer II",
+    "req": "LinkedIn 4482752318",
     "parked": "2026-11-14",
     "deadline": "",
     "deadline_passed": false,
@@ -3777,6 +3734,33 @@
     "deadline_passed": false,
     "blocker": "Cloudflare Turnstile on Rippling Apply — 3 failed attempts total (\"Verifying...\" then \"Verification failed\" + banner \"Unable to apply for IT Compliance Analyst. Please…",
     "link": "https://ats.rippling.com/nexcess/jobs/0ce3ade3-fb74-4b66-87f6-cfc72586d075/apply"
+   },
+   {
+    "role": "Financial Resources FCU — Network Engineer (Branchburg NJ, onsite)",
+    "req": "ADP WorkforceNow jobId 9201640646769_7, Req 1584",
+    "parked": "2026-11-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "PARKED at the ADP email verification-code step — NOT SUBMITTED, no application started. No saved ADP login existed for [email] (portal treated the email as a new…",
+    "link": ""
+   },
+   {
+    "role": "NPK — Senior Network Engineer",
+    "req": "Job 293 (LinkedIn 4466569286, Carencro LA, Easy Apply)",
+    "parked": "2026-11-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Infor CloudIdentities password-reset email never arrived — saved vault login rejected; reset requested ~12:57 ET and resent ~13:16 ET, both confirmed on-screen; Gmail…",
+    "link": ""
+   },
+   {
+    "role": "Walmart — (USA) Systems and Infrastructure Engineer II",
+    "req": "req R-2689950 (Bentonville AR on-site, $70,000–$130,000/yr)",
+    "parked": "2026-11-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Email-verification OTP blocked: OTP 1 (13:14:49 ET) and OTP 2 (13:29:29 ET) both expired during the approval round trip (5-min validity); codes pass only as protected…",
+    "link": ""
    },
    {
     "role": "Polk County BoCC — IT Infrastructure Engineer",
@@ -3797,6 +3781,15 @@
     "link": "https://search-careers.gm.com/en/jobs/jr-202619622/senior-software-systems-engineer-autonomous-systems-validation-confidence/"
    },
    {
+    "role": "World Travel, Inc. — System Network Administrator",
+    "req": "9201288705852_15 (ADP)",
+    "parked": "2026-11-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP \"Let's verify it's you\" 6-digit code gate after identity + Continue. First code sent 09:53 ET (Gmail 1a1cb1934f57d53c) expired unused during the code-approval wait.…",
+    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0ee0369a-b441-4a3d-85bc-da718a7f73e8&ccId=19000101_000001&jobId=9201288705852_15&lang=en_US"
+   },
+   {
     "role": "Florida Blue — Network Engineer",
     "req": "Oracle 42291",
     "parked": "2026-11-11",
@@ -3806,6 +3799,24 @@
     "link": ""
    },
    {
+    "role": "Waste Management — Associate Analyst, Digital Security",
+    "req": "2355764 (Oracle HCM)",
+    "parked": "2026-11-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Oracle HCM \"Verify it's you\" 6-digit code — first code email arrived 17:50:54 ET but expired after 10 min before entry; \"Send New Code\" clicked once ~18:18 ET (portal…",
+    "link": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/jobs/preview/2355764/easy-apply/email?keyword=2355764&mode=location"
+   },
+   {
+    "role": "Police and Fire Federal Credit Union (PFFCU) — Network Engineer",
+    "req": "9205257814945_9 (ADP Workforce Now; internal ADP Requisition",
+    "parked": "2026-11-08",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP \"Get your verification code\" dialog — one-time passcode must be sent to [email] or [phone] and entered to proceed; code cannot be relayed on a detached run; applier…",
+    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8922cddb-cc8e-439e-bf0b-8387b50ce3d3&ccId=19000101_000001&jobId=9205257814945_9&lang=en_US&utm_source=freehire.me"
+   },
+   {
     "role": "Summit Broadband — NOC Tier I Surveillance Technician",
     "req": "4645669 (Paylocity)",
     "parked": "2026-11-06",
@@ -3813,6 +3824,33 @@
     "deadline_passed": false,
     "blocker": "Stopped mid-Step 1 of 5 at the run cutoff (~17:35 ET) — resume uploaded FIRST and parsed fully, Step 1 fields unfilled (SMS permission, address, availability, desired…",
     "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4645669"
+   },
+   {
+    "role": "Carnival — Specialist, Cybersecurity Governance",
+    "req": "14250 (Oracle HCM)",
+    "parked": "2026-11-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Oracle HCM \"Confirm Your Identity\" 6-digit email-code wall — code sent to [email] 03:49 ET (Gmail 1a1aae60cbc4008f, subject only; code never read or relayed). Posting…",
+    "link": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14250/apply/email"
+   },
+   {
+    "role": "Textron — Network Engineer",
+    "req": "346025 (Taleo textron.taleo.net)",
+    "parked": "2026-11-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login for [email] REJECTED (\"The user name and password combination you entered does not correspond to a registered user\"); autonomous Forgot-Password reset…",
+    "link": "https://careers.textron.com/fort-worth-tx/network-engineer/3563E3E78BF342FB87AA0D4354A7635D/job/"
+   },
+   {
+    "role": "WWT — Associate Engineer - Infrastructure & Integrations Support",
+    "req": "26-3453 (ADP)",
+    "parked": "2026-11-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP email-passcode wall: no email+password path on this ADP board — after entering [email] and clicking Continue, ADP sends a one-time passcode (subject \"Passcode for…",
+    "link": "https://myjobs.adp.com/wwtexternalcareersite/auth"
    },
    {
     "role": "Saliense — Information Security Assessment Quality Control Analyst",
@@ -3842,6 +3880,15 @@
     "link": ""
    },
    {
+    "role": "Chainguard — Security Engineer",
+    "req": "4725374006 (Greenhouse)",
+    "parked": "2026-11-04",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Greenhouse email-verification gate: after pressing Submit once, \"A verification code was sent to [email] To submit your application, enter the 8-character code to…",
+    "link": "https://job-boards.greenhouse.io/chainguard/jobs/4725374006"
+   },
+   {
     "role": "Different — GTM Systems Engineer",
     "req": "2c854835-3194-4e2c-9473-c189c69de22c (Rippling ATS)",
     "parked": "2026-11-04",
@@ -3849,6 +3896,15 @@
     "deadline_passed": false,
     "blocker": "Rippling ATS Cloudflare human-verification challenge — single solver attempt failed (widget reset unchecked, Apply disabled, no retry per captcha rule); resume uploaded…",
     "link": "https://ats.rippling.com/differentai/jobs/2c854835-3194-4e2c-9473-c189c69de22c"
+   },
+   {
+    "role": "City of Pharr — Support Analyst",
+    "req": "n/a (ApplicantPro jobs/4264762)",
+    "parked": "2026-11-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ApplicantPro 6-digit email-code wall: 15:07 ET + 15:19 ET resend codes both expired before share approval on detached run; form never opened, resume not uploaded,…",
+    "link": "https://pharrtx.applicantpro.com/jobs/4264762"
    },
    {
     "role": "Motion — Cyber Operations Engineer (IR) - Global Industrial",
@@ -3885,6 +3941,24 @@
     "deadline_passed": false,
     "blocker": "No saved vault login for synopsys.avature.net; detached-run login service refused credential entry, so universal-credential account creation could not be executed",
     "link": "https://synopsys.avature.net/careers/Login?jobId=19522"
+   },
+   {
+    "role": "Munzing — Junior IT Support Specialist",
+    "req": "68335283 (Softgarden munzing.career.softgarden.de)",
+    "parked": "2026-10-27",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Softgarden Step-1 resume-upload aborted, no filename confirmed; nothing submitted",
+    "link": "https://munzing.career.softgarden.de/application/?jobId=68335283"
+   },
+   {
+    "role": "Senior Helpers — Technical Support Field Analyst",
+    "req": "2915467 (Hireology)",
+    "parked": "2026-10-27",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Hireology resume-upload aborted, no file confirmation; nothing submitted",
+    "link": "https://careers.hireology.com/seniorhelpers-corporate/2915467/description"
    },
    {
     "role": "Georgia Tech — Network Engineer",
@@ -5372,6 +5446,15 @@
     "link": ""
    },
    {
+    "role": "Lumen — Sr Network Test Engineer",
+    "req": "Req 344393 (Eightfold)",
+    "parked": "2026-11-11",
+    "deadline": "2026-11-16",
+    "deadline_passed": true,
+    "blocker": "Eightfold 2FA setup wall: account already exists for [email] (vault has NO lumen.com login); email-code sign-in accepted 12:26 ET, then mandatory \"Set up 2-factor…",
+    "link": "https://careers.lumen.com/careers/apply?pid=1133916758622"
+   },
+   {
     "role": "Peckham, Inc. — Network Infrastructure Engineer",
     "req": "req R0009800 (LinkedIn 4489035989, Lansing MI, Hybrid, end d",
     "parked": "2026-11-12",
@@ -5390,6 +5473,15 @@
     "deadline_passed": false,
     "blocker": "Official BD careers posting for R-557558 not locatable — jobs.bd.com search does not index the req number (0 results); Himalayas Apply hop requires a Himalayas sign-in,…",
     "link": ""
+   },
+   {
+    "role": "Amazon Data Services — Data Center Engineering Operations Technician",
+    "req": "10608245",
+    "parked": "2026-11-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "IdPrism email-verification code rejected as DomainMismatch after one reference attempt (S94); code expired, no re-issue",
+    "link": "https://www.amazon.jobs/en/jobs/10608245/data-center-engineering-operations-technician"
    },
    {
     "role": "Koniag Government Services — Network Engineer",
@@ -5498,6 +5590,15 @@
     "deadline_passed": false,
     "blocker": "hCaptcha drag puzzle on iCIMS login; one solver attempt, outcome unverified (Next never enabled); reload lost session. Official posting verified live (jobs.uci.edu,…",
     "link": "https://diversityjobs.com/career/18757393/Business-Systems-Analyst-California-Irvine"
+   },
+   {
+    "role": "MetLife — Assistant Enterprise Infrastructure Engineer (Cary NC, hybrid, req [zip], $70,000–$86,900)",
+    "req": "metlifecareers.com job 20497",
+    "parked": "2026-11-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for metlifecareers.com; universal job-portal credential not retrievable in this detached run — NOT SUBMITTED.…",
+    "link": ""
    },
    {
     "role": "WeTheHobby — Network Administrator (Rochester NY, $63,000–$70,000)",
