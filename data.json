@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-11-28 16:17 ET",
+ "generated_at_et": "2026-11-28 16:46 ET",
  "summary": {
-  "total_submitted_ledger": 1212,
-  "today_submitted": 10,
+  "total_submitted_ledger": 1222,
+  "today_submitted": 20,
   "backfill_count": 152,
   "human_gate": 205,
   "watch_reset": 0,
@@ -561,7 +561,7 @@
   },
   {
    "date": "2026-11-28",
-   "count": 10
+   "count": 20
   }
  ],
  "today": [
@@ -634,6 +634,76 @@
    "req": "",
    "date": "2026-11-28",
    "email_confirmed": false
+  },
+  {
+   "company": "Nexstar Media Group",
+   "role": "Engineer, IT Network",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "FCC Environmental Services",
+   "role": "IT OT Network Analyst",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Dynascale",
+   "role": "NOC Technician II",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Knack",
+   "role": "Cloud Engineer",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Sony Music",
+   "role": "Business Solutions Specialist - PDEGO",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Salesforce",
+   "role": "Product Security Engineer, Infrastructure",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cognizant",
+   "role": "M&A Security Engineer",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Salesloft",
+   "role": "Senior Salesforce Business Systems Administrator",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Reyes Holdings",
+   "role": "Sr. Network Security Engineer",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Canvas - Senior IT Support (JR100925, Corporate Office Niceville, FL)** - 2026-11-28 via Workday. Tailored resume: /home/hatch/workspace/tailored_resumes/Canvas_Senior_IT_Support_b804413b_phase666.pdf | unheld_skills_added: [\"Windows\", \"RDT&E computing environments\", \"server administration\", \"vulnerability remediation\", \"accreditation and authorization\", \"enclave security\", \"IAO/IAM\", \"CSA/FSA\", \"DoD compliance\", \"Air Force policies\", \"configuration management\", \"device control\", \"software inventory and licensing\", \"approved software configurations\", \"system decommissioning\", \"backup and recovery\"] | added_certs: none | Niceville FL; JD lists duties only, no requirements section. Confirmation: Workday portal dialog \"Application Submitted\" / \"Thank you for applying! We will be in touch with you soon.\" + Candidate Home lists \"Senior IT Support",
+   "role": "Job Req JR100925",
+   "req": "",
+   "date": "2026-11-28",
+   "email_confirmed": true
   }
  ],
  "linkedin": {
