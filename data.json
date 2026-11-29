@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-11-28 16:46 ET",
+ "generated_at_et": "2026-11-29 10:16 ET",
  "summary": {
-  "total_submitted_ledger": 1222,
-  "today_submitted": 20,
+  "total_submitted_ledger": 1263,
+  "today_submitted": 0,
   "backfill_count": 152,
   "human_gate": 205,
   "watch_reset": 0,
-  "pipeline_owned": 72,
+  "pipeline_owned": 73,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
-  "resolved": 240,
+  "resolved": 243,
   "closed": 68,
-  "registry_rows": 597
+  "registry_rows": 601
  },
  "daily": [
   {
@@ -561,151 +561,10 @@
   },
   {
    "date": "2026-11-28",
-   "count": 20
+   "count": 61
   }
  ],
- "today": [
-  {
-   "company": "Kelly Digital Infrastructure - NOC Specialist (Network Operations Center Specialist) (LinkedIn 4490907172, Dallas–Fort Worth, Regular Day Shift)** - 2026-11-28 via linkedin.com Easy Apply. Tailored resume: /home/hatch/workspace/tailored_resumes/KellyDigitalInfrastructure_NOCSpecialist_ac2ed258_phase663.pdf | unheld_skills_added: not recorded in this run. No pay question asked; no sponsorship question asked. Confirmation: \"Your application was sent to Kelly Digital Infrastructure!\" + job page \"Application status: Application submitted",
-   "role": "now\". Caveat: Easy Apply email field is a non-editable dropdown",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Company3 - Systems Engineer (LinkedIn 4476211384, Santa Monica CA, On-site, Requisition 1033)** - 2026-11-28 via linkedin.com Easy Apply. Tailored resume: /home/hatch/workspace/tailored_resumes/Company3_SystemsEngineer_4eb29a64_phase663.pdf | unheld_skills_added: not recorded in this run. Confirmation: job page \"Application status: Application submitted",
-   "role": "now\". Screening: sponsorship now-or-future Yes",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "nCino - Technical Consultant (4458102009, Remote US)** - 2026-11-28 via Greenhouse. Tailored resume: /home/hatch/workspace/tailored_resumes/nCino_Technical_Consultant_ec2e1efc_phase665.pdf | unheld_skills_added: [\"Salesforce\", \"Apex\", \"Lightning components\", \"Aura components\", \"nCino Integration Gateway\", \"nCino platform\", \"Financial services\", \"Cloud-based solutions\", \"ETL\", \"Informatica\", \"Cast Iron\", \"SnapLogic\", \"SQL\", \"RDBMS\", \"Data management\", \"AI/ML integration\"] | Pay $64,500-$106,500; 2 yrs required. Sponsorship answered truthfully (authorized now: Yes; future: Yes). NOTE: nCino rejected his Nov 27 application for a DIFFERENT role (Technical Data Support Engineer) on sponsorship grounds",
-   "role": "this posting carries no ban, per-posting language governs. Confirmation: Greenhouse confirmation page. | job_id ec2e1efc3b8e7ae0 | source feed_a_applynxt | phase-665",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Atos",
-   "role": "NETWORK ENGINEER",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "CrowdStrike",
-   "role": "DevOps Engineer",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "EY",
-   "role": "Cyber-AI Engineer, Senior",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "EY",
-   "role": "STS Endpoint Security Engineer",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Acuity, Inc.",
-   "role": "Specialist Cyber Security BUILD Program",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Texarkana School District",
-   "role": "Network Administrator",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Cox Automotive",
-   "role": "Senior Cybersecurity Engineer",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Nexstar Media Group",
-   "role": "Engineer, IT Network",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "FCC Environmental Services",
-   "role": "IT OT Network Analyst",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Dynascale",
-   "role": "NOC Technician II",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Knack",
-   "role": "Cloud Engineer",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Sony Music",
-   "role": "Business Solutions Specialist - PDEGO",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Salesforce",
-   "role": "Product Security Engineer, Infrastructure",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Cognizant",
-   "role": "M&A Security Engineer",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Salesloft",
-   "role": "Senior Salesforce Business Systems Administrator",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Reyes Holdings",
-   "role": "Sr. Network Security Engineer",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": false
-  },
-  {
-   "company": "Canvas - Senior IT Support (JR100925, Corporate Office Niceville, FL)** - 2026-11-28 via Workday. Tailored resume: /home/hatch/workspace/tailored_resumes/Canvas_Senior_IT_Support_b804413b_phase666.pdf | unheld_skills_added: [\"Windows\", \"RDT&E computing environments\", \"server administration\", \"vulnerability remediation\", \"accreditation and authorization\", \"enclave security\", \"IAO/IAM\", \"CSA/FSA\", \"DoD compliance\", \"Air Force policies\", \"configuration management\", \"device control\", \"software inventory and licensing\", \"approved software configurations\", \"system decommissioning\", \"backup and recovery\"] | added_certs: none | Niceville FL; JD lists duties only, no requirements section. Confirmation: Workday portal dialog \"Application Submitted\" / \"Thank you for applying! We will be in touch with you soon.\" + Candidate Home lists \"Senior IT Support",
-   "role": "Job Req JR100925",
-   "req": "",
-   "date": "2026-11-28",
-   "email_confirmed": true
-  }
- ],
+ "today": [],
  "linkedin": {
   "batch_date": "2026-11-18",
   "staged_count": 8,
@@ -2654,15 +2513,6 @@
     "link": ""
    },
    {
-    "role": "C3 AI — Associate SRE",
-    "req": "8879453002",
-    "parked": "2026-11-28",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Outcome UNKNOWN: ledger STAGED L19031, STAGED-READY L19069, APPLYING_PRE_SUBMIT L19106 (09:10 ET Nov 20) — no SUBMITTED line since; browser answer-channel failure…",
-    "link": ""
-   },
-   {
     "role": "Tampa Electric — Smart Grid Network Analyst, Progression",
     "req": "47682 (TECO SuccessFactors)",
     "parked": "2026-11-28",
@@ -2687,6 +2537,33 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Oracle HCM \"Confirm Your Identity\" step sent a 6-digit verification code to [email], but the code cannot be retrieved this sweep (Gmail rate-limited; inbox does not…",
+    "link": ""
+   },
+   {
+    "role": "ByteDance — Senior Cloud Infrastructure Architect",
+    "req": "A199473A (jobs.bytedance.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "CAPTCHA on password reset — saved vault login rejected (\"Incorrect email or password\"); reset path presents \"Select 2 objects that are the same shape\" CAPTCHA; one…",
+    "link": ""
+   },
+   {
+    "role": "ByteDance — Site Reliability Engineer General Hire",
+    "req": "A78527 (jobs.bytedance.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Same portal account as the Sr Cloud role (A199473A) is blocked — saved login rejected, reset path CAPTCHA-gated; no code email arrived. No résumé uploaded; nothing…",
+    "link": ""
+   },
+   {
+    "role": "Medpace — ServiceNow Platform Engineer",
+    "req": "12661 (uscareers-medpace.icims.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha uncleared after one attempt — vehicle grid + matching-shapes round, then a persistent loading spinner; tab t4 on uscareers-medpace.icims.com[zip], email +…",
     "link": ""
    },
    {
@@ -2822,15 +2699,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Saved Paycom login REJECTED (\"Error when signing into account\"), never retried; hCaptcha on sign-in modal CLEARED by bot-challenge specialist (drag-letter rounds, then…",
-    "link": ""
-   },
-   {
-    "role": "FCC Environmental — IT OT Network Analyst",
-    "req": "JR103137 (Workday wd12.myworkdaysite.com)",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Reached Step 1 of 7 Create Account In; form present and empty; nothing filled; no CAPTCHA; no \"already registered\" message. Blocker: no saved login signs in to…",
     "link": ""
    },
    {
@@ -3410,6 +3278,24 @@
     "link": ""
    },
    {
+    "role": "C3 AI — Associate SRE",
+    "req": "8879453002",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Outcome UNKNOWN: ledger STAGED L19031, STAGED-READY L19069, APPLYING_PRE_SUBMIT L19106 (09:10 ET Nov 20) — no SUBMITTED line since; browser answer-channel failure…",
+    "link": ""
+   },
+   {
+    "role": "CrowdStrike — DevOps Engineer",
+    "req": "R30873 (crowdstrike.wd5.myworkdayjobs.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday reset link dead-end; human tap needed.",
+    "link": ""
+   },
+   {
     "role": "BigCommerce — Technical Support Representative - Remote",
     "req": "3100 (Workday Commerce tenant)",
     "parked": "2026-11-27",
@@ -3542,6 +3428,15 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Saved vault password ACCEPTED ~12:31 ET; IdPrism code #1 arrived 12:31:59 ET (Gmail 1a20976f3fbd10f7) but fetch round-trip took ~16 min (past 3-min TTL); single…",
+    "link": ""
+   },
+   {
+    "role": "FCC Environmental — IT OT Network Analyst",
+    "req": "JR103137 (Workday wd12.myworkdaysite.com)",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Reached Step 1 of 7 Create Account In; form present and empty; nothing filled; no CAPTCHA; no \"already registered\" message. Blocker: no saved login signs in to…",
     "link": ""
    },
    {
