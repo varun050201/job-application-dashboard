@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-11-29 12:26 ET",
+ "generated_at_et": "2026-11-29 15:15 ET",
  "summary": {
   "total_submitted_ledger": 1263,
   "today_submitted": 0,
@@ -2554,7 +2554,7 @@
     "parked": "2026-11-29",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "SAVED LOGIN REJECTED + NO RESET MAIL: vault entry filled email as [email] (typo, missing 'a'); agent corrected to [email], Workday rejected (\"wrong email address or…",
+    "blocker": "ACCOUNT CREATED, EMAIL VERIFICATION PENDING (Varun taps link): account created 15:10 ET Nov 29 under [email] + universal credential (no account existed under the correct…",
     "link": ""
    },
    {
