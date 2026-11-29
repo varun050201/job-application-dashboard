@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-11-29 10:16 ET",
+ "generated_at_et": "2026-11-29 12:26 ET",
  "summary": {
   "total_submitted_ledger": 1263,
   "today_submitted": 0,
   "backfill_count": 152,
-  "human_gate": 205,
+  "human_gate": 211,
   "watch_reset": 0,
   "pipeline_owned": 73,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
-  "resolved": 243,
-  "closed": 68,
-  "registry_rows": 601
+  "resolved": 244,
+  "closed": 67,
+  "registry_rows": 607
  },
  "daily": [
   {
@@ -684,6 +684,33 @@
     "link": "https://careers.umass.edu/jobs/senior-systems-analyst-amherst-massachusetts-united-states-62e9e373-2f76-4a72-8772-e9af633fccdb"
    },
    {
+    "role": "APM Terminals — Network Engineer",
+    "req": "R202479 (maersk.wd3.myworkdayjobs.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Workday login rejected twice (10:31 + 10:39 AM EST); reset requests submitted at 10:31 and 10:39 AM, but the reset email cannot be retrieved this sweep (Gmail…",
+    "link": ""
+   },
+   {
+    "role": "Finnegan — IT Network Engineer",
+    "req": "Req #215 (Dayforce dfid.dayforcehcm.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LOCKED shared Dayforce identity — LOGIN hit 'This Account Is Locked' ('too many login reset attempts'); no reset attempted, no résumé uploaded. Same 17:46 ET lock email…",
+    "link": ""
+   },
+   {
+    "role": "St. Croix Hospice — Security Operations Analyst",
+    "req": "Paycom 399434 (repost of 388638)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Paycom CAPTCHA on Create Account: form filled (name, work email, universal password in both fields, matching) — on clicking Next, Paycom threw a drag-the-item pattern…",
+    "link": ""
+   },
+   {
     "role": "My Amazon Guy — IT Specialist",
     "req": "n/a (Zoho job 770609000009312294)",
     "parked": "2026-11-27",
@@ -1188,6 +1215,15 @@
     "link": "https://jobs.comcast.com/job/plano/engineer-2-network-engineering/45483/103395394064"
    },
    {
+    "role": "Uniti Group — Network Analyst NOC",
+    "req": "8036",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Dayforce security question — saved login rejected; emailed reset code entered successfully; reset then asked \"What city did you grow up in?\" — answer not in any stored…",
+    "link": "https://dfid.dayforcehcm.com/globalidentity/account/forgotpassword"
+   },
+   {
     "role": "TENEX — Senior Security Analyst",
     "req": "f19e9f37-097f-4ceb-877f-eac90eaf63dd",
     "parked": "2026-11-18",
@@ -1204,6 +1240,15 @@
     "deadline_passed": false,
     "blocker": "hCaptcha on the iCIMS login not cleared on the single permitted solver attempt (page 1 done, page 2 never submitted — modal disappeared, no Verify result); résumé never…",
     "link": "https://jobs.aveanna.com/job/168858/security-analyst-ir-it-us-ga-atlanta/"
+   },
+   {
+    "role": "Independent Bank — Information Technology - Network Engineer",
+    "req": "Req #97",
+    "parked": "2026-11-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Dayforce: saved Vault login rejected (\"You used an incorrect email address or password\"); reset code entered 3:58:16 PM ET; reset stopped at security question \"What city…",
+    "link": "https://jobs.dayforcehcm.com/en-US/ibcp/candidateportal/jobs/633"
    },
    {
     "role": "Genios AI — Cybersecurity Engineer (US)",
@@ -1472,7 +1517,7 @@
     "parked": "2026-11-13",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "iCIMS account-creation wall — park exists in ledger L3650 but had NO row in park_registry.md (registry gap found by phase-598 verify B)",
+    "blocker": "iCIMS account-creation wall — park exists in ledger L3650 but had NO row in park_registry.md (registry gap found by phase-598 verify B) NOTE phase-670 (2026-11-28…",
     "link": ""
    },
    {
@@ -1744,6 +1789,15 @@
     "deadline_passed": false,
     "blocker": "No ATS form — apply path is email-only to [email]; in-session Gmail sign-in rejected saved vault password ('Wrong password' — credential-health flag, only Varun's fresh…",
     "link": "https://dynascale.com/careers"
+   },
+   {
+    "role": "Finnegan — IT Network Engineer",
+    "req": "Dayforce job 1680",
+    "parked": "2026-11-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Dayforce password reset reached security question \"What city did you grow up in?\" — answer not on file (profile searched, not guessed); saved vault login rejected (\"You…",
+    "link": ""
    },
    {
     "role": "Duncan Aviation — Business Analyst - IT",
@@ -2486,21 +2540,30 @@
     "link": ""
    },
    {
-    "role": "Texarkana School District — Network Administrator - 240 day contract (req 5993229, Texarkana AR, $36,042–$74,4",
-    "req": "SchoolSpring / PowerSchool auth.powerschool.com job 5993229",
-    "parked": "2026-11-16",
-    "deadline": "2026-11-30",
-    "deadline_passed": false,
-    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for auth.powerschool.com; universal job-portal credential missing / returned 0 matches in the detached run — NOT…",
-    "link": ""
-   },
-   {
     "role": "Pax8 — Network Engineer",
     "req": "R-102511",
     "parked": "2026-11-28",
     "deadline": "2026-11-30",
     "deadline_passed": false,
     "blocker": "Outcome UNKNOWN since phase-465: ledger STAGED L14113 (Oct 31); saved Workday login REJECTED (phase-618 check Nov 18); no Pax8 mail in Gmail; posting LIVE; deadline Nov…",
+    "link": ""
+   },
+   {
+    "role": "Velera — IT Support Analyst I - Remote",
+    "req": "9801 (velera.wd5.myworkdayjobs.com)",
+    "parked": "2026-11-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "SAVED LOGIN REJECTED + NO RESET MAIL: vault entry filled email as [email] (typo, missing 'a'); agent corrected to [email], Workday rejected (\"wrong email address or…",
+    "link": ""
+   },
+   {
+    "role": "Cloudli Communications — Technical Account Manager / Tier 2 VoIP Specialist",
+    "req": "Pt4cQRkKLi (cloudli.applytojob.com)",
+    "parked": "2026-11-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reCAPTCHA EXPIRED AFTER ONE SOLVER ATTEMPT: resume uploaded first and shown attached; guest JazzHR form fully filled; no sign-in needed, no salary field, no duplicate…",
     "link": ""
    },
    {
@@ -2519,15 +2582,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Saved TECO SuccessFactors login rejected (\"Invalid email address or password\"); password reset requested ~10:28 AM EST, but the reset email cannot be retrieved this…",
-    "link": ""
-   },
-   {
-    "role": "APM Terminals — Network Engineer",
-    "req": "R202479 (maersk.wd3.myworkdayjobs.com)",
-    "parked": "2026-11-28",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved Workday login rejected twice (10:31 + 10:39 AM EST); reset requests submitted at 10:31 and 10:39 AM, but the reset email cannot be retrieved this sweep (Gmail…",
     "link": ""
    },
    {
@@ -3241,6 +3295,15 @@
    }
   ],
   "resolved": [
+   {
+    "role": "Texarkana School District — Network Administrator - 240 day contract (req 5993229, Texarkana AR, $36,042–$74,4",
+    "req": "SchoolSpring / PowerSchool auth.powerschool.com job 5993229",
+    "parked": "2026-11-16",
+    "deadline": "2026-11-30",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for auth.powerschool.com; universal job-portal credential missing / returned 0 matches in the detached run — NOT…",
+    "link": ""
+   },
    {
     "role": "AT&T — Sr Specialist Member of Technical Staff – Network Automation & AI Software",
     "req": "R-128880 (att.wd1)",
@@ -5528,15 +5591,6 @@
     "deadline_passed": false,
     "blocker": "LinkedIn Easy Apply step-1 email field is a LOCKED dropdown whose only option is the LinkedIn account email [email]; work email [email] cannot be entered, so the…",
     "link": "https://www.linkedin.com/jobs/view/4491423647/"
-   },
-   {
-    "role": "Independent Bank — Information Technology - Network Engineer",
-    "req": "Req #97",
-    "parked": "2026-11-18",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Dayforce: saved Vault login rejected (\"You used an incorrect email address or password\"); reset code entered 3:58:16 PM ET; reset stopped at security question \"What city…",
-    "link": "https://jobs.dayforcehcm.com/en-US/ibcp/candidateportal/jobs/633"
    },
    {
     "role": "Innovatix Technology Partners — Senior Infoblox NIOS & Genesys Engineer",
