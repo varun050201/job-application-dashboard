@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-11-29 15:15 ET",
+ "generated_at_et": "2026-11-29 18:45 ET",
  "summary": {
-  "total_submitted_ledger": 1263,
-  "today_submitted": 0,
+  "total_submitted_ledger": 1264,
+  "today_submitted": 1,
   "backfill_count": 152,
   "human_gate": 211,
   "watch_reset": 0,
@@ -562,9 +562,21 @@
   {
    "date": "2026-11-28",
    "count": 61
+  },
+  {
+   "date": "2026-11-29",
+   "count": 1
   }
  ],
- "today": [],
+ "today": [
+  {
+   "company": "Knight's Companies",
+   "role": "Network Technician Level I",
+   "req": "4496087614",
+   "date": "2026-11-29",
+   "email_confirmed": false
+  }
+ ],
  "linkedin": {
   "batch_date": "2026-11-18",
   "staged_count": 8,
