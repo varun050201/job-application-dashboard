@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-11-30 11:54 ET",
+ "generated_at_et": "2026-11-30 13:29 ET",
  "summary": {
   "total_submitted_ledger": 1264,
   "today_submitted": 0,
   "backfill_count": 152,
-  "human_gate": 215,
+  "human_gate": 216,
   "watch_reset": 0,
   "pipeline_owned": 73,
   "quota": 7,
@@ -12,7 +12,7 @@
   "hold": 3,
   "resolved": 244,
   "closed": 68,
-  "registry_rows": 612
+  "registry_rows": 613
  },
  "daily": [
   {
@@ -713,6 +713,15 @@
     "deadline_passed": false,
     "blocker": "CREDENTIAL-HEALTH: Gmail sign-in failed twice (~10:37 + ~10:39 AM ET, \"Wrong password\") — same stale-vault password as Switch; no code step reached. Official posting…",
     "link": "https://careers.datadoghq.com/detail/8128450/?gh_jid=8128450"
+   },
+   {
+    "role": "Perplexity — Member of Technical Staff (Software Engineer, Training Infrastructure)",
+    "req": "ec527647-fa98-4a40-bd7b-531daceab188 (Ashby)",
+    "parked": "2026-11-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "exercise-url-required — REQUIRED field \"Exercise Submission (Shared URL)\" needs a Perplexity thread URL Varun creates himself (Option 1: teach about a favorite topic, or…",
+    "link": "https://jobs.ashbyhq.com/perplexity/ec527647-fa98-4a40-bd7b-531daceab188/application"
    },
    {
     "role": "Nokia — Resident Engineer",
