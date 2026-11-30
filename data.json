@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-11-29 21:04 ET",
+ "generated_at_et": "2026-11-30 11:54 ET",
  "summary": {
   "total_submitted_ledger": 1264,
-  "today_submitted": 1,
+  "today_submitted": 0,
   "backfill_count": 152,
-  "human_gate": 212,
+  "human_gate": 215,
   "watch_reset": 0,
   "pipeline_owned": 73,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 244,
-  "closed": 67,
-  "registry_rows": 608
+  "closed": 68,
+  "registry_rows": 612
  },
  "daily": [
   {
@@ -568,15 +568,7 @@
    "count": 1
   }
  ],
- "today": [
-  {
-   "company": "Knight's Companies",
-   "role": "Network Technician Level I",
-   "req": "4496087614",
-   "date": "2026-11-29",
-   "email_confirmed": false
-  }
- ],
+ "today": [],
  "linkedin": {
   "batch_date": "2026-11-18",
   "staged_count": 8,
@@ -642,15 +634,6 @@
  "queue": {
   "human_gate": [
    {
-    "role": "Cisco — Senior Software Engineer in Test (Network Security, Performance)",
-    "req": "2011993 (Workday cisco.wd5)",
-    "parked": "2026-11-03",
-    "deadline": "2026-11-29",
-    "deadline_passed": false,
-    "blocker": "Saved vault login REJECTED twice on cisco.wd5.myworkdayjobs.com (\"wrong email address or password or account might be locked\"); autonomous reset: portal showed \"Failed…",
-    "link": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Senior-Software-Engineer-in-Test--Network-Security--Performance---Hybrid--RTP--NC_2011993"
-   },
-   {
     "role": "Pax8 — Support Operations Engineer I",
     "req": "R-102443 (Workday pax8inc.wd12)",
     "parked": "2026-10-18",
@@ -694,6 +677,42 @@
     "deadline_passed": false,
     "blocker": "Waiver of Right of Access to Letters of Recommendation — protected attestation requiring the applicant's own electronic signature waiving a legal right; pipeline cannot…",
     "link": "https://careers.umass.edu/jobs/senior-systems-analyst-amherst-massachusetts-united-states-62e9e373-2f76-4a72-8772-e9af633fccdb"
+   },
+   {
+    "role": "Switch — Mission Control Technician I",
+    "req": "4480822396 (linkedin.com)",
+    "parked": "2026-11-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "CREDENTIAL-HEALTH: saved vault Google password for [email] rejected as \"Wrong password\" by accounts.google.com (pre-submit Gmail check); Google recovery failed…",
+    "link": ""
+   },
+   {
+    "role": "Trubot — Linux and Windows Systems Support Engineer",
+    "req": "4495640748 (linkedin.com)",
+    "parked": "2026-11-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "CREDENTIAL-HEALTH: same stale-vault Google password rejection as Switch (pre-submit Gmail check). Posting verified OPEN (posted 15h ago, 43 applicants, live pay…",
+    "link": ""
+   },
+   {
+    "role": "Akamai — Production Service Engineer II",
+    "req": "4615 (Oracle HCM, fa-eusg-saasfaprod1.fa.ocs.oraclecloud.com",
+    "parked": "2026-11-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "CREDENTIAL-HEALTH: Oracle HCM \"Confirm Your Identity\" — email + last name entered, terms agreed; 6-digit code sent to [email] Code NOT entered (connector Gmail…",
+    "link": ""
+   },
+   {
+    "role": "Datadog — Staff Engineer – Cloud Networks",
+    "req": "R5868 / gh_jid 8128450 (careers.datadoghq.com)",
+    "parked": "2026-11-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "CREDENTIAL-HEALTH: Gmail sign-in failed twice (~10:37 + ~10:39 AM ET, \"Wrong password\") — same stale-vault password as Switch; no code step reached. Official posting…",
+    "link": "https://careers.datadoghq.com/detail/8128450/?gh_jid=8128450"
    },
    {
     "role": "Nokia — Resident Engineer",
@@ -892,15 +911,6 @@
     "deadline_passed": false,
     "blocker": "Lever job page returns only \"Your request was blocked.\" (non-interactive bot block, no reference number); persists after reload, 30-sec wait, fresh browser, and retry…",
     "link": "https://jobs.lever.co/sunsrce/2f48fb20-acd4-42d7-aa93-07b7e0b0b798"
-   },
-   {
-    "role": "Lumen — FIELD TECHNICIAN II - PUB SEC",
-    "req": "343305 (SuccessFactors)",
-    "parked": "2026-11-21",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "SuccessFactors saved login rejected (\"Invalid email address or password\"); reset submitted ~09:19 ET, reset email arrived 09:19:26 ET (\"Lumen Career Site - Password…",
-    "link": "https://career4.successfactors.com/career?company=CTLPRD&career_job_req_id=343305&career_ns=job_listing"
    },
    {
     "role": "Synergy Bank — Information Technology Director",
@@ -2548,18 +2558,18 @@
     "deadline_passed": true,
     "blocker": "Oracle identity verification — same structural sender mismatch (code emailed by chs.net, sign-in page on fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com); login service…",
     "link": ""
+   },
+   {
+    "role": "Cisco — Senior Software Engineer in Test (Network Security, Performance)",
+    "req": "2011993 (Workday cisco.wd5)",
+    "parked": "2026-11-03",
+    "deadline": "2026-11-29",
+    "deadline_passed": true,
+    "blocker": "Saved vault login REJECTED twice on cisco.wd5.myworkdayjobs.com (\"wrong email address or password or account might be locked\"); autonomous reset: portal showed \"Failed…",
+    "link": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Senior-Software-Engineer-in-Test--Network-Security--Performance---Hybrid--RTP--NC_2011993"
    }
   ],
   "pipeline_owned": [
-   {
-    "role": "Chicago Dept. of Aviation — IT Security Specialist-CDA 2026-2 (job 418883, $109,464, closing 11)",
-    "req": "ApplyNxt / Taleo chicago.taleo.net",
-    "parked": "2026-11-16",
-    "deadline": "2026-11-29",
-    "deadline_passed": false,
-    "blocker": "SECURITY-QUESTION GATE — account CREATED 2026-11-16 ~14:35 ET for [email] with the vault-supplied universal job-portal credential (saved to vault for chicago.taleo.net;…",
-    "link": ""
-   },
    {
     "role": "Pax8 — Network Engineer",
     "req": "R-102511",
@@ -3206,6 +3216,15 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Workday saved login REJECTED (wrong email or locked); Forgot Password reached but NO reset mail arrived by 2026-10-27 11:49 ET; credential-health flag on the vault's…",
+    "link": ""
+   },
+   {
+    "role": "Chicago Dept. of Aviation — IT Security Specialist-CDA 2026-2 (job 418883, $109,464, closing 11)",
+    "req": "ApplyNxt / Taleo chicago.taleo.net",
+    "parked": "2026-11-16",
+    "deadline": "2026-11-29",
+    "deadline_passed": true,
+    "blocker": "SECURITY-QUESTION GATE — account CREATED 2026-11-16 ~14:35 ET for [email] with the vault-supplied universal job-portal credential (saved to vault for chicago.taleo.net;…",
     "link": ""
    }
   ],
@@ -5567,6 +5586,15 @@
     "deadline_passed": false,
     "blocker": "Paylocity Step 2 of 3 References requires 3 professional references with valid phone numbers (\".\" rejected: \"Must be a valid phone number\"); only 2 exist on record —…",
     "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677590"
+   },
+   {
+    "role": "Lumen — FIELD TECHNICIAN II - PUB SEC",
+    "req": "343305 (SuccessFactors)",
+    "parked": "2026-11-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "SuccessFactors saved login rejected (\"Invalid email address or password\"); reset submitted ~09:19 ET, reset email arrived 09:19:26 ET (\"Lumen Career Site - Password…",
+    "link": "https://career4.successfactors.com/career?company=CTLPRD&career_job_req_id=343305&career_ns=job_listing"
    },
    {
     "role": "Infor — Senior AWS Network Engineer",
