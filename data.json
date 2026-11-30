@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-11-29 18:45 ET",
+ "generated_at_et": "2026-11-29 21:04 ET",
  "summary": {
   "total_submitted_ledger": 1264,
   "today_submitted": 1,
   "backfill_count": 152,
-  "human_gate": 211,
+  "human_gate": 212,
   "watch_reset": 0,
   "pipeline_owned": 73,
   "quota": 7,
@@ -12,7 +12,7 @@
   "hold": 3,
   "resolved": 244,
   "closed": 67,
-  "registry_rows": 607
+  "registry_rows": 608
  },
  "daily": [
   {
@@ -694,6 +694,15 @@
     "deadline_passed": false,
     "blocker": "Waiver of Right of Access to Letters of Recommendation — protected attestation requiring the applicant's own electronic signature waiving a legal right; pipeline cannot…",
     "link": "https://careers.umass.edu/jobs/senior-systems-analyst-amherst-massachusetts-united-states-62e9e373-2f76-4a72-8772-e9af633fccdb"
+   },
+   {
+    "role": "Nokia — Resident Engineer",
+    "req": "39348 (Oracle HCM fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
+    "parked": "2026-11-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Required \"Where did you first hear about this position?\" offers only 8 internal-source options, none truthful (found via LinkedIn); no career-site, LinkedIn, or…",
+    "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39348"
    },
    {
     "role": "APM Terminals — Network Engineer",
