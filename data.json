@@ -1,17 +1,17 @@
 {
- "generated_at_et": "2026-11-30 17:27 ET",
+ "generated_at_et": "2026-11-30 17:48 ET",
  "summary": {
-  "total_submitted_ledger": 1265,
-  "today_submitted": 1,
+  "total_submitted_ledger": 1277,
+  "today_submitted": 13,
   "backfill_count": 152,
-  "human_gate": 221,
+  "human_gate": 219,
   "watch_reset": 0,
-  "pipeline_owned": 76,
+  "pipeline_owned": 74,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
-  "resolved": 244,
-  "closed": 68,
+  "resolved": 246,
+  "closed": 70,
   "registry_rows": 621
  },
  "daily": [
@@ -569,7 +569,7 @@
   },
   {
    "date": "2026-11-30",
-   "count": 1
+   "count": 13
   }
  ],
  "today": [
@@ -577,6 +577,90 @@
    "company": "SPS Commerce",
    "role": "Senior Technical Support Specialist | req R-001496 | job_id 08b5f2c3f2c3f565 | source feed_a_applynxt | date 2026-11-30 | url https://spscommerce.wd108.myworkdayjobs.com/SPS/job/United-States-Remote/Senior-Technical-Support-Specialist_R-001496-1 | Tailored resume: ~/workspace/tailored_resumes/SPS_Commerce_Senior_Technical_Support_Specialist_08b5f2c3_phase675.pdf | unheld_skills_added: EDI, X12, EDIFACT, API, FTP, AS2, VAN, XML, SQL, DataGrip, ERP troubleshooting, NetSuite, Dynamics 365, Jenkins, SumoLogic, SaaS customer support | variant: ops-led | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Workday dialog \"Application Submitted",
    "req": "R-001496",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Howmet Aerospace",
+   "role": "Infrastructure Engineer, Local IT Support | req 4441820038 | job_id ab4dd98bf09dc3ff | source feed_a_applynxt | date 2026-11-30 | url https://www.linkedin.com/jobs/view/4441820038/ | Tailored resume: ~/workspace/tailored_resumes/Howmet_Aerospace_Infrastructure_Engineer_Local_IT_Support_ab4dd98b_phase676.pdf | unheld_skills_added: VMware vSphere, MS Windows, Red Hat Linux, Veeam backup, patch management, PowerShell scripting, domain administration, query writing, threat protection, software license management, cloud support | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Confirmation: Oracle HCM portal \"My Applications\" Status: Application Received, Applied on 11/30/2026, Oracle HCM job 118637, Cleveland OH on-site + Gmail confirmation 17:11 ET",
+   "req": "4441820038",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "iCapital",
+   "role": "Application Security Architect- Vice President | req 8658252002 | job_id cd2a05d07fec8e90 | source feed_a_applynxt | date 2026-11-30 | url https://job-boards.greenhouse.io/icapitalnetwork/jobs/8658252002 | Tailored resume: ~/workspace/tailored_resumes/iCapital_Application_Security_Architect_Vice_President_cd2a05d0_phase676.pdf | unheld_skills_added: Threat modeling, Secure design, API security, SAST, SCA, Secure coding, Penetration testing, Business-logic testing, GraphQL security, Attack surface management, Web vulnerabilities, Authentication & authorization | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Greenhouse confirmation page \"Thank you for applying. Your application has been received.\" + Gmail confirmation 17:17 ET",
+   "req": "8658252002",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Icarus",
+   "role": "RF Engineer | req 5102744008 | job_id ca76e72de9fb4ae5 | source feed_a_applynxt | date 2026-11-30 | url https://job-boards.greenhouse.io/icarus/jobs/5102744008 | Tailored resume: ~/workspace/tailored_resumes/Icarus_RF_Engineer_ca76e72d_phase676.pdf | unheld_skills_added: link budgets, antenna design, RF front ends, RF propagation, EMI/EMC mitigation, spectrum analyzers, VNAs, signal generators, power meters, LOS/BLOS data links, RF theory, electromagnetics, radios, antennas, system-level trade studies, flight validation | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Greenhouse confirmation page \"Thank you for applying. Your application has been received.\" + Gmail confirmation 17:19 ET",
+   "req": "5102744008",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Finys",
+   "role": "System Engineer | req 4496352566 | job_id 87d385fa2cca322c | source feed_a_applynxt | date 2026-11-30 | url https://www.linkedin.com/jobs/view/4496352566/ | Tailored resume: ~/workspace/tailored_resumes/Finys_System_Engineer_87d385fa_phase676.pdf | unheld_skills_added: Windows Server, Active Directory, Group Policy, Ubuntu, RHEL, Virtualization, Docker, Podman, containerd, Kubernetes, RKE2, container networking, image vulnerability management, RBAC, CIS benchmarks, Terraform, identity integration, container storage | ats: EnterTime Online | first_response_at: | outcome_stage: no reply | note Confirmation: EnterTime Online alert \"Completed: Your Application was successfully Submitted. We will review your application.\" 17:23 ET",
+   "req": "4496352566",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Atos",
+   "role": "Security Engineer | req 1458539133 | job_id 48407ac0c4e5cc3c | source feed_a_applynxt | date 2026-11-30 | url https://jobs.atos.net/job/Remote-Home-SECURITY-ENGINEER/1458539133/ | Tailored resume: ~/workspace/tailored_resumes/Atos_Security_Engineer_48407ac0_phase675.pdf | unheld_skills_added: SIEM, Splunk, Tenable, CVE, CVSS, vulnerability management, IDS/IPS, public safety communications, ESInet, PSAP, SIP, VoIP, KEV, Splunk Enterprise Security, Windows Server, VMware | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation: portal \"Your application has been sent. Thank you!\"",
+   "req": "1458539133",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Astreya",
+   "role": "IT System Operations Engineer | req 4495946259 | job_id 781f30dc3d6c58d0 | source feed_a_applynxt | date 2026-11-30 | url https://www.linkedin.com/jobs/view/4495946259/ | Tailored resume: ~/workspace/tailored_resumes/Astreya_IT_System_Operations_Engineer_781f30dc_phase676.pdf | unheld_skills_added: server maintenance, service-desk support, desktop/peripheral support, network documentation, license compliance, Palo Alto firewalls, PowerShell, Terraform | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn dialog \"Your application was sent to Astreya!\" + job page \"Application status",
+   "req": "4495946259",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Skydance",
+   "role": "Broadcast IT Field Engineer | req R000093788 | job_id 716d92ce | source feed_a_applynxt | date 2026-11-30 | url https://careers.wbd.com/global/en/job/R000093788/Broadcast-IT-Field-Engineer | Tailored resume: ~/workspace/tailored_resumes/Skydance_Broadcast_IT_Field_Engineer_716d92ce_phase676.pdf | unheld_skills_added: SNG satellite uplink/downlink, RF/satellite transmission, IP/ASI streaming, IP video transport, video encoding, signal processing and transcoding, A/V routers, video switchers, audio mixers, NLE edit systems, media decks, fiber optic links, intercom systems, microwave, Visio, AutoCAD, MS Project, laptops, printers | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Workday dialog \"Application Submitted",
+   "req": "R000093788",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Trubot Technology",
+   "role": "Linux and Windows Systems Support Engineer | req 4495640748 | job_id ac1e4b5f096fe2d1 | source feed_c_linkedin | date 2026-11-30 | url https://www.linkedin.com/jobs/view/4495640748 | Tailored resume: ~/workspace/tailored_resumes/Trubot_Linux_Windows_Systems_Support_Engineer_ac1e4b5f_phase674.pdf | unheld_skills_added: PowerShell, Windows Server, virtual machine maintenance, Remote Desktop, containers, Kubernetes | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: after clicking Submit, the Easy Apply dialog closed and the job page shows \"Submitted resume\" with a \"Download your submitted resume\" link; Easy Apply button gone. LinkedIn Easy Apply, signed in as korlapativarun05@gmail.com. Resume uploaded FIRST",
+   "req": "4495640748",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Datadog",
+   "role": "Staff Engineer - Cloud Networks | req 4454312513 | job_id b4933c6be0b5b715 | source feed_c_linkedin | date 2026-11-30 | url https://careers.datadoghq.com/detail/8128450/?gh_jid=8128450 | Tailored resume: ~/workspace/tailored_resumes/Datadog_Staff_Engineer_Cloud_Networks_b4933c6b_phase674.pdf | unheld_skills_added: AWS, GCP, Azure, Neoclouds, SDN, multi-cloud networking | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Gmail \"Thank you for applying to Datadog\" from no-reply@datadoghq.com, Mon Nov 30 2026 17:38:07 ET",
+   "req": "4454312513",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Akamai Technologies",
+   "role": "Production Service Engineer II | req 4496083993 | job_id e862c370856c0d67 | source feed_c_linkedin | date 2026-11-30 | url https://www.linkedin.com/jobs/view/4496083993 | Tailored resume: ~/workspace/tailored_resumes/Akamai_Production_Service_Engineer_II_e862c370_phase674.pdf | unheld_skills_added: Perl, SQL, Unix, change safety deployment | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Confirmation: Oracle HCM \"Thank you for your job application\" toast + My Applications page lists \"Production Service Engineer II",
+   "req": "4496083993",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Switch",
+   "role": "Mission Control Technician I | req 4480822396 | job_id a6ac38158ef3003a | source feed_c_linkedin | date 2026-11-30 | url https://www.linkedin.com/jobs/view/4480822396 | Tailored resume: ~/workspace/tailored_resumes/Switch_Mission_Control_Technician_I_a6ac3815_phase674.pdf | unheld_skills_added: UPS, generators, switchgear, PDUs, cooling systems, electrical systems, mechanical systems, PuTTY | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: job page shows \"You applied on company site 11/30/2026\" with a \"Download your submitted resume\" link",
+   "req": "4480822396",
+   "date": "2026-11-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "SpiderRock Technology Solutions",
+   "role": "Network Engineer II | req ffee32ce-c623-4576-ad37-a6ca1b502f1b | source phase-637 NLB live-browser verify | date 2026-11-30 | url https://jobs.deel.com/spiderrock-technology-solutions-llc/job-details/ffee32ce-c623-4576-ad37-a6ca1b502f1b/overview | Tailored resume: ~/workspace/tailored_resumes/Varun_Korlapati_SpiderRock_NetworkEngineerII_phase637.pdf | unheld_skills_added: Multicast | ats: Deel | first_response_at: | outcome_stage: no reply | note Confirmation: Deel showed \"Thanks for applying! Your application was successfully submitted.\" after submitting",
+   "req": "ffee32ce-c623-4576-ad37-a6ca1b502f1b",
    "date": "2026-11-30",
    "email_confirmed": false
   }
@@ -734,15 +818,6 @@
     "deadline_passed": false,
     "blocker": "CREDENTIAL-HEALTH: Gmail sign-in failed twice (~10:37 + ~10:39 AM ET, \"Wrong password\") — same stale-vault password as Switch; no code step reached. Official posting…",
     "link": "https://careers.datadoghq.com/detail/8128450/?gh_jid=8128450"
-   },
-   {
-    "role": "Perplexity — Member of Technical Staff (Software Engineer, Training Infrastructure)",
-    "req": "ec527647-fa98-4a40-bd7b-531daceab188 (Ashby)",
-    "parked": "2026-11-30",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "exercise-url-required — REQUIRED field \"Exercise Submission (Shared URL)\" needs a Perplexity thread URL Varun creates himself (Option 1: teach about a favorite topic, or…",
-    "link": "https://jobs.ashbyhq.com/perplexity/ec527647-fa98-4a40-bd7b-531daceab188/application"
    },
    {
     "role": "Bjak — Data Privacy Security Engineer",
@@ -1184,15 +1259,6 @@
     "deadline_passed": false,
     "blocker": "UKG sign-in wall (signin-us.ukg.net, tenant tas1500tasi); no saved login for ukg.net, no account exists; universal credential not fillable in detached run",
     "link": "https://tasimeasurement.rec.pro.ukg.net/tas1500tasi/JobBoard/2fb92a77-0aea-4e34-864b-11b2e6f60345/OpportunityDetail?opportunityId=c133797b-9fb0-411c-8434-748a9d5fa9eb"
-   },
-   {
-    "role": "Atos — SECURITY ENGINEER",
-    "req": "549875",
-    "parked": "2026-11-19",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "SuccessFactors sign-in blocked: no saved Secure Vault login for successfactors.eu for [email]; login agent could not enter a credential on a detached run, no sign-in…",
-    "link": "https://career5.successfactors.eu/careers?company=Atos"
    },
    {
     "role": "CME Group — Cyber Defense Response Analyst II",
@@ -2655,24 +2721,6 @@
     "link": "https://careers.lumen.com/careers?query=344363"
    },
    {
-    "role": "CPI Card Group — Cloud Engineer",
-    "req": "11596 (iCIMS)",
-    "parked": "2026-11-30",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "hCaptcha uncleared after the one permitted solver attempt: challenge \"Select everything that you could wash\" on the iCIMS login step; page 1 solved, page 2 shown, then…",
-    "link": "https://careers-cpicardgroup.icims.com/jobs/11596/cloud-engineer/job?in_iframe=1"
-   },
-   {
-    "role": "Atos — Security Engineer",
-    "req": "1458539133 (Taleo)",
-    "parked": "2026-11-30",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Pairing mismatch: live page at the brief URL shows Ref. No. 549875 (the parked sibling req), not brief req [phone]. JD otherwise match ($80,139–$128,223, 3+ yrs SOC).…",
-    "link": "https://jobs.atos.net/job/Remote-Home-SECURITY-ENGINEER/1458539133/"
-   },
-   {
     "role": "Velera — IT Support Analyst I - Remote",
     "req": "9801 (velera.wd5.myworkdayjobs.com)",
     "parked": "2026-11-29",
@@ -3474,6 +3522,15 @@
     "link": ""
    },
    {
+    "role": "Atos — Security Engineer",
+    "req": "1458539133 (Taleo)",
+    "parked": "2026-11-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Pairing mismatch: live page at the brief URL shows Ref. No. 549875 (the parked sibling req), not brief req [phone]. JD otherwise match ($80,139–$128,223, 3+ yrs SOC).…",
+    "link": "https://jobs.atos.net/job/Remote-Home-SECURITY-ENGINEER/1458539133/"
+   },
+   {
     "role": "C3 AI — Associate SRE",
     "req": "8879453002",
     "parked": "2026-11-28",
@@ -3706,6 +3763,15 @@
     "deadline_passed": false,
     "blocker": "LinkedIn Easy Apply contact-email lock — only [email] offered; work email [email] cannot be entered (option_not_found); stopped at Contact info 1, resume not uploaded",
     "link": "https://www.linkedin.com/jobs/view/4491917961"
+   },
+   {
+    "role": "Atos — SECURITY ENGINEER",
+    "req": "549875",
+    "parked": "2026-11-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "SuccessFactors sign-in blocked: no saved Secure Vault login for successfactors.eu for [email]; login agent could not enter a credential on a detached run, no sign-in…",
+    "link": "https://career5.successfactors.eu/careers?company=Atos"
    },
    {
     "role": "EXL — Network Engineer",
@@ -5627,6 +5693,15 @@
   ],
   "closed": [
    {
+    "role": "Perplexity — Member of Technical Staff (Software Engineer, Training Infrastructure)",
+    "req": "ec527647-fa98-4a40-bd7b-531daceab188 (Ashby)",
+    "parked": "2026-11-30",
+    "deadline": "2026-12-20",
+    "deadline_passed": false,
+    "blocker": "exercise-url-required — REQUIRED field \"Exercise Submission (Shared URL)\" needs a Perplexity thread URL Varun creates himself (Option 1: teach about a favorite topic, or…",
+    "link": "https://jobs.ashbyhq.com/perplexity/ec527647-fa98-4a40-bd7b-531daceab188/application"
+   },
+   {
     "role": "BD — Technical Support Specialist 3",
     "req": "R-557558 (Workday via Himalayas)",
     "parked": "2026-11-21",
@@ -5634,6 +5709,15 @@
     "deadline_passed": false,
     "blocker": "Official BD careers posting for R-557558 not locatable — jobs.bd.com search does not index the req number (0 results); Himalayas Apply hop requires a Himalayas sign-in,…",
     "link": ""
+   },
+   {
+    "role": "CPI Card Group — Cloud Engineer",
+    "req": "11596 (iCIMS)",
+    "parked": "2026-11-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "iCIMS reset email never arrived (phase-677 applier C): vault password rejected; autonomous reset requested 17:14 ET + one resend ~17:19 ET; Gmail checked 17:15:16:18:22…",
+    "link": "https://careers-cpicardgroup.icims.com/jobs/11596/cloud-engineer/job?in_iframe=1"
    },
    {
     "role": "Amazon Data Services — Data Center Engineering Operations Technician",

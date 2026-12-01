@@ -131,6 +131,13 @@ def main():
     sub_by_lineno = {}
     for lineno, line in enumerate(ledger_lines, start=1):
         s = line.strip()
+        # Stale line-number artifact (2026-11-16): some lanes write
+        # "17605:- SUBMITTED: ..." — the number is the line number at
+        # write time and goes stale as the ledger shifts. Strip it before
+        # the bullet parse so those records count (CarMax + HPE Aruba +
+        # IREN + Oracle 350574 on 2026-11-16 were invisible to the
+        # dashboard until this fix).
+        s = re.sub(r"^\d+:- ", "- ", s, count=1)
         if s.startswith("- "):
             s = s[2:].strip()
         if s.startswith("**"):
