@@ -227,8 +227,12 @@ def main():
         ats = mats.group(1).strip() if mats else ""
         apply_type = "Easy Apply" if "easy-apply" in ats else ("General Apply" if ats else "—")
         li_rows.append({
-            "company": company,
-            "role": role,
+            # Email redaction (2026-12-01 R&D): STAGED bodies are ledger
+            # text too, so any email-shaped string is neutralised here,
+            # same as the today rows below. The ledger keeps the verbatim
+            # text; only the published output is redacted.
+            "company": EMAIL_RE.sub("[email]", company),
+            "role": EMAIL_RE.sub("[email]", role),
             "job_id": mjob.group(1) if mjob else "",
             "apply_type": apply_type,
             "date": parse_date(body),
@@ -247,6 +251,17 @@ def main():
     for s in subs:
         if s["date"] == today:
             row = {k: v for k, v in s.items() if k != "lineno"}
+            # Email redaction (2026-12-01 R&D): the role field carries the
+            # full pipe-delimited ledger body, which can embed a real email
+            # address verbatim (12:00 sweep: the Adapture note, "Email on
+            # this application is korlapativarun05@gmail.com"). Replace any
+            # email-shaped string with the neutral [email] token so no real
+            # address ever reaches data.json; the ledger keeps the verbatim
+            # note. Deliberately email-only: req IDs and the "Tailored
+            # resume:" path stay intact — the sanitiser exempts those
+            # classes, and the dashboard shows the resume path.
+            row["company"] = EMAIL_RE.sub("[email]", row["company"])
+            row["role"] = EMAIL_RE.sub("[email]", row["role"])
             row["email_confirmed"] = s["company"] in email_yes_today or s["email_confirmed"]
             today_rows.append(row)
 
