@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-01 15:10 ET",
+ "generated_at_et": "2026-12-01 16:13 ET",
  "summary": {
-  "total_submitted_ledger": 1318,
-  "today_submitted": 13,
+  "total_submitted_ledger": 1327,
+  "today_submitted": 22,
   "backfill_count": 152,
   "human_gate": 217,
   "watch_reset": 0,
-  "pipeline_owned": 67,
+  "pipeline_owned": 82,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 247,
   "closed": 87,
-  "registry_rows": 630
+  "registry_rows": 645
  },
  "daily": [
   {
@@ -573,7 +573,7 @@
   },
   {
    "date": "2026-12-01",
-   "count": 13
+   "count": 22
   }
  ],
  "today": [
@@ -665,6 +665,69 @@
    "company": "PayPal",
    "role": "Sr Cybersecurity Engineer - Data Protection | req 274923645147 | job_id 5a207e0f0feffb02 | source feed_f_eightfold | date 2026-12-01 | url https://paypal.eightfold.ai/careers/job/274923645147 | Tailored resume: /home/hatch/workspace/tailored_resumes/PayPal_Sr_Cybersecurity_Engineer_Data_Protection_5a207e0f_phase685.pdf | unheld_skills_added: Data loss prevention",
    "req": "274923645147",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "CrowdStrike",
+   "role": "Intrusion Analyst | req R31150 | job_id b7cd74214290c1d9 | source feed_a_applynxt | date 2026-12-01 | url https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/USA---Remote/Intrusion-Analyst--Remote-_R31150-1 | Tailored resume: ~/workspace/tailored_resumes/CrowdStrike_Intrusion_Analyst_b7cd7421_phase685.pdf | unheld_skills_added: threat hunting, intrusion analysis, endpoint telemetry, network intrusion analysis, host-based intrusion analysis, adversary TTPs, nation-state intrusion analysis, cyber threat intelligence, digital forensics, identity security, cloud security, AI technologies | ats: Workday | first_response_at: | outcome_stage: no reply | note Workday confirmation dialog 'Application Submitted' + Candidate Home 'In Process', Dec 1 2026. No salary question asked, range USD 85,000-120,000. Vault gmil.com typo corrected manually at sign-in. | 686",
+   "req": "R31150",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "CrowdStrike",
+   "role": "Sr. Intrusion Analyst | req R31151 | job_id 606a5ca9aa11c46f | source feed_a_applynxt | date 2026-12-01 | url https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/USA---Remote/Sr-Intrusion-Analyst--Remote-_R31151-1 | Tailored resume: ~/workspace/tailored_resumes/CrowdStrike_Sr_Intrusion_Analyst_606a5ca9_phase685.pdf | unheld_skills_added: threat hunting, intrusion analysis, endpoint telemetry, network intrusion analysis, host-based intrusion analysis, adversary TTPs, nation-state intrusion analysis, cyber threat intelligence, digital forensics, identity security, cloud security, AI technologies | ats: Workday | first_response_at: | outcome_stage: no reply | note Workday confirmation dialog 'Application Submitted' + Candidate Home 'In Process', Dec 1 2026. No salary question asked, range USD 125,000-180,000. | 686",
+   "req": "R31151",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Prudential",
+   "role": "Specialist, Data Loss Prevention - Cyber Defense & Response | req R-125424 | job_id 6b0dcf2928c146ea | source feed_a_applynxt | date 2026-12-01 | url https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Specialist--Data-Loss-Prevention-DLP----Cyber-Defense---Response_R-125424 | Tailored resume: ~/workspace/tailored_resumes/Prudential_Specialist_Data_Loss_Prevention_6b0dcf29_phase685.pdf | unheld_skills_added: Data loss prevention",
+   "req": "R-125424",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "EOS IT Solutions",
+   "role": "Network Field Technician - T1 | req 8877393002 | job_id 0c1cb6a1b13d080b | source feed_a_applynxt | date 2026-12-01 | url https://eosits.com/company/careers/?gh_jid=8877393002 | Tailored resume: ~/workspace/tailored_resumes/EOS_NetworkFieldTechnicianT1_0c1cb6a1_phase686.pdf | unheld_skills_added: copper cabling, fiber optic cabling, Cat5e/6 cabling, cable termination, equipment labeling, hand tools, site readiness surveys, Wi-Fi survey support, network diagrams, equipment layouts, safety protocols, post-deployment clean-up | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Greenhouse 'Thank you for applying.' Pay USD 33/hr; notice 1 Week",
+   "req": "8877393002",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mount Sinai",
+   "role": "Cybersecurity AI Data Security Analyst - Digital and Technology Partners - Remote | req 3044900 | job_id 92115f6c56c4c9c0 | source feed_a_applynxt | date 2026-12-01 | url https://careers.mountsinai.org/jobs/3044900 | Tailored resume: ~/workspace/tailored_resumes/Mount_Sinai_Cybersecurity_AI_Data_Security_Analyst_92115f6c_phase685.pdf | unheld_skills_added: AI-enabled security tools, generative AI, machine learning, SIEM, SOAR, behavioral analytics, anomaly detection, Data loss prevention",
+   "req": "3044900",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Entech",
+   "role": "IT Systems Engineer | req 4496722036 | job_id 31d64caaf86db185 | source feed_c_linkedin | date 2026-12-01 | url https://www.linkedin.com/jobs/view/4496722036/ | Tailored resume: ~/workspace/tailored_resumes/Entech_ITSystemsEngineer_31d64caa_phase686.pdf | unheld_skills_added: server maintenance, configuration backups, desktop/peripheral support, license compliance, service-desk support, Active Directory, network documentation | ats: Paylocity | first_response_at: | outcome_stage: no reply | note 'Your application has been received!' Pay USD 90,000; references Gopi Y + Viswani K entered. FLAG: official posting states NO minimum YOE",
+   "req": "4496722036",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Customization Group",
+   "role": "IT System Administrator | req 8814253 | job_id 58dbab0151ceaed8 | source feed_a_applynxt | date 2026-12-01 | url https://careers.thecustomizationgroup.com/jobs/8814253-it-system-administrator-onsite | Tailored resume: ~/workspace/tailored_resumes/CustomizationGroup_ITSystemAdministrator_58dbab01_phase686.pdf | unheld_skills_added: VMware ESXi, Proxmox, virtualization platforms, server maintenance, Windows administration, Samba shares, backup and recovery, recovery plans, IoT device setup, service-desk support, help desk support, production-floor support, network documentation, security incident review, backup verification, PowerShell | ats: Teamtailor | first_response_at: | outcome_stage: no reply | note Teamtailor 'Thanks for applying'. Pay USD 90,000; relocation Yes. | 686",
+   "req": "8814253",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Weill Cornell Medicine",
+   "role": "Service Operations Analyst II Security | req 1433828700 | job_id 4ea736422a7ea225 | source feed_a_applynxt | date 2026-12-01 | url https://jobs.weill.cornell.edu/NY/job/New-York-Service-Operations-Analyst-II-Security-%28Hybrid%29-NY-10022/1433828700/ | Tailored resume: ~/workspace/tailored_resumes/WeillCornell_ServiceOperationsAnalystIISecurity_4ea73642_phase686.pdf | unheld_skills_added: LDAP, Active Directory, Windows Server, VMware, AWS, Azure, server administration, storage administration, backup technologies, electronic discovery, forensic investigations, PowerShell, Perl | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note SuccessFactors 'Your application has been sent. Thank you!' 3:51 PM ET. New account created",
+   "req": "1433828700",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mount Sinai",
+   "role": "Cybersecurity AI Monitoring Analyst - Digital and Technology Partners - Remote | req 3044902 | job_id adced87ef6504a94 | source feed_a_applynxt | date 2026-12-01 | url https://careers.mountsinai.org/jobs/3044902 | Tailored resume: ~/workspace/tailored_resumes/MountSinai_CybersecurityAIMonitoringAnalyst_adced87e_phase686.pdf | unheld_skills_added: prompt injection, jailbreak attempts, adversarial inputs, shadow AI, unapproved AI tools, compromised AI agents, malicious integrations, generative AI, sensitive-data leakage, AI attack detection, PHI/PII protection, SIEM, SOAR, EDR/XDR, DLP, DSPM, CASB/SSE, UEBA, threat intelligence, MITRE ATT&CK, KQL, SPL, SQL, PowerShell | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Oracle HCM 'Thank you for your job application', status Under Consideration, applied 12/01/2026. No salary question, range USD 120,000-180,060. FLAG: this form recorded 5-7 years in IT; truthful is 3.6 years",
+   "req": "3044902",
    "date": "2026-12-01",
    "email_confirmed": false
   }
@@ -2688,6 +2751,141 @@
    }
   ],
   "pipeline_owned": [
+   {
+    "role": "NVIDIA — IT Advisory Engineer",
+    "req": "JR2030007 (nvidia.wd5)",
+    "parked": "2026-12-01",
+    "deadline": "2026-12-04",
+    "deadline_passed": false,
+    "blocker": "12:00 attempt: saved vault login rejected 4 times; vault username mistyped [email]; reset failed server-side (\"Failed to initiate password reset, please contact…",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007"
+   },
+   {
+    "role": "Saginaw Chippewa Indian Tribe — TO Network Technician I",
+    "req": "TONET003002 (UKG)",
+    "parked": "2026-12-01",
+    "deadline": "2026-12-05",
+    "deadline_passed": false,
+    "blocker": "UKG login rejected; reset requested ~3:45 PM ET, no reset email arrived. Closes Dec 5, 2026 - time-sensitive. Manual: Varun creates the account himself or taps a later…",
+    "link": "https://SAGCHIP.rec.pro.ukg.net/sag1008scit/JobBoard/3125842b-c887-4ea3-97b4-d99a01a92a53/OpportunityDetail?opportunityId=4d7fcf04-450f-41a1-97e2-051b029cb1ce"
+   },
+   {
+    "role": "Milestone Technologies — Data Center Technician IC1",
+    "req": "n/a (Taleo)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Official posting req unresolvable from text search — resolve via live browser",
+    "link": ""
+   },
+   {
+    "role": "Washington University in St. Louis — Information Security Analyst II (Time-Limited) - WUIT",
+    "req": "JR97001 (Workday wustl.wd1)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Workday login rejected; reset email arrived but is link-only (no tool can open it) — human tap required. NOTE: the vault username on this domain is mistyped…",
+    "link": "https://wustl.wd1.myworkdayjobs.com/en-US/External/job/4480-Clayton/Information-Security-Analyst-II--Time-Limited----WUIT_JR97001-1"
+   },
+   {
+    "role": "Aerospike — Site Reliability Engineer",
+    "req": "9433ead9-fd4e-4b20-960f-ca4fbe9a4b4f (Rippling ATS)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile \"Verify you are human\" failed repeatedly at submission; captcha solver invoked exactly once per contract, no second attempt; environment replacement…",
+    "link": "https://ats.rippling.com/aerospike-inc/jobs/9433ead9-fd4e-4b20-960f-ca4fbe9a4b4f/apply?jobBoardSlug=aerospike-inc&jobId=9433ead9-fd4e-4b20-960f-ca4fbe9a4b4f&step=application"
+   },
+   {
+    "role": "VTX COMMUNICATIONS LLC — Network Administrator-Fredericksburg,TX",
+    "req": "29115 (Paycom)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha at Paycom sign-in; solver cleared the FIRST puzzle in its single permitted invocation, but clicking Continue triggered a SECOND new hCaptcha puzzle (\"Place the…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/9a14864aa7723e6068eb02d2f80d7666/jobs/29115"
+   },
+   {
+    "role": "Rad AI — Senior Security Engineer, Application & Cloud",
+    "req": "03ddc1ac-372e-4c63-aa3d-8c98068beda8 (Ashby)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Needs-human: the portal's only remaining required field cannot be answered truthfully from anything on file — \"Describe a concrete example from the last month where AI…",
+    "link": "https://jobs.ashbyhq.com/radai/03ddc1ac-372e-4c63-aa3d-8c98068beda8/application"
+   },
+   {
+    "role": "Knights of Columbus — Information Security Engineer",
+    "req": "1449106400",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Secure Vault login rejected (\"Invalid email address or password\") on SAP SuccessFactors (career41.sapsf.com, company knightsofc); password-reset requested ~13:20…",
+    "link": "https://careers.kofc.org/job/New-Haven-Information-Security-Engineer-CT-06510/1449106400/"
+   },
+   {
+    "role": "Caris Life Sciences — Lab Systems Engineer",
+    "req": "JR105767 (Workday carislifesciences.wd12)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Secure Vault login rejected (\"You may have entered the wrong email address or password or your account might be locked\") on Workday; the vault username is mistyped…",
+    "link": "https://carislifesciences.wd12.myworkdayjobs.com/en-us/cls/job/phoenix---cc17/lab-systems-engineer_jr105767-1"
+   },
+   {
+    "role": "Alpharus Health — Network Administrator",
+    "req": "34535",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Secure Vault login rejected (\"Invalid email address or password\") on SAP SuccessFactors (career4.successfactors.com, company gatewayfou); password-reset requested…",
+    "link": "https://careers.alpharushealth.org/job/chicago-network-administrator-il-60607/1446878800"
+   },
+   {
+    "role": "Bland — Internal Platform Engineer",
+    "req": "649affe5-cec0-40f3-88cd-50d51ba48971 (Ashby)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Two required open-ended personal questions need Varun's own answers: 'What's a habit you have that your friends would make fun of?' and 'When was the last time you…",
+    "link": "https://www.linkedin.com/in/varun-k-b61950249/"
+   },
+   {
+    "role": "Trinity Health — System Administrator",
+    "req": "4496283455 (LinkedIn) / Paycom job 120724",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Paycom login rejected; reset requested ~3:34 PM ET, no reset email arrived (Gmail checked twice). Posting is on Paycom, NOT jobs.trinity-health.org as the verify line…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/E32A77D88C6BCC7B836ED79F274E9EBF/jobs/120724"
+   },
+   {
+    "role": "INSURICA — IT Systems Administrator",
+    "req": "4486915489 (LinkedIn) / Paycom job 551478",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Paycom login rejected; reset requested ~3:38 PM ET, no reset email arrived. Posting is on Paycom. Manual: Varun creates the account himself or taps a later reset link.…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/063DB4FBD8C40892E6B2141B93C50070/jobs/551478"
+   },
+   {
+    "role": "City Electric Supply — NETWORK ENGINEER ([zip])",
+    "req": "621364 (Paycom)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Paycom login rejected; reset requested ~3:57 PM ET, no reset email arrived. Manual: Varun creates the account himself or taps a later reset link. Pay not stated.",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/6730889b39b617f0b2f91a93c50877b2/jobs/621364"
+   },
+   {
+    "role": "Dayton Area School Consortium — K-12 Network Engineer",
+    "req": "6005544 (SchoolSpring)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "SchoolSpring page renders only a generic blurb; Job Requirements section empty; posting directs applicants to upload resume + educator license + transcripts. YOE,…",
+    "link": "https://www.schoolspring.com/jobdetail?jobId=6005544"
+   },
    {
     "role": "Lumen — Cloud Security Engineer",
     "req": "344363 (Eightfold)",
