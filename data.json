@@ -1,16 +1,16 @@
 {
- "generated_at_et": "2026-12-01 10:48 ET",
+ "generated_at_et": "2026-12-01 15:10 ET",
  "summary": {
-  "total_submitted_ledger": 1305,
-  "today_submitted": 0,
+  "total_submitted_ledger": 1318,
+  "today_submitted": 13,
   "backfill_count": 152,
   "human_gate": 217,
   "watch_reset": 0,
-  "pipeline_owned": 68,
+  "pipeline_owned": 67,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
-  "resolved": 246,
+  "resolved": 247,
   "closed": 87,
   "registry_rows": 630
  },
@@ -570,9 +570,105 @@
   {
    "date": "2026-11-30",
    "count": 41
+  },
+  {
+   "date": "2026-12-01",
+   "count": 13
   }
  ],
- "today": [],
+ "today": [
+  {
+   "company": "Bot Auto",
+   "role": "Network Engineer | req 5497230008 | job_id 22872316faf4573a | source feed_a_applynxt | date 2026-12-01 | url https://job-boards.greenhouse.io/botauto/jobs/5497230008 | Tailored resume: ~/workspace/tailored_resumes/BotAuto_NetworkEngineer_22872316_phase685.pdf | unheld_skills_added: Arista EOS, Cumulus Linux, VXLAN, MLAG, BGP unnumbered, Cradlepoint, NetCloud Manager, PTP/gPTP, C-V2X, Tailscale, Fortinet SD-WAN, spine-leaf fabric, QoS | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Greenhouse confirmation page 'Thank you for applying. Your application has been received.' https://job-boards.greenhouse.io/botauto/jobs/5497230008/confirmation?v=e832. Sponsorship Yes",
+   "req": "5497230008",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "SpotMe",
+   "role": "Technical Support Engineer | req 7927352003 | job_id 7e9dfcc0102b8757 | source feed_a_applynxt | date 2026-12-01 | url https://job-boards.greenhouse.io/spotme/jobs/7927352003 | Tailored resume: ~/workspace/tailored_resumes/SpotMe_TechnicalSupportEngineerUSRemote_7e9dfcc0_phase685.pdf | unheld_skills_added: live chat support, browser console diagnostics, video conferencing, audio/video troubleshooting, mobile device troubleshooting, remote speaker setup, CRM integrations, event configuration, registration workflows, live event support, web app troubleshooting, mobile app troubleshooting | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Greenhouse confirmation page 'Thank you for applying. Your application has been received.' https://job-boards.greenhouse.io/spotme/jobs/7927352003/confirmation?v=e832. Full posting title: Technical Support Engineer",
+   "req": "7927352003",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Clear Street",
+   "role": "Connectivity Specialist | req 8255859 | job_id 9b361f44dddfd75c | source feed_a_applynxt | date 2026-12-01 | url https://job-boards.greenhouse.io/clearstreet/jobs/8255859 | Tailored resume: ~/workspace/tailored_resumes/ClearStreet_ConnectivitySpecialist_9b361f44_phase685.pdf | unheld_skills_added: FIX protocol, SWIFT, Broadridge, FlexTrade, Nasdaq systems, electronic trading, prime services, PB client portal, post-trade process, trade allocation, trade settlement, stock loan process, Equity, Options, OTC, Futures | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Greenhouse confirmation page 'Thank you for applying to Clear Street! We've received your application and our team is reviewing it for fit.' https://job-boards.greenhouse.io/clearstreet/jobs/8255859/confirmation?v=e832. Pay $90,000-$125,000; minimum salary selected '90,000 to 100,000 USD'",
+   "req": "8255859",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Elastic",
+   "role": "Site Reliability Engineer - Platform Infrastructure | req 8412096 | job_id 62437ea08535c82d | source feed_a_applynxt | date 2026-12-01 | url https://jobs.elastic.co/jobs/engineering/united-states/site-reliability-engineer-platform-infrastructure/8412096?gh_jid=8412096 | Tailored resume: ~/workspace/tailored_resumes/Elastic_SiteReliabilityEngineerPlatformInfrastructure_62437ea0_phase685.pdf | unheld_skills_added: Kubernetes, Go, Docker, ArgoCD, Helm, Prometheus, Grafana, Vault, Teleport, OpenTelemetry, Elastic Stack, GitOps | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Greenhouse confirmation page 'Thank you for applying. Your application has been received.' after submitting at https://jobs.elastic.co/form?gh_jid=8412096. Pay $133,100-$166,700. Sponsorship Yes",
+   "req": "8412096",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Parallel Wireless",
+   "role": "Help Desk Admin | req 95b7ee04 | job_id e3af9eaf782a1d94 | source feed_a_applynxt | date 2026-12-01 | url https://jobs.ashbyhq.com/parallel/95b7ee04-39ca-491a-868e-29cce3cc2580 | Tailored resume: ~/workspace/tailored_resumes/ParallelWireless_HelpDeskAdmin_e3af9eaf_phase685.pdf | unheld_skills_added: SaaS administration, device provisioning, account provisioning, new-hire onboarding, printer support, office Wi-Fi management, endpoint management, IT asset management, remote support, user training, office logistics, event support | ats: Ashby | first_response_at: | outcome_stage: no reply | note Ashby green 'Success' banner 'Thank you for submitting your application! We will be in touch if there is a fit.' at https://jobs.ashbyhq.com/parallel/95b7ee04-39ca-491a-868e-29cce3cc2580/application. Live posting renders as 'Help Desk Admin @ Parallel Web Systems' - req UUID matches the assignment exactly; ledgered under Parallel Wireless",
+   "req": "95b7ee04",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "1X",
+   "role": "IT Technician - Hayward | req 2b191671-2bab-492a-8c3d-fce07acaef49 | job_id aed8b02eb33b9192 | source feed_a_applynxt | date 2026-12-01 | url https://jobs.ashbyhq.com/1x/2b191671-2bab-492a-8c3d-fce07acaef49 | Tailored resume: /home/hatch/workspace/tailored_resumes/1X_IT_Technician_Hayward_aed8b02e_phase685.pdf | unheld_skills_added: macOS, Windows, mobile device management, MDM platforms, device imaging, hardware inventory management, printer support, conference-room AV support, warranty tracking, Okta, Google Workspace, SSO/MFA enrollment, account provisioning, PowerShell, Reftab | ats: Ashby | first_response_at: | outcome_stage: no reply | note Ashby green banner 'Success - Your application was successfully submitted. We'll contact you if there are next steps.' at https://jobs.ashbyhq.com/1x/2b191671-2bab-492a-8c3d-fce07acaef49/application. Pay $35-$45/hr + equity. Hayward ONLY",
+   "req": "2b191671-2bab-492a-8c3d-fce07acaef49",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "PrizePicks",
+   "role": "Senior Infrastructure Engineer | req 8052480003 | job_id b68a559be1b03fe7 | source feed_a_applynxt | date 2026-12-01 | url https://www.prizepicks.com/position?gh_jid=8052480003 | Tailored resume: /home/hatch/workspace/tailored_resumes/PrizePicks_SeniorInfrastructureEngineer_d5601fc0_phase685.pdf | unheld_skills_added: Kubernetes, Docker, Helm, Kustomize, Crossplane, GitHub Actions, ArgoCD, Prometheus, Grafana, Datadog, Go, Istio | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Greenhouse 'Thank you for applying' + MyGreenhouse 'Track your application' panel at https://www.prizepicks.com/position?gh_jid=8052480003. Pay $160,000-$175,000. Sponsorship: PrizePicks states 'unable to sponsor at this time'",
+   "req": "8052480003",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ascend Technologies",
+   "role": "IT Field Support Engineer | req RX2ot3WdVD | job_id e59f1537c60bb969 | source feed_a_applynxt | date 2026-12-01 | url https://teamascend.applytojob.com/apply/RX2ot3WdVD/IT-Field-Support-Engineer | Tailored resume: /home/hatch/workspace/tailored_resumes/Ascend_Technologies_IT_Field_Support_Engineer_e59f1537_phase685.pdf | unheld_skills_added: desktop support, laptop support, end-user support, field services, onsite troubleshooting, macOS support, remote desktop services, Active Directory, Group Policy, Windows Server, Hyper-V, Exchange, LAN/WAN connectivity, ConnectWise, Kaseya, malware remediation, ticketing systems | ats: JazzHR | first_response_at: | outcome_stage: no reply | note JazzHR confirmation page 'Your application has been received. Thank you for your interest in this position.' at https://teamascend.applytojob.com/apply/confirm/RX2ot3WdVD. Pay $55,000/yr. MSP experience 0 years. No Microsoft 365 / Office 365 box checked anywhere",
+   "req": "RX2ot3WdVD",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Adapture",
+   "role": "Network Engineer / Senior Network Engineer | req 4496518524 | job_id ba623a3d2bfbbbf9 | source feed_a_applynxt | date 2026-12-01 | url https://www.linkedin.com/jobs/view/4496518524/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Adapture_Network_Engineer_Senior_Network_Engineer_ba623a3d_phase685.pdf | unheld_skills_added: Fortinet SD-WAN, network documentation, LogicMonitor, network capacity planning, voice/data systems support, PowerShell | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note LinkedIn job page 'Application status: Application submitted' at https://www.linkedin.com/jobs/view/4496518524/. Email on this application is [email]",
+   "req": "4496518524",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Gimlet Labs",
+   "role": "Data Center Technician | req 3e43d9c8-7e22-47a5-98c4-6e384e2e4ed8 | job_id e46e6e8a9866ecf4 | source feed_a_applynxt | date 2026-12-01 | url https://jobs.ashbyhq.com/gimlet/3e43d9c8-7e22-47a5-98c4-6e384e2e4ed8 | Tailored resume: /home/hatch/workspace/tailored_resumes/Gimlet_Labs_Data_Center_Technician_e46e6e8a_phase685.pdf | unheld_skills_added: data center operations, site bring-up, rack elevations, spares tracking, colocation access, GPUs, BMC/IPMI, firmware validation, PXE, GPU clusters, liquid cooling, HPC, DCIM, CMDB, network turn-ups, remote-hands workflows | ats: Ashby | first_response_at: | outcome_stage: no reply | note Ashby green banner 'Your application was successfully submitted. We'll contact you if there are next steps.' at https://jobs.ashbyhq.com/gimlet/3e43d9c8-7e22-47a5-98c4-6e384e2e4ed8/application. Pay $80K-$125K, full-time, on-site, Oklahoma City OK / Santa Clara CA. Location Nashua, NH; in-office answer 'Yes, but I will need to relocate'; work authorization: no sponsorship required now",
+   "req": "3e43d9c8-7e22-47a5-98c4-6e384e2e4ed8",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Brightspeed",
+   "role": "Senior Operations Engineer | req 744000164571064 | job_id 0a91604ba0bf57b5 | source feed_c_linkedin | date 2026-12-01 | url https://careers.smartrecruiters.com/Brightspeed/744000164571064 | Tailored resume: /home/hatch/workspace/tailored_resumes/Brightspeed_Senior_Operations_Engineer_0a91604b_phase685.pdf | unheld_skills_added: Broadband NOC, service assurance, chronic issue analysis, technical support bulletins, DSLAM, ATM, fiber broadband, DSL, EMS, OSS, network inventory, NCMS, TOP, PCN, vendor manuals, standard configurations | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note SmartRecruiters success page 'Application submitted! Your application for Senior Operations Engineer at Brightspeed has been submitted successfully. You'll receive a confirmation email shortly.' at https://jobs.smartrecruiters.com/oneclick-ui/company/Brightspeed/publication/195431b5-f025-478e-8853-5336cceb8f3b/success?dcr_ci=Brightspeed. No JD pay range posted; salary expectation entered 80000",
+   "req": "744000164571064",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Town of Pembroke Park",
+   "role": "Network Administrator | req 9205286871330_2 | job_id 042a35873e19c76d | source feed_a_applynxt | date 2026-12-01 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=52a98311-2551-4de0-8335-ffe68d32e37c&ccId=19000101_000001&jobId=9205286871330_2 | Tailored resume: /home/hatch/workspace/tailored_resumes/Town_of_Pembroke_Park_Network_Administrator_042a3587_phase685.pdf | unheld_skills_added: network architecture, infrastructure projects, network diagrams, asset management, fault tolerance, advanced firewalls, network security protocols, Juniper, regulatory compliance, Windows Server, server environments, backup procedures, disaster recovery, tier-2 escalation, technical mentorship, vendor management | ats: ADP | first_response_at: | outcome_stage: no reply | note Two independent portal confirmations:",
+   "req": "9205286871330_2",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "PayPal",
+   "role": "Sr Cybersecurity Engineer - Data Protection | req 274923645147 | job_id 5a207e0f0feffb02 | source feed_f_eightfold | date 2026-12-01 | url https://paypal.eightfold.ai/careers/job/274923645147 | Tailored resume: /home/hatch/workspace/tailored_resumes/PayPal_Sr_Cybersecurity_Engineer_Data_Protection_5a207e0f_phase685.pdf | unheld_skills_added: Data loss prevention",
+   "req": "274923645147",
+   "date": "2026-12-01",
+   "email_confirmed": false
+  }
+ ],
  "linkedin": {
   "batch_date": "2026-11-18",
   "staged_count": 8,
@@ -2827,15 +2923,6 @@
     "link": "https://rivhs.wd1.myworkdayjobs.com/en-US/Non-ProviderRHS/details/Network-Engineer--Onsite-Position-_2026-037980?q=Network%20Engineer"
    },
    {
-    "role": "SpiderRock Technology Solutions — Network Engineer II",
-    "req": "ffee32ce-c623-4576-ad37-a6ca1b502f1b (Deel)",
-    "parked": "2026-11-22",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Resume-upload approval card unanswered in detached run — Deel apply page open (https:), file-upload approval \"Upload this file using Browser to https:\" pending since…",
-    "link": "https://jobs.deel.com/spiderrock-technology-solutions-llc/job-details/ffee32ce-c623-4576-ad37-a6ca1b502f1b/application"
-   },
-   {
     "role": "Town of Chapel Hill — IT Analyst I",
     "req": "26/27-02083 (NEOGOV)",
     "parked": "2026-11-22",
@@ -3563,6 +3650,15 @@
     "deadline_passed": false,
     "blocker": "Resume-upload approval card unanswered in detached run — Breezy apply page open (https:), file-upload approval \"Upload this file using Browser to https:\" pending since…",
     "link": "https://senesco-marine.breezy.hr/p/ee3b4881ce05-it-analyst-and-helpdesk-technician/apply"
+   },
+   {
+    "role": "SpiderRock Technology Solutions — Network Engineer II",
+    "req": "ffee32ce-c623-4576-ad37-a6ca1b502f1b (Deel)",
+    "parked": "2026-11-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Resume-upload approval card unanswered in detached run — Deel apply page open (https:), file-upload approval \"Upload this file using Browser to https:\" pending since…",
+    "link": "https://jobs.deel.com/spiderrock-technology-solutions-llc/job-details/ffee32ce-c623-4576-ad37-a6ca1b502f1b/application"
    },
    {
     "role": "Allbridge — Service Desk Engineer II",
