@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-02 16:19 ET",
+ "generated_at_et": "2026-12-02 16:25 ET",
  "summary": {
-  "total_submitted_ledger": 1363,
-  "today_submitted": 21,
+  "total_submitted_ledger": 1364,
+  "today_submitted": 22,
   "backfill_count": 152,
   "human_gate": 232,
   "watch_reset": 0,
@@ -577,7 +577,7 @@
   },
   {
    "date": "2026-12-02",
-   "count": 21
+   "count": 22
   }
  ],
  "today": [
@@ -725,6 +725,13 @@
    "company": "RELEX",
    "role": "Technical Consultant | req 6534757003 | job_id 1558cdfc70b77d5a | source feed_a_applynxt | date 2026-12-02 | url https://www.relexsolutions.com/careers/jobs/technical-consultant/ | Tailored resume: ~/workspace/tailored_resumes/RELEX_TechnicalConsultant_1558cdfc_phase691.pdf | unheld_skills_added: Java, relational databases, SQL, system integration, SaaS platforms, application monitoring, distributed systems, supply chain management, business analytics, client implementations, internal tool development, Unix | note Submitted ~4:12 PM ET via Greenhouse form embedded on the posting page",
    "req": "6534757003",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "CBTS",
+   "role": "Infrastructure Engineer",
+   "req": "4496659468",
    "date": "2026-12-02",
    "email_confirmed": false
   }
