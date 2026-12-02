@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-02 13:43 ET",
+ "generated_at_et": "2026-12-02 16:19 ET",
  "summary": {
-  "total_submitted_ledger": 1356,
-  "today_submitted": 14,
+  "total_submitted_ledger": 1363,
+  "today_submitted": 21,
   "backfill_count": 152,
-  "human_gate": 231,
+  "human_gate": 232,
   "watch_reset": 0,
   "pipeline_owned": 87,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
-  "resolved": 247,
+  "resolved": 251,
   "closed": 94,
-  "registry_rows": 671
+  "registry_rows": 676
  },
  "daily": [
   {
@@ -577,7 +577,7 @@
   },
   {
    "date": "2026-12-02",
-   "count": 14
+   "count": 21
   }
  ],
  "today": [
@@ -676,6 +676,55 @@
    "company": "SPRCHRGR",
    "role": "Junior Systems Administrator | req 4732937006 | job_id 775b3325401bc8ac | source feed_g_himalayas | date 2026-12-02 | url https://job-boards.greenhouse.io/sprchrgr/jobs/4732937006 | Tailored resume: ~/workspace/tailored_resumes/SPRCHRGR_JuniorSystemsAdministrator_704373e7_phase690.pdf | unheld_skills_added: tier-1 support desk, access provisioning, SOP documentation, license tracking, onboarding & offboarding, Airtable, Zapier, Teamwork, HubSpot, QuickBooks Online, Claude, PowerShell, JavaScript | evidence: Greenhouse confirmation page \"Thank you for applying. Your application has been received. If there is a fit, someone will be getting back to you.\"",
    "req": "4732937006",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Canonical",
+   "role": "Senior Site Reliability Engineer | req 3029798 | job_id 497fafad91e78f0a | source feed_a_applynxt | date 2026-12-02 | url https://job-boards.greenhouse.io/canonical/jobs/3029798 | Tailored resume: ~/workspace/tailored_resumes/Canonical_SeniorSiteReliabilityEngineer_3029798_497fafad_phase690.pdf | unheld_skills_added: OpenStack, Kubernetes, software-defined storage, container operations, Ubuntu, bare-metal operations, DevSecOps, Cloud DevOps, public cloud management, private cloud management, model-driven operations, serverless, universal operator pattern | evidence: Greenhouse confirmation page \"Thank you for applying.\"",
+   "req": "3029798",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Amazon",
+   "role": "Security Engineer II | req AMZ27364.1 | job_id bcf76f794c75cf1f | source feed_a_applynxt | date 2026-12-02 | url https://www.amazon.jobs/en/jobs/10618124/security-engineer-ii-amz27364-1 | Tailored resume: ~/workspace/tailored_resumes/Amazon_SecurityEngineerII_AMZ27364.1_bcf76f79_phase690.pdf | unheld_skills_added: Penetration testing, Threat modeling, Vulnerability remediation, Application security reviews, Source code review, Exploit development, Runtime vulnerability testing, Static vulnerability testing, Data confidentiality, Security policy compliance, Java, C, C++, Perl, Ruby | evidence: Amazon.jobs confirmation page \"Thank you for your application | Amazon.jobs\"",
+   "req": "AMZ27364.1",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Amazon",
+   "role": "Security Engineer, CS Security | req 10601538 | job_id fc02f1f482e3fae6 | source feed_a_applynxt | date 2026-12-02 | url https://www.amazon.jobs/en/jobs/10601538/security-engineer-cs-security | Tailored resume: ~/workspace/tailored_resumes/Amazon_SecurityEngineerCSSecurity_10601538_fc02f1f4_phase690.pdf | unheld_skills_added: Threat modeling, Penetration testing, Application security frameworks, Secure coding, Cryptography, AI security, Threat intelligence, LLM security automation, Secure-by-design, Identity and access controls, Identity management and authentication, Mobile security, Cloud security, Java, C++, Ruby, Go | evidence: Amazon.jobs confirmation page \"Thank you for your application | Amazon.jobs\"",
+   "req": "10601538",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Abbott",
+   "role": "Cloud and DevOps Engineer II - Medical Devices | req 31162032 | job_id 3c758880ae3f9f52 | source feed_a_applynxt | date 2026-12-02 | url https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/united-states---california---sylmar/cloud-and-devops-engineer-ii---medical-devices_31162032-1 | Tailored resume: ~/workspace/tailored_resumes/Abbott_CloudDevOpsEngineerII_MedicalDevices_3c758880_phase690.pdf | unheld_skills_added: Azure, Azure DevOps, Jenkins, GitHub Actions, Docker, Kubernetes, PowerShell, Bash, FDA compliance, ISO standards, design history files, software validation, automated testing, static code analysis, audit readiness | evidence: Workday dialog \"Application Submitted\"",
+   "req": "31162032",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Amazon",
+   "role": "Security Engineer II, Customer Service Security | req 10601544 | job_id e1c166af3cb2ff4f | source feed_a_applynxt | date 2026-12-02 | url https://www.amazon.jobs/en/jobs/10601544/security-engineer-ii-customer-service-security | Tailored resume: ~/workspace/tailored_resumes/Amazon_SecurityEngineerIICustomerServiceSecurity_e1c166af_phase691.pdf | unheld_skills_added: threat modeling, security design review, security frameworks, risk mitigation, Go, software development, secure coding, secure code review, identity management and authentication, vulnerability management, security testing, insider threat investigations, telephony security, security architecture | evidence: \"Thank you for your application | Amazon.jobs\"",
+   "req": "10601544",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Myriad360",
+   "role": "Lead, Security Architecture and Engineering",
+   "req": "8933925002",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "RELEX",
+   "role": "Technical Consultant | req 6534757003 | job_id 1558cdfc70b77d5a | source feed_a_applynxt | date 2026-12-02 | url https://www.relexsolutions.com/careers/jobs/technical-consultant/ | Tailored resume: ~/workspace/tailored_resumes/RELEX_TechnicalConsultant_1558cdfc_phase691.pdf | unheld_skills_added: Java, relational databases, SQL, system integration, SaaS platforms, application monitoring, distributed systems, supply chain management, business analytics, client implementations, internal tool development, Unix | note Submitted ~4:12 PM ET via Greenhouse form embedded on the posting page",
+   "req": "6534757003",
    "date": "2026-12-02",
    "email_confirmed": false
   }
@@ -950,6 +999,24 @@
     "deadline_passed": false,
     "blocker": "hCaptcha on Lever at SUBMIT — single permitted solver attempt did not clear it (drag-to-complete-line puzzle timed out twice, then 2-page image-click challenge; page…",
     "link": "https://jobs.lever.co/easystreetcap/3397cfa7-9048-4739-97c8-4a4eed24aba8/apply"
+   },
+   {
+    "role": "Amazon — Network Deploy Technician, Infrastructure Delivery",
+    "req": "10593552",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-690",
+    "link": ""
+   },
+   {
+    "role": "Microsoft — Senior Security Engineer - Detection Engineering",
+    "req": "200068483 (careers.microsoft.com)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Microsoft account creation stopped at \"Verify your email\" (signup.live.com, tab t4, six empty code boxes, code sent to [email]). No saved login for microsoftonline.com;…",
+    "link": "https://apply.careers.microsoft.com/careers/apply?pid=1970393557078479"
    },
    {
     "role": "Ashley Furniture Industries — Senior Programmer Analysts",
@@ -1976,15 +2043,6 @@
     "deadline_passed": false,
     "blocker": "Saved UltiPro login rejected (\"Invalid email or password\"); autonomous reset ran — reset email arrived 17:50 ET and the link opened to the \"Change your password\" page on…",
     "link": "https://recruiting2.ultipro.com/UNI1027UDRT/JobBoard/6ccb8fd4-4950-43e4-9978-4bcc85c6f5e1/OpportunityDetail?opportunityId=2aa78934-cad1-4f1d-ae18-44ae545fce50"
-   },
-   {
-    "role": "Amazon — Security Engineer II, Customer Service Security",
-    "req": "10601544 (amazon.jobs)",
-    "parked": "2026-11-11",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "6 required job-specific screening questions genuinely unanswerable from the profile bundle (OOP programming 3+ yrs; scripting code review 2+ yrs; bachelor's STEM or 2+…",
-    "link": "https://www.amazon.jobs/en-US/applicant/jobs/10601544/apply"
    },
    {
     "role": "UW Advancement Careers — Network Operations Engineer",
@@ -3735,6 +3793,33 @@
     "link": ""
    },
    {
+    "role": "Amazon — Security Engineer II",
+    "req": "AMZ27364.1 (Job ID 10618124)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-690",
+    "link": "https://www.amazon.jobs/en-US/applicant/jobs/10618124/summary?result=success"
+   },
+   {
+    "role": "Amazon — Security Engineer, CS Security",
+    "req": "10601538",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-690",
+    "link": "https://www.amazon.jobs/en-US/applicant/jobs/10601538/summary?result=success"
+   },
+   {
+    "role": "Canonical — Senior Site Reliability Engineer",
+    "req": "3029798",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-690",
+    "link": "https://job-boards.greenhouse.io/canonical/jobs/3029798/confirmation?v=e832"
+   },
+   {
     "role": "Atos — Security Engineer",
     "req": "1458539133 (Taleo)",
     "parked": "2026-11-30",
@@ -4246,6 +4331,15 @@
     "deadline_passed": false,
     "blocker": "CORRECTION (phase-591 ~15:57 ET): verification DID succeed — code 587368 entered ~3:43 PM ET, page advanced to step 1 of 4; the \"both codes expired\" note was wrong.…",
     "link": ""
+   },
+   {
+    "role": "Amazon — Security Engineer II, Customer Service Security",
+    "req": "10601544 (amazon.jobs)",
+    "parked": "2026-11-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "6 required job-specific screening questions genuinely unanswerable from the profile bundle (OOP programming 3+ yrs; scripting code review 2+ yrs; bachelor's STEM or 2+…",
+    "link": "https://www.amazon.jobs/en-US/applicant/jobs/10601544/apply"
    },
    {
     "role": "Waste Management — Associate Analyst, Digital Security",
