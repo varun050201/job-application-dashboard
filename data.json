@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-02 10:38 ET",
+ "generated_at_et": "2026-12-02 13:43 ET",
  "summary": {
-  "total_submitted_ledger": 1351,
-  "today_submitted": 9,
+  "total_submitted_ledger": 1356,
+  "today_submitted": 14,
   "backfill_count": 152,
-  "human_gate": 219,
+  "human_gate": 231,
   "watch_reset": 0,
   "pipeline_owned": 87,
   "quota": 7,
@@ -12,7 +12,7 @@
   "hold": 3,
   "resolved": 247,
   "closed": 94,
-  "registry_rows": 659
+  "registry_rows": 671
  },
  "daily": [
   {
@@ -577,7 +577,7 @@
   },
   {
    "date": "2026-12-02",
-   "count": 9
+   "count": 14
   }
  ],
  "today": [
@@ -641,6 +641,41 @@
    "company": "Intradiem",
    "role": "Technical Support Engineer | req 4732330006 | job_id 1ad50ff0a6a2bc87 | source feed_g_himalayas | date 2026-12-02 | url https://job-boards.greenhouse.io/intradiem/jobs/4732330006 | Tailored resume: ~/workspace/tailored_resumes/Intradiem_Technical_Support_Engineer_1ad50ff0_phase689.pdf | unheld_skills_added: SaaS support, Salesforce, Jira, SQL / Microsoft SQL Server / SQL queries, call center technology | evidence: Greenhouse confirmation page \"Thank you for applying!\"",
    "req": "4732330006",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Arize AI",
+   "role": "DevOps Engineer | req 6203635004 | job_id 7cba7be05026be86 | source feed_g_himalayas | date 2026-12-02 | url https://job-boards.greenhouse.io/arizeai/jobs/6203635004 | Tailored resume: ~/workspace/tailored_resumes/Arize_AI_DevOps_Engineer_7cba7be0_phase689.pdf | unheld_skills_added: Kubernetes cluster management, multi-cloud",
+   "req": "6203635004",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Veryon",
+   "role": "Technology Operations Associate | req 4623366 | job_id b55c2f0be2ad7571 | source feed_g_himalayas | date 2026-12-02 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623366 | Tailored resume: ~/workspace/tailored_resumes/Veryon_Technology_Operations_Associate_b55c2f0b_phase689.pdf | unheld_skills_added: financial operations",
+   "req": "4623366",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "CyberMaxx",
+   "role": "Cybersecurity Specialist | req 4677415 | job_id e8c45fb48f19cf2c | source feed_g_himalayas | date 2026-12-02 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677415 | Tailored resume: ~/workspace/tailored_resumes/CyberMaxx_Cybersecurity_Specialist_e8c45fb4_phase689.pdf | unheld_skills_added: SOC operations, SIEM and EDR, MDR and threat hunting, DFIR, endpoint protection, security research | evidence: Paylocity success page \"Your application has been received!\"",
+   "req": "4677415",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "CyberMaxx",
+   "role": "Cybersecurity Analyst | req 4664034 | job_id 35133a2ba0098b26 | source feed_g_himalayas | date 2026-12-02 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4664034 | Tailored resume: ~/workspace/tailored_resumes/CyberMaxx_Cybersecurity_Analyst_35133a2b_phase689.pdf | unheld_skills_added: SOC operations and escalation point, SIEM/EDR/SentinelOne, escalation and after-action reviews, threat containment, DLP/WAF/IDS/IPS/vulnerability scanning, endpoint protection | evidence: Paylocity success page \"Your application has been received! Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.\"",
+   "req": "4664034",
+   "date": "2026-12-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "SPRCHRGR",
+   "role": "Junior Systems Administrator | req 4732937006 | job_id 775b3325401bc8ac | source feed_g_himalayas | date 2026-12-02 | url https://job-boards.greenhouse.io/sprchrgr/jobs/4732937006 | Tailored resume: ~/workspace/tailored_resumes/SPRCHRGR_JuniorSystemsAdministrator_704373e7_phase690.pdf | unheld_skills_added: tier-1 support desk, access provisioning, SOP documentation, license tracking, onboarding & offboarding, Airtable, Zapier, Teamwork, HubSpot, QuickBooks Online, Claude, PowerShell, JavaScript | evidence: Greenhouse confirmation page \"Thank you for applying. Your application has been received. If there is a fit, someone will be getting back to you.\"",
+   "req": "4732937006",
    "date": "2026-12-02",
    "email_confirmed": false
   }
@@ -728,6 +763,15 @@
     "link": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Security-Operations-Analyst_JREQ204391"
    },
    {
+    "role": "Project Management Institute — Infrastructure Engineer III",
+    "req": "785 (Dayforce job 3064)",
+    "parked": "2026-12-02",
+    "deadline": "2026-12-30",
+    "deadline_passed": false,
+    "blocker": "Dayforce password-reset verification code is a human gate: saved password rejected; Forgot Password used ~12:33 PM; reset page says a code was sent, but the Verification…",
+    "link": "https://dfid.dayforcehcm.com/globalidentity/account/forgotpassword"
+   },
+   {
     "role": "Invicta Software — Desktop Support Specialist",
     "req": "n/a (Himalayas)",
     "parked": "2026-11-21",
@@ -807,6 +851,105 @@
     "deadline_passed": false,
     "blocker": "reset_link_human_tap — Vault login mistyped as [email], password rejected for corrected [email] Reset requested; TWO reset emails arrived (FIS <[email]>, \"Reset your…",
     "link": "https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/Principal-Cybersecurity-Architect_JR0310975"
+   },
+   {
+    "role": "365 Retail Markets — Technical Support Specialist",
+    "req": "1349396 (Paylocity)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "submit_rejected_portal_error — form completed in full (Steps 1-4, résumé uploaded FIRST and parsed; EEO Step 3 completed with Varun's stored 2026-09-11 answers after an…",
+    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/1349396"
+   },
+   {
+    "role": "Harris — Technical Support Analyst",
+    "req": "R0475272 (Workday)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_link_human_tap — Vault login mistyped as [email], password rejected 4x (\"You may have entered the wrong email address or password or your account might be locked\")…",
+    "link": "https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/details/XMLNAME--Remote--Technical-Support-Analyst_R0475272-8"
+   },
+   {
+    "role": "First Gen Financial — DevOps Engineer",
+    "req": "29b78cfe-8540-4fa4-8445-e37b57a7c4ff (Rippling)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_turnstile_failed — form fully filled (résumé uploaded FIRST and parsed; screening answers entered; LinkedIn profile entered; SMS consent No) but the Cloudflare…",
+    "link": "https://ats.rippling.com/first-gen-careers/jobs/29b78cfe-8540-4fa4-8445-e37b57a7c4ff/apply?jobBoardSlug=first-gen-careers&jobId=29b78cfe-8540-4fa4-8445-e37b57a7c4ff&step=application"
+   },
+   {
+    "role": "BusRight — Technical Support Engineer",
+    "req": "n/a (Workable)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "signin_link_human_tap — Workable offers NO password step: after entering [email] and \"Continue with email\" it shows \"Check your email — An email has been sent to [email]…",
+    "link": "https://jobs.workable.com/view/aJJkyDwr9jTvmfWVtNMWmv/remote-technical-support-engineer-in-united-states-at-busright"
+   },
+   {
+    "role": "Kapsch Group — System Administrator II",
+    "req": "4494816619 / RF-009515 (Workday)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_turnstile_failed + portal_render_failure — Kapsch Workday portal gated by Cloudflare Turnstile that would NOT clear (checkbox clicked twice in two rounds, each…",
+    "link": "https://www.linkedin.com/jobs/view/4494816619/"
+   },
+   {
+    "role": "Alterra Mountain Company — Enterprise Systems Administrator",
+    "req": "4495106695 (Workday)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "attestation_human_gate — filled through step 3 of 7 in Workday; stopped at step 4 (\"Application Questions 1 of 2\") — three required dropdowns need Varun's own…",
+    "link": "https://www.linkedin.com/jobs/view/4495106695/"
+   },
+   {
+    "role": "Starbucks — cybersecurity analyst senior - vulnerability management",
+    "req": "481081943835",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No saved login exists in the Secure Vault for starbucks.com; the universal job-portal credential could not be retrieved in the detached run. Account creation reached the…",
+    "link": "https://apply.starbucks.com/careers/job/481081943835"
+   },
+   {
+    "role": "Business Technology Solutions — Tier 2 Systems & Network Engineer (MSP)",
+    "req": "4496651758",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply Email field is a non-editable dropdown locked to the LinkedIn account's primary email [email]; [email] is not added to the LinkedIn account. Posting…",
+    "link": "https://www.linkedin.com/jobs/view/4496651758/"
+   },
+   {
+    "role": "Covenant HealthCare — SYSTEM ADMIN II",
+    "req": "4491785040",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha on the iCIMS login \"Enter Your Information\" step — single permitted solver attempt did not clear it (two image-click rounds + drag-to-complete-line round; modal…",
+    "link": "https://careers-covenanthealthcare.icims.com/jobs/10328/login"
+   },
+   {
+    "role": "Bridgestone HosePower — IT Systems Administrator",
+    "req": "4496650567",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply Email field is a locked dropdown containing only the LinkedIn account's primary email [email]; [email] is not added to the LinkedIn account. Posting…",
+    "link": "https://www.linkedin.com/jobs/view/4496650567/"
+   },
+   {
+    "role": "Easy Street Capital — IT Security & Infrastructure Engineer",
+    "req": "3397cfa7-9048-4739-97c8-4a4eed24aba8",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha on Lever at SUBMIT — single permitted solver attempt did not clear it (drag-to-complete-line puzzle timed out twice, then 2-page image-click challenge; page…",
+    "link": "https://jobs.lever.co/easystreetcap/3397cfa7-9048-4739-97c8-4a4eed24aba8/apply"
    },
    {
     "role": "Ashley Furniture Industries — Senior Programmer Analysts",
