@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-02 16:25 ET",
+ "generated_at_et": "2026-12-03 12:26 ET",
  "summary": {
-  "total_submitted_ledger": 1364,
-  "today_submitted": 22,
-  "backfill_count": 152,
-  "human_gate": 232,
+  "total_submitted_ledger": 1393,
+  "today_submitted": 18,
+  "backfill_count": 153,
+  "human_gate": 256,
   "watch_reset": 0,
   "pipeline_owned": 87,
   "quota": 7,
@@ -12,7 +12,7 @@
   "hold": 3,
   "resolved": 251,
   "closed": 94,
-  "registry_rows": 676
+  "registry_rows": 700
  },
  "daily": [
   {
@@ -21,7 +21,7 @@
   },
   {
    "date": "2026-05-01",
-   "count": 1
+   "count": 2
   },
   {
    "date": "2026-05-04",
@@ -577,162 +577,138 @@
   },
   {
    "date": "2026-12-02",
-   "count": 22
+   "count": 32
+  },
+  {
+   "date": "2026-12-03",
+   "count": 18
   }
  ],
  "today": [
   {
-   "company": "Kong",
-   "role": "Senior Site Reliability Engineer, Konnect | req a6bde61a-e506-47ea-9626-76bf97a69b88 | job_id 7d7d50a81faf6c11 | source feed_d_ats | date 2026-12-02 | url https://jobs.ashbyhq.com/kong/a6bde61a-e506-47ea-9626-76bf97a69b88 | Tailored resume: ~/workspace/tailored_resumes/Kong_SeniorSiteReliabilityEngineerKonnect_7d7d50a8_phase689.pdf | unheld_skills_added: multi-cloud operations, Kong Gateway, Kubernetes, Terragrunt, Helm, ArgoCD, Go, Datadog, Prometheus, Grafana, Kong Mesh, service mesh, Kafka, PostgreSQL, Redis, load balancers | evidence: Ashby green Success banner \"Thank you for your interest in Kong! Your application was successfully submitted. We'll contact you if your background aligns to our candidate profile and if there are next steps.\" | caveat: job page lists $130K-$180K comp; no pay field on form, nothing entered; variant: ops-led | ats: Ashby | first_response_at: blank | outcome_stage: no reply",
-   "req": "a6bde61a-e506-47ea-9626-76bf97a69b88",
-   "date": "2026-12-02",
-   "email_confirmed": false
-  },
-  {
    "company": "Cerebras Systems",
-   "role": "Staff AWS Platform Engineer | req 2b22599f-b1ee-46ef-8684-1475bc49bac0 | job_id 5f22f1e2253362d0 | source feed_d_ats | date 2026-12-02 | url https://jobs.ashbyhq.com/cerebras/2b22599f-b1ee-46ef-8684-1475bc49bac0 | Tailored resume: ~/workspace/tailored_resumes/CerebrasSystems_StaffAWSPlatformEngineer_5f22f1e2_phase689.pdf | unheld_skills_added: AWS Organizations, AWS Control Tower, AWS landing zones, account provisioning, cross-account access, IAM roles, governance controls, VPCs, AWS security groups, VPC endpoints, least-privilege access, Packer, Kubernetes, Amazon EKS, container platforms | evidence: Ashby green Success banner \"Your application was successfully submitted. We'll contact you if there are next steps.\" | caveat: sibling Senior Staff req 8318fcc4 not touched; relocation Yes; screening Q",
-   "req": "2b22599f-b1ee-46ef-8684-1475bc49bac0",
-   "date": "2026-12-02",
+   "role": "Security Engineer, AI Native Development | req 7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd | job_id fe2bdff4 | source feed_d_ats | date 2026-12-03 | url https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd | Tailored resume: /home/hatch/workspace/tailored_resumes/CerebrasSystems_Security_Engineer_AI_Native_Development_fe2bdff4_phase694.pdf | unheld_skills_added: LLM tool calling, structured outputs, agent loops, agentic development frameworks, agent harnesses, security guardrails, prompt injection, agent privilege boundaries, insecure tool usage, evaluation frameworks, threat modeling, vulnerability detection, secure code review, automated remediation, OWASP Top 10, injection, insecure deserialization, IAM, supply-chain security, dependency analysis, TypeScript, Go, CI/CD security | ats: Ashby | first_response_at: | outcome_stage: no reply | note Submitted ~10:36 AM ET via Ashby",
+   "req": "7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Fastly",
-   "role": "Staff Security Engineer - Application Security | req 8412485 | job_id a4446dbe4e44c21b | source feed_d_ats | date 2026-12-02 | url https://www.fastly.com/about/jobs/apply?gh_jid=8412485 | Tailored resume: ~/workspace/tailored_resumes/Fastly_Staff_Security_Engineer_Application_Security_a4446dbe_phase689.pdf | unheld_skills_added: software supply chain security, artifact verification, dependency scanning, secrets scanning, version pinning, GitHub hardening, SAST tuning, DAST, container image scanning, golden images, registry policies, agentic workflows, GitHub Actions, Jenkins, Go, Kubernetes | evidence: Greenhouse confirmation \"Thank you for your interest in working at Fastly!\" / \"Your job application has been received.\" | caveat: no pay field on form",
-   "req": "8412485",
-   "date": "2026-12-02",
+   "company": "Together AI",
+   "role": "Senior IT Support Engineer | req 4906792007 | job_id ed0df628 | source feed_d_ats | date 2026-12-03 | url https://job-boards.greenhouse.io/togetherai/jobs/4906792007 | Tailored resume: /home/hatch/workspace/tailored_resumes/TogetherAI_Senior_IT_Support_Engineer_ed0df628_phase694.pdf | unheld_skills_added: Okta, FleetDM, macOS device management, MDM enrollment, Google Workspace, RBAC, employee onboarding, offboarding, hardware logistics, asset lifecycle management, cross-border asset tracking, A/V support, badge systems, network documentation, Terraform, Bash, Okta Workflows, API integrations, webhooks, AWS provisioning, SOC 2, ISO 27001, NIST, Notion, Linear, Workday, AI tooling | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~10:38 AM ET via Greenhouse",
+   "req": "4906792007",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Fastly",
-   "role": "Senior Security Engineer - Vulnerability Management | req 8412456 | job_id 21ca2e81a2678494 | source feed_d_ats | date 2026-12-02 | url https://www.fastly.com/about/jobs/apply?gh_jid=8412456 | Tailored resume: ~/workspace/tailored_resumes/Fastly_Senior_Security_Engineer_Vulnerability_Management_21ca2e81_phase689.pdf | unheld_skills_added: vulnerability management, CVSS, MTTR, SLA adherence, bug bounty triage, SAST, DAST, scan coverage, software supply chain security, dependency scanning, secrets scanning, container image scanning, GitHub hardening, agentic workflows, CI/CD guardrails, GitHub Actions, Jenkins, Go, Kubernetes | evidence: Greenhouse confirmation \"Thank you for your interest in working at Fastly!\" / \"Your job application has been received.\" | caveat: no pay field on form",
-   "req": "8412456",
-   "date": "2026-12-02",
+   "company": "Anthropic",
+   "role": "Staff+ Site Reliability Engineer, Fleet & Capacity | req 5499333008 | job_id 87cb450f | source feed_d_ats | date 2026-12-03 | url https://job-boards.greenhouse.io/anthropic/jobs/5499333008 | Tailored resume: /home/hatch/workspace/tailored_resumes/Anthropic_Staff_Site_Reliability_Engineer_Fleet_Capacity_87cb450f_phase694.pdf | unheld_skills_added: capacity pooling, headroom planning, capacity reclamation, admission control, quota management, Kubernetes, Google Cloud, cluster health, PromQL, recording rules, SQL, BigQuery, DCGM GPU metrics, TPU utilization, SLOs | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~10:46 AM ET via Greenhouse",
+   "req": "5499333008",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "AeroVect",
-   "role": "Infrastructure Engineer | req 743999798723067 | job_id dca91aa6371537af | source feed_g_himalayas | date 2026-12-02 | url https://jobs.smartrecruiters.com/AeroVect/743999798723067-infrastructure-engineer | Tailored resume: ~/workspace/tailored_resumes/AeroVect_Infrastructure_Engineer_dca91aa6_phase689.pdf | unheld_skills_added: DevOps infrastructure, data pipelines, microservice orchestration, job orchestration, Docker, Kubernetes, containerized systems, cluster orchestration, C++, API design, system integrations, big data management, ROS, build systems, simulation at scale | evidence: SmartRecruiters success page \"Application submitted!\" / \"Your application for Infrastructure Engineer at AeroVect has been submitted successfully. You'll receive a confirmation email shortly.\" | caveat: posting dated Jan 16, 2022 but confirmed live at apply time",
-   "req": "743999798723067",
-   "date": "2026-12-02",
+   "company": "Scalian",
+   "role": "IT Systems Administrator | req n/a | job_id 8741c678 | source feed_g_himalayas | date 2026-12-03 | url https://himalayas.app/companies/scalian/jobs/it-systems-administrator | Tailored resume: /home/hatch/workspace/tailored_resumes/Scalian_IT_Systems_Administrator_8741c678_phase694.pdf | unheld_skills_added: endpoint administration, device enrollment, SaaS platforms, user provisioning, onboarding/offboarding workflows, Jamf Pro, Apple Business Manager, Google Workspace, Slack, Cloudflare, RBAC, Bash, SSO, MFA, ISO 27001, SOC 2, NIST | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Submitted ~10:49 AM ET via SmartRecruiters Easy Apply",
+   "req": "n",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "ABOUT YOU SE & Co. KG",
-   "role": "Technical Support Engineer - Customer Support",
-   "req": "744000148201582",
-   "date": "2026-12-02",
+   "company": "Inclusion Cloud",
+   "role": "Site Reliability Engineer | req n/a | job_id 8632ae29 | source feed_g_himalayas | date 2026-12-03 | url https://himalayas.app/companies/inclusion-cloud/jobs/site-reliability-engineer | Tailored resume: /home/hatch/workspace/tailored_resumes/Inclusion_Cloud_Site_Reliability_Engineer_8632ae29_phase694.pdf | unheld_skills_added: GCP, Azure, Docker, Kubernetes, multi-cloud deployments, GitHub Actions, Prometheus, Grafana, ELK, Datadog, Go, Bash, ArgoCD, DevSecOps, SLOs/SLIs, error budgets | ats: Manatal | first_response_at: | outcome_stage: no reply | note Submitted ~10:51 AM ET via careers-page.com",
+   "req": "n",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Binary Defense",
-   "role": "Splunk Security Engineer - REMOTE | req 4530277 | job_id 90bfe1721b4f5ab0 | source feed_g_himalayas | date 2026-12-02 | url https://recruiting.paylocity.com/recruiting/jobs/Details/4530277/Binary-Defense/Splunk-Security-Engineer---REMOTE | Tailored resume: ~/workspace/tailored_resumes/Binary_Defense_Splunk_Security_Engineer_90bfe172_phase689.pdf | unheld_skills_added: Splunk, SIEM, security use cases, alert configuration, log forwarding, log collection, threat detection, SOC operations, MDR, vulnerability management, EDR, PowerShell, KQL, Windows system administration | evidence: Paylocity success page \"Your application has been received!\" / \"Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.\"",
-   "req": "4530277",
-   "date": "2026-12-02",
+   "company": "CoreWeave",
+   "role": "Senior Security Engineer, Vulnerability Management | req 4732109006 | job_id 021421cd | source feed_d_ats | date 2026-12-03 | url https://coreweave.com/careers/job?4732109006&board=coreweave&gh_jid=4732109006 | Tailored resume: /home/hatch/workspace/tailored_resumes/CoreWeave_Senior_Security_Engineer_Vulnerability_Management_021421cd_phase694.pdf | unheld_skills_added: vulnerability assessment, CVSS, EPSS, CVE tracking, exploitability analysis, attack path analysis, bug bounty triage, application security, cloud security, containers, Kubernetes, Go, Rust, LLM-based workflows, LLM agents, REST APIs, Wiz, Rapid7, asset inventory | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~10:53 AM ET via Greenhouse",
+   "req": "4732109006",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "NTT Global Data Centers",
-   "role": "Data Center Operations Technician | req JR102443 | job_id 9d51e5c4a408fe57 | source feed_h_datacenterjobhub | date 2026-12-02 | url https://nttglobaldatacenters.wd501.myworkdayjobs.com/External/job/Sacramento-CA/Data-Center-Operations-Technician_JR102443 | Tailored resume: ~/workspace/tailored_resumes/NTTGlobalDataCenters_DataCenterOperationsTechnician_9d51e5c4_phase689.pdf | unheld_skills_added: server maintenance, desktop/peripheral support, license compliance, patch management, service-desk support, network documentation, voice/data systems support, Active Directory | evidence: Workday dialog \"Application Submitted",
-   "req": "JR102443",
-   "date": "2026-12-02",
+   "company": "Turnitin, LLC",
+   "role": "Technical Project Manager – Technical Support, Eastern Time Zone, USA Remote | req 744000164647909 | job_id 968c9c08 | source feed_g_himalayas | date 2026-12-03 | url https://jobs.smartrecruiters.com/TurnitinLLC/744000164647909-technical-project-manager-technical-support-eastern-time-zone-usa-remote- | Tailored resume: /home/hatch/workspace/tailored_resumes/Turnitin_TechnicalProjectManagerTechnicalSupport_968c9c08_phase694.pdf | unheld_skills_added: Zendesk, incident management workflows, customer notifications, KPI reporting, project plans & timelines, Asana, Monday.com, Trello, Agile methodologies, stakeholder communication, SaaS operations, AI-driven support tools | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Submitted ~11:04 AM ET via SmartRecruiters Easy Apply",
+   "req": "744000164647909",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Intradiem",
-   "role": "Technical Support Engineer | req 4732330006 | job_id 1ad50ff0a6a2bc87 | source feed_g_himalayas | date 2026-12-02 | url https://job-boards.greenhouse.io/intradiem/jobs/4732330006 | Tailored resume: ~/workspace/tailored_resumes/Intradiem_Technical_Support_Engineer_1ad50ff0_phase689.pdf | unheld_skills_added: SaaS support, Salesforce, Jira, SQL / Microsoft SQL Server / SQL queries, call center technology | evidence: Greenhouse confirmation page \"Thank you for applying!\"",
-   "req": "4732330006",
-   "date": "2026-12-02",
+   "company": "Dropzone AI",
+   "role": "Senior DevOps Engineer | req 4317969009 | job_id 55f0ed1d | source feed_g_himalayas | date 2026-12-03 | url https://job-boards.greenhouse.io/dropzoneai/jobs/4317969009 | Tailored resume: /home/hatch/workspace/tailored_resumes/Dropzone_AI_Senior_DevOps_Engineer_55f0ed1d_phase694.pdf | unheld_skills_added: GCP, Azure, Docker, Kubernetes, Pulumi, multi-cloud infrastructure, containerized environments, Prometheus, Grafana, distributed tracing, security best practices, performance optimization | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~11:13 AM ET via Greenhouse. Confirmation: portal Thank you for applying to Dropzone AI! Your application has been received. If there is a fit, someone will be getting back to you. No confirmation number",
+   "req": "4317969009",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Arize AI",
-   "role": "DevOps Engineer | req 6203635004 | job_id 7cba7be05026be86 | source feed_g_himalayas | date 2026-12-02 | url https://job-boards.greenhouse.io/arizeai/jobs/6203635004 | Tailored resume: ~/workspace/tailored_resumes/Arize_AI_DevOps_Engineer_7cba7be0_phase689.pdf | unheld_skills_added: Kubernetes cluster management, multi-cloud",
-   "req": "6203635004",
-   "date": "2026-12-02",
+   "company": "GoDaddy",
+   "role": "Senior Security Engineer - CTI | req 8204467003 | job_id 253b4352 | source feed_a_anxt | date 2026-12-03 | url https://careers.godaddy/jobs/senior-security-engineer-cti-united-states?gh_jid=8204467003 | Tailored resume: /home/hatch/workspace/tailored_resumes/GoDaddy_SeniorSecurityEngineerCTI_253b4352_phase694.pdf | unheld_skills_added: CTI automation, IOC enrichment, IOC monitoring, threat hunting, TTP mapping, threat actor tracking, MITRE ATT&CK, threat feeds, intelligence reporting, detection engineering, vulnerability prioritization, SOAR platforms - n8n / Splunk SOAR / Cortex XSOAR / Tines, Threat intelligence platforms - MISP / Anomali ThreatStream / OpenCTI / ThreatQ, API integrations, vulnerability management, supply chain security, SBOMs, SCA | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~11:15 AM ET via GoDaddy careers",
+   "req": "8204467003",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Veryon",
-   "role": "Technology Operations Associate | req 4623366 | job_id b55c2f0be2ad7571 | source feed_g_himalayas | date 2026-12-02 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623366 | Tailored resume: ~/workspace/tailored_resumes/Veryon_Technology_Operations_Associate_b55c2f0b_phase689.pdf | unheld_skills_added: financial operations",
-   "req": "4623366",
-   "date": "2026-12-02",
+   "company": "Netskope",
+   "role": "Site Reliability Engineer | req 8438470 | job_id 557ef8be | source feed_d_ats | date 2026-12-03 | url https://www.netskope.com/company/careers/open-positions/?gh_jid=8438470 | Tailored resume: /home/hatch/workspace/tailored_resumes/Netskope_Site_Reliability_Engineer_557ef8be_phase694.pdf | unheld_skills_added: microservice architectures, GCP, Docker, Kubernetes, OpenStack, OpenNebula, KVM, virtualization, network flow analysis, Go, Rust, C++, capacity planning, performance tuning, configuration management, emergency response, Agile project management methodologies | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~11:23 AM ET via Greenhouse. Confirmation: portal Thank you for applying. Your application has been received. If there is a fit, someone will be getting back to you. No confirmation number. Work auth: legal right to work Yes; will you now or in the future require a work permit, visa or additional right to work support? answered Yes",
+   "req": "8438470",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "CyberMaxx",
-   "role": "Cybersecurity Specialist | req 4677415 | job_id e8c45fb48f19cf2c | source feed_g_himalayas | date 2026-12-02 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677415 | Tailored resume: ~/workspace/tailored_resumes/CyberMaxx_Cybersecurity_Specialist_e8c45fb4_phase689.pdf | unheld_skills_added: SOC operations, SIEM and EDR, MDR and threat hunting, DFIR, endpoint protection, security research | evidence: Paylocity success page \"Your application has been received!\"",
-   "req": "4677415",
-   "date": "2026-12-02",
+   "company": "CoreWeave",
+   "role": "Software Engineer, MetalDev Infrastructure | req 4732095006 | job_id 3f8a4f70 | source feed_a_anxt | date 2026-12-03 | url https://coreweave.com/careers/job?4732095006&board=coreweave&gh_jid=4732095006 | Tailored resume: /home/hatch/workspace/tailored_resumes/CoreWeave_SoftwareEngineerMetalDevInfrastructure_3f8a4f70_phase694.pdf | unheld_skills_added: Go, gRPC, REST APIs, distributed systems, goroutines and channels, unit and integration testing, API design, concurrency, code reviews, idempotency, Kubernetes, containerized applications, bare-metal provisioning, Redfish and IPMI, GPU server management, hardware lifecycle management, server provisioning, hardware inventory, device provisioning | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~11:28 AM ET via Greenhouse. Confirmation: portal Thank you for your applying to CoreWeave. Your application is under review. If your background and skill set look to be a good fit for the role, you will be contacted by our Talent Acquisition Team to set up an interview. No confirmation number. Sponsorship: combined question answered Yes",
+   "req": "4732095006",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "CyberMaxx",
-   "role": "Cybersecurity Analyst | req 4664034 | job_id 35133a2ba0098b26 | source feed_g_himalayas | date 2026-12-02 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4664034 | Tailored resume: ~/workspace/tailored_resumes/CyberMaxx_Cybersecurity_Analyst_35133a2b_phase689.pdf | unheld_skills_added: SOC operations and escalation point, SIEM/EDR/SentinelOne, escalation and after-action reviews, threat containment, DLP/WAF/IDS/IPS/vulnerability scanning, endpoint protection | evidence: Paylocity success page \"Your application has been received! Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.\"",
-   "req": "4664034",
-   "date": "2026-12-02",
+   "company": "Aristocrat Interactive",
+   "role": "Infrastructure Engineer III | req r0023173 | job_id 8e41e0c8 | source feed_c_linkedin | date 2026-12-03 | url https://careers.aristocrat.com/en/jobs/r0023173/infrastructure-engineer-iii/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Aristocrat_Interactive_Infrastructure_Engineer_III_8e41e0c8_phase694.pdf | unheld_skills_added: VMware, Windows Server, Active Directory, shared storage, Kubernetes / RKE2 / Rancher, Prometheus, Grafana, ELK, PowerShell, Bash | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted ~11:32 AM ET via Workday",
+   "req": "r0023173",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "SPRCHRGR",
-   "role": "Junior Systems Administrator | req 4732937006 | job_id 775b3325401bc8ac | source feed_g_himalayas | date 2026-12-02 | url https://job-boards.greenhouse.io/sprchrgr/jobs/4732937006 | Tailored resume: ~/workspace/tailored_resumes/SPRCHRGR_JuniorSystemsAdministrator_704373e7_phase690.pdf | unheld_skills_added: tier-1 support desk, access provisioning, SOP documentation, license tracking, onboarding & offboarding, Airtable, Zapier, Teamwork, HubSpot, QuickBooks Online, Claude, PowerShell, JavaScript | evidence: Greenhouse confirmation page \"Thank you for applying. Your application has been received. If there is a fit, someone will be getting back to you.\"",
-   "req": "4732937006",
-   "date": "2026-12-02",
+   "company": "GXO Logistics",
+   "role": "Data Center Logistics Associate - Weekend 3rd Shift | req 1455191900 | job_id 2a997502 | source feed_h_dcjobhub | date 2026-12-03 | url https://jobs.gxo.com/job/Lincoln-Data-Center-Logistics-Associate-Weekend-3rd-Shift-NE-68514-9746/1455191900/ | Tailored resume: /home/hatch/workspace/tailored_resumes/GXOLogistics_DataCenterLogisticsAssociateWeekend3rdShift_2a997502_phase694.pdf | unheld_skills_added: inventory management, shipping and receiving, inventory management systems, pallet jacks, forklift operation, material handling equipment, server rack assembly, cable management, Excel, Word | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Submitted ~11:50 AM ET via SuccessFactors",
+   "req": "1455191900",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Canonical",
-   "role": "Senior Site Reliability Engineer | req 3029798 | job_id 497fafad91e78f0a | source feed_a_applynxt | date 2026-12-02 | url https://job-boards.greenhouse.io/canonical/jobs/3029798 | Tailored resume: ~/workspace/tailored_resumes/Canonical_SeniorSiteReliabilityEngineer_3029798_497fafad_phase690.pdf | unheld_skills_added: OpenStack, Kubernetes, software-defined storage, container operations, Ubuntu, bare-metal operations, DevSecOps, Cloud DevOps, public cloud management, private cloud management, model-driven operations, serverless, universal operator pattern | evidence: Greenhouse confirmation page \"Thank you for applying.\"",
-   "req": "3029798",
-   "date": "2026-12-02",
+   "company": "CDW",
+   "role": "Solution Specialist - Data Center | req 18528136 | job_id d1840281 | source feed_g_himalayas | date 2026-12-03 | url https://www.cdwjobs.com/jobs/18528136-solution-specialist-data-center | Tailored resume: /home/hatch/workspace/tailored_resumes/CDW_SolutionSpecialistDataCenter_d1840281_phase694.pdf | unheld_skills_added: data center solutions, data center infrastructure, data center operations, load balancing, cloud connectivity, solution selling, sales enablement, technical presentations, partner enablement, discovery & qualification, opportunity triage, go-to-market strategy, territory management | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted ~11:43 ET via Workday",
+   "req": "18528136",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Amazon",
-   "role": "Security Engineer II | req AMZ27364.1 | job_id bcf76f794c75cf1f | source feed_a_applynxt | date 2026-12-02 | url https://www.amazon.jobs/en/jobs/10618124/security-engineer-ii-amz27364-1 | Tailored resume: ~/workspace/tailored_resumes/Amazon_SecurityEngineerII_AMZ27364.1_bcf76f79_phase690.pdf | unheld_skills_added: Penetration testing, Threat modeling, Vulnerability remediation, Application security reviews, Source code review, Exploit development, Runtime vulnerability testing, Static vulnerability testing, Data confidentiality, Security policy compliance, Java, C, C++, Perl, Ruby | evidence: Amazon.jobs confirmation page \"Thank you for your application | Amazon.jobs\"",
-   "req": "AMZ27364.1",
-   "date": "2026-12-02",
+   "company": "Amazon Data Services",
+   "role": "Tech Infra Program Manager, Data Center Lifecycle Management | req 10619486 | job_id c32a55e4 | source feed_h_dcjobhub | date 2026-12-03 | url https://www.amazon.jobs/en/jobs/10619486/tech-infra-program-manager-data-center-lifecycle-management | Tailored resume: /home/hatch/workspace/tailored_resumes/Amazon_Data_Services_Tech_Infra_Program_Manager_Data_Center_Lifecycle_Management_c32a55e4_phase694.pdf | unheld_skills_added: global site turndown, data center refresh planning, plan of record, capacity planning, decision documents, site consolidation, planning mechanisms, infrastructure builds, data center design, facility maintenance, financial models, KPIs, data analysis, Power BI, SQL, Tableau, launch readiness frameworks, scalable deployment mechanisms, program management, portfolio planning | ats: amazon.jobs | first_response_at: | outcome_stage: no reply | note Submitted ~12:05 ET via amazon.jobs. Confirmation: portal Thank you for applying! Your application for Tech Infra Program Manager, Data Center Lifecycle Management",
+   "req": "10619486",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Amazon",
-   "role": "Security Engineer, CS Security | req 10601538 | job_id fc02f1f482e3fae6 | source feed_a_applynxt | date 2026-12-02 | url https://www.amazon.jobs/en/jobs/10601538/security-engineer-cs-security | Tailored resume: ~/workspace/tailored_resumes/Amazon_SecurityEngineerCSSecurity_10601538_fc02f1f4_phase690.pdf | unheld_skills_added: Threat modeling, Penetration testing, Application security frameworks, Secure coding, Cryptography, AI security, Threat intelligence, LLM security automation, Secure-by-design, Identity and access controls, Identity management and authentication, Mobile security, Cloud security, Java, C++, Ruby, Go | evidence: Amazon.jobs confirmation page \"Thank you for your application | Amazon.jobs\"",
-   "req": "10601538",
-   "date": "2026-12-02",
+   "company": "Amazon Data Services",
+   "role": "Cluster Security Manager, AWS Data Center Security | req 10619435 | job_id 566de981 | source feed_h_dcjobhub | date 2026-12-03 | url https://www.amazon.jobs/en/jobs/10619435/cluster-security-manager-aws-data-center-security | Tailored resume: /home/hatch/workspace/tailored_resumes/Amazon_Data_Services_Cluster_Security_Manager_AWS_Data_Center_Security_566de981_phase694.pdf | unheld_skills_added: physical security, security management, security operations, security metrics, Emergency Response, Crisis Management, Incident Management, vulnerability identification, security standards and procedures, contract security staff, law enforcement liaison, process improvement, cost reduction, recruit / develop / retain talent, Security Operations Center, loss prevention, asset protection | ats: amazon.jobs | first_response_at: | outcome_stage: no reply | note Submitted ~12:09 ET via amazon.jobs. Confirmation: portal Thank you for applying! Your application for Cluster Security Manager, AWS Data Center Security",
+   "req": "10619435",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Abbott",
-   "role": "Cloud and DevOps Engineer II - Medical Devices | req 31162032 | job_id 3c758880ae3f9f52 | source feed_a_applynxt | date 2026-12-02 | url https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/united-states---california---sylmar/cloud-and-devops-engineer-ii---medical-devices_31162032-1 | Tailored resume: ~/workspace/tailored_resumes/Abbott_CloudDevOpsEngineerII_MedicalDevices_3c758880_phase690.pdf | unheld_skills_added: Azure, Azure DevOps, Jenkins, GitHub Actions, Docker, Kubernetes, PowerShell, Bash, FDA compliance, ISO standards, design history files, software validation, automated testing, static code analysis, audit readiness | evidence: Workday dialog \"Application Submitted\"",
-   "req": "31162032",
-   "date": "2026-12-02",
+   "company": "Amazon Data Services",
+   "role": "Manager II, Data Center Materials, CMH Logistics | req 10619487 | job_id ed6fc287 | source feed_h_dcjobhub | date 2026-12-03 | url https://www.amazon.jobs/en/jobs/10619487/manager-ii-data-center-materials-cmh-logistics | Tailored resume: /home/hatch/workspace/tailored_resumes/Amazon_Data_Services_Manager_II_Data_Center_Materials_CMH_Logistics_ed6fc287_phase694.pdf | unheld_skills_added: logistics operations, inventory optimization, inventory management, shipping and receiving, warehousing practices, order fulfillment, demand forecasting, stock level management, supply chain operations, materials management, service-level performance, team metrics, work quality auditing, operational excellence, process improvement, waste reduction, career development, stakeholder management | ats: amazon.jobs | first_response_at: | outcome_stage: no reply | note Submitted ~12:09 ET via amazon.jobs. Confirmation: portal Thank you for applying! Your application for Manager II, Data Center Materials, CMH Logistics",
+   "req": "10619487",
+   "date": "2026-12-03",
    "email_confirmed": false
   },
   {
-   "company": "Amazon",
-   "role": "Security Engineer II, Customer Service Security | req 10601544 | job_id e1c166af3cb2ff4f | source feed_a_applynxt | date 2026-12-02 | url https://www.amazon.jobs/en/jobs/10601544/security-engineer-ii-customer-service-security | Tailored resume: ~/workspace/tailored_resumes/Amazon_SecurityEngineerIICustomerServiceSecurity_e1c166af_phase691.pdf | unheld_skills_added: threat modeling, security design review, security frameworks, risk mitigation, Go, software development, secure coding, secure code review, identity management and authentication, vulnerability management, security testing, insider threat investigations, telephony security, security architecture | evidence: \"Thank you for your application | Amazon.jobs\"",
-   "req": "10601544",
-   "date": "2026-12-02",
-   "email_confirmed": false
-  },
-  {
-   "company": "Myriad360",
-   "role": "Lead, Security Architecture and Engineering",
-   "req": "8933925002",
-   "date": "2026-12-02",
-   "email_confirmed": false
-  },
-  {
-   "company": "RELEX",
-   "role": "Technical Consultant | req 6534757003 | job_id 1558cdfc70b77d5a | source feed_a_applynxt | date 2026-12-02 | url https://www.relexsolutions.com/careers/jobs/technical-consultant/ | Tailored resume: ~/workspace/tailored_resumes/RELEX_TechnicalConsultant_1558cdfc_phase691.pdf | unheld_skills_added: Java, relational databases, SQL, system integration, SaaS platforms, application monitoring, distributed systems, supply chain management, business analytics, client implementations, internal tool development, Unix | note Submitted ~4:12 PM ET via Greenhouse form embedded on the posting page",
-   "req": "6534757003",
-   "date": "2026-12-02",
-   "email_confirmed": false
-  },
-  {
-   "company": "CBTS",
-   "role": "Infrastructure Engineer",
-   "req": "4496659468",
-   "date": "2026-12-02",
+   "company": "Turner & Townsend",
+   "role": "Assistant Project Manager - Data Center Construction | req 744000164873291 | job_id 7d22f937 | source feed_h_dcjobhub | date 2026-12-03 | url https://jobs.smartrecruiters.com/TurnerTownsend/744000164873291-assistant-project-manager-data-center-construction | Tailored resume: /home/hatch/workspace/tailored_resumes/Turner_Townsend_Assistant_Project_Manager_Data_Center_Construction_7d22f937_phase694.pdf | unheld_skills_added: project management, submittals, RFIs, change orders, cost tracking, EVM, project governance, stakeholder management, project scheduling, project close-out, executive dashboards, punch-list management, commissioning, procurement, SOX controls, project management software, Google tools, construction management, data center construction | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Submitted ~12:16 ET via SmartRecruiters Guest Easy Apply",
+   "req": "744000164873291",
+   "date": "2026-12-03",
    "email_confirmed": false
   }
  ],
@@ -853,6 +829,132 @@
     "deadline_passed": false,
     "blocker": "reset_link_human_tap — Vault login mistyped as [email], password rejected for both spellings. Reset requested ~10:18-10:19 ET; TWO reset emails arrived ([email], \"Reset…",
     "link": "https://relx.wd3.myworkdayjobs.com/en-US/risksolutions/details/Senior-Site-Reliability-Engineer-II_R120071"
+   },
+   {
+    "role": "Hawaiian Electric — IT Infrastructure Analyst - Oahu",
+    "req": "10549 (SuccessFactors career4.successfactors.com, Honolulu O",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Universal credential fails the site's 12-50-char password policy ('Invalid password'); saved login rejected, reset email never arrived (no matching account)",
+    "link": ""
+   },
+   {
+    "role": "Cube Dev, Inc. — Platform Engineer",
+    "req": "n/a (careers-page.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Form requires deployed web app URL + matching GitHub repo link + 1-2 sentences; no deployed app exists on file",
+    "link": ""
+   },
+   {
+    "role": "Innovative Solutions — Cloud Engineer (DarcyIQ)",
+    "req": "73075c02-c121-4471-85c3-dd8fb26100e5 (Lever)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Lever hCaptcha; single solver attempt failed on page 2 (overlay vanished, no Verify result); form intact, unsubmitted",
+    "link": ""
+   },
+   {
+    "role": "IES Holdings — Senior Field Engineer Audio Visual",
+    "req": "25099 (iCIMS careers-ies-co.icims.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "iCIMS login hCaptcha; solver not runnable from browser, Skip expired unseen",
+    "link": ""
+   },
+   {
+    "role": "IES Holdings — Field Engineer II - Audio Visual",
+    "req": "25076 (iCIMS careers-ies-co.icims.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "iCIMS login hCaptcha; solver not runnable from browser, Skip only advanced to page 2",
+    "link": ""
+   },
+   {
+    "role": "IES Holdings — Senior Field Engineer - Structured Cabling",
+    "req": "24967 (iCIMS careers-ies-co.icims.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "iCIMS login hCaptcha, drag variant; solver not runnable from browser, Skip only advanced",
+    "link": ""
+   },
+   {
+    "role": "IES Holdings — Field Engineer I- Structured Cable",
+    "req": "24613 (iCIMS careers-ies-co.icims.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "iCIMS login hCaptcha, drag variant; solver not runnable from browser, Skip did not clear",
+    "link": ""
+   },
+   {
+    "role": "IES Holdings — Technician I-Structured Cabling",
+    "req": "25749 (iCIMS careers-ies-co.icims.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "iCIMS login hCaptcha; solver not runnable from browser, Skip only advanced to page 2",
+    "link": ""
+   },
+   {
+    "role": "IES Holdings — Field Engineer I - Data Center Services",
+    "req": "24492 (iCIMS careers-ies-co.icims.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "iCIMS login hCaptcha, drag variant; solver not runnable from browser, Skip expired unseen",
+    "link": ""
+   },
+   {
+    "role": "Upserve — Senior Site Reliability Expert",
+    "req": "n/a (Rippling)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile 'Verification failed' on the single permitted click; form rebuilt and retained",
+    "link": ""
+   },
+   {
+    "role": "Vanderbilt University — Student Systems Analyst",
+    "req": "10009171 (Oracle HCM)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Oracle 6-digit code; 2 codes expired in transit, 3rd hit DomainMismatch on the automated path",
+    "link": ""
+   },
+   {
+    "role": "Toast — Staff Software Engineer, Application Infrastructure",
+    "req": "8371715 (Greenhouse careers.toasttab.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Toast validation code; automated code path hit DomainMismatch - Varun must type the code himself",
+    "link": ""
+   },
+   {
+    "role": "Yancey Bros. Co. — Generator Data Center Commissioning Technician",
+    "req": "7f82fd0a-7f8f-4f9c-856a-eaa49f9b6ea1 (UKG/Ultipro)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved login rejected; reset email never arrived; dropped for this run per 1-minute rule",
+    "link": ""
+   },
+   {
+    "role": "Invicta Software — IT Support Specialist",
+    "req": "n/a (Polymer job 41986)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reCAPTCHA v2 tile grid 'Select all squares with motorcycles'; tile grids prototype-unmeasured, needs_human",
+    "link": ""
    },
    {
     "role": "Spotify — Security Engineer – Incident Management",
@@ -1024,6 +1126,96 @@
     "deadline_passed": false,
     "blocker": "Microsoft account creation stopped at \"Verify your email\" (signup.live.com, tab t4, six empty code boxes, code sent to [email]). No saved login for microsoftonline.com;…",
     "link": "https://apply.careers.microsoft.com/careers/apply?pid=1970393557078479"
+   },
+   {
+    "role": "CurbWaste — Senior Security & Infrastructure Engineer",
+    "req": "48066C817D (Workable apply.workable.com, NYC hybrid)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-692",
+    "link": "https://apply.workable.com/curbwaste/j/48066C817D/apply/"
+   },
+   {
+    "role": "Capgemini — Network Tower Lead",
+    "req": "608743 (SuccessFactors career5.successfactors.eu, Irving TX)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-692",
+    "link": ""
+   },
+   {
+    "role": "Charleston Southern University — Information Security Administrator",
+    "req": "139888 (Paycom, North Charleston SC)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-692",
+    "link": ""
+   },
+   {
+    "role": "Western & Southern Financial — Information Technology Business Analyst II",
+    "req": "2026-25439 (iCIMS, Cincinnati OH)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-692",
+    "link": ""
+   },
+   {
+    "role": "Stripe — Network Engineer",
+    "req": "8407673 (Greenhouse, South San Francisco HQ)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-692",
+    "link": "https://stripe.com/careers/apply/network-engineer/8407673"
+   },
+   {
+    "role": "Spreetail — Network Engineer",
+    "req": "95ac0f10-b99c-4806-9c7f-80311f53bcc3 (Lever, remote, NH Work",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-692",
+    "link": "https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3/apply"
+   },
+   {
+    "role": "Springs Window Fashions — DevOps Cloud Engineer",
+    "req": "2026-12830 (iCIMS, Middleton WI)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-692",
+    "link": ""
+   },
+   {
+    "role": "VF Corporation — Insights and Performance Analyst (eCommerce)",
+    "req": "R-20261117-0049 (Workday vfc.wd5.myworkdayjobs.com, fully re",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected — it filled \"[email]\" (misspelled domain); portal: \"You may have entered the wrong email address or password or your account might be locked.\"…",
+    "link": ""
+   },
+   {
+    "role": "Presidio — Network Engineer",
+    "req": "ENGIN010395 (Ultipro UKG, USA Remote)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected — \"Invalid email or password.\" Reset requested; reset email DID arrive 20:49:01 ET from [email], subject \"Reset your password\", but its \"Yes,…",
+    "link": ""
+   },
+   {
+    "role": "OUTFRONT Media — Data Engineer",
+    "req": "R-005326 (Workday outfrontmedia.wd1.myworkdayjobs.com, New Y",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login filled \"[email]\" (misspelled domain); corrected to [email] and rejected: \"You may have entered the wrong email address or password or your account…",
+    "link": ""
    },
    {
     "role": "Ashley Furniture Industries — Senior Programmer Analysts",
@@ -6908,6 +7100,6 @@
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-11-18 — Easy Apply and general Apply under the same gates. 8 roles staged from the latest batch, applies start one at a time.",
-  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 152 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
+  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 153 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
