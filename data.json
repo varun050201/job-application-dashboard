@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-03 12:26 ET",
+ "generated_at_et": "2026-12-03 13:35 ET",
  "summary": {
   "total_submitted_ledger": 1393,
   "today_submitted": 18,
   "backfill_count": 153,
-  "human_gate": 256,
+  "human_gate": 264,
   "watch_reset": 0,
   "pipeline_owned": 87,
   "quota": 7,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 251,
-  "closed": 94,
-  "registry_rows": 700
+  "closed": 95,
+  "registry_rows": 709
  },
  "daily": [
   {
@@ -954,6 +954,78 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "reCAPTCHA v2 tile grid 'Select all squares with motorcycles'; tile grids prototype-unmeasured, needs_human",
+    "link": ""
+   },
+   {
+    "role": "NetworkConnex — Senior Project Manager - Data Center Infrastructure",
+    "req": "b7dc1b47-6bb6-4440-985f-8d06cc60fd16 (Lever)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha game puzzle; single permitted solver attempt failed ('There was an error verifying your application. Please try again.'); resume attachment lost after failed…",
+    "link": ""
+   },
+   {
+    "role": "Microsoft — Senior Platform Systems Engineer",
+    "req": "1970393556991353 (Eightfold)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Microsoft Careers SSO-only (Microsoft, no email); no SSO method authorized",
+    "link": ""
+   },
+   {
+    "role": "Microsoft — Senior Software Engineer - MAIA System Infrastructure",
+    "req": "1970393557053468 (Eightfold)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Microsoft Careers SSO-only (Microsoft, no email); no SSO method authorized",
+    "link": ""
+   },
+   {
+    "role": "Microsoft — Senior Software Engineer, AI Infrastructure",
+    "req": "1970393557008744 (Eightfold)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Microsoft Careers SSO-only (Microsoft, no email); no SSO method authorized",
+    "link": ""
+   },
+   {
+    "role": "Microsoft — Senior Software Engineer, AI Infrastructure",
+    "req": "1970393557026762 (Eightfold)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Microsoft Careers SSO-only (Microsoft, no email); no SSO method authorized",
+    "link": ""
+   },
+   {
+    "role": "Microsoft — Senior Software Engineer, AI Infrastructure",
+    "req": "1970393557047382 (Eightfold)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Microsoft Careers SSO-only (Microsoft, no email); no SSO method authorized",
+    "link": ""
+   },
+   {
+    "role": "Vector CSP — Network Administrator, Senior",
+    "req": "1559 (ADP WorkforceNow)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP sign-in verification code never arrived; resend once -> [4012] Unexpected system error; job page errored at first",
+    "link": ""
+   },
+   {
+    "role": "Vector CSP — Network Administrator, Mid-Level",
+    "req": "1558 (ADP WorkforceNow)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP sign-in verification code never arrived; vault login rejected; Forgot User ID code sent but never delivered (resend once, nothing); job page errored at first",
     "link": ""
    },
    {
@@ -6269,6 +6341,15 @@
     "deadline_passed": false,
     "blocker": "Waiver of Right of Access to Letters of Recommendation — protected attestation requiring the applicant's own electronic signature waiving a legal right; pipeline cannot…",
     "link": "https://careers.umass.edu/jobs/senior-systems-analyst-amherst-massachusetts-united-states-62e9e373-2f76-4a72-8772-e9af633fccdb"
+   },
+   {
+    "role": "Regional One Health — IT Associate Network Administrator (7300)",
+    "req": "213477 (Paycom)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-02 phase-691",
+    "link": ""
    },
    {
     "role": "Rad AI — Senior Security Engineer, Application & Cloud",
