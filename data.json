@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-04 18:05 ET",
+ "generated_at_et": "2026-12-04 18:59 ET",
  "summary": {
-  "total_submitted_ledger": 1449,
-  "today_submitted": 44,
+  "total_submitted_ledger": 1455,
+  "today_submitted": 49,
   "backfill_count": 154,
-  "human_gate": 302,
+  "human_gate": 303,
   "watch_reset": 0,
-  "pipeline_owned": 72,
+  "pipeline_owned": 66,
   "quota": 6,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 253,
-  "closed": 109,
-  "registry_rows": 747
+  "closed": 117,
+  "registry_rows": 750
  },
  "daily": [
   {
@@ -245,7 +245,7 @@
   },
   {
    "date": "2026-09-03",
-   "count": 1
+   "count": 2
   },
   {
    "date": "2026-09-05",
@@ -589,7 +589,7 @@
   },
   {
    "date": "2026-12-04",
-   "count": 44
+   "count": 49
   }
  ],
  "today": [
@@ -900,6 +900,41 @@
    "req": "8225544003",
    "date": "2026-12-04",
    "email_confirmed": false
+  },
+  {
+   "company": "Golden Nugget",
+   "role": "IT Network Specialist | req 9201816767177_74 | job_id 4b3f84a5c62e7cf2 | source feed_b_freehire | date 2026-12-04 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d14a6b52-e748-49c9-8d15-639cb2908744&ccId=19000101_000001&jobId=9201816767177_74 | Tailored resume: /home/hatch/workspace/tailored_resumes/GoldenNugget_ITNetworkSpecialist_4b3f84a5_phase696.pdf | unheld_skills_added: mid-range systems, server operating systems, server appliances, transport media, network predictive tools, peaking-load forecasting, gaming systems, hospitality networks, network specification design, network upgrades planning, voice networks | ats: adp | first_response_at: | outcome_stage: no reply | note Fresh ADP code 6:04 PM, verified first try; desired salary $65,000 within $55,000-$70,000; on-site Danville IL Yes; CCNA + CCNP Enterprise; no sponsorship questions asked on the form",
+   "req": "9201816767177_74",
+   "date": "2026-12-04",
+   "email_confirmed": false
+  },
+  {
+   "company": "ITOCHU International",
+   "role": "IT Support Technician | req 9201286243660_1 | job_id bf1720a040707faf | source feed_g_himalayas | date 2026-12-04 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9362be6d-2223-4815-a2ab-76077eff6ece&ccId=19000101_000001&lang=en_US&selectedJobId=9201286243660_1&jobId=611287 | Tailored resume: /home/hatch/workspace/tailored_resumes/ITOCHU_International_IT_Support_Technician_MGI_10aa5d7f_phase694.pdf | unheld_skills_added: Windows 10/11, mobile device management, Active Directory, multi-factor authentication, password resets, user account management, SharePoint, Intune, Autopilot, Sage X3, SQL queries, security awareness platforms, SonicWall NetExtender | ats: adp | first_response_at: | outcome_stage: no reply | note Fresh ADP code verified first try; desired salary $80,000 annually; M365 admin 0 yrs, SharePoint admin No, Conditional Access/MFA No per standing Entra rule; no sponsorship questions asked on the form",
+   "req": "9201286243660_1",
+   "date": "2026-12-04",
+   "email_confirmed": false
+  },
+  {
+   "company": "Framatome",
+   "role": "Cyber Security Specialist II | req 2026-3530 | job_id abb4c9b27c185da2 | source feed_a_applynxt | date 2026-12-04 | url https://careers-framatome.icims.com/jobs/3530/job | Tailored resume: /home/hatch/workspace/tailored_resumes/Framatome_Cyber_Security_Specialist_II_phase591_15pp.pdf | unheld_skills_added: Cisco ASA",
+   "req": "2026-3530",
+   "date": "2026-12-04",
+   "email_confirmed": false
+  },
+  {
+   "company": "SBA Communications",
+   "role": "Network Operations Control Center Technician II | req JR102718 | job_id c10948ec25d38a97 | source feed_a_applynxt | date 2026-12-04 | url https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Jacksonville-FL-Office/Network-Operations-Control-Center-Technician-II_JR102718 | Tailored resume: /home/hatch/workspace/tailored_resumes/SBACommunications_Network_Operations_Control_Center_Technician_II_phase591_15pp.pdf | unheld_skills_added: tower lighting, microwave, DAS, NOTAMs, FAA compliance, physical security systems, UPS and generators, access control | ats: workday | first_response_at: | outcome_stage: no reply | note One fresh reset 6:17 PM ET, email arrived 6:18 PM, link clicked once, password reset, sign-in succeeded",
+   "req": "JR102718",
+   "date": "2026-12-04",
+   "email_confirmed": false
+  },
+  {
+   "company": "SCA Health",
+   "role": "Network Engineer | req 53313 | job_id dac2671d4b7d815b | source feed_c_linkedin | date 2026-12-04 | url https://careers-scasurgery.icims.com/jobs/53313/network-engineer/job | Tailored resume: /home/hatch/workspace/tailored_resumes/SCAHealth_Network_Engineer_phase702.pdf | unheld_skills_added: Ekahau, VoIP, wireless surveys, network due diligence, network documentation, route validation, speed testing, site system inventories, site integration planning, knowledge articles, security risk spotting, vendor technician coordination, hardware/software support, help desk support | ats: iCIMS | first_response_at: | outcome_stage: no reply | note Portal confirmation 18:58 ET: 'Your application was submitted successfully. Thank you for applying.' + 'You are currently being considered for this job.'",
+   "req": "53313",
+   "date": "2026-12-04",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
@@ -1118,6 +1153,33 @@
     "deadline_passed": false,
     "blocker": "2026-12-04 phase-701",
     "link": "https://www.linkedin.com/jobs/view/4497545657/"
+   },
+   {
+    "role": "952:",
+    "req": "CGI — Network Engineer",
+    "parked": "2026-12-04",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-04 phase-702",
+    "link": "https://www.linkedin.com/jobs/view/4498557546/"
+   },
+   {
+    "role": "953:",
+    "req": "Otter Tail Power Company — IT Systems Engineer I or II",
+    "parked": "2026-12-04",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-04 phase-702",
+    "link": "https://www.linkedin.com/jobs/view/4496151198/"
+   },
+   {
+    "role": "954:",
+    "req": "Herc Rentals — Network Engineer",
+    "parked": "2026-12-04",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-04 phase-702",
+    "link": "https://www.linkedin.com/jobs/view/4496395690/"
    },
    {
     "role": "Hawaiian Electric — IT Infrastructure Analyst - Oahu",
@@ -1442,24 +1504,6 @@
     "deadline_passed": false,
     "blocker": "No saved login / universal job-portal credential in Secure Vault for [email] on career-hcm20.ns2cloud.com; sign-in wall \"Career Opportunities: Sign In\"; reset requested…",
     "link": ""
-   },
-   {
-    "role": "Golden Nugget — IT Network Specialist",
-    "req": "9201816767177_74 (ADP WorkforceNow)",
-    "parked": "2026-12-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP verification system error on Verify (code 083086, 2 attempts, never judged incorrect) — ADP-side verification-service failure; retry at a later sweep from a fresh…",
-    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d14a6b52-e748-49c9-8d15-639cb2908744&ccId=19000101_000001&jobId=9201816767177_74"
-   },
-   {
-    "role": "ITOCHU International — IT Support Technician (MGI)",
-    "req": "9201286243660_1 (ADP WorkforceNow; ADP jobId 611287)",
-    "parked": "2026-12-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP verification system error on Verify (3 attempts, code never judged incorrect) — same ADP outage; retry later from a fresh session. Pay $70,000–$80,000, Remote (U.S.)…",
-    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9362be6d-2223-4815-a2ab-76077eff6ece&ccId=19000101_000001&lang=en_US&selectedJobId=9201286243660_1&jobId=611287"
    },
    {
     "role": "DSV — Senior Business Analyst, IT",
@@ -4056,15 +4100,6 @@
     "link": "https://joinbytedance.com/search/7272596770227538213"
    },
    {
-    "role": "Nebraska Methodist Health System — Information Security Engineer",
-    "req": "JR116793",
-    "parked": "2026-11-22",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Workday saved login did not sign in (no verbatim rejection captured); Forgot Password submitted 3x ~15:09-15:10 ET; no reset email arrived in work Gmail as of ~15:27 ET…",
-    "link": "https://bestcare.wd1.myworkdayjobs.com/en-US/bestcare/details/Information-Security-Engineer_JR116793"
-   },
-   {
     "role": "Riverside Health System — Network Engineer",
     "req": "2026-037980",
     "parked": "2026-11-22",
@@ -4191,15 +4226,6 @@
     "link": "https://recruiting2.ultipro.com/qse1000qser/JobBoard/c1201fe2-744c-4aa5-87a8-98b01e706578/OpportunityDetail?opportunityId=a468bd78-cc54-49a5-b127-35df37f1f9a0"
    },
    {
-    "role": "GE Vernova — Systems Engineer",
-    "req": "R5052945 (Workday gevernova.wd5.myworkdayjobs.com)",
-    "parked": "2026-11-14",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login REJECTED by Workday ~12:28 PM ET (\"You may have entered the wrong email address or password or your account might be locked\"); autonomous reset…",
-    "link": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Greenville/Systems-Engineer_R5052945-2/apply"
-   },
-   {
     "role": "D.R. Horton — Network Engineer II (Arlington TX)",
     "req": "LinkedIn 4491012098 (Taleo job 2605841, reqNo 271219)",
     "parked": "2026-11-14",
@@ -4234,33 +4260,6 @@
     "deadline_passed": false,
     "blocker": "Saved vault login rejected by Workday; autonomous reset run, link opened; new-password fields can only be typed by Varun — reset link expires ~3:47 PM EST",
     "link": "https://smithfieldfoods.wd1.myworkdayjobs.com/en-US/Careers/job/Smithfield%2C-VA/Network-and-Telecommunications-Engineer_R-2026-12361-1/apply/autofillWithResume?source=LinkedIn"
-   },
-   {
-    "role": "Service Credit Union — Network Engineer II (Portsmouth NH)",
-    "req": "Workday JR101316",
-    "parked": "2026-11-13",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login rejected by Workday; autonomous reset run, link opened (account confirmed to exist); new-password fields can only be typed by Varun — reset link…",
-    "link": "https://servicecu.wd5.myworkdayjobs.com/en-US/SCU_External_Career_Site/job/Portsmouth3003/Network-Engineer-II---Portsmouth-NH_JR101316/apply/autofillWithResume?source=LinkedIn"
-   },
-   {
-    "role": "SBA Communications — Network Operations Control Center Technician II",
-    "req": "JR102718 (Workday)",
-    "parked": "2026-11-11",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login rejected (\"You may have entered the wrong email address or password or your account might be locked\"); Forgot Password requested 3x (~3:14 PM ET x2,…",
-    "link": "https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Jacksonville-FL-Office/Network-Operations-Control-Center-Technician-II_JR102718"
-   },
-   {
-    "role": "Framatome — Cyber Security Specialist II",
-    "req": "Req 2026-3530 (iCIMS)",
-    "parked": "2026-11-11",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login rejected (\"Wrong username or password\"); Forgot Password requested ~3:36 PM ET plus one resend ~3:55 PM ET, reset email never arrived in work Gmail…",
-    "link": "https://careers-framatome.icims.com/jobs/3530/job"
    },
    {
     "role": "MCCNO — Network Engineer",
@@ -4306,15 +4305,6 @@
     "deadline_passed": false,
     "blocker": "PASSWORD-RESET MAIL NOT ARRIVED: saved vault login REJECTED (\"You may have entered the wrong email address or password or your account might be locked\"); Forgot Password…",
     "link": "https://mysrhs.wd108.myworkdayjobs.com/en-US/SRHS/job/Pascagoula%2C-MS/Cybersecurity-Administrator_JR102611/apply/autofillWithResume"
-   },
-   {
-    "role": "University of Kansas Health System — System Administrator I",
-    "req": "R-53534 (Workday kansashealthsystem.wd1.myworkdayjobs.com)",
-    "parked": "2026-10-27",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Workday saved login REJECTED (wrong email or locked); Forgot Password reached but NO reset mail arrived by 2026-10-27 11:49 ET; credential-health flag on the vault's…",
-    "link": ""
    },
    {
     "role": "Chicago Dept. of Aviation — IT Security Specialist-CDA 2026-2 (job 418883, $109,464, closing 11)",
@@ -6785,6 +6775,24 @@
     "link": ""
    },
    {
+    "role": "Golden Nugget — IT Network Specialist",
+    "req": "9201816767177_74 (ADP WorkforceNow)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP verification system error on Verify (code 083086, 2 attempts, never judged incorrect) — ADP-side verification-service failure; retry at a later sweep from a fresh…",
+    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d14a6b52-e748-49c9-8d15-639cb2908744&ccId=19000101_000001&jobId=9201816767177_74"
+   },
+   {
+    "role": "ITOCHU International — IT Support Technician (MGI)",
+    "req": "9201286243660_1 (ADP WorkforceNow; ADP jobId 611287)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP verification system error on Verify (3 attempts, code never judged incorrect) — same ADP outage; retry later from a fresh session. Pay $70,000–$80,000, Remote (U.S.)…",
+    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9362be6d-2223-4815-a2ab-76077eff6ece&ccId=19000101_000001&lang=en_US&selectedJobId=9201286243660_1&jobId=611287"
+   },
+   {
     "role": "Regional One Health — IT Associate Network Administrator (7300)",
     "req": "213477 (Paycom)",
     "parked": "2026-12-02",
@@ -7010,6 +7018,15 @@
     "link": "https://www.bixbyok.gov/Jobs.aspx?UniqueId=102&From=All&CommunityJobs=False&JobID=Network-Engineer-84"
    },
    {
+    "role": "Nebraska Methodist Health System — Information Security Engineer",
+    "req": "JR116793",
+    "parked": "2026-11-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday saved login did not sign in (no verbatim rejection captured); Forgot Password submitted 3x ~15:09-15:10 ET; no reset email arrived in work Gmail as of ~15:27 ET…",
+    "link": "https://bestcare.wd1.myworkdayjobs.com/en-US/bestcare/details/Information-Security-Engineer_JR116793"
+   },
+   {
     "role": "Lathrop GPM — Infrastructure & Security Engineer",
     "req": "4677590 (Paylocity)",
     "parked": "2026-11-21",
@@ -7154,6 +7171,15 @@
     "link": "https://www.amazon.jobs/en/jobs/3193879/data-center-operations-technician-data-center-operations"
    },
    {
+    "role": "GE Vernova — Systems Engineer",
+    "req": "R5052945 (Workday gevernova.wd5.myworkdayjobs.com)",
+    "parked": "2026-11-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login REJECTED by Workday ~12:28 PM ET (\"You may have entered the wrong email address or password or your account might be locked\"); autonomous reset…",
+    "link": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Greenville/Systems-Engineer_R5052945-2/apply"
+   },
+   {
     "role": "GE Vernova — Field Systems Engineer",
     "req": "R5052177 (Workday gevernova.wd5.myworkdayjobs.com)",
     "parked": "2026-11-14",
@@ -7235,6 +7261,15 @@
     "link": ""
    },
    {
+    "role": "Service Credit Union — Network Engineer II (Portsmouth NH)",
+    "req": "Workday JR101316",
+    "parked": "2026-11-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected by Workday; autonomous reset run, link opened (account confirmed to exist); new-password fields can only be typed by Varun — reset link…",
+    "link": "https://servicecu.wd5.myworkdayjobs.com/en-US/SCU_External_Career_Site/job/Portsmouth3003/Network-Engineer-II---Portsmouth-NH_JR101316/apply/autofillWithResume?source=LinkedIn"
+   },
+   {
     "role": "Circet — Data Center Tech (Night Shift) (Plano TX)",
     "req": "req 4421 (iCIMS job 2026-4421)",
     "parked": "2026-11-13",
@@ -7271,6 +7306,15 @@
     "link": "https://jobs.workable.com/view/vC1HHKdD4gLh2rUG5Jbo8Z/noc-analyst-in-the-woodlands-at-centric-fiber-op-co"
    },
    {
+    "role": "SBA Communications — Network Operations Control Center Technician II",
+    "req": "JR102718 (Workday)",
+    "parked": "2026-11-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected (\"You may have entered the wrong email address or password or your account might be locked\"); Forgot Password requested 3x (~3:14 PM ET x2,…",
+    "link": "https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Jacksonville-FL-Office/Network-Operations-Control-Center-Technician-II_JR102718"
+   },
+   {
     "role": "Ingles Markets — Network Engineer",
     "req": "Req 33330 (SuccessFactors)",
     "parked": "2026-11-11",
@@ -7278,6 +7322,15 @@
     "deadline_passed": false,
     "blocker": "Three required answers not in any stored profile fact: (1) last 4 digits of SSN; (2) discharge history Yes; (3) CVS End Month — CVS is current (June 2024–present) and…",
     "link": ""
+   },
+   {
+    "role": "Framatome — Cyber Security Specialist II",
+    "req": "Req 2026-3530 (iCIMS)",
+    "parked": "2026-11-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected (\"Wrong username or password\"); Forgot Password requested ~3:36 PM ET plus one resend ~3:55 PM ET, reset email never arrived in work Gmail…",
+    "link": "https://careers-framatome.icims.com/jobs/3530/job"
    },
    {
     "role": "Galloway Company — OT Systems Administrator (Systems and Network Engineer)",
@@ -7377,6 +7430,15 @@
     "deadline_passed": false,
     "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for siemens.com; detached run cannot enter the universal job-portal credential on the registration password step…",
     "link": "https://jobs.siemens.com/en_US/externaljobs/Register?folderId=527362"
+   },
+   {
+    "role": "University of Kansas Health System — System Administrator I",
+    "req": "R-53534 (Workday kansashealthsystem.wd1.myworkdayjobs.com)",
+    "parked": "2026-10-27",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday saved login REJECTED (wrong email or locked); Forgot Password reached but NO reset mail arrived by 2026-10-27 11:49 ET; credential-health flag on the vault's…",
+    "link": ""
    },
    {
     "role": "Bestow — Business Systems Analyst (1099 Contract)",
