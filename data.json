@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-04 18:59 ET",
+ "generated_at_et": "2026-12-05 11:13 ET",
  "summary": {
-  "total_submitted_ledger": 1455,
-  "today_submitted": 49,
+  "total_submitted_ledger": 1464,
+  "today_submitted": 5,
   "backfill_count": 154,
   "human_gate": 303,
   "watch_reset": 0,
-  "pipeline_owned": 66,
+  "pipeline_owned": 64,
   "quota": 6,
   "portal_limit": 1,
   "hold": 3,
-  "resolved": 253,
-  "closed": 117,
-  "registry_rows": 750
+  "resolved": 255,
+  "closed": 125,
+  "registry_rows": 758
  },
  "daily": [
   {
@@ -589,351 +589,47 @@
   },
   {
    "date": "2026-12-04",
-   "count": 49
+   "count": 53
+  },
+  {
+   "date": "2026-12-05",
+   "count": 5
   }
  ],
  "today": [
   {
-   "company": "Mistral AI",
-   "role": "Technical Support Engineer L2, Self-Hosted | req f4bbd5db-d1ca-46bd-9e7a-7afe2729e1e7 | job_id af5a54e2 | source feed_d_ats | date 2026-12-04 | url https://jobs.ashbyhq.com/mistral.ai/f4bbd5db-d1ca-46bd-9e7a-7afe2729e1e7 | Tailored resume: /home/hatch/workspace/tailored_resumes/MistralAI_TechnicalSupportEngineerL2_af5a54e2_phase699.pdf | unheld_skills_added: Kubernetes, Docker, OpenShift, Helm, Bash, GPU infrastructure, LLM inference, PagedAttention, chunked prefill, prefix caching, FP8 quantization, AWQ quantization, INT8 quantization, object storage | ats: Ashby | first_response_at: | outcome_stage: no reply | note Submitted ~10:32 AM ET via Ashby",
-   "req": "f4bbd5db-d1ca-46bd-9e7a-7afe2729e1e7",
-   "date": "2026-12-04",
+   "company": "TensorWave",
+   "role": "Network Monitoring - Senior Software Engineer | req 3faa0ab0-5fdd-4f67-a21f-54359e8246fd | job_id e5a095d62b26e7d3 | source feed_a_applynxt | date 2026-12-05 | url https://jobs.ashbyhq.com/TensorWave/3faa0ab0-5fdd-4f67-a21f-54359e8246fd | Tailored resume: /home/hatch/workspace/tailored_resumes/TensorWave_Network_Monitoring_Senior_Software_Engineer_e5a095d6_phase707.pdf | unheld_skills_added: NetBox, scalable monitoring systems, fabric telemetry, Ethernet fabric, AI network fabrics, reconciliation workflows, network lifecycle management, firmware management | ats: Ashby | first_response_at: | outcome_stage: no reply | note Portal confirmation 10:16 AM ET: 'Success",
+   "req": "3faa0ab0-5fdd-4f67-a21f-54359e8246fd",
+   "date": "2026-12-05",
    "email_confirmed": false
   },
   {
-   "company": "Salesforce",
-   "role": "Systems Engineering Sr. Associate, Workday | req JR366397 | job_id 5c6495b1 | source feed_e_workday | date 2026-12-04 | url https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Dallas/Systems-Engineering-Sr-Associate_JR366397 | Tailored resume: /home/hatch/workspace/tailored_resumes/Salesforce_SystemsEngineeringSrAssociateWorkday_5c6495b1_phase699.pdf | unheld_skills_added: Workday HCM, Workday HRMS, Workday HCM Core, Benefits, Compensation, Payroll, Time and Absence, Recruiting, Workday Adaptive Planning, Annual Benefit Enrollment, Compensation Merit and Promotion cycles, Workday Security, Workday Business Processes, Workday Reports, Calc Fields, Workday Studio, BIRT, Workday Integrations, Integrations framework, SOAP, REST, Web Services, Kainos, test automation, test strategy, test plans, test cases, test execution, defect reporting, code reviews, SQL, SOQL, data modeling, MuleSoft, SaaS, PaaS, Workday Community, Workday Releases, Agile, Scrum | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted ~10:39 AM ET via Salesforce Workday portal. Confirmation: portal dialog 'Application Submitted - Your application has successfully been submitted. You have no more tasks.' Candidate Home shows JR366397 'In Consideration', Date Submitted December 4, 2026. No saved login existed; account created with [email] and the universal job-portal credential",
-   "req": "JR366397",
-   "date": "2026-12-04",
+   "company": "PubMatic",
+   "role": "Senior Data Center Systems Engineer | req 5502938008 | job_id 9053d6eb77e33743 | source feed_a_applynxt | date 2026-12-05 | url https://pubmatic.com/job/?gh_jid=5502938008 | Tailored resume: /home/hatch/workspace/tailored_resumes/PubMatic_Senior_Data_Center_Systems_Engineer_9053d6eb_phase707.pdf | unheld_skills_added: server hardware diagnostics, PXE boot, kickstart imaging, hardware benchmarking, burn-in testing, rack and stack, cabling, fiber optic cabling, optic installation, component-level replacement, spare parts inventory, firmware updates | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation 10:17 AM ET: 'Thank you for applying for the position at PubMatic! We appreciate your interest in joining our team' + 'Our team is currently reviewing applications, and will be in touch soon if your experience aligns with the role's requirements.' Pre-submit Gmail check CLEAR",
+   "req": "5502938008",
+   "date": "2026-12-05",
    "email_confirmed": false
   },
   {
-   "company": "Google",
-   "role": "Technical Program Manager II, Colocation Infrastructure, Cloud Networking | req 138419014865953478 | job_id dcff5418 | source feed_h_datacenterjobhub | date 2026-12-04 | url https://www.google.com/about/careers/applications/apply/f0ad9b14-14f7-4c67-814e-7967eee04eb1/role | Tailored resume: /home/hatch/workspace/tailored_resumes/Google_TechnicalProgramManagerIIColocation_dcff5418_phase699.pdf | unheld_skills_added: program management, cross-functional project management, project plans, critical path analysis, resource planning, cost estimation, proposal review, submittals review, risk identification, stakeholder communication, colocation infrastructure, colocation facilities, space and power management, power and cooling systems, capacity planning, capacity reporting, AutoCAD, CAD drafting, infrastructure design drawings, physical layouts, Statement of Work, Design/Engineering Drawing Sets, network architecture standards, vendor management, contractor management, data-driven analysis, written communication, verbal communication, multitasking, prioritization, attention to detail, organizational skills | ats: Google Careers | first_response_at: | outcome_stage: no reply | note Submitted ~10:52 AM ET via Google Careers. Confirmation: dashboard Submitted tab shows status Submitted, 'Updated 1 second ago'; submitted application page states 'You submitted this application on Dec 4.' and 'You must wait 90 days before re-applying.' Resume uploaded FIRST",
-   "req": "138419014865953478",
-   "date": "2026-12-04",
+   "company": "Sparksoft",
+   "role": "Junior Systems Analyst | req 5259971007 | job_id 4590fa666b45ca6a | source feed_d_ats | date 2026-12-05 | url https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5259971007 | Tailored resume: /home/hatch/workspace/tailored_resumes/Sparksoft_Junior_Systems_Analyst_4590fa66_phase707.pdf | unheld_skills_added: Splunk, New Relic, Open Search, Remedy tickets, Data Services Hub, application support, service desk operations, systems analysis, SDLC, Java, business process analysis, data flow analysis, healthcare systems, cloud technologies, system administration | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation 10:27 AM ET: 'Thank you for applying. Your application has been received. If there is a fit, someone will be getting back to you.' Pre-submit Gmail check CLEAR. LinkedIn entered",
+   "req": "5259971007",
+   "date": "2026-12-05",
    "email_confirmed": false
   },
   {
-   "company": "IES Holdings",
-   "role": "Technician I - Structured Cabling | req 25848 | job_id 2d50330b | source feed_h_datacenterjobhub | date 2026-12-04 | url https://careers-ies-co.icims.com/jobs/25848/technician-i---structured-cabling-%28%241%2c500-sign-on-bonus%29/job | Tailored resume: /home/hatch/workspace/tailored_resumes/IESHoldings_TechnicianIStructuredCabling_2d50330b_phase699.pdf | unheld_skills_added: structured cabling, work area outlets, cable routing, fish tape, cable termination, cable dressing and labeling, cable tray and J-hooks, backboards and cross connects, patch panels, fiber optic hardware, equipment grounding, rack and stack, blueprint reading, cable testing | ats: iCIMS | first_response_at: | outcome_stage: no reply | note Submitted ~10:59 AM ET via iCIMS. Confirmation: green banner 'Your application was submitted successfully. Thank you for applying.' + 'You are currently submitted to this job.' Job ID 2026-25848, IES Communications, Regular Full-Time, Onsite, Reno NV, $18.00-$23.00/hr + $1,500 sign-on bonus. Sign-in: saved Vault login rejected; first reset link arrived already-used",
-   "req": "25848",
-   "date": "2026-12-04",
+   "company": "Flexential",
+   "role": "Data Center Operations Technician II | req 4532683009 | job_id e06c4d183959ecda | source feed_h_dcjobhub | date 2026-12-05 | url https://job-boards.greenhouse.io/flexentialcorp/jobs/4532683009 | Tailored resume: /home/hatch/workspace/tailored_resumes/Flexential_Data_Center_Operations_Technician_II_e06c4d18_phase707.pdf | unheld_skills_added: UPS systems, generators, HVAC systems, PDUs, building management systems, fire suppression, AC/DC power, one-line diagrams, power systems, cooling systems, remote hands, cabling pin-out standards, access control systems, backup job troubleshooting, Windows administration | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation 10:27 AM ET: 'Thank you for applying! Your application has been received. If there is a fit, someone will be in touch with next steps.' Pre-submit Gmail check CLEAR",
+   "req": "4532683009",
+   "date": "2026-12-05",
    "email_confirmed": false
   },
   {
-   "company": "UnitedHealth Group",
-   "role": "Senior Information Security Risk Auditor | req 2400595 | job_id 3adec01340a2ded1 | source feed_a_applynxt | date 2026-12-04 | url https://careers.unitedhealthgroup.com/job/eden-prairie/senior-information-security-risk-auditor/34088/104101297280 | Tailored resume: /home/hatch/workspace/tailored_resumes/UnitedHealth_Group_Senior_Information_Security_Risk_Auditor_3adec013_phase695.pdf | unheld_skills_added: risk-based assessments, control design, operating effectiveness, control testing, control deficiencies, deficiency remediation, NIST CSF, ISO 27001, SOX, SOC 2, NYDFS, GRC platforms, general IT controls, application controls, platform controls | ats: Taleo | first_response_at: | outcome_stage: no reply | note Reset via Gmail link click; MFA code typed from Gmail page after protected marker rejected DomainMismatch; old DevOps resume deleted; salary range from posting 91700-163700; submitted via browser task, verified on My Submissions page as New Application Received Dec 4 2026 | 695",
-   "req": "2400595",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "CrowdStrike",
-   "role": "Data Center Technician | req R30356 | job_id 278d0cc3 | source feed_h_datacenterjobhub | date 2026-12-04 | url https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Santa-Clara%2C-CA/Data-Center-Technician--Santa-Clara--CA-_R30356 | Tailored resume: /home/hatch/workspace/tailored_resumes/CrowdStrike_DataCenterTechnicianSantaClara_278d0cc3_phase699.pdf | unheld_skills_added: Data center hardware installation, Server configuration, Production data center support, Data center best practices, Security protocols, Data center expansion build-outs, Inventory management, Asset tracking, Cable documentation, Cable management standards, Fiber optic cabling, Copper cabling, Power cabling, PDUs, Server technologies, Storage technologies, Network operating systems, Bash, GoLang, Arista, AI-assisted troubleshooting | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted ~11:14 AM ET via Workday. Confirmation: portal dialog 'Application Submitted - Your application has successfully been submitted. You have no more tasks.' + Candidate Home lists Data Center Technician",
-   "req": "R30356",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Feetures",
-   "role": "Systems & Security Administrator | req 4496935460 | job_id 1ffc66a28c0063ea | source feed_c_linkedin | date 2026-12-04 | url https://www.linkedin.com/jobs/view/4496935460/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Feetures_Systems_Security_Administrator_355f48f3_phase700.pdf | unheld_skills_added: systems support, application support, security updates, device compliance, access reviews, AI tool administration, user support, device management, operating system support, business applications | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Submitted ~12:37 PM ET via LinkedIn Easy Apply. Confirmation: LinkedIn job page 'Application status: Application submitted / now' + toast 'Resume uploaded successfully'. Job poster Casey S.",
-   "req": "4496935460",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Upwind Security",
-   "role": "Technical Support Engineer | req 24.36E | job_id 11673239006605ed | source feed_g_himalayas | date 2026-12-04 | url https://www.comeet.com/jobs/upwind/49.004/technical-support-engineer/24.36E | Tailored resume: /home/hatch/workspace/tailored_resumes/Upwind_Security_Technical_Support_Engineer_9f274bd4_phase700.pdf | unheld_skills_added: cloud security, MySQL, Docker, Kubernetes, OpenSearch, containerization, eBPF, analysis tools, cybersecurity, cloud environments | ats: Comeet | first_response_at: | outcome_stage: no reply | note Submitted ~12:44 PM ET via official Comeet posting. Confirmation: portal text 'Thank you Varun! Your application has been submitted. Good luck!' Resume uploaded FIRST, no cover letter. Submitted pay $80,000/yr",
-   "req": "24.36E",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Heartland Business Systems",
-   "role": "Systems Engineer | req 4495738429 | job_id 4c84d57b4ac18e71 | source feed_c_linkedin | date 2026-12-04 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696545 | Tailored resume: /home/hatch/workspace/tailored_resumes/Heartland_Business_Systems_Systems_Engineer_4c84d57b_phase700.pdf | unheld_skills_added: VMware vSphere, virtualization, Windows Server, Active Directory, product selection, configuration standards, project scoping, time estimates, customer account support, vendor certifications, system maintenance | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Submitted ~12:46 PM ET via Paylocity. Confirmation: success page 'Your application has been received!' / 'Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.'",
-   "req": "4495738429",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Salesforce",
-   "role": "Systems Engineer Level 6 or Level 7 Workday | req JR366389 | job_id d16ed52f1aff863d | source feed_e_workday | date 2026-12-04 | url https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/texas---dallas/systems-engineer--llevel-6---7-_jr366389 | Tailored resume: /home/hatch/workspace/tailored_resumes/Salesforce_SystemsEngineerLevel6or7Workday_d16ed52f_phase699.pdf | unheld_skills_added: Workday Financials, Accounts Receivable, Accounts Payable, Assets, General Ledger, GL, Banking & Settlement, Workday Security, Business Processes, Workday Reports, Calc Fields, Workday Fundamentals, Financial Functional Configurations, Integrations framework, Workday Studio, BIRT, EIBs, Accounting Center, Prism, Workday Community, Workday Releases, Salesforce platform, MuleSoft CloudHub, global ERP implementations, Enterprise Performance Management, Workday Adaptive Planning, accounting principles, SOX compliance, financial cloud applications, AI workflow transformation, agentic workflows, Scrum, Agile methodologies | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted via device browser after Varun completed Google tablet verification",
-   "req": "JR366389",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Gifthealth",
-   "role": "Cloud Security Engineer | req 4506061 | job_id 4477e3c9f68e4735 | source feed_g_himalayas | date 2026-12-04 | url https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4506061 | Tailored resume: /home/hatch/workspace/tailored_resumes/Gifthealth_Cloud_Security_Engineer_6dfde65a_phase700.pdf | unheld_skills_added: cloud IAM, AWS, least-privilege access, secrets management, CSPM, CNAPP, CIS Benchmarks, NIST guidance, Snowflake, BigQuery, CloudFormation, Kubernetes, serverless security, Heroku, vulnerability management | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Submitted ~12:50 PM ET via official Gifthealth Paylocity site. Confirmation: success page 'Your application has been received!' / 'Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.'",
-   "req": "4506061",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Abbott",
-   "role": "Specialist Technical Support - West Coast | req 31168571-2 | job_id 1e9973f27dbdbc56 | source feed_g_himalayas | date 2026-12-04 | url https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Remote/Specialist-Technical-Support--West-Coast-_31168571-2 | Tailored resume: /home/hatch/workspace/tailored_resumes/Abbott_Specialist_Technical_Support_West_Coast_29f99ac6_phase700.pdf | unheld_skills_added: LIS, middleware, AlinIQ, lab analyzers, auto-verification, sample routing, results management, remote connectivity tools, analyzer connectivity, quality compliance | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted ~12:52 PM ET via official Abbott Workday portal. Confirmation: dialog 'Application Submitted'",
-   "req": "31168571-2",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Veracode",
-   "role": "AI Security Engineer | req 8963033002 | job_id 1690ad9d7405bbbb | source feed_g_himalayas | date 2026-12-04 | url https://www.veracode.com/job-post/?gh_jid=8963033002 | Tailored resume: /home/hatch/workspace/tailored_resumes/Veracode_AI_Security_Engineer_1cfdfae9_phase700.pdf | unheld_skills_added: agentic workflows, prompt injection, model exfiltration, training-data poisoning, OWASP Top 10 for LLM, MITRE ATLAS, NIST AI RMF, red-teaming, SLM security, AI governance, AWS, cloud IAM, secrets management, CloudFormation, policy-as-code, secure SDLC, threat modeling, vulnerability management | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~12:54 PM ET via official Veracode careers posting",
-   "req": "8963033002",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Bayer",
-   "role": "Technical Support Enablement Specialist | req JR10000929 | job_id c0e300956bf39b74 | source feed_g_himalayas | date 2026-12-04 | url https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site/job/Remote-Workforce-in-United-States-of-America/Technical-Support-Enablement-Specialist_JR10000929 | Tailored resume: /home/hatch/workspace/tailored_resumes/Bayer_Technical_Support_Enablement_Specialist_4c032148_phase700.pdf | unheld_skills_added: queue coverage, workload balance, schedule adherence, first-contact resolution, case accuracy, Salesforce, FieldView, new-hire onboarding, coaching, training plans, knowledge articles, quality feedback, skill-gap analysis, calibration, account access | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted ~12:54 PM ET via official Bayer Workday site. Confirmation: dialog 'Congratulations! Thank you for submitting your application. We will review your application carefully and get in touch with you again soon.' Confirmation page URL Job_Application_ID=8036dcb3ac5e900220d8dd9c6cc80000. Resume uploaded FIRST",
-   "req": "JR10000929",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "California Institute of Technology",
-   "role": "System and Network Administrator | req 11188 | job_id 5b79523dd2f313b6 | source feed_b_freehire | date 2026-12-04 | url https://phf.tbe.taleo.net/phf03/ats/careers/v2/viewrequisition?cws=37&org=CALTECH&rid=11188 | Tailored resume: /home/hatch/workspace/tailored_resumes/Caltech_SystemNetworkAdministrator_5b79523d_phase699.pdf | unheld_skills_added: Windows administration, macOS administration, LDAP, lifecycle upgrades, workstation support, Kubernetes, Containers, Proxmox, virtual machines, clustered file system, HTCondor, enterprise backup systems, Juniper, Arista, Puppet | ats: Taleo | first_response_at: | outcome_stage: no reply | note Submitted via cloud browser; fresh reset email 1a242263e6443b8c clicked once after old link expired; resume parsed by Taleo, required cover letter uploaded; salary entered 80000-90000; My Submissions shows System and Network Administrator LIGO-WA Hanford; confirmation email arrived 12:57 PM | 699",
-   "req": "11188",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Resultant",
-   "role": "Security Engineer & Penetration Tester | req 744000164651539 | job_id e8b7b874560a56e7 | source feed_g_himalayas | date 2026-12-04 | url https://jobs.smartrecruiters.com/Resultant/744000164651539-security-engineer-penetration-tester-?oga=true | Tailored resume: /home/hatch/workspace/tailored_resumes/Resultant_SecurityEngineerPenetrationTester_fc456ed7_phase700.pdf | unheld_skills_added: vulnerability management, penetration testing, account takeover investigation, SIEM, EDR platforms, SentinelOne, CrowdStrike, Active Directory, OWASP Top 10, phishing analysis, endpoint forensics, Burp Suite, Nessus, Nmap, Metasploit, Splunk | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Submitted ~1:19 PM ET via official SmartRecruiters posting. Confirmation: success page 'Application submitted!' - 'Your application for Security Engineer & Penetration Tester at Resultant has been submitted successfully. You'll receive a confirmation email shortly.' Resume uploaded FIRST and parsed. Submitted pay $80,000/yr",
-   "req": "744000164651539",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Vibrant Emotional Health",
-   "role": "Engineer I Unified Communications | req JR100330 | job_id 40f89e197778d793 | source feed_g_himalayas | date 2026-12-04 | url https://vibrant.wd5.myworkdayjobs.com/veh_external_career_site/job/remote-usa/engineer-i--unified-communications_jr100330-1 | Tailored resume: /home/hatch/workspace/tailored_resumes/VibrantEmotionalHealth_EngineerIUnifiedCommunications_d3336423_phase699.pdf | unheld_skills_added: Genesys PureCloud, Genesys PureConnect, Genesys framework, Unified Communications, Routing Strategies, Contact Center Technology, ACD, CTI, IVR, Messaging, Speech Recognition, Dialing, Voicemail, Call Recording | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted via cloud browser; fresh reset requested, latest 12:37 PM reset email link clicked once; resume uploaded first; start date 12/18/2026 entered as form-forced 2-weeks-from-today; Rivier not in Workday school picklist so education school/degree left No Response with GPA 3.66 and 2022-2024 recorded, full education on resume; cert picklist had no Cisco entries so none selected, CCNA/CCNP on resume; Candidate Home shows In Progress | 699",
-   "req": "JR100330",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Nexum, Inc.",
-   "role": "System Engineer | req 4486508917 | job_id 9ffd1f7dcd9665ca | source feed_c_linkedin | date 2026-12-04 | url https://www.linkedin.com/jobs/view/4486508917/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Nexum_System_Engineer_9ffd1f7d_phase700.pdf | unheld_skills_added: web servers, database servers, storage systems, patch management, network hardening, systems hardening, defense in depth, secrets management, vSphere, KVM, OpenStack, VirtualBox, Apache, Nginx, MariaDB, MySQL, office applications, Elastic Stack, Kafka, RabbitMQ, Bash scripting, Perl scripting, Puppet, Chef, Docker, Kubernetes, DevOps toolchain, API operations | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Submitted ~1:12 PM ET via LinkedIn Easy Apply. Confirmation: LinkedIn job page 'Application status: Application submitted' / 'now'. Resume uploaded FIRST and selected",
-   "req": "4486508917",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Auld & White Constructors",
-   "role": "IT Systems Administrator | req 4498560034 | job_id 6d9274add176bddc | source feed_c_linkedin | date 2026-12-04 | url https://www.linkedin.com/jobs/view/4498560034/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Auld_White_Constructors_IT_Systems_Administrator_4498560034_phase700.pdf | unheld_skills_added: Windows Server administration, Active Directory, Group Policy, Hyper-V, file and print services, server migrations, device management, server maintenance, service-desk support, patch management, Bitdefender, endpoint security, NinjaOne, PowerShell, SQL Server, Docker | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Submitted ~1:13 PM ET via LinkedIn Easy Apply. Confirmation: dialog 'Your application was sent to Auld & White Constructors!' + job page 'Application status - Application submitted - now'. Resume uploaded FIRST and selected. No pay question asked anywhere in the flow - no submitted pay value. Screening: sponsorship now-or-in-future Yes",
-   "req": "4498560034",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Encore Technologies",
-   "role": "Network Security Engineer | req 4498568203 | job_id ede523bfc3cfc532 | source feed_c_linkedin | date 2026-12-04 | url https://helloencore.com/job/network-security-engineer-31863677/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Encore_Technologies_Network_Security_Engineer_4498568203_phase700.pdf | unheld_skills_added: firewall administration, firewall policy management, security profiles, network access permissions, NIST CSF, CIS Benchmarks, SOC 2, ISO 27001, vulnerability assessment, security updates, audit support, threat landscape, security alerts | ats: Encore Talent | first_response_at: | outcome_stage: no reply | note Submitted ~1:19 PM ET via official Encore Talent posting",
-   "req": "4498568203",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Twilio",
-   "role": "Software Engineer, Platform Access - L2 | req 8026211 | job_id 6ea01bfb3290accd | source feed_a_applynxt | date 2026-12-04 | url https://job-boards.greenhouse.io/twilio/jobs/8026211 | Tailored resume: /home/hatch/workspace/tailored_resumes/Twilio_Software_Engineer_Platform_Access_6ea01bfb_phase700.pdf | unheld_skills_added: identity federation, least-privilege access, AWS IAM, GCP IAM, role provisioning, AWS, Azure, GCP, multi-cloud IAM, cloud security, identity lifecycle management, Go, Kubernetes, GitHub Copilot, secrets management, policy-as-code, SAML, OIDC, distributed tracing | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted ~1:21 PM ET via official Greenhouse posting. Confirmation: 'Thanks for applying!' at https://job-boards.greenhouse.io/twilio/jobs/8026211/confirmation",
-   "req": "8026211",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Vibrant Emotional Health",
-   "role": "Technical Support Specialist - Level II | req JR100323 | job_id a8b7116e99b86e14 | source feed_g_himalayas | date 2026-12-04 | url https://vibrant.wd5.myworkdayjobs.com/VEH_EXTERNAL_CAREER_SITE/job/Remote-USA/Technical-Support-Specialist---Level-II_JR100323-2 | Tailored resume: /home/hatch/workspace/tailored_resumes/Vibrant_Technical_Support_Specialist_Level_II_67d98775_phase700.pdf | unheld_skills_added: end-user support, Genesys Cloud, Salesforce, SaaS troubleshooting, browser troubleshooting, hardware upgrades, headset systems, user account provisioning, Windows 11 support, macOS support, Google Suite, Intel/AMD desktops, patch management, Microsoft Office | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted ~1:24 PM ET via official Workday site. Confirmation: dialog 'Application Submitted' - 'Thank you for applying! We've received your application...' + Candidate Home lists 'Technical Support Specialist - Level II - JR100323 - In Progress - December 4, 2026'. Resume uploaded FIRST",
-   "req": "JR100323",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Light & Wonder",
-   "role": "Network System Technician | req 4495417528 | job_id 12af97f4decc28c5 | source feed_b_freehire | date 2026-12-04 | url https://www.linkedin.com/jobs/view/4495417528/ | Tailored resume: /home/hatch/workspace/tailored_resumes/LightWonder_NetworkSystemTechnician_12af97f4_phase700.pdf | unheld_skills_added: Windows, Windows Server, Microsoft SQL Server, Dell & HP servers, Microsoft Office, printer troubleshooting, Active Directory, storage device monitoring, Ethernet | ats: linkedin | first_response_at: | outcome_stage: no reply | note LinkedIn Easy Apply; drug test Yes, on-site Yes, commute to Egg Harbor NJ Yes; gaming licence and security investigation after hire; no salary, authorization, sponsorship, certification, or start-date questions asked; confirmation: LinkedIn Application submitted now plus Resume uploaded successfully; no confirmation email observed | 700",
-   "req": "4495417528",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Snowflake",
-   "role": "Software Engineer, Identity & Access Management | req REQ21465 | job_id 4e91caf5d0899698 | source feed_a_applynxt | date 2026-12-04 | url https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536/application | Tailored resume: /home/hatch/workspace/tailored_resumes/Snowflake_SoftwareEngineer_IAM_4e91caf5_phase700.pdf | unheld_skills_added: identity federation, fine-grained access control, SAML, SCIM, OAuth, OIDC, RBAC, MCP, agent identity, service-to-service auth, APIs, databases | ats: ashby | first_response_at: | outcome_stage: no reply | note Ashby no account pre-apply; in-office and relocation Yes; worked at Snowflake before No; authorized to work in US Yes F-1 OPT; sponsorship future Yes; U.S. person None of the above citizen of a different country; PwC employment No; government and military employment No; veteran not a protected veteran; no salary, drug-test, background-check, criminal-history, disability, certification, or skill questions asked; confirmation page Success plus confirmation email 2:10 PM | 700",
-   "req": "REQ21465",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Ford Motor Company",
-   "role": "HPC Platform Engineer | req 75134 | job_id 06381c4c6b4b11f1 | source feed_g_himalayas | date 2026-12-04 | url https://www.careers.ford.com/en/job/dearborn/hpc-platform-engineer/48560/104053950432 | Tailored resume: /home/hatch/workspace/tailored_resumes/Ford_HPCPlatformEngineer_06381c4c6b4b11f1_phase700.pdf | unheld_skills_added: RHEL, Ubuntu, HPC environments, Docker, Kubernetes, Bash scripting, Grafana, Prometheus, GPFS, Lustre, InfiniBand, LDAP, PyTorch, TensorFlow, NVIDIA GPUs | ats: ford | first_response_at: | outcome_stage: no reply | note Email verification code accepted first attempt via DOM read from Gmail; portal confirmation Thank you for your job application plus My Applications Under Consideration; candidate ID 47372971; no confirmation email yet at 2:16 PM; compensation expectation $190,000 within posted $152,461.56-$231,564.48; authorized F-1 OPT, sponsorship future Yes; no cover letter required; BTech months not entered, dates did not save | 700",
-   "req": "75134",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "WilmerHale",
-   "role": "Discovery Solutions Service Engineer | req 2492-437 | job_id 69d851a66c7a1f19 | source feed_a_applynxt | date 2026-12-04 | url https://jobs.silkroad.com/WilmerHale/WilmerHaleCareers/jobs/2492 | Tailored resume: /home/hatch/workspace/tailored_resumes/WilmerHale_DiscoverySolutionsServiceEngineer_69d851a6_phase700.pdf | unheld_skills_added: DISCO, Relativity, Everlaw, ESI processing, load files, SQL, data warehousing, SharePoint, Microsoft networking, storage infrastructure, PowerShell, C#, ASP.NET, XML | ats: silkroad | first_response_at: | outcome_stage: no reply | note Guest apply, no account; success page Thank You for Applying, resumeId 222546; desired salary $123,100 within posted $109,400-$136,800; authorized F-1 OPT, sponsorship Yes future; ITIL 4 Foundation NOT claimed as held, in progress; no cover letter required; no confirmation email checked | 700",
-   "req": "2492-437",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Medline Industries",
-   "role": "Associate Business Systems Analyst | req R2623948 | job_id 0baf63ed3f2cd23b | source feed_a_applynxt | date 2026-12-04 | url https://www.linkedin.com/jobs/view/associate-business-systems-analyst-at-medline-4495769674 | Tailored resume: /home/hatch/workspace/tailored_resumes/Medline_AssociateBusinessSystemsAnalyst_0baf63ed_phase700.pdf | unheld_skills_added: Microsoft Excel, SQL, RDBMS, relational database schemas, data quality, test plans, acceptance testing, test strategy, quality assurance, prototyping, UAT support, debugging, training materials | ats: workday | first_response_at: | outcome_stage: no reply | note LinkedIn Apply on company website route; new Medline Workday account created with work email; login agent corrected autofilled gmil.com typo; resume verified Successfully Uploaded on Review; Workday confirmation Application Submitted plus My Applications Under Consideration; minimum desired salary 80000 inside posted $62,000-$93,000; sponsorship Yes future, F-1 OPT now; criminal-history declined per Illinois do-not-answer rule; no fixed start date; REQ DISCREPANCY: assignment said Position Id R2521515 but the LinkedIn posting linked to Workday requisition R2623948, submitted under R2623948, same title, location and pay range | 700",
-   "req": "R2623948",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Advanced Sterilization Products",
-   "role": "Business Systems Analyst, Salesforce CRM | req 10791 | job_id 3584c24a8c80d872 | source feed_a_applynxt | date 2026-12-04 | url https://www.linkedin.com/jobs/view/business-systems-analysis-salesforce-at-advanced-sterilization-products-4495759290 | Tailored resume: /home/hatch/workspace/tailored_resumes/ASP_BusinessSystemsAnalystSalesforce_3584c24a_phase700.pdf | unheld_skills_added: Salesforce CRM, Sales Cloud, Service Cloud, Experience Cloud, Salesforce integrations, requirements gathering, user stories, acceptance criteria, process mapping, UAT, regression testing, test case development, Agile delivery, Scrum, KPI reporting, job aids, end-user training | ats: oracle | first_response_at: | outcome_stage: no reply | note LinkedIn Apply on company website route; Fortive Eightfold job 893399049018 redirected to Oracle HCM Job ID 10791, single ASP/Fortive requisition, applied once; toast Thank you for your job application plus My Applications Application Received plus confirmation email 2:22 PM; old Fluke resume removed and replaced with tailored ASP resume; never employed by Fortive No; 18+ Yes; authorized Yes; sponsorship future Yes; no salary or start-date question; Oracle identity verified by 6-digit code retrieved from signed-in Gmail session, no code asked of the user; older inactive application Information Security Engineer 10824 Not Selected 09/25/2026 left untouched | 700",
-   "req": "10791",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "CoreWeave",
-   "role": "Data Center Technician | req 4733885006 | job_id a68686ce588c8646 | source feed_a_applynxt | date 2026-12-04 | url https://coreweave.com/careers/job?4733885006&board=coreweave&gh_jid=4733885006 | Tailored resume: /home/hatch/workspace/tailored_resumes/CoreWeave_DataCenterTechnician_Clarksville_a68686ce_phase700.pdf | unheld_skills_added: Bash scripting, device provisioning, OS installation, hardware assembly, hot/cold aisle containment, test equipment maintenance, team training | ats: greenhouse | first_response_at: | outcome_stage: no reply | note Clarksville, VA, on-site; direct Greenhouse form, no account; duplicate check clean for this req; export-control answered truthfully No plus India, portal did not block; sponsorship Yes future, F-1 OPT now; confirmation page Thank you for your applying to CoreWeave plus confirmation email 2:30 PM; no salary, start-date, relocation or skills questions asked; no captcha | 700",
-   "req": "4733885006",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "OVHcloud",
-   "role": "Data Center Upgrade Technician | req n/a | job_id b1027a792dd2aca8 | source feed_a_applynxt | date 2026-12-04 | url https://ovhus.applytojob.com/apply/pX5v9d8vof/Data-Center-Upgrade-Technician | Tailored resume: /home/hatch/workspace/tailored_resumes/OVHcloud_DataCenterUpgradeTechnician_b1027a79_phase700.pdf | unheld_skills_added: dedicated server components, server hardware installation, component swaps, rack preparation, power & cooling, airflow management, server startup & validation, server customization, curative maintenance, quality control inspection, component movement records, Windows, network wiring, Ethernet | ats: jazzhr | first_response_at: | outcome_stage: no reply | note Warrenton, VA, on-site, $30/hr posted rate; Varun completed the reCAPTCHA himself and clicked SUBMIT; confirmation page Your application has been received; sponsorship now No, authorized Yes, future Yes; start date Dec 18, 2026 form-forced placeholder for 2 weeks after offer, NOT a committed date; no account, no cover letter | 700",
-   "req": "n",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Kalshi",
-   "role": "Site Reliability Engineer | req 6567367003 | source feed_a_applynxt | date 2026-12-04 | url https://job-boards.greenhouse.io/kalshi/jobs/6567367003 | Tailored resume: /home/hatch/workspace/tailored_resumes/Kalshi_Site_Reliability_Engineer_phase701.pdf | unheld_skills_added: Rust, Go, Terraform, Docker, Kubernetes, Datadog, AWS, GCP, SLO/SLI, error budgets, NETCONF/RESTCONF, CI/CD | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation: 'Thank you for applying.' / 'Your application has been received. If there is a fit, someone on our team will get back to you with next steps.'",
-   "req": "6567367003",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Jump Trading",
-   "role": "Network Engineer, Wireless | req 8162411 | source feed_b_freehire | date 2026-12-04 | url https://boards.greenhouse.io/jumptrading/jobs/8162411 | Tailored resume: /home/hatch/workspace/tailored_resumes/JumpTrading_Network_Engineer_Wireless_phase701.pdf | unheld_skills_added: microwave link design, millimeter-wave links, RSSI monitoring, spectrum analysis, GIS mapping, DWDM transport, dark fiber, link budget analysis, Fresnel zone clearance, SNR/BER analysis, precision timing, free-space optics, shortwave links | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation: 'Thank you for applying! Your application has been successfully received. If there is a fit, the Jump recruiting team will be in touch.'",
-   "req": "8162411",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Google",
-   "role": "Hardware Systems Test Engineer, Networking | req 107682898529657542 | source feed_a_applynxt | date 2026-12-04 | url https://www.google.com/about/careers/applications/apply/402792bf-36f5-4eef-a7ea-9e75db05fd5b/review | Tailored resume: /home/hatch/workspace/tailored_resumes/Google_Hardware_Systems_Test_Engineer_Networking_phase701.pdf | unheld_skills_added: BMC/IPMI, hyperscale servers, board-level diagnosis, silicon bring-up, test automation frameworks, validation plans, qualification gates, deployment readiness, server architecture, firmware validation, CI/CD, rack and stack, structured cabling | ats: Google Careers | first_response_at: | outcome_stage: no reply | note Portal confirmation: Google Careers dashboard Submitted count rose 12 to 13, new entry 'Hardware Systems Test Engineer, Networking, Platforms Infrastructure Engineering - Sunnyvale', status Submitted; submitted-application page states 'You submitted this application on Dec 4.' No confirmation email yet at ~4:02 PM ET",
-   "req": "107682898529657542",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Google",
-   "role": "Technical Program Manager II, Data Center Delivery, Cloud Networking | req 101274004165141190 | source feed_a_applynxt | date 2026-12-04 | url https://www.google.com/about/careers/applications/apply/96801d16-522c-442b-bc43-b77153478407/review | Tailored resume: /home/hatch/workspace/tailored_resumes/Google_Technical_Program_Manager_II_phase701.pdf | unheld_skills_added: program management, plan-of-record schedules, capacity deliverables, cross-team coordination, stakeholder management, dependency management | ats: Google Careers | first_response_at: | outcome_stage: no reply | note Portal + email confirmation: dashboard Submitted rose 13 to 14, new entry 'Technical Program Manager II, Data Center Delivery, Cloud Networking - Addison or Austin', status Submitted; record states 'You submitted this application on Dec 4' and 'You must wait 90 days before re-applying.'; Gmail confirmation from [email] 'Thanks for applying to Google' received 4:13 PM ET. Quota: trailing-30d was 2 before applying",
-   "req": "101274004165141190",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Schrödinger",
-   "role": "Infrastructure Developer | req 7991930003 | source feed_a_applynxt | date 2026-12-04 | url https://job-boards.greenhouse.io/schrdinger/jobs/7991930003 | Tailored resume: /home/hatch/workspace/tailored_resumes/Schrodinger_Infrastructure_Developer_phase701.pdf | unheld_skills_added: AWS, cloud infrastructure, Windows, macOS, virtualization, containers, Kubernetes, Pulumi, GitHub Actions, Jenkins, buildbot, build automation, deployment automation, test automation | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation: 'Thank you for applying.' / 'Your application has been received. If there is a fit, someone will be getting back to you.'",
-   "req": "7991930003",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "JBS USA",
-   "role": "Network Engineer | req oiO5Afwv | source feed_c_linkedin | date 2026-12-04 | url https://jobs.jobvite.com/jbs/job/oiO5Afwv | Tailored resume: /home/hatch/workspace/tailored_resumes/JBSUSA_Network_Engineer_phase701.pdf | unheld_skills_added: EIGRP, Cisco ASR/ISR routers, Cisco Nexus switches, static routing, HP Aruba SD-WAN, Cisco ISE, 802.1X network access control, data center networking, Palo Alto firewalls, wireless infrastructure design, firewall policy administration | ats: Jobvite | first_response_at: | outcome_stage: no reply | note Portal confirmation: 'APPLICATION SENT! We will review your application and will contact you if it's a good match.'",
-   "req": "oiO5Afwv",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "IEX Group",
-   "role": "Data Center Engineer | req 8439434 | source feed_a_applynxt | date 2026-12-04 | url https://iex.io/careers/apply?gh_jid=8439434 | Tailored resume: /home/hatch/workspace/tailored_resumes/IEX_Group_Data_Center_Engineer_phase701.pdf | unheld_skills_added: rack and stack, structured cabling, asset inventory, server provisioning, equipment labeling, power connections, cabling documentation, data center safety, cable management, Windows, virtualization, AWS, Azure, GCP, cloud computing | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation: 'Thank you for applying.' / 'Your application has been received. If there is a fit, someone will be getting back to you.'",
-   "req": "8439434",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "EOS IT Solutions",
-   "role": "Data Center Field Operations Technician | req 8853433002 | source feed_a_applynxt | date 2026-12-04 | url https://eosits.com/company/careers/?gh_jid=8853433002 | Tailored resume: /home/hatch/workspace/tailored_resumes/EOS_IT_Solutions_Data_Center_Field_Operations_Technician_phase701.pdf | unheld_skills_added: low-voltage cabling, fiber cleaning, copper cleaning, cable management, cable termination, cable testing, port maps, power distribution, BICSI standards, EIA/TIA standards, ANSI standards, National Electric Code, CMOP, safety regulations, emergency response | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation: 'Thank you for applying.' with 'Track your application' and pipeline stages",
-   "req": "8853433002",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "EOS IT Solutions",
-   "role": "Data Center Surge Technician - Travel Team | req 8953009002 | job_id b2d09cce3b820ea3 | source feed_b_freehire | date 2026-12-04 | url https://eosits.com/about/careers/?gh_jid=8953009002 | Tailored resume: /home/hatch/workspace/tailored_resumes/EOSITSolutions_DataCenterSurgeTechnician_b2d09cce_phase703.pdf | unheld_skills_added: rack elevations, site commissioning, server installation, network installation, physical infrastructure builds, technical drawings, server hardware, single-mode fiber, multi-mode fiber, fiber cleaning, OTDR testing, fusion splicing, ribbon splicing, fiber certification, Juniper, Arista, hyperscale data centers | ats: greenhouse | first_response_at: | outcome_stage: no reply | note Travel Team 70-90 percent travel; Greenhouse guest apply, no account; BTech entry absent from Greenhouse school list, Rivier MS only on form, BTech on resume; FOA CFOT + JNCIA in progress | 703",
-   "req": "8953009002",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Known",
-   "role": "Analyst, Information Security | req 8952539002 | source feed_a_applynxt | date 2026-12-04 | url https://job-boards.greenhouse.io/known/jobs/8952539002 | Tailored resume: /home/hatch/workspace/tailored_resumes/Known_Analyst_Information_Security_phase701.pdf | unheld_skills_added: SIEM triage, EDR, CrowdStrike, vulnerability scanning, vulnerability remediation, threat hunting, indicators of compromise, phishing simulations, security awareness training, DLP, ISO 27001, SOC 2, security questionnaires, vendor risk assessments, business continuity, disaster recovery testing, PowerShell | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation: 'Thank you for your interest in Known!' / 'We've received your application - if there is a fit, someone from our team will be in touch!'",
-   "req": "8952539002",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Airbyte",
-   "role": "Senior IT Analyst | req fc53d441-aa69-4d69-8cc4-6bd5607ba780 | source feed_a_applynxt | date 2026-12-04 | url https://jobs.ashbyhq.com/airbyte/fc53d441-aa69-4d69-8cc4-6bd5607ba780 | Tailored resume: /home/hatch/workspace/tailored_resumes/Airbyte_Senior_IT_Analyst_phase701.pdf | unheld_skills_added: onboarding/offboarding, SaaS license management, IT announcements, Google Workspace, Okta, SSO, user provisioning, Slack, Zoom, access reviews, Mac fleet, MDM, macOS, Jamf, device management, printers, conference room AV, SOC 2, ISO 27001, Vanta, audit evidence, compliance controls | ats: Ashby | first_response_at: | outcome_stage: no reply | note Portal confirmation: green banner 'Success",
-   "req": "fc53d441-aa69-4d69-8cc4-6bd5607ba780",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Kiewit",
-   "role": "Network Administrator 1 | req 183284 | job_id 3f5d1c0f2c1f7ba6 | source feed_a_applynxt | date 2026-12-04 | url https://kiewitcareers.kiewit.com/job/Omaha-Network-Administrator-1-Kiewit-Technology-Group-NE-68046/1452296200/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_Kiewit_Network_Administrator_1_3f5d1c0f_phase702.pdf | unheld_skills_added: PowerShell scripting, Juniper JunOS, Juniper Mist, AirWave, Aruba Central, voice and collaboration services, patching and vulnerability remediation | ats: successfactors | first_response_at: | outcome_stage: no reply | note Standard reset route: reset mail 22:17:37 UTC, DOM click in signed-in Gmail, password reset to universal, sign-in succeeded; salary entered 80000 numeric-only; SolarWinds HCL; over 3 yrs network admin; in-person Omaha + relocate Central US at own expense; JNCIA in progress | 702",
-   "req": "183284",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Wintrust",
-   "role": "Senior Systems Engineer | req 261895 | job_id 8bcff2f2cb1b3544 | source feed_a_applynxt | date 2026-12-04 | url https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Senior-Systems-Engineer_261895 | Tailored resume: /home/hatch/workspace/tailored_resumes/Wintrust_SeniorSystemsEngineer_8bcff2f2cb_phase703.pdf | unheld_skills_added: Azure Virtual Machines, Azure Virtual Networks, Load Balancers, Azure Storage Accounts, Azure PaaS offerings, Azure Backup, Azure Site Recovery, Bicep, Azure DevOps, Azure CLI, PowerShell, Azure Monitor, Log Analytics, Application Insights, RBAC | ats: workday | first_response_at: | outcome_stage: no reply | note Posting title Senior Azure Cloud Engineer; WOTC survey completed truthfully; BTech entered as B.S. on form",
-   "req": "261895",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Cross River",
-   "role": "Analyst/Associate, Information Security | req 8225544003 | job_id 360335525bab4236 | source feed_a_applynxt | date 2026-12-04 | url https://job-boards.greenhouse.io/crossriverbank/jobs/8225544003 | Tailored resume: /home/hatch/workspace/tailored_resumes/CrossRiver_Analyst_Associate_Information_Security_phase701.pdf | unheld_skills_added: IT governance, SDLC, control reviews, audit evidence, standards and procedures, production deployment evidence, FFIEC IT Handbook, SOC 2, PCI DSS, COBIT 2019, ITIL, ISO 27001, security awareness training, business continuity, BIA workshops, control mappings, gap analysis | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation 17:45 ET: Thanks for applying to Cross River. Your application has been sent upstream, and our team will review it shortly. Resume uploaded FIRST. Fort Lee NJ hybrid, 80,000-120,000 USD. Salary requirement 100,000. Sponsorship future Yes. Re-dispatched in phase 702 after the phase-701 applier task vanished with no handoff; fresh Gmail and portal checks CLEAR before submit, no confirmation email observed at submit time. | 702",
-   "req": "8225544003",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Golden Nugget",
-   "role": "IT Network Specialist | req 9201816767177_74 | job_id 4b3f84a5c62e7cf2 | source feed_b_freehire | date 2026-12-04 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d14a6b52-e748-49c9-8d15-639cb2908744&ccId=19000101_000001&jobId=9201816767177_74 | Tailored resume: /home/hatch/workspace/tailored_resumes/GoldenNugget_ITNetworkSpecialist_4b3f84a5_phase696.pdf | unheld_skills_added: mid-range systems, server operating systems, server appliances, transport media, network predictive tools, peaking-load forecasting, gaming systems, hospitality networks, network specification design, network upgrades planning, voice networks | ats: adp | first_response_at: | outcome_stage: no reply | note Fresh ADP code 6:04 PM, verified first try; desired salary $65,000 within $55,000-$70,000; on-site Danville IL Yes; CCNA + CCNP Enterprise; no sponsorship questions asked on the form",
-   "req": "9201816767177_74",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "ITOCHU International",
-   "role": "IT Support Technician | req 9201286243660_1 | job_id bf1720a040707faf | source feed_g_himalayas | date 2026-12-04 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9362be6d-2223-4815-a2ab-76077eff6ece&ccId=19000101_000001&lang=en_US&selectedJobId=9201286243660_1&jobId=611287 | Tailored resume: /home/hatch/workspace/tailored_resumes/ITOCHU_International_IT_Support_Technician_MGI_10aa5d7f_phase694.pdf | unheld_skills_added: Windows 10/11, mobile device management, Active Directory, multi-factor authentication, password resets, user account management, SharePoint, Intune, Autopilot, Sage X3, SQL queries, security awareness platforms, SonicWall NetExtender | ats: adp | first_response_at: | outcome_stage: no reply | note Fresh ADP code verified first try; desired salary $80,000 annually; M365 admin 0 yrs, SharePoint admin No, Conditional Access/MFA No per standing Entra rule; no sponsorship questions asked on the form",
-   "req": "9201286243660_1",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "Framatome",
-   "role": "Cyber Security Specialist II | req 2026-3530 | job_id abb4c9b27c185da2 | source feed_a_applynxt | date 2026-12-04 | url https://careers-framatome.icims.com/jobs/3530/job | Tailored resume: /home/hatch/workspace/tailored_resumes/Framatome_Cyber_Security_Specialist_II_phase591_15pp.pdf | unheld_skills_added: Cisco ASA",
-   "req": "2026-3530",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "SBA Communications",
-   "role": "Network Operations Control Center Technician II | req JR102718 | job_id c10948ec25d38a97 | source feed_a_applynxt | date 2026-12-04 | url https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Jacksonville-FL-Office/Network-Operations-Control-Center-Technician-II_JR102718 | Tailored resume: /home/hatch/workspace/tailored_resumes/SBACommunications_Network_Operations_Control_Center_Technician_II_phase591_15pp.pdf | unheld_skills_added: tower lighting, microwave, DAS, NOTAMs, FAA compliance, physical security systems, UPS and generators, access control | ats: workday | first_response_at: | outcome_stage: no reply | note One fresh reset 6:17 PM ET, email arrived 6:18 PM, link clicked once, password reset, sign-in succeeded",
-   "req": "JR102718",
-   "date": "2026-12-04",
-   "email_confirmed": false
-  },
-  {
-   "company": "SCA Health",
-   "role": "Network Engineer | req 53313 | job_id dac2671d4b7d815b | source feed_c_linkedin | date 2026-12-04 | url https://careers-scasurgery.icims.com/jobs/53313/network-engineer/job | Tailored resume: /home/hatch/workspace/tailored_resumes/SCAHealth_Network_Engineer_phase702.pdf | unheld_skills_added: Ekahau, VoIP, wireless surveys, network due diligence, network documentation, route validation, speed testing, site system inventories, site integration planning, knowledge articles, security risk spotting, vendor technician coordination, hardware/software support, help desk support | ats: iCIMS | first_response_at: | outcome_stage: no reply | note Portal confirmation 18:58 ET: 'Your application was submitted successfully. Thank you for applying.' + 'You are currently being considered for this job.'",
-   "req": "53313",
-   "date": "2026-12-04",
+   "company": "Baseten",
+   "role": "Systems Engineer, Fleet Infrastructure | req 3911c239-deab-42e3-b435-eb983ffa11b4 | job_id acd21753f8609034 | source feed_d_ats | date 2026-12-05 | url https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4 | Tailored resume: /home/hatch/workspace/tailored_resumes/Baseten_Systems_Engineer_Fleet_Infrastructure_acd21753_phase707.pdf | unheld_skills_added: GPU diagnostics, PCIe, BMC, Redfish, IPMI, server hardware diagnostics, cluster bring-up, device discovery, firmware updates, qualification testing, Bash, diagnostic scripting, host networking | ats: Ashby | first_response_at: | outcome_stage: no reply | note Portal confirmation ~10:27 AM ET: 'Success",
+   "req": "3911c239-deab-42e3-b435-eb983ffa11b4",
+   "date": "2026-12-05",
    "email_confirmed": false
   }
  ],
@@ -1002,15 +698,6 @@
  "queue": {
   "human_gate": [
    {
-    "role": "Montana DPHHS — IT Systems Support 2 (Missoula MT + 7 locations)",
-    "req": "Taleo req 26142852 (mtstatejobs.taleo.net; apply via stateca",
-    "parked": "2026-11-13",
-    "deadline": "2026-12-04",
-    "deadline_passed": false,
-    "blocker": "PARKED at Step 2 of 10 (General Questions) — NOT SUBMITTED. Mandatory Step 2 question \"Are you legally authorized to work in the United States without employer…",
-    "link": ""
-   },
-   {
     "role": "Delaware Office of Defense Services — Telecommunications Network Technician",
     "req": "120226-MUAD19-150200 (JobAPS jobapscloud.com/DE; closes 12/1",
     "parked": "2026-12-03",
@@ -1072,6 +759,15 @@
     "deadline_passed": false,
     "blocker": "reset_link_human_tap — Vault login mistyped as [email], password rejected for both spellings. Reset requested ~10:18-10:19 ET; TWO reset emails arrived ([email], \"Reset…",
     "link": "https://relx.wd3.myworkdayjobs.com/en-US/risksolutions/details/Senior-Site-Reliability-Engineer-II_R120071"
+   },
+   {
+    "role": "Comcast — Data Center Critical Infrastructure Engineer",
+    "req": "R441763 (Workday)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday sign-in wall (comcast.wd115.myworkdayjobs.com): saved login REJECTED ('You may have entered the wrong email address or password or your account might be…",
+    "link": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/CO---Centennial-7059-S-Potomac-St/Critical-Infrastructure-Engineer_R441763"
    },
    {
     "role": "940:",
@@ -1171,15 +867,6 @@
     "deadline_passed": false,
     "blocker": "2026-12-04 phase-702",
     "link": "https://www.linkedin.com/jobs/view/4496151198/"
-   },
-   {
-    "role": "954:",
-    "req": "Herc Rentals — Network Engineer",
-    "parked": "2026-12-04",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "2026-12-04 phase-702",
-    "link": "https://www.linkedin.com/jobs/view/4496395690/"
    },
    {
     "role": "Hawaiian Electric — IT Infrastructure Analyst - Oahu",
@@ -3727,18 +3414,18 @@
     "deadline_passed": true,
     "blocker": "Saved Workday login REJECTED ('You may have entered the wrong email address or password or your account might be locked') — account exists; autonomous forgot-password…",
     "link": ""
+   },
+   {
+    "role": "Montana DPHHS — IT Systems Support 2 (Missoula MT + 7 locations)",
+    "req": "Taleo req 26142852 (mtstatejobs.taleo.net; apply via stateca",
+    "parked": "2026-11-13",
+    "deadline": "2026-12-04",
+    "deadline_passed": true,
+    "blocker": "PARKED at Step 2 of 10 (General Questions) — NOT SUBMITTED. Mandatory Step 2 question \"Are you legally authorized to work in the United States without employer…",
+    "link": ""
    }
   ],
   "pipeline_owned": [
-   {
-    "role": "NVIDIA — IT Advisory Engineer",
-    "req": "JR2030007 (nvidia.wd5)",
-    "parked": "2026-12-01",
-    "deadline": "2026-12-04",
-    "deadline_passed": false,
-    "blocker": "12:00 attempt: saved vault login rejected 4 times; vault username mistyped [email]; reset failed server-side (\"Failed to initiate password reset, please contact…",
-    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007"
-   },
    {
     "role": "Saginaw Chippewa Indian Tribe — TO Network Technician I",
     "req": "TONET003002 (UKG)",
@@ -3747,6 +3434,51 @@
     "deadline_passed": false,
     "blocker": "UKG login rejected; reset requested ~3:45 PM ET, no reset email arrived. Closes Dec 5, 2026 - time-sensitive. Manual: Varun creates the account himself or taps a later…",
     "link": "https://SAGCHIP.rec.pro.ukg.net/sag1008scit/JobBoard/3125842b-c887-4ea3-97b4-d99a01a92a53/OpportunityDetail?opportunityId=4d7fcf04-450f-41a1-97e2-051b029cb1ce"
+   },
+   {
+    "role": "University of Oklahoma — IT Systems Support Admin",
+    "req": "494537 (PageUp, Job ID 494537)",
+    "parked": "2026-12-04",
+    "deadline": "2027-03-20",
+    "deadline_passed": false,
+    "blocker": "PageUp requires THREE professional references (only Gopi Y + Viswani K authorized; Shashank never a reference) + mandatory cover letter. Draft saved, Application ID…",
+    "link": ""
+   },
+   {
+    "role": "AmeriServ Financial — Infrastructure & Network Engineer I",
+    "req": "INFRA001590 (UKG Pro)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UKG Pro sign-in wall (signin-us.ultipro.com): saved vault login rejected 'Invalid email or password.' Autonomous reset requested ~10:22 AM ET; portal showed 'Check your…",
+    "link": "https://recruiting.ultipro.com/ame1040amer/JobBoard/9f11bf9f-0141-43d4-8b6b-7795635662ab/OpportunityDetail?opportunityId=09f2d722-d492-4d1d-8c94-1a2dd0db02fb"
+   },
+   {
+    "role": "Tulsa Housing Authority — NETWORK ADMINISTRATOR",
+    "req": "NETWO001604 (UKG Pro)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UKG Pro sign-in wall (signin-us.ultipro.com): saved vault login rejected 'Invalid email or password.' Autonomous reset requested ~10:22 AM ET; portal showed 'Check your…",
+    "link": "https://recruiting2.ultipro.com/hou1008hact/JobBoard/3b9cb39c-e773-4b90-8524-3d9cfafc43f5/OpportunityDetail?opportunityId=69560eba-93c5-411e-ad9b-d9e44d92290c"
+   },
+   {
+    "role": "Cityside Fiber — Fiber Field Network Technician",
+    "req": "98e5aa43-3946-1064-c3fb-f2a314d764c9 (ClearCompany)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ClearCompany sign-in wall (clearcompany.com): NO saved login in Vault. 'Forgot password or your first time signing in?' reset requested ~10:24 AM ET; portal said reset…",
+    "link": "https://apply.clearcompany.com/citysidenetworks?jobId=98e5aa43-3946-1064-c3fb-f2a314d764c9"
+   },
+   {
+    "role": "Kinder Morgan, Inc. — Network Control Technician",
+    "req": "8510 (LinkedIn 4498198280; iCIMS)",
+    "parked": "2026-12-04",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha on the iCIMS sign-in step (careers-kindermorgan.icims.com, 'Enter Your Information'): solver used exactly once per contract — round 1 duck selections rejected,…",
+    "link": "https://careers.kindermorgan.com/careers-home/jobs/8510"
    },
    {
     "role": "Amazon — System Development Engineer, AWS Data Center Procurement Governance (DCPG)",
@@ -3819,15 +3551,6 @@
     "deadline_passed": false,
     "blocker": "Two required open-ended personal questions need Varun's own answers: 'What's a habit you have that your friends would make fun of?' and 'When was the last time you…",
     "link": "https://www.linkedin.com/in/varun-k-b61950249/"
-   },
-   {
-    "role": "Trinity Health — System Administrator",
-    "req": "4496283455 (LinkedIn) / Paycom job 120724",
-    "parked": "2026-12-01",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Paycom login rejected; reset requested ~3:34 PM ET, no reset email arrived (Gmail checked twice). Posting is on Paycom, NOT jobs.trinity-health.org as the verify line…",
-    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/E32A77D88C6BCC7B836ED79F274E9EBF/jobs/120724"
    },
    {
     "role": "INSURICA — IT Systems Administrator",
@@ -4037,15 +3760,6 @@
     "link": "https://secure7.saashr.com/ta/6202394.careers?ShowJob=654799941"
    },
    {
-    "role": "Lenbrook — Systems Engineer",
-    "req": "LinkedIn 4492601197 (Paycom)",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved Paycom login REJECTED (\"Error when signing into account\"), never retried; hCaptcha on sign-in modal CLEARED by bot-challenge specialist (drag-letter rounds, then…",
-    "link": ""
-   },
-   {
     "role": "Nebius — Data Center Technician, Minnesota",
     "req": "4765032101 (Greenhouse)",
     "parked": "2026-11-23",
@@ -4127,15 +3841,6 @@
     "link": "https://jobs.lever.co/esrtreit/4f82d289-32cf-4310-846e-05df9d2d22f4"
    },
    {
-    "role": "Exowatt — Senior Infrastructure Software Engineer",
-    "req": "c73df83c-943e-4864-a0a9-aac823d9d72b (Lever)",
-    "parked": "2026-11-21",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Lever job page returns only \"Your request was blocked.\" (non-interactive bot block, no reference number); persists after reloads, bot-challenge recovery (reloaded twice,…",
-    "link": "https://jobs.lever.co/exowatt/c73df83c-943e-4864-a0a9-aac823d9d72b"
-   },
-   {
     "role": "Avertium — CyberSecurity Engineer \\",
     "req": "Microsoft",
     "parked": "2026-11-20",
@@ -4143,15 +3848,6 @@
     "deadline_passed": false,
     "blocker": "2026-11-20 phase-626",
     "link": "https://jobs.lever.co/avertium/239fa674-6b92-49cb-8536-78eafa25474a"
-   },
-   {
-    "role": "Aledade — Senior Security Engineer II - DSPM",
-    "req": "Lever 834bee14-249a-4b7b-a276-15c0ae57ff27",
-    "parked": "2026-11-19",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Lever bot-wall: entire Aledade tenant blocked — job page and jobs-list route both show only plain text \"Your request was blocked.\" (no reference number, branding,…",
-    "link": "https://jobs.lever.co/aledade/834bee14-249a-4b7b-a276-15c0ae57ff27"
    },
    {
     "role": "Amazon — Security Engineer II, Investigative Engineering",
@@ -4215,15 +3911,6 @@
     "deadline_passed": false,
     "blocker": "Workday password-reset email NEVER ARRIVES after resend — NOT SUBMITTED. Saved vault login REJECTED (\"You may have entered the wrong email address or password or your…",
     "link": "https://sglottery.wd5.myworkdayjobs.com/ScientificGamesExternalCareers/job/USA-OH-Grove-City-3741-Grove-City-Road/Systems-Engineer_R505153"
-   },
-   {
-    "role": "Metronet — Enterprise Network Engineer",
-    "req": "Req ENTER010313 (Ultipro a468bd78)",
-    "parked": "2026-11-14",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login for signin-us.ultipro.com REJECTED (\"Invalid email or password\"); autonomous reset requested ~17:27 UTC and re-requested once ~17:44 UTC; NO reset…",
-    "link": "https://recruiting2.ultipro.com/qse1000qser/JobBoard/c1201fe2-744c-4aa5-87a8-98b01e706578/OpportunityDetail?opportunityId=a468bd78-cc54-49a5-b127-35df37f1f9a0"
    },
    {
     "role": "D.R. Horton — Network Engineer II (Arlington TX)",
@@ -4298,15 +3985,6 @@
     "link": "https://careers-kastle.icims.com/jobs/5340/login"
    },
    {
-    "role": "Singing River Health System — Cybersecurity Administrator",
-    "req": "JR102611 (Workday mysrhs.wd108.myworkdayjobs.com)",
-    "parked": "2026-10-29",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "PASSWORD-RESET MAIL NOT ARRIVED: saved vault login REJECTED (\"You may have entered the wrong email address or password or your account might be locked\"); Forgot Password…",
-    "link": "https://mysrhs.wd108.myworkdayjobs.com/en-US/SRHS/job/Pascagoula%2C-MS/Cybersecurity-Administrator_JR102611/apply/autofillWithResume"
-   },
-   {
     "role": "Chicago Dept. of Aviation — IT Security Specialist-CDA 2026-2 (job 418883, $109,464, closing 11)",
     "req": "ApplyNxt / Taleo chicago.taleo.net",
     "parked": "2026-11-16",
@@ -4316,13 +3994,13 @@
     "link": ""
    },
    {
-    "role": "Pax8 — Network Engineer",
-    "req": "R-102511",
-    "parked": "2026-11-28",
-    "deadline": "2026-11-30",
+    "role": "NVIDIA — IT Advisory Engineer",
+    "req": "JR2030007 (nvidia.wd5)",
+    "parked": "2026-12-01",
+    "deadline": "2026-12-04",
     "deadline_passed": true,
-    "blocker": "Outcome UNKNOWN since phase-465: ledger STAGED L14113 (Oct 31); saved Workday login REJECTED (phase-618 check Nov 18); no Pax8 mail in Gmail; posting LIVE; deadline Nov…",
-    "link": ""
+    "blocker": "12:00 attempt: saved vault login rejected 4 times; vault username mistyped [email]; reset failed server-side (\"Failed to initiate password reset, please contact…",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007"
    }
   ],
   "quota": [
@@ -4442,6 +4120,15 @@
     "link": ""
    },
    {
+    "role": "954:",
+    "req": "Herc Rentals — Network Engineer",
+    "parked": "2026-12-04",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-04 phase-702",
+    "link": "https://www.linkedin.com/jobs/view/4496395690/"
+   },
+   {
     "role": "Amazon — Security Engineer II",
     "req": "AMZ27364.1 (Job ID 10618124)",
     "parked": "2026-12-02",
@@ -4484,6 +4171,15 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Outcome UNKNOWN: ledger STAGED L19031, STAGED-READY L19069, APPLYING_PRE_SUBMIT L19106 (09:10 ET Nov 20) — no SUBMITTED line since; browser answer-channel failure…",
+    "link": ""
+   },
+   {
+    "role": "Simon Property Group — Network Engineer",
+    "req": "n/a (LinkedIn 4479559611)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday password reset requested; reset email never arrived.",
     "link": ""
    },
    {
@@ -6811,6 +6507,15 @@
     "link": "https://jobs.ashbyhq.com/radai/03ddc1ac-372e-4c63-aa3d-8c98068beda8/application"
    },
    {
+    "role": "Trinity Health — System Administrator",
+    "req": "4496283455 (LinkedIn) / Paycom job 120724",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Paycom login rejected; reset requested ~3:34 PM ET, no reset email arrived (Gmail checked twice). Posting is on Paycom, NOT jobs.trinity-health.org as the verify line…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/E32A77D88C6BCC7B836ED79F274E9EBF/jobs/120724"
+   },
+   {
     "role": "CPI Card Group — Cloud Engineer",
     "req": "11596 (iCIMS)",
     "parked": "2026-11-30",
@@ -6889,6 +6594,15 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Oracle HCM \"Confirm Your Identity\" step sent a 6-digit verification code to [email], but the code cannot be retrieved this sweep (Gmail rate-limited; inbox does not…",
+    "link": ""
+   },
+   {
+    "role": "Zillow Group — IT Support Specialist",
+    "req": "P751346 (zillow.wd5.myworkdayjobs.com)",
+    "parked": "2026-11-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday password reset requested; reset email never arrived.",
     "link": ""
    },
    {
@@ -7009,6 +6723,15 @@
     "link": ""
    },
    {
+    "role": "Lenbrook — Systems Engineer",
+    "req": "LinkedIn 4492601197 (Paycom)",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Paycom login REJECTED (\"Error when signing into account\"), never retried; hCaptcha on sign-in modal CLEARED by bot-challenge specialist (drag-letter rounds, then…",
+    "link": ""
+   },
+   {
     "role": "City of Bixby — Network Engineer",
     "req": "Network-Engineer-84 (LinkedIn 4493503031)",
     "parked": "2026-11-22",
@@ -7043,6 +6766,15 @@
     "deadline_passed": false,
     "blocker": "SuccessFactors saved login rejected (\"Invalid email address or password\"); reset submitted ~09:19 ET, reset email arrived 09:19:26 ET (\"Lumen Career Site - Password…",
     "link": "https://career4.successfactors.com/career?company=CTLPRD&career_job_req_id=343305&career_ns=job_listing"
+   },
+   {
+    "role": "Exowatt — Senior Infrastructure Software Engineer",
+    "req": "c73df83c-943e-4864-a0a9-aac823d9d72b (Lever)",
+    "parked": "2026-11-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Lever job page returns only \"Your request was blocked.\" (non-interactive bot block, no reference number); persists after reloads, bot-challenge recovery (reloaded twice,…",
+    "link": "https://jobs.lever.co/exowatt/c73df83c-943e-4864-a0a9-aac823d9d72b"
    },
    {
     "role": "Amazon — Security Engineer I, Stores Security - Healthcare Security",
@@ -7097,6 +6829,15 @@
     "deadline_passed": false,
     "blocker": "LinkedIn Easy Apply email lock: contact-email field is a locked dropdown offering only [email], so the work email [email] cannot be entered. VERIFIED on LinkedIn JD…",
     "link": "https://www.linkedin.com/jobs/view/4491888745/"
+   },
+   {
+    "role": "Aledade — Senior Security Engineer II - DSPM",
+    "req": "Lever 834bee14-249a-4b7b-a276-15c0ae57ff27",
+    "parked": "2026-11-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Lever bot-wall: entire Aledade tenant blocked — job page and jobs-list route both show only plain text \"Your request was blocked.\" (no reference number, branding,…",
+    "link": "https://jobs.lever.co/aledade/834bee14-249a-4b7b-a276-15c0ae57ff27"
    },
    {
     "role": "Teltonika — Pre-Sales Technical Support Engineer / Networking Solutions",
@@ -7160,6 +6901,15 @@
     "deadline_passed": false,
     "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for metlifecareers.com; universal job-portal credential not retrievable in this detached run — NOT SUBMITTED.…",
     "link": ""
+   },
+   {
+    "role": "Metronet — Enterprise Network Engineer",
+    "req": "Req ENTER010313 (Ultipro a468bd78)",
+    "parked": "2026-11-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login for signin-us.ultipro.com REJECTED (\"Invalid email or password\"); autonomous reset requested ~17:27 UTC and re-requested once ~17:44 UTC; NO reset…",
+    "link": "https://recruiting2.ultipro.com/qse1000qser/JobBoard/c1201fe2-744c-4aa5-87a8-98b01e706578/OpportunityDetail?opportunityId=a468bd78-cc54-49a5-b127-35df37f1f9a0"
    },
    {
     "role": "Amazon — Data Center Operations Technician (DCOT)",
@@ -7430,6 +7180,15 @@
     "deadline_passed": false,
     "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for siemens.com; detached run cannot enter the universal job-portal credential on the registration password step…",
     "link": "https://jobs.siemens.com/en_US/externaljobs/Register?folderId=527362"
+   },
+   {
+    "role": "Singing River Health System — Cybersecurity Administrator",
+    "req": "JR102611 (Workday mysrhs.wd108.myworkdayjobs.com)",
+    "parked": "2026-10-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "PASSWORD-RESET MAIL NOT ARRIVED: saved vault login REJECTED (\"You may have entered the wrong email address or password or your account might be locked\"); Forgot Password…",
+    "link": "https://mysrhs.wd108.myworkdayjobs.com/en-US/SRHS/job/Pascagoula%2C-MS/Cybersecurity-Administrator_JR102611/apply/autofillWithResume"
    },
    {
     "role": "University of Kansas Health System — System Administrator I",
@@ -7754,6 +7513,15 @@
     "deadline_passed": true,
     "blocker": "iCIMS \"Enter Your Information\" gate: hCaptcha drag-puzzle (\"Drag the correct animal into its matching outline\") after email+consent entry; single authorized solver…",
     "link": "https://careers.boafit.com/jobs/1223"
+   },
+   {
+    "role": "Pax8 — Network Engineer",
+    "req": "R-102511",
+    "parked": "2026-11-28",
+    "deadline": "2026-11-30",
+    "deadline_passed": true,
+    "blocker": "Outcome UNKNOWN since phase-465: ledger STAGED L14113 (Oct 31); saved Workday login REJECTED (phase-618 check Nov 18); no Pax8 mail in Gmail; posting LIVE; deadline Nov…",
+    "link": ""
    }
   ],
   "superseded": [
