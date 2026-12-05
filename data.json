@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-05 16:40 ET",
+ "generated_at_et": "2026-12-05 18:34 ET",
  "summary": {
-  "total_submitted_ledger": 1479,
-  "today_submitted": 20,
+  "total_submitted_ledger": 1483,
+  "today_submitted": 24,
   "backfill_count": 154,
   "human_gate": 309,
   "watch_reset": 0,
-  "pipeline_owned": 66,
+  "pipeline_owned": 68,
   "quota": 6,
   "portal_limit": 1,
   "hold": 3,
-  "resolved": 255,
+  "resolved": 254,
   "closed": 125,
-  "registry_rows": 766
+  "registry_rows": 767
  },
  "daily": [
   {
@@ -593,7 +593,7 @@
   },
   {
    "date": "2026-12-05",
-   "count": 20
+   "count": 24
   }
  ],
  "today": [
@@ -734,6 +734,34 @@
    "company": "Thomas Jefferson University",
    "role": "Associate Analyst, GRC | req REQ-0041029 | job_id d05a55c381988df3 | source feed_a_applynxt | date 2026-12-05 | url https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/thomasjeffersonexternal/job/Montgomery-County-PA/Associate-Analyst--GRC_REQ-0041029 | Tailored resume: /home/hatch/workspace/tailored_resumes/ThomasJeffersonUniversity_AssociateAnalystGRC_d05a55c3_phase709.pdf | unheld_skills_added: GRC program, GRC tools, compliance frameworks, policy exception management, risk quantification, business impact assessment, third-party risk assessment, cloud systems assessment, key performance indicators, tabletop exercises, vulnerability identification, emerging threat monitoring, remediation tracking, information security policies, security awareness training | ats: Workday | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~4:39 PM ET: \"Application Submitted",
    "req": "REQ-0041029",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "CoreWeave",
+   "role": "Senior Security Engineer, OT Security Operations | req 4734103006 | job_id bf4042174f25b3eb | source feed_a_applynxt | date 2026-12-05 | url https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006 | Tailored resume: ~/workspace/tailored_resumes/CoreWeave_SeniorSecurityEngineerOTSecurityOperations_bf404217_phase710.pdf | unheld_skills_added: OT security operations, BMS, EPMS, SIEM, EDR, IDS, IPS, detections-as-code, detection engineering, digital forensics, threat intelligence, containment, Modbus, BACnet, Purdue model, industrial DMZs, NIST SP 800-82, MITRE ATT&CK for ICS, OT asset visibility, facility power & cooling, Genetec, Kubernetes, container security, cloud infrastructure | ats: Greenhouse | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~6:07 PM ET: \"Thank you for your applying to CoreWeave. Your application is under review. If your background and skill set look to be a good fit for the role, you will be contacted by our Talent Acquisition Team to set up an interview.\" + confirmation email from [email]-mail.io 6:08 PM \"Thank you for applying to CoreWeave\". Resume uploaded FIRST. No pay field on the Greenhouse form",
+   "req": "4734103006",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Icarus",
+   "role": "IT Systems Engineer | req 5476156008 | job_id d0e378918d9ce3e9 | source feed_a_applynxt | date 2026-12-05 | url https://job-boards.greenhouse.io/icarus/jobs/5476156008 | Tailored resume: ~/workspace/tailored_resumes/Icarus_IT_Systems_Engineer_d0e37891_phase710.pdf | unheld_skills_added: Windows administration, macOS administration, Intune, Endpoint management, Patch management, Device provisioning, Asset management, Printer support, MFA, Endpoint protection, Encryption, Account lifecycle management, Least-privilege access, PowerShell, Backup and recovery, NIST 800-171, CMMC | ats: Greenhouse | first_response_at:  | outcome_stage: no reply | note Portal confirmation page ~6:23 PM ET: \"Thank you for applying.\" / \"Your application has been received.\" / \"Our CEO reviews every application. If there is a fit, he will be getting back to you.\" Resume uploaded FIRST. No pay field on the form",
+   "req": "5476156008",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cohere Health",
+   "role": "Integration Support Analyst | req 8208449003 | job_id 4b71df50b7ae5536 | source feed_a_applynxt | date 2026-12-05 | url https://job-boards.greenhouse.io/coherehealth/jobs/8208449003 | Tailored resume: ~/workspace/tailored_resumes/CohereHealth_IntegrationSupportAnalyst_4b71df50_phase710.pdf | unheld_skills_added: FHIR R4, X12 278, X12 EDI, Da Vinci CRD, CMS-0057-F, PHI handling, REST APIs, OAuth 2.0, TLS, SFTP, flat-file exchanges, event-driven systems, SQL, Athena, Datadog, CloudWatch Logs Insights, Kibana, Jira Service Management | ats: Greenhouse | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~6:24 PM ET: \"Thank you for applying!\" / \"Your application has been received and we'll review it as soon as possible.\" Resume uploaded FIRST. Pay: form had no numeric salary field; pay acknowledgement dropdown answered Yes",
+   "req": "8208449003",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Shield AI",
+   "role": "Senior Staff Engineer, ML Ops | req R4941 | job_id 1472a9db48c813af | source feed_a_applynxt | date 2026-12-05 | url https://jobs.ashbyhq.com/shield/7e75c843-f578-415c-aaf5-bb59bbcc2ac5 | Tailored resume: ~/workspace/tailored_resumes/Shield_AI_Senior_Staff_Engineer_ML_Ops_1472a9db_phase710.pdf | unheld_skills_added: Kubernetes, MLOps platforms, distributed training, PyTorch, Hugging Face Transformers, Ray, GPU scheduling, model lifecycle, experiment tracking, edge deployment, GPU infrastructure, KAI, Slurm, distributed systems, reinforcement learning, air-gapped deployments, sovereign deployments, storage, Helm, Golang, OpenTelemetry, Prometheus, Grafana | ats: Ashby | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~6:24 PM ET: \"Success",
+   "req": "R4941",
    "date": "2026-12-05",
    "email_confirmed": false
   }
@@ -3649,6 +3677,15 @@
     "link": "https://thekineticgroup.wd1.myworkdayjobs.com/EXTERNAL_TKG/job/Remote/Cloud---Server-Infrastructure-Engineer_R0013039"
    },
    {
+    "role": "Microsoft — Senior Security Engineer and Principal Security Engineer (Automation)",
+    "req": "1970393557114480 (apply.careers.microsoft.com)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "sso_only_signin + Microsoft anti-abuse account-creation block — portal offers only Microsoft sign-in, no native email; Microsoft blocked account creation (\"We have…",
+    "link": "https://apply.careers.microsoft.com/careers/apply?pid=1970393557114480"
+   },
+   {
     "role": "Kinder Morgan, Inc. — Network Control Technician",
     "req": "8510 (LinkedIn 4498198280; iCIMS)",
     "parked": "2026-12-04",
@@ -4160,6 +4197,15 @@
     "deadline_passed": false,
     "blocker": "iCIMS Step 1 disabled Submit Profile (spinner, no field error) after 2 password attempts + 30s wait + source change; 2nd hCaptcha dismissed unverified, may reappear;…",
     "link": "https://careers-kastle.icims.com/jobs/5340/login"
+   },
+   {
+    "role": "ByteDance — Cloud Site Reliability Engineer - DCS Cloud",
+    "req": "7268795428178135353 (jobs.bytedance.com)",
+    "parked": "2026-10-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "bytedance.com credential wall (SAME wall that parked sibling reqs 7369720875094984986 + 7367524832050727177 ~10:20 ET today): NO Secure Vault credential exists for…",
+    "link": "https://jobs.bytedance.com/en/resume/7268795428178135353/apply"
    },
    {
     "role": "Chicago Dept. of Aviation — IT Security Specialist-CDA 2026-2 (job 418883, $109,464, closing 11)",
@@ -5915,15 +5961,6 @@
     "deadline_passed": false,
     "blocker": "bytedance.com credential wall (same): NO vault credential for bytedance.com; sign-in wall at jobs.bytedance.com; resume NOT uploaded; nothing submitted — zero duplicate…",
     "link": "https://jobs.bytedance.com/en/resume/7672546176046041349/apply"
-   },
-   {
-    "role": "ByteDance — Cloud Site Reliability Engineer - DCS Cloud",
-    "req": "7268795428178135353 (jobs.bytedance.com)",
-    "parked": "2026-10-12",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "bytedance.com credential wall (SAME wall that parked sibling reqs 7369720875094984986 + 7367524832050727177 ~10:20 ET today): NO Secure Vault credential exists for…",
-    "link": "https://jobs.bytedance.com/en/resume/7268795428178135353/apply"
    },
    {
     "role": "Beaufort County South Carolina — IT Cyber Security Analyst I",
