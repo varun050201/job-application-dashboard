@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-05 11:13 ET",
+ "generated_at_et": "2026-12-05 15:42 ET",
  "summary": {
-  "total_submitted_ledger": 1464,
-  "today_submitted": 5,
+  "total_submitted_ledger": 1476,
+  "today_submitted": 17,
   "backfill_count": 154,
-  "human_gate": 303,
+  "human_gate": 309,
   "watch_reset": 0,
-  "pipeline_owned": 64,
+  "pipeline_owned": 66,
   "quota": 6,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 255,
   "closed": 125,
-  "registry_rows": 758
+  "registry_rows": 766
  },
  "daily": [
   {
@@ -593,7 +593,7 @@
   },
   {
    "date": "2026-12-05",
-   "count": 5
+   "count": 17
   }
  ],
  "today": [
@@ -629,6 +629,90 @@
    "company": "Baseten",
    "role": "Systems Engineer, Fleet Infrastructure | req 3911c239-deab-42e3-b435-eb983ffa11b4 | job_id acd21753f8609034 | source feed_d_ats | date 2026-12-05 | url https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4 | Tailored resume: /home/hatch/workspace/tailored_resumes/Baseten_Systems_Engineer_Fleet_Infrastructure_acd21753_phase707.pdf | unheld_skills_added: GPU diagnostics, PCIe, BMC, Redfish, IPMI, server hardware diagnostics, cluster bring-up, device discovery, firmware updates, qualification testing, Bash, diagnostic scripting, host networking | ats: Ashby | first_response_at: | outcome_stage: no reply | note Portal confirmation ~10:27 AM ET: 'Success",
    "req": "3911c239-deab-42e3-b435-eb983ffa11b4",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vannevar Labs",
+   "role": "Security Engineer | req 5316229007 | job_id 7a7be47aea5e4f9a | source feed_g_himalayas | date 2026-12-05 | url https://job-boards.greenhouse.io/vannevarlabs/jobs/5316229007 | Tailored resume: /home/hatch/workspace/tailored_resumes/VannevarLabs_SecurityEngineer_42c19a46_phase707.pdf | unheld_skills_added: SIEM, MITRE ATT&CK, Detection engineering, Threat intelligence, Log ingestion pipelines, FedRAMP, DoD IL5, EDR, AWS IAM, CloudTrail, GuardDuty, VPC networking, AI agent guardrails, SOAR, NIST SP 800-53, CrowdStrike Falcon, Splunk, Sigma rules, Detection-as-code, AWS GovCloud | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Portal confirmation 12:06 PM ET: 'Thank you for applying.' + 'Your application has been received. If there is a fit, someone will be getting back to you.' Posting range $160,000-$210,000 + equity",
+   "req": "5316229007",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Meditology Services LLC",
+   "role": "Senior Associate, Cybersecurity Advisory & Risk Management | req 4651912 | job_id 8f7695958d3af421 | source feed_g_himalayas | date 2026-12-05 | url https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4651912 | Tailored resume: /home/hatch/workspace/tailored_resumes/MeditologyServicesLLC_SeniorAssociateCybersecurityAdvisoryRiskManagement_8b7b6622_phase707.pdf | unheld_skills_added: NIST CSF 2.0, NIST SP 800-53, CIS Critical Security Controls, HIPAA Security Risk Assessments, HIPAA Privacy Rule, HITRUST e1 i1 r2, SOC 2 Type I and Type II, governance risk and compliance, third-party risk management, AI governance, AI risk management, risk registers, remediation roadmaps, cybersecurity maturity assessments, control gap analysis, client interviews, stakeholder interviews, executive briefings | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Portal confirmation ~12:11 PM ET: 'Your application has been received!' + 'Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.'",
+   "req": "4651912",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Carle Health",
+   "role": "IT Datacenter Network Engineer | req 26295 | job_id 4e672e7134a7f5ab | source feed_a_applynxt | date 2026-12-05 | url https://careers-carle.icims.com/jobs/26295/it-datacenter-network-engineer/job | Tailored resume: /home/hatch/workspace/tailored_resumes/CarleHealth_IT_Datacenter_Network_Engineer_4e672e71_phase707.pdf | unheld_skills_added: EIGRP, Nexus switching, datacenter networking, Cisco ACI, load balancing, F5, Netscaler, Azure cloud networking, VMware, Hyper-V | ats: iCIMS | first_response_at: | outcome_stage: no reply | note Portal confirmation 12:22 PM ET: 'Your application was submitted successfully. Thank you for applying.' + 'You are currently submitted to this job.'",
+   "req": "26295",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Home Depot",
+   "role": "Cybersecurity Analyst - PII Compliance",
+   "req": "Req199988",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Dscout",
+   "role": "Cybersecurity Engineer | req 4464542009 | job_id da4cb788e6ffe753 | source feed_g_himalayas | date 2026-12-05 | url https://job-boards.greenhouse.io/dscout/jobs/4464542009 | Tailored resume: /home/hatch/workspace/tailored_resumes/Dscout_CybersecurityEngineer_90704853_phase707.pdf | unheld_skills_added: ISO 27001, NIST, SOC 2, HITRUST, OWASP Top 10, SIEM, Datadog, threat intelligence, vulnerability management, AWS, AWS VPC, EC2, containers, secure SDLC, third-party risk reviews, security awareness training, data leakage prevention | ats: Greenhouse | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~12:21 PM ET: \"Thanks for your interest in Dscout!\" + \"We've officially received your application, so you are all set for the moment.\"",
+   "req": "4464542009",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "GuidePoint Security LLC",
+   "role": "Cloud Security Engineer",
+   "req": "6274156004",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "LemonEdge",
+   "role": "Cloud Engineer",
+   "req": "126",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Honolulu Freight Service",
+   "role": "Help Desk Support | req 4710212 | job_id cbbe0d4186901b98 | source feed_g_himalayas | date 2026-12-05 | url https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4710212 | Tailored resume: /home/hatch/workspace/tailored_resumes/Honolulu_Freight_Service_Help_Desk_Support_08abc168_phase707.pdf | unheld_skills_added: TruckMate, Citrix, Navision, Freight Tracker, BusinessWorks, AnyDesk, MFA, mobile device management, printer troubleshooting, Wi-Fi troubleshooting | ats: Paylocity | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~12:33 PM ET: \"Your application has been received!\" + \"Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.\"",
+   "req": "4710212",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ververica GmbH",
+   "role": "Technical Support Engineer",
+   "req": "technical-support-engineer-m-f-d-5698013170",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "MetroSys",
+   "role": "Help Desk Technician | req C5Jx5qRgM1 | job_id 249031f56f380121 | source feed_g_himalayas | date 2026-12-05 | url https://metrosys.applytojob.com/apply/C5Jx5qRgM1/Help-Desk-Technician | Tailored resume: /home/hatch/workspace/tailored_resumes/MetroSys_Help_Desk_Technician_1799e7ee_phase707.pdf | unheld_skills_added: JumpCloud, macOS, Windows 11, endpoint patching, endpoint monitoring, user lifecycle management, identity and access management, Jira Service Management, Jira administration, SaaS environments | ats: JazzHR | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~12:36 PM ET: \"Your application has been received.\" + \"Thank you for your interest in this position.\"",
+   "req": "C5Jx5qRgM1",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Garda Capital Partners",
+   "role": "Infrastructure Engineer | req 6251084004 | job_id 4ff15bc540ab20a7 | source feed_a_applynxt | date 2026-12-05 | url https://www.gardacp.com/careers/6251084004/ | Tailored resume: /home/hatch/workspace/tailored_resumes/GardaCapitalPartners_InfrastructureEngineer_4ff15bc5_phase708.pdf | unheld_skills_added: PowerShell, API integration, AWS, Azure, container platforms, virtualization, self-service workflows, Windows Server, health checks, problem management, automated testing, secrets management, rollback, backup and recovery | ats: Greenhouse | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~12:53 PM ET: \"Thank you for applying.\" + \"This message is to confirm that your application has been received. Thanks again.\"",
+   "req": "6251084004",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Shield AI",
+   "role": "Staff Cloud Engineer | req 5ca658b4-1bb8-4606-bdce-0fce65312e67 | job_id 73a9961e4987ea23 | source feed_a_applynxt | date 2026-12-05 | url https://jobs.ashbyhq.com/shield/5ca658b4-1bb8-4606-bdce-0fce65312e67 | Tailored resume: /home/hatch/workspace/tailored_resumes/ShieldAI_StaffCloudEngineer_73a9961e_phase708.pdf | unheld_skills_added: AWS, Kubernetes, container orchestration, containerized workloads, shared development environments, ephemeral environments, cloud IAM, infrastructure security, compliance requirements, regulated environments, AWS cost management, capacity planning, resource optimization, environment provisioning, lifecycle management | ats: Ashby | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~12:53 PM ET: green \"Success\" banner \"Thank you for your interest in Shield AI. We've received your application and will contact you if there are next steps.\" Posting DOES state a range",
+   "req": "5ca658b4-1bb8-4606-bdce-0fce65312e67",
    "date": "2026-12-05",
    "email_confirmed": false
   }
@@ -768,6 +852,60 @@
     "deadline_passed": false,
     "blocker": "Workday sign-in wall (comcast.wd115.myworkdayjobs.com): saved login REJECTED ('You may have entered the wrong email address or password or your account might be…",
     "link": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/CO---Centennial-7059-S-Potomac-St/Critical-Infrastructure-Engineer_R441763"
+   },
+   {
+    "role": "SkySlope — Security Engineering Manager",
+    "req": "3237a461-321b-44aa-9dcd-e3f749dd7f89",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hcaptcha-second-unsolved (Lever) — first hCaptcha cleared by solver's single attempt; second hCaptcha 'Drag the tile to make a line of three matching animals' appeared…",
+    "link": "https://jobs.lever.co/skyslope/3237a461-321b-44aa-9dcd-e3f749dd7f89/apply"
+   },
+   {
+    "role": "Accenture — Accenture Construct – Financial Systems Analyst, ANS",
+    "req": "c3f290b6-fe39-48ab-ab1f-6253c5d0b661",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hcaptcha-second-unsolved (Lever) — first hCaptcha cleared by solver's single attempt (3 rounds); second hCaptcha 'Drag the tile to make a line of three matching animals'…",
+    "link": "https://jobs.lever.co/AccentureConstruct/c3f290b6-fe39-48ab-ab1f-6253c5d0b661/apply"
+   },
+   {
+    "role": "IQVIA — Sr Business Systems Analyst",
+    "req": "J267CD030220F (Lifelancer)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs-sign-in-lifelancer — no saved login for lifelancer.com; login service has no universal credential value in detached runs, could not sign in or create an account",
+    "link": "https://lifelancer.com/jobs/view/sr-business-systems-analyst-j267cd030220f"
+   },
+   {
+    "role": "TECHFUND — AI Security Engineer",
+    "req": "5079521 (Wellfound)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs-sign-in-wellfound — no saved login for wellfound.com; login service has no universal credential value in detached runs, could not sign in or create an account.…",
+    "link": "https://wellfound.com/jobs/5079521-blockchain-security-auditor-hi-audit-agent"
+   },
+   {
+    "role": "Cotiviti — Systems Engineer - Weekend",
+    "req": "21664 (iCIMS)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hcaptcha-second-unsolved — first hCaptcha (login step) cleared by solver's single attempt; second hCaptcha (\"Click the animals in the quantities shown in the checklist\",…",
+    "link": "https://careers-cotiviti.icims.com/jobs/21664/systems-engineer---weekend/job"
+   },
+   {
+    "role": "Trail of Bits — Security Engineer II, Application Security",
+    "req": "C7FEA82CF5 (Workable)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "cloudflare-turnstile-failed — Turnstile \"Verification failed\" on first submit (red banner \"Something went wrong...\"); browser moved to fresh environment, form rebuilt on…",
+    "link": "https://apply.workable.com/trailofbits/j/C7FEA82CF5/apply"
    },
    {
     "role": "940:",
@@ -3470,6 +3608,24 @@
     "deadline_passed": false,
     "blocker": "ClearCompany sign-in wall (clearcompany.com): NO saved login in Vault. 'Forgot password or your first time signing in?' reset requested ~10:24 AM ET; portal said reset…",
     "link": "https://apply.clearcompany.com/citysidenetworks?jobId=98e5aa43-3946-1064-c3fb-f2a314d764c9"
+   },
+   {
+    "role": "Carle Health — IT Datacenter Network Engineer",
+    "req": "26295 (iCIMS)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "icims-signin-code-rejected — email-code step \"We couldn't find an account with that email address\"; saved Vault password rejected; Forgot Password reset code (12:04:42…",
+    "link": "https://careers.carlehealth.org/jobs/26295?lang=en-us"
+   },
+   {
+    "role": "The Kinetic Group — Cloud & Server Infrastructure Engineer",
+    "req": "R0013039 (Workday)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "wotc-ssn-required — Step 6 of 7 mandatory ADP WOTC questionnaire requires SSN + Confirm SSN even to opt out; SSN not on file (searched MASTER spec + profile_bundle +…",
+    "link": "https://thekineticgroup.wd1.myworkdayjobs.com/EXTERNAL_TKG/job/Remote/Cloud---Server-Infrastructure-Engineer_R0013039"
    },
    {
     "role": "Kinder Morgan, Inc. — Network Control Technician",
