@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-05 15:42 ET",
+ "generated_at_et": "2026-12-05 16:40 ET",
  "summary": {
-  "total_submitted_ledger": 1476,
-  "today_submitted": 17,
+  "total_submitted_ledger": 1479,
+  "today_submitted": 20,
   "backfill_count": 154,
   "human_gate": 309,
   "watch_reset": 0,
@@ -593,7 +593,7 @@
   },
   {
    "date": "2026-12-05",
-   "count": 17
+   "count": 20
   }
  ],
  "today": [
@@ -713,6 +713,27 @@
    "company": "Shield AI",
    "role": "Staff Cloud Engineer | req 5ca658b4-1bb8-4606-bdce-0fce65312e67 | job_id 73a9961e4987ea23 | source feed_a_applynxt | date 2026-12-05 | url https://jobs.ashbyhq.com/shield/5ca658b4-1bb8-4606-bdce-0fce65312e67 | Tailored resume: /home/hatch/workspace/tailored_resumes/ShieldAI_StaffCloudEngineer_73a9961e_phase708.pdf | unheld_skills_added: AWS, Kubernetes, container orchestration, containerized workloads, shared development environments, ephemeral environments, cloud IAM, infrastructure security, compliance requirements, regulated environments, AWS cost management, capacity planning, resource optimization, environment provisioning, lifecycle management | ats: Ashby | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~12:53 PM ET: green \"Success\" banner \"Thank you for your interest in Shield AI. We've received your application and will contact you if there are next steps.\" Posting DOES state a range",
    "req": "5ca658b4-1bb8-4606-bdce-0fce65312e67",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "FIS Management Services",
+   "role": "Senior SRE Engineers | req JR0311558 | job_id 5d314477ec7e8e7c | source feed_a_applynxt | date 2026-12-05 | url https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/US-FL-JAX-347/Senior-SRE-Engineers_JR0311558 | Tailored resume: /home/hatch/workspace/tailored_resumes/FIS_Senior_SRE_Engineers_5d314477_phase709.pdf | unheld_skills_added: disaster recovery, Prometheus, Grafana, Splunk, Dynatrace, InfluxDB, Thanos, Jenkins, Terraform, ArgoCD, Docker, Kubernetes, OpenShift, AWS EKS, Public & Private Clouds, Linux systems internals, Shell scripting, Groovy, REST APIs, WebSocket integrations, JSON, YAML, NETCONF/RESTCONF, GitOps | ats: Workday | first_response_at:  | outcome_stage: no reply | note Portal confirmation 4:24 PM ET: \"Congratulations! Your application has successfully been submitted.\" + Candidate Home verified: \"Senior SRE Engineers\", req JR0311558, status \"Awaiting Review\", submitted Dec 5, 2026. Job_Application_ID=7257ec0e6cc99009cb562e33fde80000. Sponsorship check FIRST: form contained NO sponsorship ban; answered sponsorship now-or-future Yes",
+   "req": "JR0311558",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "MGM Resorts",
+   "role": "Sr Cyber Security Engineer | req 19771 | job_id 446a6ee6aa3fba33 | source feed_a_applynxt | date 2026-12-05 | url https://mgmresorts.marketpayjobs.com/ShowJob.aspx?EntityID=2&jobcode=19771 | Tailored resume: /home/hatch/workspace/tailored_resumes/MGM_Sr_Cyber_Security_Engineer_446a6ee6_phase709.pdf | unheld_skills_added: Threat intelligence, Vulnerability management, Incident response, Endpoint security, Cloud security, Network security architecture, Security platforms, Threat landscape, Cloud security controls, PowerShell | ats: Workday | first_response_at:  | outcome_stage: no reply | note Portal confirmation 4:29 PM ET: Workday dialog \"Application Submitted",
+   "req": "19771",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Thomas Jefferson University",
+   "role": "Associate Analyst, GRC | req REQ-0041029 | job_id d05a55c381988df3 | source feed_a_applynxt | date 2026-12-05 | url https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/thomasjeffersonexternal/job/Montgomery-County-PA/Associate-Analyst--GRC_REQ-0041029 | Tailored resume: /home/hatch/workspace/tailored_resumes/ThomasJeffersonUniversity_AssociateAnalystGRC_d05a55c3_phase709.pdf | unheld_skills_added: GRC program, GRC tools, compliance frameworks, policy exception management, risk quantification, business impact assessment, third-party risk assessment, cloud systems assessment, key performance indicators, tabletop exercises, vulnerability identification, emerging threat monitoring, remediation tracking, information security policies, security awareness training | ats: Workday | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~4:39 PM ET: \"Application Submitted",
+   "req": "REQ-0041029",
    "date": "2026-12-05",
    "email_confirmed": false
   }
