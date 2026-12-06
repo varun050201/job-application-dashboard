@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-06 11:21 ET",
+ "generated_at_et": "2026-12-06 13:55 ET",
  "summary": {
-  "total_submitted_ledger": 1529,
-  "today_submitted": 8,
+  "total_submitted_ledger": 1532,
+  "today_submitted": 11,
   "backfill_count": 154,
-  "human_gate": 284,
+  "human_gate": 286,
   "watch_reset": 0,
   "pipeline_owned": 63,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 3,
   "resolved": 254,
   "closed": 162,
-  "registry_rows": 774
+  "registry_rows": 776
  },
  "daily": [
   {
@@ -597,7 +597,7 @@
   },
   {
    "date": "2026-12-06",
-   "count": 8
+   "count": 11
   }
  ],
  "today": [
@@ -654,6 +654,27 @@
    "company": "Compass Health Network",
    "role": "Network Engineer I | req 5f216c8a-bb94-4945-8931-965f665364a6 | job_id 8615c264b3e59561 | source feed_c_linkedin | date 2026-12-06 | url https://compasshealthnetwork.pinpointhq.com/en/postings/5f216c8a-bb94-4945-8931-965f665364a6 | Tailored resume: ~/workspace/tailored_resumes/CompassHealth_NetworkEngineerI_8615c264_phase712.pdf | unheld_skills_added: HP, Aruba, Velocloud, access rights management, information security standards, capacity planning, disaster recovery, configuration backups, asset inventory, network design, technology evaluation | variant: ops-led | ats: Pinpoint | first_response_at: | outcome_stage: no reply | evidence: portal Thanks page",
    "req": "5f216c8a-bb94-4945-8931-965f665364a6",
+   "date": "2026-12-06",
+   "email_confirmed": false
+  },
+  {
+   "company": "Salient",
+   "role": "Infrastructure Engineer",
+   "req": "cae6bf34-0e59-449d-86e8-02fd0e6cf0eb",
+   "date": "2026-12-06",
+   "email_confirmed": false
+  },
+  {
+   "company": "TE Connectivity",
+   "role": "Information Security Engineer",
+   "req": "162482",
+   "date": "2026-12-06",
+   "email_confirmed": false
+  },
+  {
+   "company": "Michigan Farm Bureau",
+   "role": "Systems Engineer",
+   "req": "5001233927106",
    "date": "2026-12-06",
    "email_confirmed": false
   }
@@ -820,6 +841,24 @@
     "deadline_passed": false,
     "blocker": "verification_code_domain_mismatch — code reference flagged DomainMismatch (code issued by [email], site jobs.micro1.ai — structural origin mismatch; one attempt made per…",
     "link": "https://jobs.micro1.ai/post/2833e768-0210-425f-a27e-07bf6c8cde8e"
+   },
+   {
+    "role": "955:",
+    "req": "Deloitte — Cyber Operate Senior Consultant - GRC Lead",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-713",
+    "link": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Operate-Senior-Consultant-Governance-Risk-Compliance-GRC-Lead/377278"
+   },
+   {
+    "role": "956:",
+    "req": "AutoZone — Systems Engineer - IT Data Management",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-713",
+    "link": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/job/150696"
    },
    {
     "role": "Comcast — Data Center Critical Infrastructure Engineer",
@@ -3284,7 +3323,7 @@
     "role": "Trimble — Embedded Systems Security Engineer",
     "req": "R58605 (trimblecareers.trimble.com)",
     "parked": "2026-12-06",
-    "deadline": "",
+    "deadline": "2026-12-30",
     "deadline_passed": false,
     "blocker": "reset_email_never_arrived — saved vault login rejected (\"wrong email or password or account might be locked\"); credential service initially filled \"[email]\" (known vault…",
     "link": "https://trimblecareers.trimble.com/embedded-systems-security-engineer/job/R58605"
