@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-06 14:35 ET",
+ "generated_at_et": "2026-12-06 15:47 ET",
  "summary": {
-  "total_submitted_ledger": 1533,
-  "today_submitted": 12,
+  "total_submitted_ledger": 1535,
+  "today_submitted": 14,
   "backfill_count": 154,
   "human_gate": 286,
   "watch_reset": 0,
@@ -597,7 +597,7 @@
   },
   {
    "date": "2026-12-06",
-   "count": 12
+   "count": 14
   }
  ],
  "today": [
@@ -682,6 +682,20 @@
    "company": "CLA",
    "role": "IT Infrastructure Operations Engineer",
    "req": "R18206",
+   "date": "2026-12-06",
+   "email_confirmed": false
+  },
+  {
+   "company": "Probity Broadband Solutions LLP",
+   "role": "Field Installation And Trouble Call Technician | req 4498005457 | job_id ad794084d69b02e4 | source feed_c_linkedin | date 2026-12-06 | url https://www.linkedin.com/jobs/view/4498005457 | Tailored resume: ~/workspace/tailored_resumes/Probity_Broadband_Solutions_LLP_Field_Installation_And_Trouble_Call_Technician_ad794084_phase714.pdf | unheld_skills_added: cable installation, cable routing, cable termination, broadband equipment installation, modem configuration, mobile work-order apps | variant: ops-led | ats: LinkedIn | first_response_at: | outcome_stage: no reply | evidence: LinkedIn \"Application submitted",
+   "req": "4498005457",
+   "date": "2026-12-06",
+   "email_confirmed": false
+  },
+  {
+   "company": "Safebox Technology",
+   "role": "System Engineer | req 4498982353 | job_id b2fcbfedc7c0a4cf | source feed_c_linkedin | date 2026-12-06 | url https://www.linkedin.com/jobs/view/4498982353 | Tailored resume: ~/workspace/tailored_resumes/SafeboxTechnology_System_Engineer_b2fcbfed_phase714.pdf | unheld_skills_added: Windows endpoint support, Email troubleshooting, Workstation installation, Line-of-business applications, Access point installation, Windows Server maintenance, Endpoint patching, Datto, ConnectWise, EDR alert triage, Email migration | variant: ops-led | ats: LinkedIn | first_response_at: | outcome_stage: no reply | evidence: LinkedIn \"Application submitted",
+   "req": "4498982353",
    "date": "2026-12-06",
    "email_confirmed": false
   }
