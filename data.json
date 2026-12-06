@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-06 13:55 ET",
+ "generated_at_et": "2026-12-06 14:35 ET",
  "summary": {
-  "total_submitted_ledger": 1532,
-  "today_submitted": 11,
+  "total_submitted_ledger": 1533,
+  "today_submitted": 12,
   "backfill_count": 154,
   "human_gate": 286,
   "watch_reset": 0,
@@ -597,7 +597,7 @@
   },
   {
    "date": "2026-12-06",
-   "count": 11
+   "count": 12
   }
  ],
  "today": [
@@ -675,6 +675,13 @@
    "company": "Michigan Farm Bureau",
    "role": "Systems Engineer",
    "req": "5001233927106",
+   "date": "2026-12-06",
+   "email_confirmed": false
+  },
+  {
+   "company": "CLA",
+   "role": "IT Infrastructure Operations Engineer",
+   "req": "R18206",
    "date": "2026-12-06",
    "email_confirmed": false
   }
