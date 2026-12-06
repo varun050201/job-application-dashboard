@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-06 15:47 ET",
+ "generated_at_et": "2026-12-06 18:18 ET",
  "summary": {
-  "total_submitted_ledger": 1535,
-  "today_submitted": 14,
+  "total_submitted_ledger": 1536,
+  "today_submitted": 15,
   "backfill_count": 154,
-  "human_gate": 286,
+  "human_gate": 296,
   "watch_reset": 0,
   "pipeline_owned": 63,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 3,
   "resolved": 254,
   "closed": 162,
-  "registry_rows": 776
+  "registry_rows": 786
  },
  "daily": [
   {
@@ -597,7 +597,7 @@
   },
   {
    "date": "2026-12-06",
-   "count": 14
+   "count": 15
   }
  ],
  "today": [
@@ -696,6 +696,13 @@
    "company": "Safebox Technology",
    "role": "System Engineer | req 4498982353 | job_id b2fcbfedc7c0a4cf | source feed_c_linkedin | date 2026-12-06 | url https://www.linkedin.com/jobs/view/4498982353 | Tailored resume: ~/workspace/tailored_resumes/SafeboxTechnology_System_Engineer_b2fcbfed_phase714.pdf | unheld_skills_added: Windows endpoint support, Email troubleshooting, Workstation installation, Line-of-business applications, Access point installation, Windows Server maintenance, Endpoint patching, Datto, ConnectWise, EDR alert triage, Email migration | variant: ops-led | ats: LinkedIn | first_response_at: | outcome_stage: no reply | evidence: LinkedIn \"Application submitted",
    "req": "4498982353",
+   "date": "2026-12-06",
+   "email_confirmed": false
+  },
+  {
+   "company": "Arizona Department of Administration",
+   "role": "Network Administrator | req 545550 | job_id f31d44eff4c37497 | source feed_b_freehire | date 2026-12-06 | url https://careers.pageuppeople.com/1045/cw/en-us/job/545550/network-administrator | Tailored resume: ~/workspace/tailored_resumes/ArizonaDepartmentOfAdministration_Network_Administrator_f31d44ef_phase715.pdf | unheld_skills_added: Palo Alto NGFW, PAN-OS, App-ID, User-ID, security zones, IDS, zero-trust principles, network security frameworks, Cisco Wireless LAN Controllers",
+   "req": "545550",
    "date": "2026-12-06",
    "email_confirmed": false
   }
@@ -880,6 +887,96 @@
     "deadline_passed": false,
     "blocker": "2026-12-06 phase-713",
     "link": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/job/150696"
+   },
+   {
+    "role": "957:",
+    "req": "StackYak — Senior Network Engineer",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://jobs.gem.com/stackyak/am9icG9zdDqNdIFd6zGLLTjMYvNVkYXT"
+   },
+   {
+    "role": "958:",
+    "req": "DTCC — Cyber Security Application Associate",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215322"
+   },
+   {
+    "role": "959:",
+    "req": "Datavail — Senior Cloud Architect",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs/preview/2016"
+   },
+   {
+    "role": "960:",
+    "req": "CoolSys — IT Security Engineer",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://jobs-coolsys.icims.com/jobs/8891/job"
+   },
+   {
+    "role": "961:",
+    "req": "Live Nation — Policy Analyst, Cyber Security",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/work-from-home---california---los-angeles/policy-analyst--cyber-security_jr-94650-3"
+   },
+   {
+    "role": "962:",
+    "req": "Penn Medicine — Site Reliability Engineer, Cloud Data Platfo",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://careers.pennmedicine.org/jobs/18547001-site-reliability-engineer-cloud-data-platform"
+   },
+   {
+    "role": "963:",
+    "req": "Coinstar — Cloud Engineer II",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://recruiting2.ultipro.com/COI1000CNSTR/JobBoard/ed9d1262-a7e7-4d4e-b73b-54b35553310f/OpportunityDetail?opportunityId=3ae04701-4fc5-440d-b5af-ea8a061cc94a"
+   },
+   {
+    "role": "964:",
+    "req": "First American — Senior Information Security Analyst",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://careers.firstam.com/job/FATFATUSR059785EXTERNALENUS/Senior-Information-Security-Analyst-Remote"
+   },
+   {
+    "role": "965:",
+    "req": "Kohl's — Information Security Analyst",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://careers.kohls.com/job/R512527/Information-Security-Analyst-Remote"
+   },
+   {
+    "role": "966:",
+    "req": "PTC Therapeutics — Sr. Analyst, IT Security",
+    "parked": "2026-12-06",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "2026-12-06 phase-715",
+    "link": "https://ptcbio.wd5.myworkdayjobs.com/en-US/PTC_Careers/job/Sr-Analyst--IT-Security_R3885"
    },
    {
     "role": "Comcast — Data Center Critical Infrastructure Engineer",
