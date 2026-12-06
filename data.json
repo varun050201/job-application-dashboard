@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-05 18:34 ET",
+ "generated_at_et": "2026-12-05 20:58 ET",
  "summary": {
-  "total_submitted_ledger": 1483,
-  "today_submitted": 24,
+  "total_submitted_ledger": 1517,
+  "today_submitted": 58,
   "backfill_count": 154,
-  "human_gate": 309,
+  "human_gate": 281,
   "watch_reset": 0,
-  "pipeline_owned": 68,
+  "pipeline_owned": 65,
   "quota": 6,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 254,
-  "closed": 125,
-  "registry_rows": 767
+  "closed": 157,
+  "registry_rows": 768
  },
  "daily": [
   {
@@ -593,7 +593,7 @@
   },
   {
    "date": "2026-12-05",
-   "count": 24
+   "count": 58
   }
  ],
  "today": [
@@ -762,6 +762,244 @@
    "company": "Shield AI",
    "role": "Senior Staff Engineer, ML Ops | req R4941 | job_id 1472a9db48c813af | source feed_a_applynxt | date 2026-12-05 | url https://jobs.ashbyhq.com/shield/7e75c843-f578-415c-aaf5-bb59bbcc2ac5 | Tailored resume: ~/workspace/tailored_resumes/Shield_AI_Senior_Staff_Engineer_ML_Ops_1472a9db_phase710.pdf | unheld_skills_added: Kubernetes, MLOps platforms, distributed training, PyTorch, Hugging Face Transformers, Ray, GPU scheduling, model lifecycle, experiment tracking, edge deployment, GPU infrastructure, KAI, Slurm, distributed systems, reinforcement learning, air-gapped deployments, sovereign deployments, storage, Helm, Golang, OpenTelemetry, Prometheus, Grafana | ats: Ashby | first_response_at:  | outcome_stage: no reply | note Portal confirmation ~6:24 PM ET: \"Success",
    "req": "R4941",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kaiser Permanente",
+   "role": "Epic Systems Analyst III | req 1446069 | job_id 53f40da4135b | source park-142 | date 2026-12-05 | url https://www.kaiserpermanentejobs.org/job/pleasanton/systems-administrator-iii-epic-certified-in-prelude-grand-central-or-benefits/641/103710935360 | Tailored resume: /home/hatch/workspace/tailored_resumes/KaiserPermanente_Epic_Systems_Analyst_III_2aaa6597_phase677.pdf | unheld_skills_added: Epic Prelude, Epic Grand Central, Epic Benefits, Epic workflow configuration, patient registration, insurance verification, eligibility verification, admissions workflows, ADT workflows, packaged application integration, patient access workflows, identity management, application testing, system and technology integration, Microsoft Excel, application maintenance, application delivery process | ats: Taleo | first_response_at: | outcome_stage: no reply | note Submitted via Taleo; Thank You page plus My Submissions verified Job Submission Complete Dec 5 2026; no numeric confirmation number issued. Taleo posting title: Systems Administrator III, Health Systems, Pleasanton CA. | 677",
+   "req": "1446069",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "NVIDIA",
+   "role": "IT Advisory Engineer | req JR2030007 | job_id 81d3c0625483 | source park-142 | date 2026-12-05 | url https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007 | Tailored resume: /home/hatch/workspace/tailored_resumes/NVIDIA_IT_Advisory_Engineer_2c50ec5f_phase685.pdf | unheld_skills_added: 23.3% JD-sourced",
+   "req": "JR2030007",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Washington University in St. Louis",
+   "role": "Information Security Analyst II | req JR97001 | job_id ce3019ea38f5 | source park-142 | date 2026-12-05 | url https://wustl.wd1.myworkdayjobs.com/en-US/External/job/4480-Clayton/Information-Security-Analyst-II--Time-Limited----WUIT_JR97001-1 | Tailored resume: /home/hatch/workspace/tailored_resumes/Washington_University_in_St_Louis_Information_Security_Analyst_II_13c9d6d1_phase685.pdf | unheld_skills_added: 22.0% JD-sourced",
+   "req": "JR97001",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Caris Life Sciences",
+   "role": "Lab Systems Engineer | req JR105767 | job_id cc5bf6ff1d81 | source park-142 | date 2026-12-05 | url https://carislifesciences.wd12.myworkdayjobs.com/en-us/cls/job/phoenix---cc17/lab-systems-engineer_jr105767-1 | Tailored resume: /home/hatch/workspace/tailored_resumes/Caris_Life_Sciences_Lab_Systems_Engineer_ccc7fbb9_phase685.pdf | unheld_skills_added: JD-sourced: 15 of 50 skill items | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted via Workday; Application Submitted dialog plus Candidate Home status New, Date Submitted Dec 5 2026; no confirmation number. New account created, verified via [email] activation link; saved login email had gmil.com typo, corrected on the form. Workday cert catalogue had no CCNA entry, so CCNA left off the form",
+   "req": "JR105767",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Singing River Health System",
+   "role": "System Administrator | req JR102863 | job_id edf6c617692e | source park-142 | date 2026-12-05 | url https://mysrhs.wd108.myworkdayjobs.com/en-US/SRHS/job/Pascagoula%2C-MS/System-Administrator_JR102863/apply/autofillWithResume?source=LinkedIn | Tailored resume: /home/hatch/workspace/tailored_resumes/SingingRiverHealthSystem_System_Administrator_1512542a_phase689.pdf | unheld_skills_added: Active Directory, VDI, Remote access / VPN / MFA, Email systems, Cloud storage, Epic EMR, Healthcare IT / HIPAA, Microsoft Word, Excel, PowerPoint, Outlook, CompTIA Security+",
+   "req": "JR102863",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "FIS",
+   "role": "Principal Cybersecurity Architect | req JR0310975 | job_id e255290cdeaf | source park-142 | date 2026-12-05 | url https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/Principal-Cybersecurity-Architect_JR0310975 | Tailored resume: /home/hatch/workspace/tailored_resumes/FIS_Principal_Cybersecurity_Architect_3f71342a_phase689.pdf | unheld_skills_added: 45.3% JD-sourced",
+   "req": "JR0310975",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Epic",
+   "role": "Infrastructure Engineer | req Avature folder 23505 | job_id e051de105460 | source park-142 | date 2026-12-05 | url https://epic.avature.net/Careers/Register?folderId=23505 | Tailored resume: /home/hatch/workspace/tailored_resumes/SolutionHealth_SystemAdministratorEPICITServicesFullTimeREMOTE_2c5d2a90_phase707.pdf | unheld_skills_added: 19.0% JD-sourced",
+   "req": "Avature",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "BusRight",
+   "role": "Technical Support Engineer | req n/a",
+   "req": "n",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Bridgestone HosePower",
+   "role": "IT Systems Administrator | req 4496650567 | job_id bb83e571f31b | source park-142 | date 2026-12-05 | url https://www.linkedin.com/jobs/view/4496650567/ | Tailored resume: /home/hatch/workspace/tailored_resumes/BridgestoneHosePower_ITSystemsAdministrator_ad3ab6a8_phase690.pdf | unheld_skills_added: server maintenance, desktop/peripheral support, Active Directory, configuration backups, service-desk support, network documentation, PowerShell, network capacity planning, patch management, PRTG, Splunk, Zabbix | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Submitted via LinkedIn Easy Apply; job page shows Application submitted now Dec 5 2026; no confirmation number. LinkedIn signed in as [email] only. No additional questions. | 690",
+   "req": "4496650567",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Business Technology Solutions",
+   "role": "Tier 2/3 Systems & Network Engineer | req 4496651758 | job_id 5fcf2d0d857e | source park-142 | date 2026-12-05 | url https://www.linkedin.com/jobs/view/4496651758/ | Tailored resume: /home/hatch/workspace/tailored_resumes/BusinessTechnologySolutions_Tier23SystemsNetworkEngineer_a6eca03f_phase690.pdf | unheld_skills_added: JD-sourced, incl. ConnectWise PSA, ConnectWise Automate, IT Glue, SentinelOne",
+   "req": "4496651758",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Starbucks",
+   "role": "Cybersecurity Analyst Senior - Vulnerability Management | req 481081943835 | job_id 1e53586c2714 | source park-142 | date 2026-12-05 | url https://apply.starbucks.com/careers/job/481081943835 | Tailored resume: /home/hatch/workspace/tailored_resumes/Starbucks_CybersecurityAnalystSenior_b285fe30_phase690.pdf | unheld_skills_added: 32.1% JD-sourced",
+   "req": "481081943835",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Toast",
+   "role": "Staff Software Engineer, Application Infrastructure | req R15546 | job_id 2b1904f8e69f | source park-142 | date 2026-12-05 | url https://careers.toasttab.com/jobs/staff-software-engineer-application-infrastructure-remote-united-states-f65c834e-4754-4dee-85fb-e7e92353db03 | Tailored resume: /home/hatch/workspace/tailored_resumes/Toast_StaffSoftwareEngineerApplicationInfrastructure_0cafef93_phase694.pdf | unheld_skills_added: 30.4% JD-sourced",
+   "req": "R15546",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vector CSP",
+   "role": "Network Administrator, Senior | req 1559 | job_id c4c98dcd49d2 | source park-142 | date 2026-12-05 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3447d1bc-ad80-4c77-bfd8-dbd92a61425f&ccId=9200975969178_2&jobId=9201620978455_178&lang=en_US | Tailored resume: /home/hatch/workspace/tailored_resumes/VectorCSP_Network_Administrator_Senior_0ae33434_phase695.pdf | unheld_skills_added: 23.5% JD-sourced",
+   "req": "1559",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vanderbilt University",
+   "role": "Student Systems Analyst | req 10009171 | job_id 64eed931ce48 | source park-142 | date 2026-12-05 | url https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009171 | Tailored resume: /home/hatch/workspace/tailored_resumes/Vanderbilt_University_Student_Systems_Analyst_7439ff0f_phase694.pdf | unheld_skills_added: 23.8% JD-sourced",
+   "req": "10009171",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vector CSP",
+   "role": "Network Administrator, Mid-Level | req 1558 | job_id 2313809f43f4 | source park-142 | date 2026-12-05 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3447d1bc-ad80-4c77-bfd8-dbd92a61425f&ccId=9200975969178_2&jobId=9201620978447_65&lang=en_US | Tailored resume: /home/hatch/workspace/tailored_resumes/VectorCSP_Network_Administrator_Mid-Level_856c6a5f_phase695.pdf | unheld_skills_added: 23.5% JD-sourced",
+   "req": "1558",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Deloitte Global",
+   "role": "Experienced Engineer, Identity and Access Management | req 6572 | job_id 35819b16b201 | source park-142 | date 2026-12-05 | url https://applyglobal.deloitte.com/job/Cincinnati-Experienced-Engineer%2C-Identity-and-Access-Management-OH-45201/1376510555/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Deloitte_Global_Experienced_Engineer_Identity_and_Access_Management_08828d3a_phase695.pdf | unheld_skills_added: 23.3% JD-sourced",
+   "req": "6572",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Grifols",
+   "role": "IT/OT Systems Engineer | req 548910 | job_id dbeb75e2011d | source park-142 | date 2026-12-05 | url https://jobsearch.grifols.com/job/NC-Clayton-ITOT-Systems-Engineer-CA/1455344033/ | Tailored resume: /home/hatch/workspace/tailored_resumes/Grifols_IT_OT_Systems_Engineer_73934b0d_phase695.pdf | unheld_skills_added: 23.3% JD-sourced",
+   "req": "548910",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "DSV",
+   "role": "Senior Business Analyst, IT | req 131193 | job_id 02b97196a4dd | source park-142 | date 2026-12-05 | url https://www.dsv.com/en/careers/job-search/joboffer/v2/senior-business-analyst-dallas-fort-worth-int-apt-131193-en_US | Tailored resume: /home/hatch/workspace/tailored_resumes/DSV_SeniorBusinessAnalystIT_2e9484e6_phase696.pdf | unheld_skills_added: 29.1% JD-sourced",
+   "req": "131193",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Amazon",
+   "role": "Cloud Hardware Development Engineer, Storage | req 10542521 | job_id cbd93347d9df | source park-142 | date 2026-12-05 | url https://www.amazon.jobs/en/jobs/10542521/cloud-hardware-development-engineer-storage-aws-hardware-engineering-hardware-engineering-services | Tailored resume: /home/hatch/workspace/tailored_resumes/Amazon_Cloud_HW_Dev_Engineer_Storage_10542521_phase573_15pp.pdf | unheld_skills_added: 16.7% JD-sourced",
+   "req": "10542521",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Custom Computer Specialists",
+   "role": "Systems Engineer, Network Design | req 4405666009 | job_id 49df09374671 | source park-142 | date 2026-12-05 | url https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4405666009 | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_CCS_Systems_Engineer_Network_Design_phase615_15pp.pdf | unheld_skills_added: 16.1% JD-sourced",
+   "req": "4405666009",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "NCR Voyix",
+   "role": "Data Center Senior Network Engineer | req R0159249 | job_id c8bc8c1a3f7b | source park-142 | date 2026-12-05 | url https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Data-Center-Senior-Network-Engineer_R0159249 | Tailored resume: /home/hatch/workspace/tailored_resumes/NCR_Data_Center_Senior_Network_Engineer_phase595_15pp.pdf | unheld_skills_added: 14.0% JD-sourced",
+   "req": "R0159249",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Frequentis USA",
+   "role": "Mid-level Systems Engineer | req 3654 | job_id 6474c04257b1 | source park-142 | date 2026-12-05 | url https://jobs.frequentis.com/careers/Register?jobId=3654 | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_Frequentis_Mid-level_Systems_Engineer_3654_15pp.pdf | unheld_skills_added: 17.2% JD-sourced",
+   "req": "3654",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ensemble Health Partners",
+   "role": "Engineer, Cybersecurity | req R050688 | job_id ca54a9632d2a | source park-142 | date 2026-12-05 | url https://ensemblehp.wd5.myworkdayjobs.com/en-US/EnsembleHealthPartnersCareers/job/Cincinnati%2C-OH/Senior-Analyst--Cybersecurity_R050688/apply/autofillWithResume?q=R050688 | Tailored resume: /home/hatch/workspace/tailored_resumes/EnsembleHealthPartners_Engineer_Cybersecurity_phase566_15pp.pdf | unheld_skills_added: 13.8% JD-sourced",
+   "req": "R050688",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Juniata College",
+   "role": "Network Administrator | req 20110685 | job_id 24912689bd29 | source park142 | date 2026-12-05 | url https://juniata.peopleadmin.com/postings/1859 | Tailored resume: /home/hatch/workspace/tailored_resumes/Juniata_Network_Administrator_15pp.pdf | unheld_skills_added: 11.3% JD-sourced",
+   "req": "20110685",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "DLR Group",
+   "role": "Smart Building Analyst | req 5464779008 | job_id f1ca3cefb725 | source park142 | date 2026-12-05 | url https://job-boards.greenhouse.io/dlrgroup/jobs/5464779008 | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_DLR_Smart_Building_Analyst_phase615_15pp.pdf | unheld_skills_added: 22.4% JD-sourced",
+   "req": "5464779008",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Publix Super Markets",
+   "role": "Principal Network Engineer, Data Center Services | req 39708BR | job_id e144ca197658 | source park142 | date 2026-12-05 | url https://sjobs.brassring.com/TGNewUI/Search/Home/Home?partnerid=26173&siteid=5197#home | Tailored resume: /home/hatch/workspace/tailored_resumes/Publix_Principal_Network_Engineer_Data_Center_Services_phase650_15pp.pdf | unheld_skills_added: 13.6% JD-sourced",
+   "req": "39708BR",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Nightwing",
+   "role": "Cybersecurity Analyst | req JR102256 | job_id ee5d591cf2c8 | source park142 | date 2026-12-05 | url https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/Sterling%2C-VA/Cybersecurity-Analyst_JR102256 | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_Nightwing_Cybersecurity_Analyst_phase614_15pp.pdf | unheld_skills_added: 21.3% JD-sourced",
+   "req": "JR102256",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "TP-Link Systems Inc.",
+   "role": "Site Reliability Engineer | req R26_0000000086 | job_id a4f0e1c2b8d9 | source park142 | date 2026-12-05 | url https://tplink.wd503.myworkdayjobs.com/External/job/Irvine-CA/Site-Reliability-Engineer_R26_0000000086 | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_TPLink_Site_Reliability_Engineer_15pp.pdf | unheld_skills_added: 20.0% JD-sourced",
+   "req": "R26_0000000086",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "CoreWeave",
+   "role": "Senior Systems Engineer | req 4700154006 | job_id f560a06c1b45 | source park142 | date 2026-12-05 | url https://coreweave.com/careers/job?4700154006&board=coreweave&gh_jid=4700154006 | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_CoreWeave_Senior_Systems_Engineer_phase615_15pp.pdf | unheld_skills_added: 21.8% JD-sourced",
+   "req": "4700154006",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Reltio",
+   "role": "Associate Customer Engineer | req 6221431004 | job_id 39205caf039791f5 | source feed_a_applynxt | date 2026-12-05 | url https://job-boards.greenhouse.io/reltio/jobs/6221431004 | Tailored resume: ~/workspace/tailored_resumes/Reltio_AssociateCustomerEngineer_39205caf_phase711.pdf | unheld_skills_added: JSON, tenant health monitoring, workflow troubleshooting, Java, object-oriented programming, data structures and algorithms, AWS Lambda, NoSQL databases, Cassandra, Elasticsearch, DynamoDB, distributed indexes, integrations, cloud technologies, master data management, big data platforms, tenant-level alerting | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | evidence: portal confirmation page \"Thank you for applying\"",
+   "req": "6221431004",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "BusPatrol",
+   "role": "IT Ops Automation Engineer | req e5264fb2-c237-4a06-bcba-fd5aeaa31569 | job_id 51add9f83cc7 | source park142 | date 2026-12-05 | url https://jobs.ashbyhq.com/buspatrol/e5264fb2-c237-4a06-bcba-fd5aeaa31569 | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_BusPatrol_IT_Ops_Automation_Engineer_phase615_15pp.pdf | unheld_skills_added: 14.0% JD-sourced",
+   "req": "e5264fb2-c237-4a06-bcba-fd5aeaa31569",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Robinhood",
+   "role": "Offensive Security Engineer | req 7460167 | job_id 51b5e683f91d | source park142 | date 2026-12-05 | url https://job-boards.greenhouse.io/robinhood/jobs/7460167 | Tailored resume: /home/hatch/workspace/tailored_resumes/Robinhood_Offensive_Security_Engineer_phase527_15pp.pdf | unheld_skills_added: 28.6% JD-sourced",
+   "req": "7460167",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Options Technology",
+   "role": "Systems Engineer | req bbe387d9-61de-4412-ae4d-8ee6fc80a6eb | job_id dee5a40bad7e | source park142 | date 2026-12-05 | url https://jobs.ashbyhq.com/options-it/bbe387d9-61de-4412-ae4d-8ee6fc80a6eb/application | Tailored resume: /home/hatch/workspace/tailored_resumes/Varun_Korlapati_Options_Systems_Engineer_phase615_15pp.pdf | unheld_skills_added: 13.7% JD-sourced",
+   "req": "bbe387d9-61de-4412-ae4d-8ee6fc80a6eb",
+   "date": "2026-12-05",
+   "email_confirmed": false
+  },
+  {
+   "company": "Charles River Associates",
+   "role": "Systems Engineer",
+   "req": "1142524",
    "date": "2026-12-05",
    "email_confirmed": false
   }
@@ -1146,15 +1384,6 @@
     "link": ""
    },
    {
-    "role": "Vanderbilt University — Student Systems Analyst",
-    "req": "10009171 (Oracle HCM)",
-    "parked": "2026-12-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Oracle 6-digit code; 2 codes expired in transit, 3rd hit DomainMismatch on the automated path",
-    "link": ""
-   },
-   {
     "role": "Toast — Staff Software Engineer, Application Infrastructure",
     "req": "8371715 (Greenhouse careers.toasttab.com)",
     "parked": "2026-12-03",
@@ -1236,33 +1465,6 @@
     "link": ""
    },
    {
-    "role": "Vector CSP — Network Administrator, Senior",
-    "req": "1559 (ADP WorkforceNow)",
-    "parked": "2026-12-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP sign-in verification code never arrived; resend once -> [4012] Unexpected system error; job page errored at first",
-    "link": ""
-   },
-   {
-    "role": "Vector CSP — Network Administrator, Mid-Level",
-    "req": "1558 (ADP WorkforceNow)",
-    "parked": "2026-12-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ADP sign-in verification code never arrived; vault login rejected; Forgot User ID code sent but never delivered (resend once, nothing); job page errored at first",
-    "link": ""
-   },
-   {
-    "role": "Deloitte Global — Experienced Engineer, Identity and Access Management",
-    "req": "6572 (SAP SuccessFactors career55.sapsf.eu)",
-    "parked": "2026-12-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Universal job-portal credential NOT stored in the vault — account creation blocked at \"Create an Account\" page; no saved login for sapsf.eu",
-    "link": ""
-   },
-   {
     "role": "DatologyAI — Software Engineer, Infrastructure",
     "req": "a61a442c (Ashby)",
     "parked": "2026-12-03",
@@ -1278,15 +1480,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Cloudflare Turnstile 'Verify you are human' failed 6x (2 on original browser, 4 on fresh browser after env replacement); no puzzle offered; Apply button disabled until…",
-    "link": ""
-   },
-   {
-    "role": "Grifols — IT Systems Engineer",
-    "req": "1455344033 (SuccessFactors career5.successfactors.eu; portal",
-    "parked": "2026-12-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login rejected; portal reset email never arrived (zero Grifols mail inbox+spam); universal job-portal credential NOT in vault, so account creation impossible",
     "link": ""
    },
    {
@@ -1380,15 +1573,6 @@
     "link": ""
    },
    {
-    "role": "DSV — Senior Business Analyst, IT",
-    "req": "131193 (SuccessFactors, career2.successfactors.eu)",
-    "parked": "2026-12-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login rejected \"Invalid email address or password\" (credential-health flag: saved login for career2.successfactors.eu is stale); reset requested ~4:21 PM EST…",
-    "link": "https://www.dsv.com/en/careers/job-search/joboffer/v2/senior-business-analyst-dallas-fort-worth-int-apt-131193-en_US"
-   },
-   {
     "role": "Wooster Community Hospital — Network & Systems Administrator",
     "req": "3325 (ADP WorkforceNow)",
     "parked": "2026-12-03",
@@ -1452,15 +1636,6 @@
     "link": "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86/apply"
    },
    {
-    "role": "Singing River Health System — System Administrator",
-    "req": "4496675296 (LinkedIn; Workday JR102863, Pascagoula MS)",
-    "parked": "2026-12-02",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved Vault login rejected on mysrhs Workday (Vault email mistyped as [email]; corrected [email] + saved password rejected \"You may have entered the wrong email address…",
-    "link": "https://mysrhs.wd108.myworkdayjobs.com/en-US/SRHS/job/Pascagoula%2C-MS/System-Administrator_JR102863/apply/autofillWithResume?source=LinkedIn"
-   },
-   {
     "role": "California Department of Motor Vehicles — Technical Administrator - Information Technology Specialist l",
     "req": "4496643398 (LinkedIn; CalCareers JC-540792, Sacramento CA)",
     "parked": "2026-12-02",
@@ -1486,15 +1661,6 @@
     "deadline_passed": false,
     "blocker": "reset_link_human_tap — saved Vault login rejected (\"Wrong username or password\", no lockout; hCaptcha \"animals with gills\" cleared first attempt). Autonomous reset…",
     "link": "https://careers-tierpoint.icims.com/jobs/3181/security-engineer-i/job?in_iframe=1"
-   },
-   {
-    "role": "FIS — Principal Cybersecurity Architect",
-    "req": "JR0310975 (Workday)",
-    "parked": "2026-12-02",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "reset_link_human_tap — Vault login mistyped as [email], password rejected for corrected [email] Reset requested; TWO reset emails arrived (FIS <[email]>, \"Reset your…",
-    "link": "https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/Principal-Cybersecurity-Architect_JR0310975"
    },
    {
     "role": "365 Retail Markets — Technical Support Specialist",
@@ -1524,15 +1690,6 @@
     "link": "https://ats.rippling.com/first-gen-careers/jobs/29b78cfe-8540-4fa4-8445-e37b57a7c4ff/apply?jobBoardSlug=first-gen-careers&jobId=29b78cfe-8540-4fa4-8445-e37b57a7c4ff&step=application"
    },
    {
-    "role": "BusRight — Technical Support Engineer",
-    "req": "n/a (Workable)",
-    "parked": "2026-12-02",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "signin_link_human_tap — Workable offers NO password step: after entering [email] and \"Continue with email\" it shows \"Check your email — An email has been sent to [email]…",
-    "link": "https://jobs.workable.com/view/aJJkyDwr9jTvmfWVtNMWmv/remote-technical-support-engineer-in-united-states-at-busright"
-   },
-   {
     "role": "Kapsch Group — System Administrator II",
     "req": "4494816619 / RF-009515 (Workday)",
     "parked": "2026-12-02",
@@ -1551,24 +1708,6 @@
     "link": "https://www.linkedin.com/jobs/view/4495106695/"
    },
    {
-    "role": "Starbucks — cybersecurity analyst senior - vulnerability management",
-    "req": "481081943835",
-    "parked": "2026-12-02",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "No saved login exists in the Secure Vault for starbucks.com; the universal job-portal credential could not be retrieved in the detached run. Account creation reached the…",
-    "link": "https://apply.starbucks.com/careers/job/481081943835"
-   },
-   {
-    "role": "Business Technology Solutions — Tier 2 Systems & Network Engineer (MSP)",
-    "req": "4496651758",
-    "parked": "2026-12-02",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "LinkedIn Easy Apply Email field is a non-editable dropdown locked to the LinkedIn account's primary email [email]; [email] is not added to the LinkedIn account. Posting…",
-    "link": "https://www.linkedin.com/jobs/view/4496651758/"
-   },
-   {
     "role": "Covenant HealthCare — SYSTEM ADMIN II",
     "req": "4491785040",
     "parked": "2026-12-02",
@@ -1576,15 +1715,6 @@
     "deadline_passed": false,
     "blocker": "hCaptcha on the iCIMS login \"Enter Your Information\" step — single permitted solver attempt did not clear it (two image-click rounds + drag-to-complete-line round; modal…",
     "link": "https://careers-covenanthealthcare.icims.com/jobs/10328/login"
-   },
-   {
-    "role": "Bridgestone HosePower — IT Systems Administrator",
-    "req": "4496650567",
-    "parked": "2026-12-02",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "LinkedIn Easy Apply Email field is a locked dropdown containing only the LinkedIn account's primary email [email]; [email] is not added to the LinkedIn account. Posting…",
-    "link": "https://www.linkedin.com/jobs/view/4496650567/"
    },
    {
     "role": "Easy Street Capital — IT Security & Infrastructure Engineer",
@@ -1702,15 +1832,6 @@
     "deadline_passed": false,
     "blocker": "Saved vault login filled \"[email]\" (misspelled domain); corrected to [email] and rejected: \"You may have entered the wrong email address or password or your account…",
     "link": ""
-   },
-   {
-    "role": "Caris Life Sciences — Lab Systems Engineer",
-    "req": "JR105767 (Workday carislifesciences.wd12)",
-    "parked": "2026-12-01",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved Secure Vault login rejected (\"You may have entered the wrong email address or password or your account might be locked\") on Workday; the vault username is mistyped…",
-    "link": "https://carislifesciences.wd12.myworkdayjobs.com/en-us/cls/job/phoenix---cc17/lab-systems-engineer_jr105767-1"
    },
    {
     "role": "Ashley Furniture Industries — Senior Programmer Analysts",
@@ -1864,15 +1985,6 @@
     "deadline_passed": false,
     "blocker": "STAGED L20231, tailored résumé (all gates PASS); browser sign-in died Nov 24 waiting on an IdPrism verification code only Varun can supply (codes are protected — digits…",
     "link": "https://www.amazon.jobs/en/jobs/10612335/data-center-security-manager-dc-security-americas-southwest"
-   },
-   {
-    "role": "Publix Super Markets — Principal Network Engineer - Data Center Services (Alpharetta DC)",
-    "req": "39708BR (BrassRing)",
-    "parked": "2026-11-25",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "NEEDS-PASSWORD-CAPTURE for brassring.com — no saved login for brassring.com in the Secure Vault; universal job-portal credential unavailable in this detached run;…",
-    "link": "https://sjobs.brassring.com/TGNewUI/Search/Home/Home?partnerid=26173&siteid=5197#home"
    },
    {
     "role": "Harbor IT — Help Desk II (remote EST, MSP)",
@@ -2352,15 +2464,6 @@
     "link": ""
    },
    {
-    "role": "Nightwing — Cybersecurity Analyst",
-    "req": "JR102256 (Workday nwis.wd12.myworkdayjobs.com)",
-    "parked": "2026-11-17",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login REJECTED (\"You may have entered the wrong email address or password or your account might be locked.\"); Workday password-reset requested ~12:16 ET,…",
-    "link": "https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/Sterling%2C-VA/Cybersecurity-Analyst_JR102256/apply/autofillWithResume"
-   },
-   {
     "role": "Sage — Customer Support Analyst",
     "req": "VN44238 (sagehr.my.salesforce-sites.com)",
     "parked": "2026-11-17",
@@ -2368,42 +2471,6 @@
     "deadline_passed": false,
     "blocker": "Email-code sign-in wall: portal is email-code only, no password sign-in; Log in clicked twice (12:17 ET + resend 12:28 ET), no authentication-code email arrived in ~40…",
     "link": "https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyRegister"
-   },
-   {
-    "role": "BusPatrol — IT Ops Automation Engineer",
-    "req": "e5264fb2-c237-4a06-bcba-fd5aeaa31569 (Ashby)",
-    "parked": "2026-11-17",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Gmail password sign-in REJECTED in-browser (\"Wrong password\") — saved vault Google password stale or password-sign-in-blocked; applier could not reach inbox for the…",
-    "link": "https://jobs.ashbyhq.com/buspatrol/e5264fb2-c237-4a06-bcba-fd5aeaa31569"
-   },
-   {
-    "role": "Options Technology — Systems Engineer",
-    "req": "bbe387d9-61de-4412-ae4d-8ee6fc80a6eb (Ashby)",
-    "parked": "2026-11-17",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Gmail password sign-in REJECTED in-browser (\"Wrong password\"); required fresh Gmail check undone; no field filled, no submission. Live gates re-confirmed (open, FT, New…",
-    "link": "https://jobs.ashbyhq.com/options-it/bbe387d9-61de-4412-ae4d-8ee6fc80a6eb/application"
-   },
-   {
-    "role": "DLR Group — Smart Building Analyst",
-    "req": "5464779008 (Greenhouse)",
-    "parked": "2026-11-17",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Gmail password sign-in REJECTED in-browser (\"Wrong password\"); required fresh Gmail check undone; no field filled, no submission. Live gates re-confirmed (open, \"New\"…",
-    "link": "https://job-boards.greenhouse.io/dlrgroup/jobs/5464779008"
-   },
-   {
-    "role": "Custom Computer Specialists — Systems Engineer, Network Design",
-    "req": "4405666009 (Greenhouse, Hauppauge NY)",
-    "parked": "2026-11-17",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Gmail sign-in stopped at Google DEVICE-APPROVAL (user-only): password rejected 1st entry, ACCEPTED 2nd entry; passkey unusable in cloud browser; recovery phone accepted;…",
-    "link": "https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4405666009"
    },
    {
     "role": "Licking Memorial Health Systems — Network Administrator",
@@ -2421,15 +2488,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Gmail sign-in BLOCKED: saved password rejected; recovery path passkey (unusable in cloud browser) → phone confirmation → device prompt tap \"Yes\" then \"2\" on Lenovo…",
-    "link": ""
-   },
-   {
-    "role": "CoreWeave — Senior Systems Engineer",
-    "req": "4700154006 (Greenhouse)",
-    "parked": "2026-11-17",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Gmail sign-in FAILED: saved password rejected; \"Forgot password?\" recovery exhausted (passkey unusable in cloud browser; last-password = rejected one; tablet security…",
     "link": ""
    },
    {
@@ -2523,15 +2581,6 @@
     "link": "https://careers.bayview.com/bam/jobs/9102?lang=en-us"
    },
    {
-    "role": "Frequentis USA — Mid-level Systems Engineer",
-    "req": "jobId 3654 (LinkedIn 4464588825)",
-    "parked": "2026-11-14",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved vault login for jobs.frequentis.com; universal job-portal credential stored in vault but not enterable by the login agent in this…",
-    "link": "https://jobs.frequentis.com/careers/Register?jobId=3654"
-   },
-   {
     "role": "Rochester Electronics — Network Administrator I (Newburyport MA, onsite)",
     "req": "LinkedIn 4488993722 (SaaSHR ApplyToJob=638033404)",
     "parked": "2026-11-14",
@@ -2548,15 +2597,6 @@
     "deadline_passed": false,
     "blocker": "Step 3 of 5 (References) requires THREE references; only TWO exist on record. References 1–2 filled: Gopi Y ([email], [phone], Professional, 5 yrs) + Viswani K ([email],…",
     "link": ""
-   },
-   {
-    "role": "Epic — Infrastructure Engineer (Verona WI)",
-    "req": "Avature folder 23505",
-    "parked": "2026-11-13",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Avature account creation requires Password + Re-type Password; no saved login for avature.net; universal job-portal credential could not be retrieved in-session",
-    "link": "https://epic.avature.net/Careers/Register?folderId=23505"
    },
    {
     "role": "Amazon — Software Development Engineer, EC2 Network Provisioning",
@@ -2739,15 +2779,6 @@
     "link": "https://odwpeoplehome.rec.pro.ukg.net/ODW1000ODWL/JobBoard/663ec729-18a8-42c7-86b4-444d7f68542a/OpportunityDetail?opportunityId=b910608c-0c2b-4671-b307-d48ca23e8b89&source=LinkedIn"
    },
    {
-    "role": "NCR — Data Center Senior Network Engineer",
-    "req": "req R0159249 (Atlanta GA)",
-    "parked": "2026-11-12",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved vault login REJECTED on ncr.wd1.myworkdayjobs.com; autonomous reset run ~15:31 ET — reset email arrived (TWO copies, latest Gmail 1a1d1755bcf0ba5e 15:31:31 ET) but…",
-    "link": ""
-   },
-   {
     "role": "Children's Hospital of The King's Daughters — IS Network Engineer",
     "req": "LinkedIn 4488607939 (symplr HealthcareSource JobId 32622)",
     "parked": "2026-11-11",
@@ -2809,15 +2840,6 @@
     "deadline_passed": false,
     "blocker": "Three required (*) essay questions need Varun's own answers — genuinely unknown and consequential; applier stopped rather than inventing past incidents, metrics, or…",
     "link": "https://job-boards.greenhouse.io/thrivemarket/jobs/4458409009"
-   },
-   {
-    "role": "TP-Link Systems Inc. — Site Reliability Engineer",
-    "req": "R26_0000000086 (Workday tplink.wd503.myworkdayjobs.com, Irvi",
-    "parked": "2026-11-10",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "No account exists for [email] on the TP-Link Workday tenant. Saved Secure Vault login rejected on Sign In (\"You may have entered the wrong email address or password or…",
-    "link": ""
    },
    {
     "role": "Barstow Community College — NETWORK SPECIALIST",
@@ -3081,15 +3103,6 @@
     "link": "https://careers.pacificclinics.org/jobs/1806?lang=en-us"
    },
    {
-    "role": "Ensemble Health Partners — Engineer, Cybersecurity",
-    "req": "R050688 (Workday ensemblehp.wd5.myworkdayjobs.com)",
-    "parked": "2026-11-05",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "HIPAA WORKSTATION QUESTION (step 4 of 6, Q10 of 10, required): \"Your position with Ensemble might require you to work remotely. Do you have a designated workstation at…",
-    "link": "https://ensemblehp.wd5.myworkdayjobs.com/en-US/EnsembleHealthPartnersCareers/job/Cincinnati%2C-OH/Senior-Analyst--Cybersecurity_R050688/apply/autofillWithResume?q=R050688"
-   },
-   {
     "role": "Deloitte — Network Engineer, Network Management",
     "req": "374169 (SuccessFactors; Global req 1375607655)",
     "parked": "2026-11-05",
@@ -3169,15 +3182,6 @@
     "deadline_passed": false,
     "blocker": "iCIMS saved vault login REJECTED (\"Wrong username or password.\"); Forgot Password hCaptcha failed on the single permitted solver attempt (\"Please try again\", new drag…",
     "link": "https://joinus.ies-co.com/jobs/24838"
-   },
-   {
-    "role": "Robinhood — Offensive Security Engineer",
-    "req": "7460167 (Greenhouse)",
-    "parked": "2026-11-03",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Required EEO demographic-data consent checkbox — first-person data-processing consent the pipeline cannot give (\"By checking this box, I consent to Robinhood collecting,…",
-    "link": "https://job-boards.greenhouse.io/robinhood/jobs/7460167"
    },
    {
     "role": "Google — Data Center Site Program Manager",
@@ -3441,15 +3445,6 @@
     "link": "https://lifeattiktok.com/login?redirect_path=%2Fresume%2F7571203452282505525%2Fapply"
    },
    {
-    "role": "Juniata College — Network Administrator",
-    "req": "posting 20110685 (postings/1859)",
-    "parked": "2026-10-28",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "No saved vault login for juniata.peopleadmin.com; detached-run login service refused credential entry, so universal-credential account creation could not be executed",
-    "link": "https://juniata.peopleadmin.com/login"
-   },
-   {
     "role": "EY — Cyber Managed Services - SDC - Identity and Access Management - Senior",
     "req": "1737400",
     "parked": "2026-10-28",
@@ -3520,15 +3515,6 @@
     "deadline_passed": true,
     "blocker": "NEEDS-APPLICANT-ANSWERS: Workday \"Errors Found\" at step 4 of 7 — last 4 SSN digits, related-by-blood-or-marriage to any State employee, and Military Selective Service…",
     "link": "https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/details/Business-Systems-Analyst-I_JR-126867"
-   },
-   {
-    "role": "Amazon — Cloud Hardware Development Engineer, Storage",
-    "req": "10542521 (amazon.jobs)",
-    "parked": "2026-11-07",
-    "deadline": "2026-11-09",
-    "deadline_passed": true,
-    "blocker": "Saved vault password REJECTED on IdPrism (\"The login information you provided appears to be incorrect\"); autonomous reset code (12:03:03 ET, 3-min TTL) expired unused —…",
-    "link": "https://www.amazon.jobs/en/jobs/10542521/cloud-hardware-development-engineer-storage-aws-hardware-engineering-hardware-engineering-services"
    },
    {
     "role": "Amazon — OSP Fiber Network Planner, Metro Fiber, Fiber Planning",
@@ -3677,13 +3663,13 @@
     "link": "https://thekineticgroup.wd1.myworkdayjobs.com/EXTERNAL_TKG/job/Remote/Cloud---Server-Infrastructure-Engineer_R0013039"
    },
    {
-    "role": "Microsoft — Senior Security Engineer and Principal Security Engineer (Automation)",
-    "req": "1970393557114480 (apply.careers.microsoft.com)",
+    "role": "Synopsys — Data Center Site Reliability Engineer",
+    "req": "18303 (synopsys.avature.net)",
     "parked": "2026-12-05",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "sso_only_signin + Microsoft anti-abuse account-creation block — portal offers only Microsoft sign-in, no native email; Microsoft blocked account creation (\"We have…",
-    "link": "https://apply.careers.microsoft.com/careers/apply?pid=1970393557114480"
+    "blocker": "credential_chooser_unavailable — saved Synopsys login rejected; reset page offers only the Synopsys-specific saved login via the credential service, no universal-entry…",
+    "link": "https://synopsys.avature.net/careers/Login?jobId=18303"
    },
    {
     "role": "Kinder Morgan, Inc. — Network Control Technician",
@@ -3711,15 +3697,6 @@
     "deadline_passed": false,
     "blocker": "Official posting req unresolvable from text search — resolve via live browser",
     "link": ""
-   },
-   {
-    "role": "Washington University in St. Louis — Information Security Analyst II (Time-Limited) - WUIT",
-    "req": "JR97001 (Workday wustl.wd1)",
-    "parked": "2026-12-01",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Saved Workday login rejected; reset email arrived but is link-only (no tool can open it) — human tap required. NOTE: the vault username on this domain is mistyped…",
-    "link": "https://wustl.wd1.myworkdayjobs.com/en-US/External/job/4480-Clayton/Information-Security-Analyst-II--Time-Limited----WUIT_JR97001-1"
    },
    {
     "role": "Aerospike — Site Reliability Engineer",
@@ -3855,15 +3832,6 @@
     "deadline_passed": false,
     "blocker": "Posting not live: Lumen careers search for \"344363\" returns \"No results for '344363'\" (verified twice, incl. fresh reload); title search returns 113 loose matches, no…",
     "link": "https://careers.lumen.com/careers?query=344363"
-   },
-   {
-    "role": "Kaiser Permanente — Epic Systems Analyst III",
-    "req": "1446069 (Taleo kp.taleo.net)",
-    "parked": "2026-11-30",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Reset email never arrived: Kaiser Taleo account EXISTS under [email] but the saved login was rejected (\"The user name and password combination you entered does not…",
-    "link": "https://www.kaiserpermanentejobs.org/job/pleasanton/systems-administrator-iii-epic-certified-in-prelude-grand-central-or-benefits/641/103710935360"
    },
    {
     "role": "American Airlines — Sr Associate Engineer, IT Software",
@@ -4215,15 +4183,6 @@
     "deadline_passed": true,
     "blocker": "SECURITY-QUESTION GATE — account CREATED 2026-11-16 ~14:35 ET for [email] with the vault-supplied universal job-portal credential (saved to vault for chicago.taleo.net;…",
     "link": ""
-   },
-   {
-    "role": "NVIDIA — IT Advisory Engineer",
-    "req": "JR2030007 (nvidia.wd5)",
-    "parked": "2026-12-01",
-    "deadline": "2026-12-04",
-    "deadline_passed": true,
-    "blocker": "12:00 attempt: saved vault login rejected 4 times; vault username mistyped [email]; reset failed server-side (\"Failed to initiate password reset, please contact…",
-    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007"
    }
   ],
   "quota": [
@@ -6649,6 +6608,15 @@
     "link": "https://careers.umass.edu/jobs/senior-systems-analyst-amherst-massachusetts-united-states-62e9e373-2f76-4a72-8772-e9af633fccdb"
    },
    {
+    "role": "Microsoft — Senior Security Engineer and Principal Security Engineer (Automation)",
+    "req": "1970393557114480 (apply.careers.microsoft.com)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "sso_only_signin + Microsoft anti-abuse account-creation block — portal offers only Microsoft sign-in, no native email; Microsoft blocked account creation (\"We have…",
+    "link": "https://apply.careers.microsoft.com/careers/apply?pid=1970393557114480"
+   },
+   {
     "role": "939:",
     "req": "Salesforce — Systems Engineer / Level 6 or Level 7, Workday",
     "parked": "2026-12-04",
@@ -6673,6 +6641,51 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "2026-12-04 phase-699",
+    "link": ""
+   },
+   {
+    "role": "Vanderbilt University — Student Systems Analyst",
+    "req": "10009171 (Oracle HCM)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Oracle 6-digit code; 2 codes expired in transit, 3rd hit DomainMismatch on the automated path",
+    "link": ""
+   },
+   {
+    "role": "Vector CSP — Network Administrator, Senior",
+    "req": "1559 (ADP WorkforceNow)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP sign-in verification code never arrived; resend once -> [4012] Unexpected system error; job page errored at first",
+    "link": ""
+   },
+   {
+    "role": "Vector CSP — Network Administrator, Mid-Level",
+    "req": "1558 (ADP WorkforceNow)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP sign-in verification code never arrived; vault login rejected; Forgot User ID code sent but never delivered (resend once, nothing); job page errored at first",
+    "link": ""
+   },
+   {
+    "role": "Deloitte Global — Experienced Engineer, Identity and Access Management",
+    "req": "6572 (SAP SuccessFactors career55.sapsf.eu)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Universal job-portal credential NOT stored in the vault — account creation blocked at \"Create an Account\" page; no saved login for sapsf.eu",
+    "link": ""
+   },
+   {
+    "role": "Grifols — IT Systems Engineer",
+    "req": "1455344033 (SuccessFactors career5.successfactors.eu; portal",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected; portal reset email never arrived (zero Grifols mail inbox+spam); universal job-portal credential NOT in vault, so account creation impossible",
     "link": ""
    },
    {
@@ -6703,6 +6716,69 @@
     "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9362be6d-2223-4815-a2ab-76077eff6ece&ccId=19000101_000001&lang=en_US&selectedJobId=9201286243660_1&jobId=611287"
    },
    {
+    "role": "DSV — Senior Business Analyst, IT",
+    "req": "131193 (SuccessFactors, career2.successfactors.eu)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected \"Invalid email address or password\" (credential-health flag: saved login for career2.successfactors.eu is stale); reset requested ~4:21 PM EST…",
+    "link": "https://www.dsv.com/en/careers/job-search/joboffer/v2/senior-business-analyst-dallas-fort-worth-int-apt-131193-en_US"
+   },
+   {
+    "role": "Singing River Health System — System Administrator",
+    "req": "4496675296 (LinkedIn; Workday JR102863, Pascagoula MS)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Vault login rejected on mysrhs Workday (Vault email mistyped as [email]; corrected [email] + saved password rejected \"You may have entered the wrong email address…",
+    "link": "https://mysrhs.wd108.myworkdayjobs.com/en-US/SRHS/job/Pascagoula%2C-MS/System-Administrator_JR102863/apply/autofillWithResume?source=LinkedIn"
+   },
+   {
+    "role": "FIS — Principal Cybersecurity Architect",
+    "req": "JR0310975 (Workday)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_link_human_tap — Vault login mistyped as [email], password rejected for corrected [email] Reset requested; TWO reset emails arrived (FIS <[email]>, \"Reset your…",
+    "link": "https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/Principal-Cybersecurity-Architect_JR0310975"
+   },
+   {
+    "role": "BusRight — Technical Support Engineer",
+    "req": "n/a (Workable)",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "signin_link_human_tap — Workable offers NO password step: after entering [email] and \"Continue with email\" it shows \"Check your email — An email has been sent to [email]…",
+    "link": "https://jobs.workable.com/view/aJJkyDwr9jTvmfWVtNMWmv/remote-technical-support-engineer-in-united-states-at-busright"
+   },
+   {
+    "role": "Starbucks — cybersecurity analyst senior - vulnerability management",
+    "req": "481081943835",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No saved login exists in the Secure Vault for starbucks.com; the universal job-portal credential could not be retrieved in the detached run. Account creation reached the…",
+    "link": "https://apply.starbucks.com/careers/job/481081943835"
+   },
+   {
+    "role": "Business Technology Solutions — Tier 2 Systems & Network Engineer (MSP)",
+    "req": "4496651758",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply Email field is a non-editable dropdown locked to the LinkedIn account's primary email [email]; [email] is not added to the LinkedIn account. Posting…",
+    "link": "https://www.linkedin.com/jobs/view/4496651758/"
+   },
+   {
+    "role": "Bridgestone HosePower — IT Systems Administrator",
+    "req": "4496650567",
+    "parked": "2026-12-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply Email field is a locked dropdown containing only the LinkedIn account's primary email [email]; [email] is not added to the LinkedIn account. Posting…",
+    "link": "https://www.linkedin.com/jobs/view/4496650567/"
+   },
+   {
     "role": "Regional One Health — IT Associate Network Administrator (7300)",
     "req": "213477 (Paycom)",
     "parked": "2026-12-02",
@@ -6712,6 +6788,15 @@
     "link": ""
    },
    {
+    "role": "Washington University in St. Louis — Information Security Analyst II (Time-Limited) - WUIT",
+    "req": "JR97001 (Workday wustl.wd1)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Workday login rejected; reset email arrived but is link-only (no tool can open it) — human tap required. NOTE: the vault username on this domain is mistyped…",
+    "link": "https://wustl.wd1.myworkdayjobs.com/en-US/External/job/4480-Clayton/Information-Security-Analyst-II--Time-Limited----WUIT_JR97001-1"
+   },
+   {
     "role": "Rad AI — Senior Security Engineer, Application & Cloud",
     "req": "03ddc1ac-372e-4c63-aa3d-8c98068beda8 (Ashby)",
     "parked": "2026-12-01",
@@ -6719,6 +6804,15 @@
     "deadline_passed": false,
     "blocker": "Needs-human: the portal's only remaining required field cannot be answered truthfully from anything on file — \"Describe a concrete example from the last month where AI…",
     "link": "https://jobs.ashbyhq.com/radai/03ddc1ac-372e-4c63-aa3d-8c98068beda8/application"
+   },
+   {
+    "role": "Caris Life Sciences — Lab Systems Engineer",
+    "req": "JR105767 (Workday carislifesciences.wd12)",
+    "parked": "2026-12-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Secure Vault login rejected (\"You may have entered the wrong email address or password or your account might be locked\") on Workday; the vault username is mistyped…",
+    "link": "https://carislifesciences.wd12.myworkdayjobs.com/en-us/cls/job/phoenix---cc17/lab-systems-engineer_jr105767-1"
    },
    {
     "role": "Trinity Health — System Administrator",
@@ -6746,6 +6840,15 @@
     "deadline_passed": false,
     "blocker": "Resume upload blocked (harness-side): the task's file grant for the MV PDF was rejected as not granted, and the Workday \"Select file\" control on step 1 of 7 offered no…",
     "link": "https://mvtransit.wd12.myworkdayjobs.com/en-US/mvtransit/job/Div_185-Baltimore-Call-Center---4201-Patterson-Ave/Jr-Network-Admin-IT_R397"
+   },
+   {
+    "role": "Kaiser Permanente — Epic Systems Analyst III",
+    "req": "1446069 (Taleo kp.taleo.net)",
+    "parked": "2026-11-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Reset email never arrived: Kaiser Taleo account EXISTS under [email] but the saved login was rejected (\"The user name and password combination you entered does not…",
+    "link": "https://www.kaiserpermanentejobs.org/job/pleasanton/systems-administrator-iii-epic-certified-in-prelude-grand-central-or-benefits/641/103710935360"
    },
    {
     "role": "Michigan Medicine — CADENCE BUSINESS SYSTEM ANALYST INTERMEDIATE",
@@ -6881,6 +6984,15 @@
     "deadline_passed": false,
     "blocker": "Fresh Gmail check blocked — connector rate-limited terminal ~10:00 ET; form fully filled, resume uploaded, tab left open",
     "link": ""
+   },
+   {
+    "role": "Publix Super Markets — Principal Network Engineer - Data Center Services (Alpharetta DC)",
+    "req": "39708BR (BrassRing)",
+    "parked": "2026-11-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE for brassring.com — no saved login for brassring.com in the Secure Vault; universal job-portal credential unavailable in this detached run;…",
+    "link": "https://sjobs.brassring.com/TGNewUI/Search/Home/Home?partnerid=26173&siteid=5197#home"
    },
    {
     "role": "Culligan International — Network Engineer",
@@ -7108,6 +7220,60 @@
     "link": "https://diversityjobs.com/career/18757393/Business-Systems-Analyst-California-Irvine"
    },
    {
+    "role": "Nightwing — Cybersecurity Analyst",
+    "req": "JR102256 (Workday nwis.wd12.myworkdayjobs.com)",
+    "parked": "2026-11-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login REJECTED (\"You may have entered the wrong email address or password or your account might be locked.\"); Workday password-reset requested ~12:16 ET,…",
+    "link": "https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/Sterling%2C-VA/Cybersecurity-Analyst_JR102256/apply/autofillWithResume"
+   },
+   {
+    "role": "BusPatrol — IT Ops Automation Engineer",
+    "req": "e5264fb2-c237-4a06-bcba-fd5aeaa31569 (Ashby)",
+    "parked": "2026-11-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Gmail password sign-in REJECTED in-browser (\"Wrong password\") — saved vault Google password stale or password-sign-in-blocked; applier could not reach inbox for the…",
+    "link": "https://jobs.ashbyhq.com/buspatrol/e5264fb2-c237-4a06-bcba-fd5aeaa31569"
+   },
+   {
+    "role": "Options Technology — Systems Engineer",
+    "req": "bbe387d9-61de-4412-ae4d-8ee6fc80a6eb (Ashby)",
+    "parked": "2026-11-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Gmail password sign-in REJECTED in-browser (\"Wrong password\"); required fresh Gmail check undone; no field filled, no submission. Live gates re-confirmed (open, FT, New…",
+    "link": "https://jobs.ashbyhq.com/options-it/bbe387d9-61de-4412-ae4d-8ee6fc80a6eb/application"
+   },
+   {
+    "role": "DLR Group — Smart Building Analyst",
+    "req": "5464779008 (Greenhouse)",
+    "parked": "2026-11-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Gmail password sign-in REJECTED in-browser (\"Wrong password\"); required fresh Gmail check undone; no field filled, no submission. Live gates re-confirmed (open, \"New\"…",
+    "link": "https://job-boards.greenhouse.io/dlrgroup/jobs/5464779008"
+   },
+   {
+    "role": "Custom Computer Specialists — Systems Engineer, Network Design",
+    "req": "4405666009 (Greenhouse, Hauppauge NY)",
+    "parked": "2026-11-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Gmail sign-in stopped at Google DEVICE-APPROVAL (user-only): password rejected 1st entry, ACCEPTED 2nd entry; passkey unusable in cloud browser; recovery phone accepted;…",
+    "link": "https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4405666009"
+   },
+   {
+    "role": "CoreWeave — Senior Systems Engineer",
+    "req": "4700154006 (Greenhouse)",
+    "parked": "2026-11-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Gmail sign-in FAILED: saved password rejected; \"Forgot password?\" recovery exhausted (passkey unusable in cloud browser; last-password = rejected one; tablet security…",
+    "link": ""
+   },
+   {
     "role": "MetLife — Assistant Enterprise Infrastructure Engineer (Cary NC, hybrid, req [zip], $70,000–$86,900)",
     "req": "metlifecareers.com job 20497",
     "parked": "2026-11-16",
@@ -7153,6 +7319,15 @@
     "link": ""
    },
    {
+    "role": "Frequentis USA — Mid-level Systems Engineer",
+    "req": "jobId 3654 (LinkedIn 4464588825)",
+    "parked": "2026-11-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved vault login for jobs.frequentis.com; universal job-portal credential stored in vault but not enterable by the login agent in this…",
+    "link": "https://jobs.frequentis.com/careers/Register?jobId=3654"
+   },
+   {
     "role": "WeTheHobby — Network Administrator (Rochester NY, $63,000–$70,000)",
     "req": "Rippling 5721be49-d87d-4144-90f2-d34898529399",
     "parked": "2026-11-14",
@@ -7187,6 +7362,15 @@
     "deadline_passed": false,
     "blocker": "Saved vault login for ccsd.taleo.net REJECTED; Forgot Password submitted TWICE (original + one re-request), both confirmed \"Email sent!\"; NO reset email arrived in work…",
     "link": "https://ccsd.taleo.net/careersection/3/jobdetail.ftl?job=455113"
+   },
+   {
+    "role": "Epic — Infrastructure Engineer (Verona WI)",
+    "req": "Avature folder 23505",
+    "parked": "2026-11-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Avature account creation requires Password + Re-type Password; no saved login for avature.net; universal job-portal credential could not be retrieved in-session",
+    "link": "https://epic.avature.net/Careers/Register?folderId=23505"
    },
    {
     "role": "Google — Hardware Systems Test Engineer, Networking",
@@ -7261,6 +7445,15 @@
     "link": "https://teamascend.applytojob.com/apply/XJrYoQDcWa/Network-Engineer"
    },
    {
+    "role": "NCR — Data Center Senior Network Engineer",
+    "req": "req R0159249 (Atlanta GA)",
+    "parked": "2026-11-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login REJECTED on ncr.wd1.myworkdayjobs.com; autonomous reset run ~15:31 ET — reset email arrived (TWO copies, latest Gmail 1a1d1755bcf0ba5e 15:31:31 ET) but…",
+    "link": ""
+   },
+   {
     "role": "Centric Fiber Op Co, LLC — NOC Analyst",
     "req": "Workable vC1HHKdD4gLh2rUG5Jbo8Z",
     "parked": "2026-11-12",
@@ -7312,6 +7505,15 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Google Careers 30-day quota FULL: trailing-30d confirmations Oct 12 + Oct 22 x2 = 3 vs cap 3; gates PASS on merits (Bachelor's + 3 yrs, no sponsorship text). Do NOT…",
+    "link": ""
+   },
+   {
+    "role": "TP-Link Systems Inc. — Site Reliability Engineer",
+    "req": "R26_0000000086 (Workday tplink.wd503.myworkdayjobs.com, Irvi",
+    "parked": "2026-11-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No account exists for [email] on the TP-Link Workday tenant. Saved Secure Vault login rejected on Sign In (\"You may have entered the wrong email address or password or…",
     "link": ""
    },
    {
@@ -7369,6 +7571,24 @@
     "link": "https://techcrg.com/careers/49/"
    },
    {
+    "role": "Ensemble Health Partners — Engineer, Cybersecurity",
+    "req": "R050688 (Workday ensemblehp.wd5.myworkdayjobs.com)",
+    "parked": "2026-11-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "HIPAA WORKSTATION QUESTION (step 4 of 6, Q10 of 10, required): \"Your position with Ensemble might require you to work remotely. Do you have a designated workstation at…",
+    "link": "https://ensemblehp.wd5.myworkdayjobs.com/en-US/EnsembleHealthPartnersCareers/job/Cincinnati%2C-OH/Senior-Analyst--Cybersecurity_R050688/apply/autofillWithResume?q=R050688"
+   },
+   {
+    "role": "Robinhood — Offensive Security Engineer",
+    "req": "7460167 (Greenhouse)",
+    "parked": "2026-11-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Required EEO demographic-data consent checkbox — first-person data-processing consent the pipeline cannot give (\"By checking this box, I consent to Robinhood collecting,…",
+    "link": "https://job-boards.greenhouse.io/robinhood/jobs/7460167"
+   },
+   {
     "role": "Rochester Regional Health — Network Engineer - Senior",
     "req": "REQ_245161 (Workday rrhs.wd5)",
     "parked": "2026-11-02",
@@ -7403,6 +7623,15 @@
     "deadline_passed": false,
     "blocker": "PASSWORD-RESET MAIL NOT ARRIVED: saved vault login REJECTED (\"You may have entered the wrong email address or password or your account might be locked\"); Forgot Password…",
     "link": "https://mysrhs.wd108.myworkdayjobs.com/en-US/SRHS/job/Pascagoula%2C-MS/Cybersecurity-Administrator_JR102611/apply/autofillWithResume"
+   },
+   {
+    "role": "Juniata College — Network Administrator",
+    "req": "posting 20110685 (postings/1859)",
+    "parked": "2026-10-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No saved vault login for juniata.peopleadmin.com; detached-run login service refused credential entry, so universal-credential account creation could not be executed",
+    "link": "https://juniata.peopleadmin.com/login"
    },
    {
     "role": "University of Kansas Health System — System Administrator I",
@@ -7729,6 +7958,15 @@
     "link": "https://careers.boafit.com/jobs/1223"
    },
    {
+    "role": "Amazon — Cloud Hardware Development Engineer, Storage",
+    "req": "10542521 (amazon.jobs)",
+    "parked": "2026-11-07",
+    "deadline": "2026-11-09",
+    "deadline_passed": true,
+    "blocker": "Saved vault password REJECTED on IdPrism (\"The login information you provided appears to be incorrect\"); autonomous reset code (12:03:03 ET, 3-min TTL) expired unused —…",
+    "link": "https://www.amazon.jobs/en/jobs/10542521/cloud-hardware-development-engineer-storage-aws-hardware-engineering-hardware-engineering-services"
+   },
+   {
     "role": "Pax8 — Network Engineer",
     "req": "R-102511",
     "parked": "2026-11-28",
@@ -7736,6 +7974,15 @@
     "deadline_passed": true,
     "blocker": "Outcome UNKNOWN since phase-465: ledger STAGED L14113 (Oct 31); saved Workday login REJECTED (phase-618 check Nov 18); no Pax8 mail in Gmail; posting LIVE; deadline Nov…",
     "link": ""
+   },
+   {
+    "role": "NVIDIA — IT Advisory Engineer",
+    "req": "JR2030007 (nvidia.wd5)",
+    "parked": "2026-12-01",
+    "deadline": "2026-12-04",
+    "deadline_passed": true,
+    "blocker": "12:00 attempt: saved vault login rejected 4 times; vault username mistyped [email]; reset failed server-side (\"Failed to initiate password reset, please contact…",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007"
    }
   ],
   "superseded": [
