@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-07 11:44 ET",
+ "generated_at_et": "2026-12-07 13:18 ET",
  "summary": {
-  "total_submitted_ledger": 1539,
-  "today_submitted": 3,
+  "total_submitted_ledger": 1543,
+  "today_submitted": 6,
   "backfill_count": 157,
-  "human_gate": 301,
+  "human_gate": 303,
   "watch_reset": 0,
-  "pipeline_owned": 66,
+  "pipeline_owned": 69,
   "quota": 6,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 254,
   "closed": 162,
-  "registry_rows": 794
+  "registry_rows": 799
  },
  "daily": [
   {
@@ -229,7 +229,7 @@
   },
   {
    "date": "2026-08-29",
-   "count": 3
+   "count": 4
   },
   {
    "date": "2026-08-31",
@@ -601,7 +601,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 3
+   "count": 6
   }
  ],
  "today": [
@@ -623,6 +623,27 @@
    "company": "Axiom Consultants",
    "role": "Systems Analyst / Security Compliance Auditor | req n | job_id 09106734 | source feed_g_himalayas | date 2026-12-07 | url https://axiomconsultants.applicantpro.com/jobs/4252088 | Tailored resume: ~/workspace/tailored_resumes/AxiomConsultants_Systems_Analyst_Security_Compliance_Auditor_09106734_phase717.pdf | unheld_skills_added: FISMA, NIST RMF, security compliance auditing, vulnerability assessment, policy review, NOAA federal IT compliance, security control testing, POA&M tracking, compliance documentation, risk assessment, audit evidence collection, security authorization, continuous monitoring | variant: ops-led | ats: ApplicantPro | first_response_at: | outcome_stage: no reply | evidence: ApplicantPro confirmation page \"Application Complete",
    "req": "n",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Notion",
+   "role": "Software Engineer, Infrastructure Security | req 6cc63b00-3a79-4f34-ae85-7b7283ecbf1d | job_id c98dc1653143b328 | source feed_a_applynxt | date 2026-12-07 | url https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d | Tailored resume: ~/workspace/tailored_resumes/Notion_Software_Engineer_Infrastructure_Security_c98dc165_phase718.pdf | unheld_skills_added: AWS security best practices, zero trust architecture, secrets management, Identity and Access Management, authentication, authorization, data security, privacy engineering, security architecture, secure frameworks, secure-by-default design, threat modeling, AI defensive security tooling | variant: security-led | ats: Ashby | first_response_at: | outcome_stage: no reply | evidence: Ashby green \"Success\" banner \"Your application was successfully submitted. We'll contact you if there are next steps.\"",
+   "req": "6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+   "date": "2026-12-07",
+   "email_confirmed": true
+  },
+  {
+   "company": "AllCloud",
+   "role": "Cloud Engineer | req AllCloudCE09.2026 | job_id 1d7c08c7e8ed8aee | source feed_a_applynxt | date 2026-12-07 | url https://allcloud.io/careers/co/united-states/73.674/cloud-engineer/all | Tailored resume: ~/workspace/tailored_resumes/AllCloud_Cloud_Engineer_1d7c08c7_phase718.pdf | unheld_skills_added: AWS, Amazon EC2, Amazon S3, Amazon VPC, AWS Lambda, API Gateway, managed databases, multi-region architecture, CloudFormation, AWS CDK, Docker, Kubernetes, container orchestration, microservices architecture, auto-scaling, Bash, Jenkins, CloudWatch, identity and access management, encryption, Agile collaboration | variant: cloud-led | ats: SparkHire | first_response_at: | outcome_stage: no reply | evidence: careers-form",
+   "req": "AllCloudCE09.2026",
+   "date": "2026-12-07",
+   "email_confirmed": true
+  },
+  {
+   "company": "ON.energy",
+   "role": "Senior Network Engineer | req 4354176009 | job_id df904bf070c5a5a1 | source feed_a_applynxt | date 2026-12-07 | url https://job-boards.greenhouse.io/onenergy/jobs/4354176009 | Tailored resume: ~/workspace/tailored_resumes/ONenergy_Senior_Network_Engineer_df904bf0_phase718.pdf | unheld_skills_added: OT network architecture, IT segmentation, Palo Alto firewalls, network hardening, App-ID, Moxa industrial switches, Siemens PLCs, SEL devices, Ignition SCADA, Industrial PCs, ruggedized networking hardware, PLCs, SCADA systems, high-availability design | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | evidence: Greenhouse confirmation page https://job-boards.greenhouse.io/onenergy/jobs/4354176009/confirmation + \"Your application for the Senior Network Engineer position has been submitted successfully!\"",
+   "req": "4354176009",
    "date": "2026-12-07",
    "email_confirmed": false
   }
@@ -771,6 +792,24 @@
     "deadline_passed": false,
     "blocker": "Oracle HCM \"Confirm Your Identity\" code step — DomainMismatch (structural sender mismatch): protected codes from [email] (11:14, 11:16, 11:17 ET) all rejected by the…",
     "link": "https://careers.molinahealthcare.com/job/united-states/senior-specialist-executive-it-support-site-meeting-technical-support-remote/21726/104178651168"
+   },
+   {
+    "role": "Walmart — (USA) Senior Systems and Infrastructure Engineer, Information Security (Bentonville, AR / Herndon, V",
+    "req": "R-2670009 (Walmart Careers)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE — no saved login signs in to walmart.com; login agent could not enter the universal job-portal credential in this window (no chat to enter it in).…",
+    "link": "https://careers.walmart.com/us/en/jobs/R-2670009"
+   },
+   {
+    "role": "Michigan Broadband Services — NETWORK ADMINISTRATOR (Iron Mountain, MI)",
+    "req": "4496448077 (LinkedIn)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No LinkedIn Easy Apply on the posting (\"Responses managed off LinkedIn\"); external apply routes to third-party aggregator DivulgaVagas (divulgavagas.com.br), not the…",
+    "link": ""
    },
    {
     "role": "GenLogs — IT Support Specialist",
@@ -3437,6 +3476,33 @@
     "deadline_passed": false,
     "blocker": "hCaptcha blocked at Submit — solver invoked once; two different challenges solved (animal-count grid, then pet-animals grid) and Lever rejected verification after EACH…",
     "link": "https://jobs.lever.co/rainfocus/97539106-2573-4778-9eaf-0e0951f182b5/apply"
+   },
+   {
+    "role": "Amazon — Program Manager Data Center Operations, RNO (Sparks, NV)",
+    "req": "10567804 (Amazon Jobs)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "IdPrism \"Verify your email\" code step: relayed code (newest Gmail IdPrism mail 1a2519fa7796bd7e, 12:49:06 ET) rejected DomainMismatch (\"This code belongs to a different…",
+    "link": "https://www.amazon.jobs/en/jobs/10567804/program-manager-data-center-operations-rno"
+   },
+   {
+    "role": "Amazon — AMER Data Center Delivery Operations Program Manager, Infrastructure (Herndon, VA / Seattle, WA)",
+    "req": "10508118 (Amazon Jobs)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "IdPrism \"Verify your email\" code step, no live code available: fresh Gmail check 12:52 ET found no third code; only the 12:48:56 + 12:49:06 mails exist, both past 3-min…",
+    "link": "https://www.amazon.jobs/en/jobs/10508118/amer-data-center-delivery-operations-program-manager-infrastructure"
+   },
+   {
+    "role": "Target — Senior Cybersecurity Analyst - CSIRT (Brooklyn Park, MN)",
+    "req": "R0000481989 (Workday)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault username carried typo \"[email]\" (corrected by login agent); saved password REJECTED by Workday; reset requested ~13:08 ET via Forgot Password; no reset mail…",
+    "link": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Senior-Cybersecurity-Analyst---CSIRT_R0000481989-1"
    },
    {
     "role": "AmeriServ Financial — Infrastructure & Network Engineer I",
