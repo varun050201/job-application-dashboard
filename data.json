@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-07 13:18 ET",
+ "generated_at_et": "2026-12-07 18:37 ET",
  "summary": {
-  "total_submitted_ledger": 1543,
-  "today_submitted": 6,
-  "backfill_count": 157,
-  "human_gate": 303,
+  "total_submitted_ledger": 1552,
+  "today_submitted": 15,
+  "backfill_count": 161,
+  "human_gate": 305,
   "watch_reset": 0,
-  "pipeline_owned": 69,
+  "pipeline_owned": 70,
   "quota": 6,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 254,
   "closed": 162,
-  "registry_rows": 799
+  "registry_rows": 802
  },
  "daily": [
   {
@@ -601,7 +601,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 6
+   "count": 15
   }
  ],
  "today": [
@@ -644,6 +644,69 @@
    "company": "ON.energy",
    "role": "Senior Network Engineer | req 4354176009 | job_id df904bf070c5a5a1 | source feed_a_applynxt | date 2026-12-07 | url https://job-boards.greenhouse.io/onenergy/jobs/4354176009 | Tailored resume: ~/workspace/tailored_resumes/ONenergy_Senior_Network_Engineer_df904bf0_phase718.pdf | unheld_skills_added: OT network architecture, IT segmentation, Palo Alto firewalls, network hardening, App-ID, Moxa industrial switches, Siemens PLCs, SEL devices, Ignition SCADA, Industrial PCs, ruggedized networking hardware, PLCs, SCADA systems, high-availability design | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | evidence: Greenhouse confirmation page https://job-boards.greenhouse.io/onenergy/jobs/4354176009/confirmation + \"Your application for the Senior Network Engineer position has been submitted successfully!\"",
    "req": "4354176009",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Stifel",
+   "role": "Operations Business Analyst-Technical Support | req 2026-[zip] | job_id f9373b01db094bd1 | source feed_a_applynxt | date 2026-12-07 | url https://careers-stifel.icims.com/jobs/12699/operations-business-analyst-technical-support/job | Tailored resume: ~/workspace/tailored_resumes/Stifel_Operations_Business_Analyst_Technical_Support_f9373b01_phase718.pdf | unheld_skills_added: requirements analysis, requirements gathering, solution design, process improvement, test plans, use cases, stakeholder communication, SQL, VBA, Power BI, Power Automate, Power Apps, Dataverse, Microsoft Excel, Microsoft PowerPoint, Microsoft Outlook, financial industry terminology | variant: ops-led | ats: iCIMS | first_response_at: | outcome_stage: no reply | evidence: iCIMS confirmation page \"Your application was submitted successfully. Thank you for applying.\" + \"You are currently submitted to this job.\"",
+   "req": "2026-12699",
+   "date": "2026-12-07",
+   "email_confirmed": true
+  },
+  {
+   "company": "DriveNets",
+   "role": "Solution Delivery Engineer",
+   "req": "0E.579",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Payscale",
+   "role": "Information Security Engineer II",
+   "req": "2fffaa19-1fe0-4572-afca-f7606dfeeeb7",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Astera Labs",
+   "role": "Platform Software Diagnostics Engineer NCG",
+   "req": "4724097005",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Piedmont Public Schools",
+   "role": "IT Network Engineer | req 6012985 | job_id 00fd60d447cdc41d | source feed_b_freehire | date 2026-12-07 | url https://www.schoolspring.com/jobdetail?jobId=6012985 | Tailored resume: ~/workspace/tailored_resumes/PiedmontPublicSchools_IT_Network_Engineer_00fd60d4_phase720.pdf | unheld_skills_added: Juniper, Network Design, Master Console Monitoring, Disaster Recovery Operations, Data Backups, Virus Protection Software, Email Applications, Network Access Coordination, Network Hardware Replacement | ats: schoolspring | first_response_at: | outcome_stage: no reply | evidence: Portal banner \"Application for IT Network Engineer submitted Successfully.\" + button \"Application Submitted - View Application\" at https://www.schoolspring.com/jobdetail?jobId=6012985&prevPage=jobdetail; confirmation email Gmail FMfcgzQjhKcJwFRxWknJbwqMXfZHBTlZ \"Your Application was Received\" from Piedmont Public Schools <[email]>, Dec 7 2026 5:32 PM: \"This e-mail confirms that your application has been received.\"",
+   "req": "6012985",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Piedmont Public Schools",
+   "role": "IT Network Engineer",
+   "req": "6012985",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Custom Computer Specialists",
+   "role": "Associate Systems Engineer | req 4374563009 | job_id 1a50b880 | source feed_a_applynxt_nlb_drain | date 2026-12-07 | url https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4374563009 | Tailored resume: ~/workspace/tailored_resumes/CustomComputerSpecialists_Associate_Systems_Engineer_1a50b880_phase720.pdf | unheld_skills_added: Access Control Systems, Surveillance Systems, Low-Voltage Systems, Audiovisual Systems, Microsoft Windows, Active Directory, Windows Server, System Backups, Firmware Updates, Patch Management, Preventive Maintenance, Cat6 Cabling, Fiber Optic Cabling, Cable Management",
+   "req": "4374563009",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Pearl",
+   "role": "Security Operations & Compliance Specialist | req 013dbef8-53b6-407f-a3f1-2f13f25b7203 | job_id 9b048b4f | source feed_a_applynxt_nlb_drain | date 2026-12-07 | url https://jobs.ashbyhq.com/pearl/013dbef8-53b6-407f-a3f1-2f13f25b7203 | Tailored resume: ~/workspace/tailored_resumes/Pearl_Security_Operations_Compliance_Specialist_9b048b4f_phase720.pdf | unheld_skills_added: SOC 2, HIPAA, GDPR, Vanta, ISO [zip], Gap Assessments, Audit Management, Vulnerability Management, Vulnerability Register, Snyk, CAPA Management, Security KPIs, Phishing Simulation, Vendor Risk Assessment, Supplier Risk Management, Security Questionnaires | ats: ashby | first_response_at: | outcome_stage: no reply | evidence: Portal \"Success",
+   "req": "013dbef8-53b6-407f-a3f1-2f13f25b7203",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "DriveNets",
+   "role": "Customer Support Network Engineer | req E2.96B | job_id c5662acf9ef91177 | source feed_a_applynxt | date 2026-12-07 | url https://www.comeet.com/jobs/drivenets/72.006/customer-support-network-engineer/E2.96B | Tailored resume: ~/workspace/tailored_resumes/DriveNets_Customer_Support_Network_Engineer_c5662acf_phase720.pdf | unheld_skills_added: IS-IS, IPv6, Juniper, REST API, gRPC, SOAP, JSON, YAML, XML, Jinja2, Docker, Kubernetes, AWS, Azure, KVM, VMware, Confluence | ats: comeet | first_response_at: | outcome_stage: no reply | evidence: Portal \"Thank you Varun! Your application has been submitted. Good luck!\" + confirmation email Gmail FMfcgzQjhKcKGMNwtmNMsLTGZJsqZjWN \"Thanks for applying for Customer Support Network Engineer\" from DRIVENETS <[email]>, Dec 7 2026 6:05 PM. Fresh Gmail pre-check CLEAR",
+   "req": "E2.96B",
    "date": "2026-12-07",
    "email_confirmed": false
   }
@@ -810,6 +873,24 @@
     "deadline_passed": false,
     "blocker": "No LinkedIn Easy Apply on the posting (\"Responses managed off LinkedIn\"); external apply routes to third-party aggregator DivulgaVagas (divulgavagas.com.br), not the…",
     "link": ""
+   },
+   {
+    "role": "L3Harris — Senior Associate, Network Control",
+    "req": "48828",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE — no saved login for ns2cloud.com; credential service could not supply the universal job-portal credential in the browser window; Forgot Password…",
+    "link": ""
+   },
+   {
+    "role": "Gateway Community Service Board — Network Administrator (Pineland BHDD, Statesboro GA)",
+    "req": "178695 (Paycom)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Paycom hCaptcha human gate: \"Getting You Started\" form filled, first animal-tile puzzle cleared once, then \"Account creation failed.\" Saved login for paycomonline.net…",
+    "link": "https://paycomonline.net/v4/ats/web.php/portal/60AB51A08C80328999C21B0FDE25102F/jobs/178695"
    },
    {
     "role": "GenLogs — IT Support Specialist",
@@ -3501,8 +3582,17 @@
     "parked": "2026-12-07",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "Saved vault username carried typo \"[email]\" (corrected by login agent); saved password REJECTED by Workday; reset requested ~13:08 ET via Forgot Password; no reset mail…",
+    "blocker": "Phase-720 reset retry 17:11 ET: one fresh Forgot Password request for [email]; no reset mail arrived (Gmail searched \"Target password reset\" + \"targetcareers\" — no…",
     "link": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Senior-Cybersecurity-Analyst---CSIRT_R0000481989-1"
+   },
+   {
+    "role": "VISA — Associate Network Analyst",
+    "req": "REF090808W (Workday visa.wd5.myworkdayjobs.com, Denver CO on",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login for visa.wd5.myworkdayjobs.com REJECTED (\"You may have entered the wrong email address or password or your account might be locked\"); one Forgot…",
+    "link": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Denver-CO/Associate-Network-Analyst_REF090808W"
    },
    {
     "role": "AmeriServ Financial — Infrastructure & Network Engineer I",
@@ -7927,6 +8017,6 @@
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-11-18 — Easy Apply and general Apply under the same gates. 8 roles staged from the latest batch, applies start one at a time.",
-  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 157 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
+  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 161 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
