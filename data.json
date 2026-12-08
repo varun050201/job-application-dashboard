@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-07 18:37 ET",
+ "generated_at_et": "2026-12-07 21:06 ET",
  "summary": {
-  "total_submitted_ledger": 1552,
-  "today_submitted": 15,
+  "total_submitted_ledger": 1567,
+  "today_submitted": 30,
   "backfill_count": 161,
-  "human_gate": 305,
+  "human_gate": 308,
   "watch_reset": 0,
-  "pipeline_owned": 70,
+  "pipeline_owned": 71,
   "quota": 6,
   "portal_limit": 1,
   "hold": 3,
   "resolved": 254,
   "closed": 162,
-  "registry_rows": 802
+  "registry_rows": 806
  },
  "daily": [
   {
@@ -601,7 +601,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 15
+   "count": 30
   }
  ],
  "today": [
@@ -707,6 +707,111 @@
    "company": "DriveNets",
    "role": "Customer Support Network Engineer | req E2.96B | job_id c5662acf9ef91177 | source feed_a_applynxt | date 2026-12-07 | url https://www.comeet.com/jobs/drivenets/72.006/customer-support-network-engineer/E2.96B | Tailored resume: ~/workspace/tailored_resumes/DriveNets_Customer_Support_Network_Engineer_c5662acf_phase720.pdf | unheld_skills_added: IS-IS, IPv6, Juniper, REST API, gRPC, SOAP, JSON, YAML, XML, Jinja2, Docker, Kubernetes, AWS, Azure, KVM, VMware, Confluence | ats: comeet | first_response_at: | outcome_stage: no reply | evidence: Portal \"Thank you Varun! Your application has been submitted. Good luck!\" + confirmation email Gmail FMfcgzQjhKcKGMNwtmNMsLTGZJsqZjWN \"Thanks for applying for Customer Support Network Engineer\" from DRIVENETS <[email]>, Dec 7 2026 6:05 PM. Fresh Gmail pre-check CLEAR",
    "req": "E2.96B",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Luxoft",
+   "role": "Senior Cyber Threat Intelligence Specialist",
+   "req": "VR-126379",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Susquehanna",
+   "role": "Associate Linux Engineer",
+   "req": "9090",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kenda Tires",
+   "role": "Network Engineer",
+   "req": "4499281374",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cravath, Swaine & Moore LLP",
+   "role": "Information Security Operations Analyst",
+   "req": "3747",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Whop",
+   "role": "Product Security Engineer | req b8290466-edfd-4fdf-951c-161c1c94290b | job_id 46bba1d6dbee76a9 | source feed_a_applynxt | date 2026-12-07 | url https://jobs.ashbyhq.com/whop/b8290466-edfd-4fdf-951c-161c1c94290b | Tailored resume: ~/workspace/tailored_resumes/Whop_Product_Security_Engineer_46bba1d6_phase720.pdf | unheld_skills_added: Passkeys, Device Fingerprinting, Suspicious-Login Detection, Authorization, Secure-by-Design, In-Product AI Security, Security Notifications, Ruby on Rails, AWS, IAM Systems, PCI, SOC 2, Dependency Scanning, Static Code Scanning, Container Image Scanning, CI Hardening, Threat Triage, Vulnerability Remediation | variant: security-led | ats: Ashby | first_response_at: | outcome_stage: no reply | evidence: Portal confirmation \"Your application was successfully submitted. We'll contact you if there are next steps.\"",
+   "req": "b8290466-edfd-4fdf-951c-161c1c94290b",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Upstart",
+   "role": "IAM Analyst Lead | req R-[zip] | job_id a8c1978f1164a05e | source feed_a_applynxt | date 2026-12-07 | url https://careers.upstart.com/jobs?gh_jid=8449657 | Tailored resume: ~/workspace/tailored_resumes/Upstart_IAM_Analyst_Lead_a8c1978f_phase720.pdf | unheld_skills_added: Identity Lifecycle Management, Access Provisioning, Access Changes, Deprovisioning, Access Reviews, Access Certifications, Access Governance, Remediation, Active Directory, Identity Visibility, Unmanaged Identities, Audit Support, Threat Triage, Vulnerability Remediation, IAM Integrations, Automated Workflows, Knowledge Management, Self-Service | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | evidence: Portal confirmation \"Thank you for applying!\"",
+   "req": "R-00527",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "KDDI America",
+   "role": "Cybersecurity Engineer | req 8GxtZVbuKL | job_id ed136ad170b90a7d | source feed_a_applynxt | date 2026-12-07 | url https://kddiamerica.applytojob.com/apply/8GxtZVbuKL/Cybersecurity-Engineer | Tailored resume: ~/workspace/tailored_resumes/KDDI_America_Cybersecurity_Engineer_ed136ad1_phase720.pdf | unheld_skills_added: MXDR, EDR, XDR, SASE, ZTNA, Email Security, SSPM, DSPM, Password Management, Brand Protection, Security Awareness Training, Proof of Concept, Solution Architecture, ASM, AI Security, NYDFS Part 500, FFIEC, SOX IT, Threat Triage, Vulnerability Remediation | added_certs: CompTIA Security+",
+   "req": "8GxtZVbuKL",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Method Security",
+   "role": "Information Security Engineer | req 6bfa7aeb-f812-48d9-aa98-2198b7c5fcbd | job_id 05cfdf516c30a369 | source feed_a_applynxt | date 2026-12-07 | url https://jobs.ashbyhq.com/method.security/6bfa7aeb-f812-48d9-aa98-2198b7c5fcbd | Tailored resume: ~/workspace/tailored_resumes/MethodSecurity_InformationSecurityEngineer_05cfdf51_phase721.pdf | unheld_skills_added: Vulnerability Management, Threat Detection, Application Security, Compliance Automation, Compliance Frameworks, Third-Party Security Integrations, Cyber Range, On-Prem Infrastructure, Cloud Infrastructure Automation, Security Workflow Automation, Go | variant: security-led | ats: Ashby | first_response_at: | outcome_stage: no reply | evidence: Portal confirmation \"Success",
+   "req": "6bfa7aeb-f812-48d9-aa98-2198b7c5fcbd",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Custom Computer Specialists",
+   "role": "Systems Engineer, Security & Video Surveillance | req 4406570009 | job_id 66f83d0c85538c42 | source feed_a_applynxt | date 2026-12-07 | url https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4406570009 | Tailored resume: ~/workspace/tailored_resumes/CustomComputerSpecialists_SystemsEngineerSecurityVideoSurveillance_66f83d0c_phase721.pdf | unheld_skills_added: Genetec Security Center, Genetec Omnicast, IP Video Surveillance, Video Management Systems, Camera Integration, Recording Infrastructure, Video Surveillance Architecture, Camera Placement, Construction Blueprints, As-Built Documentation, CADD, Bills of Materials, MDF, NYC DOE DIIT Standards, Architectural Drawings, Field Implementation, PowerShell | added_certs: Genetec Security Center Technical Certification",
+   "req": "4406570009",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Faire",
+   "role": "Senior Security Engineer - Infrastructure Security | req 8974238002 | job_id 3d95b1f80731da15 | source feed_a_applynxt | date 2026-12-07 | url https://boards.greenhouse.io/faire/jobs/8974238002 | Tailored resume: ~/workspace/tailored_resumes/Faire_SeniorSecurityEngineerInfrastructureSecurity_3d95b1f8_phase721.pdf | unheld_skills_added: Secrets Management, Automated Rotation, Just-in-Time Elevation, Least-Privilege Access, Workload Identity, OIDC, SPIFFE, Service Mesh mTLS, Cloud IAM, IAM Roles, Kubernetes, RBAC, Admission Control, GCP, Datadog, Policy as Code, Container Security, Base-Image Hardening, TypeScript, Kotlin | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | evidence: Portal confirmation \"Thank you for applying. Your application has been received. If there is a fit, someone will be getting back to you.\"",
+   "req": "8974238002",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "McKesson",
+   "role": "Cybersecurity IAM Engineer | req JR0156197 | job_id 97d231db026ce6fa | source feed_a_applynxt | date 2026-12-07 | url https://careers.mckesson.com/en/job/richmond/cybersecurity-iam-engineer/733/102637145440 | Tailored resume: ~/workspace/tailored_resumes/McKesson_Cybersecurity_IAM_Engineer_97d231db_phase721.pdf | unheld_skills_added: Okta, SSO, MFA, SAML 2.0, OAuth 2.0, OpenID Connect, WS-Fed, Identity Federation, Conditional Access, IAM Lifecycle Management, Joiner-Mover-Leaver, Self-Service Provisioning, IdP Resiliency, Non-Human Identity Governance, Secrets Management, API Access Controls, Active Directory, Access Governance, NIST, CIS, ISO [zip], SOX, ITGC, PowerShell, Bash, Windows Administration, GCP | added_certs: Okta Certified Professional",
+   "req": "JR0156197",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Nice",
+   "role": "Lead Network Engineer -",
+   "req": "5059545101",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "SRS Distribution",
+   "role": "Enterprise Applications Administrator | req REQ54915 | job_id 0b[phone]db10 | source feed_a_applynxt | date 2026-12-07 | url https://srsdistribution.wd1.myworkdayjobs.com/SRS/job/McKinney-Texas/Enterprise-Applications-Administrator_REQ54915 | Tailored resume: ~/workspace/tailored_resumes/SRS_Distribution_Enterprise_Applications_Administrator_0b445929_phase721.pdf | unheld_skills_added: ERP Administration, Agility, Enterprise Applications, Application Configuration, Application Security, Epicor, Infor, P21, BisTrack, Smartsheet, User Support, System Reliability, Cloud-Based Solutions, Analytics & Reporting, Operational Reporting, Release Notes Review, Release Coordination, Acquisition Onboarding, Audit Readiness | added_certs: ITIL 4 Foundation",
+   "req": "REQ54915",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "Amazon",
+   "role": "AI Security Engineer, AWS Security - AISec | req 10569127 | job_id 0c076fcfdc10e0e1 | source feed_a_applynxt | date 2026-12-07 | url https://www.amazon.jobs/en/jobs/10569127/ai-security-engineer-aws-security-aisec | Tailored resume: ~/workspace/tailored_resumes/Amazon_AISecurityEngineerAWSSecurityAISec_0c076fcf_phase721.pdf | unheld_skills_added: Threat Modeling, Secure Coding, Security Code Review, AI Security, AI Security Automation, Application Security Frameworks, Secure Software Development, Penetration Testing, Threat Intelligence, Cryptography, Secure Infrastructure, Java, JavaScript, Bug Report Analysis | variant: security-led | ats: amazon.jobs | first_response_at: | outcome_stage: no reply | evidence: Portal confirmation \"Thank you for applying! Your application for AI Security Engineer, AWS Security - AISec",
+   "req": "10569127",
+   "date": "2026-12-07",
+   "email_confirmed": false
+  },
+  {
+   "company": "McGough",
+   "role": "Sr. Cybersecurity Engineer | req JR103 | job_id 0664ac8cbbf9f1d6 | source feed_a_applynxt | date 2026-12-07 | url https://mcgough.wd504.myworkdayjobs.com/McGoughGlobalCareers | Tailored resume: ~/workspace/tailored_resumes/McGough_SrCybersecurityEngineer_0664ac8c_phase721.pdf | unheld_skills_added: CMMC Level 2, NIST SP 800-171, CUI Scoping, POA&M Remediation, Vulnerability Management, Threat Modeling, Endpoint Security, SIEM, SOAR, EDR, IDS, Threat Detection, Detection Rules, Alert Tuning, Identity Governance, Privileged Access Management, Conditional Access, Zero Trust, Cloud Security Posture Management, AI Security, Cloud Security Controls, Secrets Management, API Security | added_certs: CompTIA Security+",
+   "req": "JR103",
    "date": "2026-12-07",
    "email_confirmed": false
   }
@@ -891,6 +996,33 @@
     "deadline_passed": false,
     "blocker": "Paycom hCaptcha human gate: \"Getting You Started\" form filled, first animal-tile puzzle cleared once, then \"Account creation failed.\" Saved login for paycomonline.net…",
     "link": "https://paycomonline.net/v4/ats/web.php/portal/60AB51A08C80328999C21B0FDE25102F/jobs/178695"
+   },
+   {
+    "role": "Newmont — Engineer Forensics - Cyber Vulnerability",
+    "req": "44314 (Phenom jobs.newmont.com, Denver CO, $98,300–$131,100)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Phenom résumé upload does not register in this browser: 6 upload attempts of the tailored PDF (Upload Resume button, upload-options group, Additional Attachments) — the…",
+    "link": "https://jobs.newmont.com/us/en/job/44314/Engineer-Forensics-Cyber-Vulnerability"
+   },
+   {
+    "role": "DMI — NOC Analyst (Remote)",
+    "req": "2026-28927 (iCIMS careers-dminc.icims.com)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Recurring hCaptcha on iCIMS sign-in: one permitted solver attempt cleared the first drag-tile puzzle (\"Drag the tile to make a line of three matching animals\"); page…",
+    "link": ""
+   },
+   {
+    "role": "Department of Public Safety — IT SECURITY ANALYST I (Little Rock, AR)",
+    "req": "1456464000 (SuccessFactors arcareers.arkansas.gov; posting R",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Missing required fields with values genuinely not on file: (1) Education Hours Completed for Rivier MS CS — credit hours unknown; (2) Prior Salary CVS Health — current…",
+    "link": "https://arcareers.arkansas.gov"
    },
    {
     "role": "GenLogs — IT Support Specialist",
@@ -3593,6 +3725,15 @@
     "deadline_passed": false,
     "blocker": "Saved vault login for visa.wd5.myworkdayjobs.com REJECTED (\"You may have entered the wrong email address or password or your account might be locked\"); one Forgot…",
     "link": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Denver-CO/Associate-Network-Analyst_REF090808W"
+   },
+   {
+    "role": "LB Foster — IT Security Specialist (GreenTree, Pittsburgh PA [zip], Full-Time, On-site)",
+    "req": "ITSEC003293 (UKG recruiting.ultipro.com)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UKG network rate limit: saved vault login rejected; 4 password-reset requests Dec 7 produced NO reset email (Dec 6 link spent — 'some body keys are invalid'); account…",
+    "link": ""
    },
    {
     "role": "AmeriServ Financial — Infrastructure & Network Engineer I",
