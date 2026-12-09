@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-08 23:18 ET",
+ "generated_at_et": "2026-12-09 11:42 ET",
  "summary": {
-  "total_submitted_ledger": 1595,
-  "today_submitted": 27,
-  "backfill_count": 163,
-  "human_gate": 349,
+  "total_submitted_ledger": 1597,
+  "today_submitted": 2,
+  "backfill_count": 164,
+  "human_gate": 351,
   "watch_reset": 0,
   "pipeline_owned": 105,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 250,
-  "closed": 173,
-  "registry_rows": 891
+  "closed": 174,
+  "registry_rows": 894
  },
  "daily": [
   {
@@ -606,196 +606,25 @@
   {
    "date": "2026-12-08",
    "count": 27
+  },
+  {
+   "date": "2026-12-09",
+   "count": 2
   }
  ],
  "today": [
   {
-   "company": "AGS",
-   "role": "Technical Operations Specialist | req 4620253 | source browser-task | date 2026-12-08 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4620253 | Tailored resume: AGS_Technical_Operations_Specialist_381b0f45_phase716.pdf | unheld_skills_added: instant messaging support, game deployment, environment mapping, IP whitelisting, launch URLs, client version deployment, UAT, Confluence, SQL, API integrations, gaming platform integrations, game release cycles, iGaming, operator onboarding | ats: Paylocity | first_response_at: | outcome_stage: no reply | note \" The page also showed \"Application Submitted\" and a link to \"Return to Job Listing\". the posting shown on the success page is listed as \"REMOTE • R&D Platform\". | 722",
-   "req": "4620253",
-   "date": "2026-12-08",
+   "company": "Nevis",
+   "role": "IT Engineer | req dead3109-6ff4-4771-9c72-cb97f4f53b6b | job_id b91fc83c3a7ad129 | source browser-task | date 2026-12-09 | url https://jobs.ashbyhq.com/nevis/dead3109-6ff4-4771-9c72-cb97f4f53b6b | Tailored resume: Nevis_IT_Engineer_b91fc83c_phase727.pdf | unheld_skills_added: Okta, SCIM provisioning, Okta Workflows, HR-driven onboarding automation, macOS fleet management, Jamf, Iru, Kandji, Google Workspace, Bash, APIs, AI tools, SOC 2, ISO [zip], EDR | ats: Ashby | first_response_at: | outcome_stage: no reply | note Portal confirmation text",
+   "req": "dead3109-6ff4-4771-9c72-cb97f4f53b6b",
+   "date": "2026-12-09",
    "email_confirmed": false
   },
   {
-   "company": "ADT",
-   "role": "Senior Telecom Analyst | req 3022661 | job_id 094a211a6bfe04d6 | source feed_a_applynxt | date 2026-12-08 | url https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022661 | Tailored resume: ADT_SeniorTelecomAnalyst_094a211a_phase700.pdf | unheld_skills_added: wireless signaling, cellular network architecture, LTE, Cat-M1, NB-IoT, eSIM, private APNs, Cisco IoT Control Center, Verizon ThingSpace, MASterMind, SIM lifecycle management, invoice validation, SQL, Google BigQuery, Excel",
-   "req": "3022661",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Amazon",
-   "role": "Security Engineer II, Stores Red Team | req 10622674 | source browser-task | date 2026-12-08 | url https://www.amazon.jobs/en/jobs/10622674/security-engineer-ii-stores-red-team | Tailored resume: Amazon_SecurityEngineerIIStoresRedTeam_31c7e41a_phase722.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying! Your application for Security Engineer II, Stores Red Team",
-   "req": "10622674",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Credit Genie",
-   "role": "Data Platform Engineer | req 0336e012-d51b-49a8-a1ee-d124fa4e3fdd | source browser-task | date 2026-12-08 | url https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | Tailored resume: CreditGenie_DataPlatformEngineer_9d1befdd_phase722.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note com Submitted: 2026-12-08 ~09:47 ET",
-   "req": "0336e012-d51b-49a8-a1ee-d124fa4e3fdd",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Amazon Web Services",
-   "role": "Network Development Engineer II - Border Engineering - AWS, Backbone Traffic Engineering | req 10622439 | source browser-task | date 2026-12-08 | url https://www.amazon.jobs/en/jobs/10622439/network-development-engineer-ii-border-engineering-aws-backbone-traffic-engineering | Tailored resume: AWS_NDEII_BorderEngineering_10622439_phase722.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying! Your application for Network Development Engineer II - Border Engineering - AWS, Backbone Traffic Engineering",
-   "req": "10622439",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "bet365",
-   "role": "Infrastructure Engineer | req 4499863659 | job_id ce54f4aae8607d04 | source feed_c_linkedin | date 2026-12-08 | url https://www.linkedin.com/jobs/view/4499863659 | Tailored resume: bet365_InfrastructureEngineer_ce54f4aa_phase723.pdf | unheld_skills_added: Citrix XenServer, Citrix Virtual Apps and Desktops, Okta, identity and access management, Active Directory, Group Policy, Azure Virtual Desktop",
-   "req": "4499863659",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Pendo",
-   "role": "Associate Security Engineer | req 8940085002 | job_id c3d[phone]b8f | source feed_a_applynxt | date 2026-12-08 | url https://job-boards.greenhouse.io/pendo/jobs/8940085002 | Tailored resume: Pendo_AssociateSecurityEngineer_c3d1366825709b8f_phase723.pdf | unheld_skills_added: SIEM, XDR, detection engineering, detection rules, threat hunting, threat detection, incident response, MITRE ATT&CK, identity threat detection, privileged access monitoring, SaaS security posture, SaaS audit logs, Google Workspace, Okta, GCP, WAF, DDoS protection, SQL, AI-assisted workflows | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Greenhouse confirmation page \"Thank you for applying\" / \"Your application has been received\", 2026-12-08 ~13:27 ET; no reference number shown; no confirmation email in inbox at post-submit refresh",
-   "req": "8940085002",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Amazon Web Services",
-   "role": "Security Engineer II, AWS Cloud Security Response | req 10605882 | job_id cca67ddb7fcb99cd | source feed_a_applynxt | date 2026-12-08 | url https://amazon.jobs/en/jobs/10605882/security-engineer-ii-aws-cloud-security-response | Tailored resume: AWS_SecurityEngineerII_CloudSecurityResponse_cca67ddb7fcb99cd_phase723.pdf | unheld_skills_added: Cloud Security, Cloud Infrastructure, IAM Policies, IAM Roles, Service Principals, Cloud Access Control, Shared Responsibility Model, Cryptography, Software Security, Security Code Review, Generative AI Tools, Incident Response Automation, Vulnerability Validation | ats: Amazon Jobs | first_response_at: | outcome_stage: no reply | note amazon.jobs \"Thank you for applying! Your application for Security Engineer II, AWS Cloud Security Response",
-   "req": "10605882",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "University of Utah",
-   "role": "Systems Administrator III | req PRN46837B | job_id 1421c99e0e7fa41e | source feed_c_linkedin | date 2026-12-08 | url https://employment.utah.edu/salt-lake-city-ut/systems-administrator-iii/2286BEB02BF7460291A99E01D35AEE20/job/ | Tailored resume: UniversityOfUtah_SystemsAdministratorIII_1421c99e0e7fa41e_phase723.pdf | unheld_skills_added: Windows Server administration, Red Hat Enterprise Linux, macOS, Enterprise voice platforms, Avaya, Microsoft Teams, AudioCodes SBCs, Session border controllers, SIP, Voice routing, Automated patching, Patch management, Patch deployment validation, PowerShell, Bash, SCCM, Jamf, Tanium | ats: PeopleAdmin | first_response_at: | outcome_stage: no reply | note PeopleAdmin confirmation page \"Your Application has been submitted\" + Completed Applications listing, confirmation code CN004129601, 2026-12-08 ~13:52 ET; Materials: Application, Resume, Cover Letter. Cover Letter was a required document",
-   "req": "PRN46837B",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Community Health Systems",
-   "role": "Network Administrator | req 172879 | job_id 2fd5a44883cb08c3 | source feed_b_freehire | date 2026-12-08 | url https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879 | Tailored resume: CommunityHealthSystems_NetworkAdministrator_2fd5a448_phase723.pdf | unheld_skills_added: network infrastructure design, voice communications, image communications, hubs, LAN servers, server administration, server upgrades, file server administration, directory structures, network printing, peripheral equipment, hardware installation, security risk management, backup monitoring | ats: Oracle HCM | first_response_at: 2026-12-08 14:40 ET | outcome_stage: rejected | note Oracle HCM portal banner \"Thank you for your job application\" + My Applications \"Network Administrator- Onsite, Corsicana, TX",
-   "req": "172879",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Valon",
-   "role": "Senior Cloud Infrastructure Engineer",
-   "req": "71dcb68c-302d-4f8c-80cf-c1bd5ac106d5",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Alo",
-   "role": "Manager, Security Operations Center",
-   "req": "R-101440",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Coder",
-   "role": "Senior Platform Engineer",
-   "req": "aa238958-2bdc-4d05-b174-fb33a8f764b4",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Persona",
-   "role": "Engineer I, SW Infrastructure",
-   "req": "6dfbf2fb-1154-445b-8fde-258f513be83a",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Persona",
-   "role": "Senior Engineer I, SW Infrastructure",
-   "req": "a80bc0b7-7367-4b76-ab3f-b00bd288246f",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Persona",
-   "role": "Engineer I, DevOps",
-   "req": "ded9b440-0dbf-4cd8-948c-d85120dea6d0",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Persona",
-   "role": "Senior Engineer I, DevOps",
-   "req": "543158fc-6557-4ad7-b275-fb694816d9f7",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Susquehanna",
-   "role": "Associate Network Engineer - New Grad",
-   "req": "8137",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Stash",
-   "role": "DevOps Engineer 3",
-   "req": "8464189",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Crusoe",
-   "role": "Senior Endpoint Security Engineer",
-   "req": "40033c38",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Veeva Systems",
-   "role": "Security Engineer",
-   "req": "1716a82a",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Town",
-   "role": "Platform Engineer",
-   "req": "4e17b76f",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Five Rivers IT",
-   "role": "IT Field Technician",
-   "req": "b3099e95",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Crux Security",
-   "role": "Security Engineer / Systems Administrator",
-   "req": "c9ae59c8",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Octus",
-   "role": "IT Analyst",
-   "req": "5318575007",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "Lumin8 Transportation Technologies",
-   "role": "Network Operations Specialist",
-   "req": "1938",
-   "date": "2026-12-08",
-   "email_confirmed": false
-  },
-  {
-   "company": "EverLine - Energy's Technical Stack",
-   "role": "Systems Administrator I",
-   "req": "4500055704",
-   "date": "2026-12-08",
+   "company": "Dexory",
+   "role": "Connectivity Engineer | req 4489600327 | source browser-task | date 2026-12-09 | url https://www.linkedin.com/jobs/view/4489600327/ | Tailored resume: Dexory_Connectivity_Engineer_70c3e833_phase727.pdf | unheld_skills_added: mesh VPN, WireGuard, Tailscale, NetBird, Nebula, cellular connectivity, LTE modems, SIM management, router commissioning, Go, shell scripting, Prometheus, Grafana | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note com[phone]/), LinkedIn shows \"Application submitted\" with timestamp \"now\". | 727",
+   "req": "4489600327",
+   "date": "2026-12-09",
    "email_confirmed": false
   }
  ],
@@ -990,6 +819,33 @@
     "link": ""
    },
    {
+    "role": "CACI — Systems Engineer - Monitoring & Operations",
+    "req": "1443154450354",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Required 'What is your desired salary?' dropdown ($60–70k / $70–80k / $80–100k / $100–120k / $120–150k / $150k+) + attestation checkbox ('I certify that answers given…",
+    "link": "https://searchcareers.caci.com/careers/apply?pid=1443154450354"
+   },
+   {
+    "role": "Genpact — Senior Network Engineer",
+    "req": "4497487104",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply screening question \"How many years of experience do you have in Fortinet?\" — no grounded years figure exists (résumé records only introductory,…",
+    "link": "https://www.linkedin.com/jobs/view/4497487104/"
+   },
+   {
+    "role": "Alstom — Network Engineer",
+    "req": "464857 (SuccessFactors internal 533548)",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Account-creation email passcode step — the single permitted code attempt failed (credential service: code for successfactors.eu expired or already used); nothing…",
+    "link": "https://jobsearch.alstom.com/job/Pittsburgh-Network-Engineer-PA-15122/1459359433/"
+   },
+   {
     "role": "Virtual Service Operations — Network Field Engineer",
     "req": "4717353 (Paylocity)",
     "parked": "2026-12-08",
@@ -1140,15 +996,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Final \"Self-Attest & Submit\" step requires checking \"Yes, I agree to sign electronically.\" under a self-attestation (\"I certify that I have read and understand the…",
-    "link": ""
-   },
-   {
-    "role": "CACI — Systems Engineer - Monitoring & Operations",
-    "req": "1443154450354",
-    "parked": "2026-12-08",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Data Privacy Agreement consent gate — résumé upload requires agreeing to receive job-recommendation emails (Data Privacy Policy consent); Varun's decision needed before…",
     "link": ""
    },
    {
@@ -8365,6 +8212,15 @@
     "link": "https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Jacksonville-FL-Office/Network-Operations-Control-Center-Technician-II_JR102718"
    },
    {
+    "role": "Dexory — Connectivity Engineer",
+    "req": "LinkedIn 4489600327 / Greenhouse 5019481101",
+    "parked": "2026-11-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "File-upload approval prompt declined by the user at LinkedIn Easy Apply step 2 of 4 (Resume); tailored resume Dexory_Connectivity_Engineer_phase590.pdf NOT attached;…",
+    "link": ""
+   },
+   {
     "role": "Ingles Markets — Network Engineer",
     "req": "Req 33330 (SuccessFactors)",
     "parked": "2026-11-11",
@@ -8906,6 +8762,6 @@
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-11-18 — Easy Apply and general Apply under the same gates. 8 roles staged from the latest batch, applies start one at a time.",
-  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 163 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
+  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 164 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
