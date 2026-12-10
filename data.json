@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-10 10:38 ET",
+ "generated_at_et": "2026-12-10 14:29 ET",
  "summary": {
-  "total_submitted_ledger": 1612,
-  "today_submitted": 5,
+  "total_submitted_ledger": 1619,
+  "today_submitted": 12,
   "backfill_count": 169,
-  "human_gate": 359,
+  "human_gate": 369,
   "watch_reset": 0,
-  "pipeline_owned": 111,
+  "pipeline_owned": 117,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
-  "resolved": 250,
-  "closed": 174,
-  "registry_rows": 908
+  "resolved": 251,
+  "closed": 175,
+  "registry_rows": 926
  },
  "daily": [
   {
@@ -613,7 +613,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 5
+   "count": 12
   }
  ],
  "today": [
@@ -649,6 +649,55 @@
    "company": "Robinhood",
    "role": "Network Engineer | req 8458813 | source feed_b_freehire | date 2026-12-10 | url https://boards.greenhouse.io/robinhood/jobs/8458813 | Tailored resume: Robinhood_NetworkEngineer_7613fe23_phase732.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note io is titled \"Thank you for applying\" and states: \"Thank you for your interest in joining our world-class team at Robinhood!\"",
    "req": "8458813",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Lightning AI",
+   "role": "Senior Network Engineer, Edge & Backbone | req 8230246003 | source feed_b_freehire | date 2026-12-10 | url https://job-boards.greenhouse.io/lightningai/jobs/8230246003 | Tailored resume: LightningAI_SeniorNetworkEngineerEdgeBackbone_0111a08c_phase732.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note io[phone] with the heading \"Thank you for applying. | 732",
+   "req": "8230246003",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "12twenty",
+   "role": "Tier 2 Technical Support Specialist | req 4761428005 | source feed_g_himalayas | date 2026-12-10 | url https://job-boards.greenhouse.io/12twenty/jobs/4761428005 | Tailored resume: 12twenty_Tier2TechnicalSupportSpecialist_e7c0e3c7_phase732.pdf | unheld_skills_added: SSO, SAML, API troubleshooting, integration troubleshooting, identity federation, B2B SaaS support, escalation management, technical account management | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: portal \"Thank you for applying. Fully remote within the US. Pay $55,000-$65,000 posted",
+   "req": "4761428005",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "IREN",
+   "role": "Site Reliability Engineer I | req 0e97d927-423b-454c-b488-9e6ba3d5ffa1 | source feed_g_himalayas | date 2026-12-10 | url https://iren.careers.hibob.com/jobs/0e97d927-423b-454c-b488-9e6ba3d5ffa1/apply | Tailored resume: IREN_SiteReliabilityEngineerI_831230fe_phase732.pdf | unheld_skills_added: Nexus switching, RoCE v2, NetBox, hardware site reliability engineering, GPU data center operations, data center hardware diagnostics, production infrastructure operations, data center network operations, Fortinet, network troubleshooting | ats: HiBob | first_response_at: | outcome_stage: no reply | note Confirmation: portal \"Application submitted",
+   "req": "0e97d927-423b-454c-b488-9e6ba3d5ffa1",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "TensorPass",
+   "role": "Security Engineer | req n | source feed_g_himalayas | date 2026-12-10 | url https://tensorpass.app/careers/security-engineer | Tailored resume: TensorPass_SecurityEngineer_470f4801_phase732.pdf | unheld_skills_added: applied cryptography, penetration testing, LLM application security, AI security, wallet security, SDK security, adversarial testing, cryptographic protocols, secure development | ats: TensorPass | first_response_at: | outcome_stage: no reply | note Confirmation email expected at vkorlapati5@gmail. Remote, pay not stated. Role published Dec 9, 2026, valid until Jan 9, 2027. No account needed. | 733",
+   "req": "n",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Standard Motor Products",
+   "role": "IT - Sr. Systems Administrator | req n | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4491175900/ | Tailored resume: StandardMotorProducts_IT-SrSystemsAdministrator_15086bea_phase732.pdf | unheld_skills_added: Azure VNets, hybrid networking, SOX compliance, disaster recovery, business continuity, backup connectivity, Track-IT, VMware, SAN management, voice technologies | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn confirmation dialog \"Your application was sent to Standard Motor Products!\" and job page \"Application status\" / \"Application submitted\" / \"now\". Lewisville TX, on-site, full-time, Mid-Senior level, reposted 2 weeks ago. No req number shown. AZ-900",
+   "req": "n",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Digital Forge Cyber Assurance Group",
+   "role": "Cybersecurity and Compliance Professional | req 743999805694712 | source feed_g_himalayas | date 2026-12-10 | url https://jobs.smartrecruiters.com/DigitalForgeCyberAssuranceGroup/743999805694712-cybersecurity-and-compliance-professional | Tailored resume: DigitalForgeCyberAssuranceGroup_CybersecurityAndComplianceProfessional_c77f7763_phase732.pdf | unheld_skills_added: vulnerability testing, HITRUST, HIPAA, PCI DSS, security audit | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted! Your application for Cybersecurity and Compliance Professional at Digital Forge Cyber Assurance Group has been submitted successfully. SmartRecruiters Easy Apply; resume uploaded FIRST and filename verified on the review page before submitting. No screening, work-auth, sponsorship, or \"How did you hear about us?\" questions asked; no account creation, no code, n | 733",
+   "req": "743999805694712",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "insightsoftware",
+   "role": "Technical Support Engineer | req REQ001083 | source feed_g_himalayas | date 2026-12-10 | url https://magnitudesoftware.wd1.myworkdayjobs.com/External/job/USA---Remote/Technical-Support-Engineer_REQ001083 | Tailored resume: insightsoftware_TechnicalSupportEngineer_4ac56fb0_phase732.pdf | unheld_skills_added: SQL, FTP, data feeds, data management, database querying, file transfer protocols, equity-management platforms, defect triage | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Congratulations! Your application was submitted successfully! Workday application completed; resume uploaded FIRST via Autofill with Resume and verified on the Review page",
+   "req": "REQ001083",
    "date": "2026-12-10",
    "email_confirmed": false
   }
@@ -869,6 +918,96 @@
     "deadline_passed": false,
     "blocker": "vault typo: saved login fills \"[email]\" (missing 'a'); Workday rejected; browser refuses to type correct email over filled field",
     "link": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/USAWABothell--20309-North-Creek-Pkwy---Adm-bothell-720309-N-Creek-Pkwy--Bldg-L/Sr-Specialist-Wireless-Cloud-Engineer_R-130984"
+   },
+   {
+    "role": "Equinix — Data Center Customer Operations Technicians",
+    "req": "JR-165205",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login fills \"[email]\" (typo); Workday rejects sign-in. Autonomous reset blocked too: browser refuses the correct email [email] even on the fresh Forgot…",
+    "link": "https://equinix.wd1.myworkdayjobs.com/External/job/Dallas/Data-Center-Customer-Operations-Technicians_JR-165205"
+   },
+   {
+    "role": "Blue Sea Dental LLC (Estero Bay Dental) — Network Specialist",
+    "req": "4722567",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Application FULLY filled Steps 1-4 on Paylocity, NOT submitted — final Step 4 Acknowledgement \"By submitting your application you hereby certify that the facts set forth…",
+    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4722567"
+   },
+   {
+    "role": "Coinbase — Site Reliability Engineer",
+    "req": "8460910 (Greenhouse P79074)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Application FULLY filled on the Greenhouse form, NOT submitted — email-verification code gate: Greenhouse emailed an 8-char security code 10:51 AM ET Dec 10…",
+    "link": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910"
+   },
+   {
+    "role": "Office Practicum — DevOps Engineer",
+    "req": "4717908",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Application FULLY filled Steps 1-4 on Paylocity, NOT submitted — final Step 4 Acknowledgement \"By submitting your application you hereby certify that the facts set forth…",
+    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4717908"
+   },
+   {
+    "role": "Network Data Systems — Network Operations Engineer",
+    "req": "ff22a47b-23de-4b62-87b6-36ec43493bda (Dice)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn \"Apply on company website\" redirected to Dice. \"Apply Now\" opened the Dice login page — no saved Secure Vault login exists for dice.com; no one can enter…",
+    "link": "https://www.dice.com/job-detail/ff22a47b-23de-4b62-87b6-36ec43493bda"
+   },
+   {
+    "role": "Little Caesars Pizza — Network Administrator, Hardware Engineering",
+    "req": "R9858-1",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday sign-in failed + reset flow blocked — saved Secure Vault login filled the email as \"[email]\" (missing \"a\" in \"gmail\"); Workday rejected it (\"You may have entered…",
+    "link": "https://ilitch.wd5.myworkdayjobs.com/en-US/LC/job/Detroit%2C-MI/Network-Administrator--Hardware-Engineering_R9858-1/apply/autofillWithResume?source=LinkedIn"
+   },
+   {
+    "role": "Lennar — Network & UC Engineer II",
+    "req": "R26_0000004809",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday sign-in failed + reset flow blocked — saved Secure Vault login holds the mistyped email \"[email]\" (gmil, not gmail); Workday rejected it (\"You may have entered…",
+    "link": "https://lennar.wd1.myworkdayjobs.com/en-US/Lennar_Jobs/job/Miami%2C-FL-(Job-Posting-Location"
+   },
+   {
+    "role": "Pizza Hut — Application Security Engineer",
+    "req": "5606",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Identity-verification code could not be entered — the code email arrived 13:00:42 ET from the Yum! portal to [email] and a protected code token was issued, but when…",
+    "link": "https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5606"
+   },
+   {
+    "role": "Waupaca Foundry — IT Systems Engineer",
+    "req": "981136",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Stopped at Step 5 of 6 \"Agreements\" — the Terms and Conditions require the attestation \"I represent that the answers and information given by me in the Application and…",
+    "link": "https://jobs.ourcareerpages.com/jobapplication/981136"
+   },
+   {
+    "role": "Surgery Partners — Associate Security Engineer",
+    "req": "4531617009",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Fully completed except the required \"I certify\" attestation — after pressing \"Submit application\" once, the form returned inline validation on that final question only…",
+    "link": "https://job-boards.greenhouse.io/surgerypartners/jobs/4531617009"
    },
    {
     "role": "CACI — Systems Engineer - Monitoring & Operations",
@@ -3960,6 +4099,78 @@
     "link": "https://trimblecareers.trimble.com/embedded-systems-security-engineer/job/R58605"
    },
    {
+    "role": "Fuze Health — Senior Security Engineer",
+    "req": "R201081",
+    "parked": "2026-12-10",
+    "deadline": "2027-02-20",
+    "deadline_passed": false,
+    "blocker": "Workday site down — employer apply link redirected to community.workday.com (\"Workday is currently unavailable. We are experiencing a service interruption.\"), confirmed…",
+    "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
+   },
+   {
+    "role": "Price Industries — Network Administrator",
+    "req": "453034",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Apply routed to Paycom (not Easy Apply). \"Getting You Started\" filled; pipe-puzzle captcha appeared; single permitted solver attempt used (pipe puzzle expired…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/43E281D94D338826CBB5BF383565F0D9/jobs/453034"
+   },
+   {
+    "role": "Medpace — Junior Network Engineer",
+    "req": "12666",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha on the iCIMS GDPR gate could not be cleared in the single permitted solver attempt — \"Next\" never became usable, application never advanced past the first…",
+    "link": "https://careers.medpace.com/jobs/12666"
+   },
+   {
+    "role": "TSMC — IT Infrastructure Engineer",
+    "req": "1370569666",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved Secure Vault login rejected on the TSMC SuccessFactors sign-in page (\"Invalid email address or password. Please re-enter your login info.\"). Forgot Password…",
+    "link": "https://ro.careers.tsmc.com/job/Camas-IT-Infrastructure-Engineer-WA-98607/1370569666/?feedId=348210&utm_source=LinkedInJobPostings"
+   },
+   {
+    "role": "LifeMD — IT Support Specialist",
+    "req": "71D3715A7D",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile \"Verify you are human\" checkbox on the Workable form did not complete within the single permitted captcha attempt (clicked twice within the attempt,…",
+    "link": "https://apply.workable.com/lifemdcareers/j/71D3715A7D/apply"
+   },
+   {
+    "role": "Drew University — Systems Administrator",
+    "req": "56",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reCAPTCHA on the Drew BambooHR application failed within the single permitted captcha attempt — \"I'm not a robot\" clicked once, \"Select all images with cars\" grid…",
+    "link": "https://drew.bamboohr.com/careers/56"
+   },
+   {
+    "role": "Mobile Medical Response Inc — Server / Network Administrator",
+    "req": "482331",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Second, re-challenged hCaptcha on the Paycom Sign In dialog — \"Drag the pipe into place to complete the hedgehog's path\" — still open on the job page. The one permitted…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/0c971ac3e925897dca47e33667d1e61b/jobs/482331"
+   },
+   {
+    "role": "Accredible — DevOps Engineer - Remote - US Based",
+    "req": "n/a",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile verification on the form failed (\"Verification failed\"), leaving the \"Submit application\" button disabled. This was the one permitted captcha…",
+    "link": "https://www.accredible.com/careers/devops-engineer"
+   },
+   {
     "role": "Nebius — Data Center Critical Facilities Engineer",
     "req": "5056571101",
     "parked": "2026-12-09",
@@ -4120,24 +4331,6 @@
     "deadline_passed": false,
     "blocker": "ClearCompany sign-in wall (clearcompany.com): NO saved login in Vault. 'Forgot password or your first time signing in?' reset requested ~10:24 AM ET; portal said reset…",
     "link": "https://apply.clearcompany.com/citysidenetworks?jobId=98e5aa43-3946-1064-c3fb-f2a314d764c9"
-   },
-   {
-    "role": "Carle Health — IT Datacenter Network Engineer",
-    "req": "26295 (iCIMS)",
-    "parked": "2026-12-05",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "icims-signin-code-rejected — email-code step \"We couldn't find an account with that email address\"; saved Vault password rejected; Forgot Password reset code (12:04:42…",
-    "link": "https://careers.carlehealth.org/jobs/26295?lang=en-us"
-   },
-   {
-    "role": "The Kinetic Group — Cloud & Server Infrastructure Engineer",
-    "req": "R0013039 (Workday)",
-    "parked": "2026-12-05",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "wotc-ssn-required — Step 6 of 7 mandatory ADP WOTC questionnaire requires SSN + Confirm SSN even to opt out; SSN not on file (searched MASTER spec + profile_bundle +…",
-    "link": "https://thekineticgroup.wd1.myworkdayjobs.com/EXTERNAL_TKG/job/Remote/Cloud---Server-Infrastructure-Engineer_R0013039"
    },
    {
     "role": "Kinder Morgan, Inc. — Network Control Technician",
@@ -4545,15 +4738,6 @@
     "link": ""
    },
    {
-    "role": "City of Friendswood — IT Senior Systems & Network Administrator",
-    "req": "ApplicantPro 4280957 (LinkedIn 4493373958)",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Direct route verified via the City's official site (no Adzuna). Email-verification gate: first code 13:29:49 ET (Gmail 1a209abe561f08d8) treated as expired; Resend 13:38…",
-    "link": "https://cifriendswoodtx.applicantpro.com/jobs/4280957"
-   },
-   {
     "role": "NuAxis — Corporate IT Systems Administrator",
     "req": "rid=4299 (Taleo NUAXINNO)",
     "parked": "2026-11-23",
@@ -4948,6 +5132,15 @@
     "deadline_passed": true,
     "blocker": "UKG login rejected; reset requested ~3:45 PM ET, no reset email arrived. Closes Dec 5, 2026 - time-sensitive. Manual: Varun creates the account himself or taps a later…",
     "link": "https://SAGCHIP.rec.pro.ukg.net/sag1008scit/JobBoard/3125842b-c887-4ea3-97b4-d99a01a92a53/OpportunityDetail?opportunityId=4d7fcf04-450f-41a1-97e2-051b029cb1ce"
+   },
+   {
+    "role": "City of Friendswood — IT Senior Systems & Network Administrator",
+    "req": "ApplicantPro 4280957 (LinkedIn 4493373958)",
+    "parked": "2026-11-23",
+    "deadline": "2026-12-09",
+    "deadline_passed": true,
+    "blocker": "Direct route verified via the City's official site (no Adzuna). Email-verification gate: first code 13:29:49 ET (Gmail 1a209abe561f08d8) treated as expired; Resend 13:38…",
+    "link": "https://cifriendswoodtx.applicantpro.com/jobs/4280957"
    }
   ],
   "quota": [
@@ -5083,6 +5276,15 @@
     "deadline_passed": false,
     "blocker": "hCaptcha drag-and-drop puzzle blocks the Submit button on jobs.lever.co; application fully completed (resume attached + parsed, profile filled, screening answered, $80k…",
     "link": ""
+   },
+   {
+    "role": "Carle Health — IT Datacenter Network Engineer",
+    "req": "26295 (iCIMS)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "icims-signin-code-rejected — email-code step \"We couldn't find an account with that email address\"; saved Vault password rejected; Forgot Password reset code (12:04:42…",
+    "link": "https://careers.carlehealth.org/jobs/26295?lang=en-us"
    },
    {
     "role": "954:",
@@ -7389,6 +7591,15 @@
     "deadline_passed": false,
     "blocker": "Step 3 of 5 Equal Employment Opportunity requires four fields, all marked required: Gender, Race and Ethnicity, Veteran Status, Disability Status (Form CC-305). Varun's…",
     "link": ""
+   },
+   {
+    "role": "The Kinetic Group — Cloud & Server Infrastructure Engineer",
+    "req": "R0013039 (Workday)",
+    "parked": "2026-12-05",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "wotc-ssn-required — Step 6 of 7 mandatory ADP WOTC questionnaire requires SSN + Confirm SSN even to opt out; SSN not on file (searched MASTER spec + profile_bundle +…",
+    "link": "https://thekineticgroup.wd1.myworkdayjobs.com/EXTERNAL_TKG/job/Remote/Cloud---Server-Infrastructure-Engineer_R0013039"
    },
    {
     "role": "939:",
