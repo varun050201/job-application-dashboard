@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-09 11:42 ET",
+ "generated_at_et": "2026-12-10 10:38 ET",
  "summary": {
-  "total_submitted_ledger": 1597,
-  "today_submitted": 2,
-  "backfill_count": 164,
-  "human_gate": 351,
+  "total_submitted_ledger": 1612,
+  "today_submitted": 5,
+  "backfill_count": 169,
+  "human_gate": 359,
   "watch_reset": 0,
-  "pipeline_owned": 105,
+  "pipeline_owned": 111,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 250,
   "closed": 174,
-  "registry_rows": 894
+  "registry_rows": 908
  },
  "daily": [
   {
@@ -609,22 +609,47 @@
   },
   {
    "date": "2026-12-09",
-   "count": 2
+   "count": 12
+  },
+  {
+   "date": "2026-12-10",
+   "count": 5
   }
  ],
  "today": [
   {
-   "company": "Nevis",
-   "role": "IT Engineer | req dead3109-6ff4-4771-9c72-cb97f4f53b6b | job_id b91fc83c3a7ad129 | source browser-task | date 2026-12-09 | url https://jobs.ashbyhq.com/nevis/dead3109-6ff4-4771-9c72-cb97f4f53b6b | Tailored resume: Nevis_IT_Engineer_b91fc83c_phase727.pdf | unheld_skills_added: Okta, SCIM provisioning, Okta Workflows, HR-driven onboarding automation, macOS fleet management, Jamf, Iru, Kandji, Google Workspace, Bash, APIs, AI tools, SOC 2, ISO [zip], EDR | ats: Ashby | first_response_at: | outcome_stage: no reply | note Portal confirmation text",
-   "req": "dead3109-6ff4-4771-9c72-cb97f4f53b6b",
-   "date": "2026-12-09",
+   "company": "Assort Health",
+   "role": "Senior Software Engineer, Infrastructure | req 55c7ec8a-1404-42d6-84cc-cef9ee0cc88d | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/assorthealth/55c7ec8a-1404-42d6-84cc-cef9ee0cc88d/application | Tailored resume: AssortHealth_SeniorSoftwareEngineerInfrastructure_35106d02_phase732.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note com> at 9:50 AM, Dec 10, 2026: \"Hi Varun, Thank you for applying for the Senior Software Engineer, Infrastructure role at Assort Health! We appreciate your interest in joining the team. | 732",
+   "req": "55c7ec8a-1404-42d6-84cc-cef9ee0cc88d",
+   "date": "2026-12-10",
    "email_confirmed": false
   },
   {
-   "company": "Dexory",
-   "role": "Connectivity Engineer | req 4489600327 | source browser-task | date 2026-12-09 | url https://www.linkedin.com/jobs/view/4489600327/ | Tailored resume: Dexory_Connectivity_Engineer_70c3e833_phase727.pdf | unheld_skills_added: mesh VPN, WireGuard, Tailscale, NetBird, Nebula, cellular connectivity, LTE modems, SIM management, router commissioning, Go, shell scripting, Prometheus, Grafana | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note com[phone]/), LinkedIn shows \"Application submitted\" with timestamp \"now\". | 727",
-   "req": "4489600327",
-   "date": "2026-12-09",
+   "company": "CGS Federal",
+   "role": "Network Engineer | req c1c8aa6d-6fa9-4ffd-ad77-d87d0bb35abc | source feed_b_freehire | date 2026-12-10 | url https://jobs.lever.co/cgsfederal/c1c8aa6d-6fa9-4ffd-ad77-d87d0bb35abc | Tailored resume: CGSFederal_NetworkEngineer_44284919_phase732.pdf | unheld_skills_added: none | ats: Lever | first_response_at: | outcome_stage: no reply | note co shows \"Application submitted!\" for Network Engineer, Los Angeles, CA / Remote / Hybrid / San Francisco, CA, Information Technology / Full Time Hybrid. | 732",
+   "req": "c1c8aa6d-6fa9-4ffd-ad77-d87d0bb35abc",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "CoreWeave",
+   "role": "Senior Cloud Infrastructure Engineer | req 4734795006 | source feed_d_ats | date 2026-12-10 | url https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006 | Tailored resume: CoreWeave_SeniorCloudInfrastructureEngineer_3e769716_phase732.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Email confirmation: A new email with subject \"Thank you for applying to CoreWeave\" from no-reply@us. | 732",
+   "req": "4734795006",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "CoreWeave",
+   "role": "Software Engineer, Infrastructure Execute | req 4734118006 | source feed_d_ats | date 2026-12-10 | url https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006 | Tailored resume: CoreWeave_SoftwareEngineerInfrastructureExecute_4dc5d720_phase732.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note com) received an email with subject \"Thank you for applying to CoreWeave\" from no-reply@us. | 732",
+   "req": "4734118006",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Robinhood",
+   "role": "Network Engineer | req 8458813 | source feed_b_freehire | date 2026-12-10 | url https://boards.greenhouse.io/robinhood/jobs/8458813 | Tailored resume: Robinhood_NetworkEngineer_7613fe23_phase732.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note io is titled \"Thank you for applying\" and states: \"Thank you for your interest in joining our world-class team at Robinhood!\"",
+   "req": "8458813",
+   "date": "2026-12-10",
    "email_confirmed": false
   }
  ],
@@ -729,6 +754,15 @@
     "link": ""
    },
    {
+    "role": "Louisiana Secretary of State — IT TECHNICAL SPECIALIST 1 or 2 (Network Administrator)",
+    "req": "229279",
+    "parked": "2026-12-09",
+    "deadline": "2026-12-20",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile on NEOGOV sign-in failed 5x across two browser environments (\"Verifying…\" then \"Verification failed. Please try again.\"); further environment move…",
+    "link": "https://www.governmentjobs.com/careers/louisiana/jobs/5572460/it-technical-specialist-1-or-2-network-administrator"
+   },
+   {
     "role": "State of Connecticut DAS — Software Application Developer, Information Technology Analyst 1 (40 Hour)",
     "req": "261203-7603FR-001 (JobAps)",
     "parked": "2026-12-07",
@@ -763,6 +797,15 @@
     "deadline_passed": false,
     "blocker": "Himalayas \"Apply now\" hop redirects to job-seeker sign-up; no Himalayas account held; official invictasoftware.com has no careers page link",
     "link": "https://himalayas.app/companies/invicta-software/jobs/desktop-support-specialist"
+   },
+   {
+    "role": "Comcast — Software Engineer 2, Platform Engineer, AI-SDLC, Freewheel",
+    "req": "R450315",
+    "parked": "2026-12-10",
+    "deadline": "2027-01-22",
+    "deadline_passed": false,
+    "blocker": "password policy: comcast.wd115 reset form requires 16+ chars (upper); universal credential is shorter; saved login also typo'd \"[email]\"",
+    "link": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-2---Platform-Engineer---AI-SDLC---Freewheel_R450315"
    },
    {
     "role": "Praetorian — Offensive Security Engineer",
@@ -819,6 +862,15 @@
     "link": ""
    },
    {
+    "role": "AT&T — Sr Specialist Wireless Cloud Engineer",
+    "req": "R-130984",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault typo: saved login fills \"[email]\" (missing 'a'); Workday rejected; browser refuses to type correct email over filled field",
+    "link": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/USAWABothell--20309-North-Creek-Pkwy---Adm-bothell-720309-N-Creek-Pkwy--Bldg-L/Sr-Specialist-Wireless-Cloud-Engineer_R-130984"
+   },
+   {
     "role": "CACI — Systems Engineer - Monitoring & Operations",
     "req": "1443154450354",
     "parked": "2026-12-09",
@@ -828,15 +880,6 @@
     "link": "https://searchcareers.caci.com/careers/apply?pid=1443154450354"
    },
    {
-    "role": "Genpact — Senior Network Engineer",
-    "req": "4497487104",
-    "parked": "2026-12-09",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "LinkedIn Easy Apply screening question \"How many years of experience do you have in Fortinet?\" — no grounded years figure exists (résumé records only introductory,…",
-    "link": "https://www.linkedin.com/jobs/view/4497487104/"
-   },
-   {
     "role": "Alstom — Network Engineer",
     "req": "464857 (SuccessFactors internal 533548)",
     "parked": "2026-12-09",
@@ -844,6 +887,69 @@
     "deadline_passed": false,
     "blocker": "Account-creation email passcode step — the single permitted code attempt failed (credential service: code for successfactors.eu expired or already used); nothing…",
     "link": "https://jobsearch.alstom.com/job/Pittsburgh-Network-Engineer-PA-15122/1459359433/"
+   },
+   {
+    "role": "CGS Federal — Senior Lead Network Engineer II",
+    "req": "83267ba6-fab9-46c8-a6d4-adacb809c8e5",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Second hCaptcha on Submit: first hCaptcha (drag puzzle) cleared by solver in its one invocation; second Submit click triggered a NEW hCaptcha image-selection challenge…",
+    "link": "https://jobs.lever.co/cgsfederal/83267ba6-fab9-46c8-a6d4-adacb809c8e5/apply"
+   },
+   {
+    "role": "Troon — Infrastructure Analyst",
+    "req": "INFRA038033",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UKG Pro password reset rejects the universal password — \"Password must not contain personal information.\" Saved vault login rejected (\"Invalid email or password\"); reset…",
+    "link": "https://recruiting2.ultipro.com/TRO1001TROO/JobBoard/2b13054b-60bb-410d-9136-e52c1c7d9720/OpportunityDetail?opportunityId=d3e677a5-c313-4d6b-8bd0-5dd941de93db&source=LinkedIn"
+   },
+   {
+    "role": "Air Distribution Technologies — IT Ops Analyst",
+    "req": "ITOPS001995",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UKG Pro password reset rejects the universal password — \"Password must not contain personal information.\" Saved vault login rejected (\"Invalid email or password\"); reset…",
+    "link": "https://airdistribution.rec.pro.ukg.net/AIR1501ADTI/JobBoard/e0c92f4e-2f94-474d-95c7-2d0f178ae3e6/OpportunityDetail?opportunityId=08d5209f-2a68-4c1e-b7e9-8ffb32de0ebe&source=LinkedIn"
+   },
+   {
+    "role": "Regional One Health — IT Technical Administrator - Cloud",
+    "req": "7299 (Paycom job 213470)",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected (\"Error when signing into account\") — same rejection as sibling req 7300 (Dec 2). Reset run twice (1:27 PM + resend 1:33 PM), Paycom showed…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/E208574E271D180B27F578654032D107/jobs/213470"
+   },
+   {
+    "role": "CACI — Business Systems Analyst/ Accounting Operations",
+    "req": "1443154450355 (iCIMS searchcareers.caci.com)",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Terms and Conditions \"I certify...\" checkbox — attestation, Varun-only per Dec 7 ruling; form fully filled, submit blocked on that single checkbox",
+    "link": "https://searchcareers.caci.com/careers/apply?pid=1443154450355"
+   },
+   {
+    "role": "Hawaii Pacific Health — Business Systems Analyst - IT",
+    "req": "34964 (Infor CloudSuite)",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No candidate account under [email] in the Infor tenant — 2 password-reset requests produced no email; saved vault login rejected; account creation unavailable to the…",
+    "link": "https://hawaiipacifichealth.jobs/honolulu-hi/business-systems-analyst-it/088CE67036C14490BB8A325679347A06/job/"
+   },
+   {
+    "role": "Comcast — Data Production Reliability Engineer II",
+    "req": "R447167 (Workday comcast.wd115.myworkdayjobs.com)",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday password policy: reset form requires a 16+ character password (uppercase, lowercase, numeric, special); the saved vault password is shorter and cannot be set.…",
+    "link": "https://jobs.comcast.com/job/philadelphia/data-production-reliability-engineer-ii/45483/104356203040"
    },
    {
     "role": "Virtual Service Operations — Network Field Engineer",
@@ -3600,15 +3706,6 @@
     "link": "https://boards.greenhouse.io/robinhood/jobs/8077370"
    },
    {
-    "role": "Elior North America — Network Analyst",
-    "req": "44139 (SuccessFactors EU)",
-    "parked": "2026-10-30",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for career2.successfactors.eu; detached run cannot enter the universal job-portal credential at the \"Career…",
-    "link": "https://career2.successfactors.eu/careers?company=eliordata"
-   },
-   {
     "role": "MSP Communications — Network Administrator",
     "req": "n/a (Paycom embedded on mspcagency.com)",
     "parked": "2026-10-30",
@@ -3863,6 +3960,51 @@
     "link": "https://trimblecareers.trimble.com/embedded-systems-security-engineer/job/R58605"
    },
    {
+    "role": "Nebius — Data Center Critical Facilities Engineer",
+    "req": "5056571101",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile checkbox unresponsive — solver invoked once, 3 clicks by different means, checkbox stayed empty, no spinner Same silent Turnstile failure pattern as…",
+    "link": "https://careers.nebius.com/job?gh_jid=5056571101"
+   },
+   {
+    "role": "IQ Fiber — NOC Technician NOC Technician",
+    "req": "1625df57 (Rippling 707b1c80-fe75-483c-b809-5324ce81f3fe)",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile on Rippling ATS submit: solver invoked once, click 1 \"Verifying…\" then \"Verification failed\" (toast \"Unable to apply. Please try again later\"),…",
+    "link": "https://ats.rippling.com/iqfiber-careers/jobs/707b1c80-fe75-483c-b809-5324ce81f3fe/apply"
+   },
+   {
+    "role": "LifeShare Network — Cyber Security Analyst",
+    "req": "333799",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Second CAPTCHA on Continue: slider puzzle cleared by solver in its one invocation; a NEW hCaptcha image-grid challenge (\"find ALL objects matching the provided number\")…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/99AFC71A2A51FC72030F3E666D773773/jobs/333799"
+   },
+   {
+    "role": "Digital Promise — Systems & Platform Engineer",
+    "req": "3ddeb46c-c8d1-4f09-90df-711943a38ec6",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Rippling guest application blocked by Cloudflare Turnstile: form FULLY completed twice (resume uploaded FIRST + verified, fields parsed correctly), Turnstile failed 5x…",
+    "link": "https://ats.rippling.com/digital-promise/jobs/3ddeb46c-c8d1-4f09-90df-711943a38ec6/apply?jobBoardSlug=digital-promise&jobId=3ddeb46c-c8d1-4f09-90df-711943a38ec6&step=application"
+   },
+   {
+    "role": "Qu — DevOps Engineer 1",
+    "req": "73bf0c96-e3e8-42ca-820c-01f2360ed78d",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Rippling guest application blocked by Cloudflare Turnstile: form FULLY completed (resume uploaded FIRST + verified, fields parsed; LinkedIn supplied; authorized now Yes,…",
+    "link": "https://ats.rippling.com/qu-careers/jobs/73bf0c96-e3e8-42ca-820c-01f2360ed78d/apply?jobBoardSlug=qu-careers&jobId=73bf0c96-e3e8-42ca-820c-01f2360ed78d&step=application"
+   },
+   {
     "role": "Tennessee Valley Federal Credit Union — Network Administrator I",
     "req": "879772 (Paycom)",
     "parked": "2026-12-08",
@@ -4058,6 +4200,15 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "Amazon 10-application limit; dashboard 15:28 ET shows \"Active (11+)\", \"Showing 1 - 10 of 11+ applications\"; nothing filled, nothing uploaded, nothing withdrawn",
+    "link": ""
+   },
+   {
+    "role": "Symbotic — Supervisor, Technical Support",
+    "req": "R6233-1 (Workday symbotic.wd1.myworkdayjobs.com)",
+    "parked": "2026-12-03",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday portal down 15:43 ET — maintenance page \"Workday is currently unavailable.\" / \"We are experiencing a service interruption.\"; no résumé uploaded, no form filled",
     "link": ""
    },
    {
@@ -8212,15 +8363,6 @@
     "link": "https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Jacksonville-FL-Office/Network-Operations-Control-Center-Technician-II_JR102718"
    },
    {
-    "role": "Dexory — Connectivity Engineer",
-    "req": "LinkedIn 4489600327 / Greenhouse 5019481101",
-    "parked": "2026-11-11",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "File-upload approval prompt declined by the user at LinkedIn Easy Apply step 2 of 4 (Resume); tailored resume Dexory_Connectivity_Engineer_phase590.pdf NOT attached;…",
-    "link": ""
-   },
-   {
     "role": "Ingles Markets — Network Engineer",
     "req": "Req 33330 (SuccessFactors)",
     "parked": "2026-11-11",
@@ -8363,6 +8505,15 @@
     "deadline_passed": false,
     "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for siemens.com; detached run cannot enter the universal job-portal credential on the registration password step…",
     "link": "https://jobs.siemens.com/en_US/externaljobs/Register?folderId=527362"
+   },
+   {
+    "role": "Elior North America — Network Analyst",
+    "req": "44139 (SuccessFactors EU)",
+    "parked": "2026-10-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE: no saved Secure Vault login for career2.successfactors.eu; detached run cannot enter the universal job-portal credential at the \"Career…",
+    "link": "https://career2.successfactors.eu/careers?company=eliordata"
    },
    {
     "role": "Singing River Health System — Cybersecurity Administrator",
@@ -8762,6 +8913,6 @@
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-11-18 — Easy Apply and general Apply under the same gates. 8 roles staged from the latest batch, applies start one at a time.",
-  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 164 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
+  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 169 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
