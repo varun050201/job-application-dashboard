@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-10 14:29 ET",
+ "generated_at_et": "2026-12-10 18:29 ET",
  "summary": {
-  "total_submitted_ledger": 1619,
-  "today_submitted": 12,
+  "total_submitted_ledger": 1625,
+  "today_submitted": 18,
   "backfill_count": 169,
-  "human_gate": 369,
+  "human_gate": 382,
   "watch_reset": 0,
-  "pipeline_owned": 117,
+  "pipeline_owned": 114,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
-  "closed": 175,
-  "registry_rows": 926
+  "closed": 178,
+  "registry_rows": 939
  },
  "daily": [
   {
@@ -613,7 +613,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 12
+   "count": 18
   }
  ],
  "today": [
@@ -700,72 +700,137 @@
    "req": "REQ001083",
    "date": "2026-12-10",
    "email_confirmed": false
+  },
+  {
+   "company": "Arakÿta",
+   "role": "System Engineer | req 4499696374 | job_id 23ea8a5b726b5a15 | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4499696374/ | Tailored resume: Arakyta_SystemEngineer_23ea8a5b_phase733.pdf | unheld_skills_added: server administration, cloud infrastructure, virtualization, NIST compliance, disaster recovery, backups, system maintenance, managed IT services, help desk, project planning | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: Easy Apply dialog \"Your application was sent to Arakÿta!\" and job page \"Application status",
+   "req": "4499696374",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Lucid Software",
+   "role": "Sr. Security Assurance Analyst",
+   "req": "6285326004",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "TerraFirma",
+   "role": "Cybersecurity Engineer | req 859725e8-03b7-4055-b612-7a1ae721e7a0 | job_id 0910c14e2fb91e9c | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/terrafirma-inc/859725e8-03b7-4055-b612-7a1ae721e7a0 | Tailored resume: TerraFirma_CybersecurityEngineer_0910c14e_phase735.pdf | unheld_skills_added: secure boot, code signing, PKI, hardware roots of trust, signed updates, device certificates, embedded systems, RTOS, secure networking, encrypted connectivity, applied cryptography, key management, identity and access management, certificate management, threat modeling, fleet remediation | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Success",
+   "req": "859725e8-03b7-4055-b612-7a1ae721e7a0",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "tonies",
+   "role": "Integration Specialist - iPaaS & Enterprise Systems | req 2d4b3766-6b4b-40b1-81e7-4aaeea2a41a4 | job_id 64685ed18afbf80d | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/tonies/2d4b3766-6b4b-40b1-81e7-4aaeea2a41a4 | Tailored resume: tonies_IntegrationSpecialistIPaaSEnterpriseSystems_64685ed1_phase735.pdf | unheld_skills_added: Celigo iPaaS, iPaaS architecture, integration flows, field mapping, data transformations, API connectors, REST APIs, SOAP APIs, webhooks, SFTP, ERP systems, NetSuite, Salesforce, Shopify, 3PL logistics, JavaScript, JSON, XML | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Application Received",
+   "req": "2d4b3766-6b4b-40b1-81e7-4aaeea2a41a4",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Numeral",
+   "role": "GTM Systems Engineer | req c99ebb1f-d2de-446b-bda6-eaa991ed877d | job_id 4f94f93c | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/numeral/c99ebb1f-d2de-446b-bda6-eaa991ed877d | Tailored resume: Numeral_GTMSystemsEngineer_4f94f93c_phase735.pdf | unheld_skills_added: Salesforce administration, Salesforce configuration, revenue operations, GTM systems, enterprise Salesforce instances, data structure design, permission management, system integrations, data flows, billing integrations, finance integrations, API integrations, data modeling, AI agents, agentic workflows | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Thanks for applying!\" page",
+   "req": "c99ebb1f-d2de-446b-bda6-eaa991ed877d",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "WHOOP",
+   "role": "Security Analyst | req 7f5cc7fe-c18e-4296-b3d7-80d0b7d8414f | job_id 4f84e89e | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/whoop/7f5cc7fe-c18e-4296-b3d7-80d0b7d8414f | Tailored resume: WHOOP_SecurityAnalyst_4f84e89e_phase735.pdf | unheld_skills_added: security event investigation, threat hunting, threat intelligence, phishing simulation, vulnerability management, SIEM platforms, endpoint detection and response, cloud logging, SaaS security monitoring, identity systems, detection coverage, AI-enabled security tools, MITRE ATT&CK, digital risk monitoring | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Success\" page",
+   "req": "7f5cc7fe-c18e-4296-b3d7-80d0b7d8414f",
+   "date": "2026-12-10",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
-  "batch_date": "2026-11-18",
-  "staged_count": 8,
+  "batch_date": "2026-12-10",
+  "staged_count": 10,
   "staged": [
    {
-    "company": "Darktrace",
-    "role": "Cyber Infrastructure Engineer",
-    "job_id": "4491454716",
+    "company": "Carter LOGISTEED Logistics, LLC",
+    "role": "System Engineer | req n | job_id 638854807c62ec14 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4500611764/ | note LinkedIn JD fetched in full 2026-12-10",
+    "job_id": "4500611764",
     "apply_type": "—",
-    "date": "2026-11-18"
+    "date": "2026-12-10"
    },
    {
-    "company": "Comcast",
-    "role": "Engineer 2, Network Engineering",
+    "company": "Corewell Health",
+    "role": "Enterprise Network Systems Engineer Associate | req n | job_id f1d74120dd49fa88 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4499638262/ | note LinkedIn JD fetched in full 2026-12-10",
+    "job_id": "4499638262",
+    "apply_type": "—",
+    "date": "2026-12-10"
+   },
+   {
+    "company": "FlatironDragados",
+    "role": "IT Systems Administrator | req n | job_id f0c653ac3e292819 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4500841648/ | note LinkedIn JD fetched in full 2026-12-10",
+    "job_id": "4500841648",
+    "apply_type": "—",
+    "date": "2026-12-10"
+   },
+   {
+    "company": "IERUS Technologies Inc",
+    "role": "Systems Administrator | req n | job_id bf2eb78070d1b0a3 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4500469962/ | note LinkedIn JD fetched in full 2026-12-10",
+    "job_id": "4500469962",
+    "apply_type": "—",
+    "date": "2026-12-10"
+   },
+   {
+    "company": "Etched",
+    "role": "Systems Engineer | req n | job_id d85ef3d6222d2fb7 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4484764740/ | note LinkedIn JD fetched in full 2026-12-10",
+    "job_id": "4484764740",
+    "apply_type": "—",
+    "date": "2026-12-10"
+   },
+   {
+    "company": "HMS Products Co",
+    "role": "Junior Systems Engineer | req n | job_id 7373ba783f03698f | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4499733079/ | note LinkedIn JD fetched in full 2026-12-10",
+    "job_id": "4499733079",
+    "apply_type": "—",
+    "date": "2026-12-10"
+   },
+   {
+    "company": "Karman Space & Defense",
+    "role": "Systems Engineer I | req n | job_id 7bd9ae5f90c22d06 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4501041363/ | note LinkedIn JD fetched in full 2026-12-10",
+    "job_id": "4501041363",
+    "apply_type": "—",
+    "date": "2026-12-10"
+   },
+   {
+    "company": "Brooks Automation",
+    "role": "Systems Engineer | req n | job_id 5316d0e41f9273bf | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4491339299/ | note LinkedIn JD fetched in full 2026-12-10",
+    "job_id": "4491339299",
+    "apply_type": "—",
+    "date": "2026-12-10"
+   },
+   {
+    "company": "Vinebrook Technology",
+    "role": "Field Network Engineer | req n | job_id 7232676bc1c68d00 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4489820336/ | note Mirror JD",
+    "job_id": "4489820336",
+    "apply_type": "—",
+    "date": "2026-12-10"
+   },
+   {
+    "company": "New York State Unified Court System",
+    "role": "Network Engineer | req 228980 | job_id c73475d6c1310b19 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://statejobs.ny.gov/employees/vacancyDetailsView.cfm?id=228980 | note Official StateJobsNY Network Systems Series posting",
     "job_id": "",
     "apply_type": "—",
-    "date": "2026-11-18"
-   },
-   {
-    "company": "Agate Software",
-    "role": "Senior Systems Administrator - Hybrid in Okemos, MI [SSA-2026-10]",
-    "job_id": "4477022339",
-    "apply_type": "—",
-    "date": "2026-11-18"
-   },
-   {
-    "company": "GEM Technologies",
-    "role": "Senior Systems & Infrastructure Engineer",
-    "job_id": "4491745278",
-    "apply_type": "—",
-    "date": "2026-11-18"
-   },
-   {
-    "company": "CIeNET Technologies",
-    "role": "AI Infra System Engineer",
-    "job_id": "4491735661",
-    "apply_type": "—",
-    "date": "2026-11-18"
-   },
-   {
-    "company": "KIOXIA America, Inc.",
-    "role": "Data Center Engineer - 2285",
-    "job_id": "4491423647",
-    "apply_type": "—",
-    "date": "2026-11-18"
-   },
-   {
-    "company": "Propelus",
-    "role": "IT Engineer II",
-    "job_id": "4491764099",
-    "apply_type": "—",
-    "date": "2026-11-18"
-   },
-   {
-    "company": "Rigel Pharmaceuticals Inc.",
-    "role": "IT Systems & Cloud Administrator",
-    "job_id": "4475118554",
-    "apply_type": "—",
-    "date": "2026-11-18"
+    "date": "2026-12-10"
    }
   ]
  },
  "queue": {
   "human_gate": [
+   {
+    "role": "Assurant — Cybersecurity Compliance Analyst",
+    "req": "R-116507 (Workday, assurant.wd1.myworkdayjobs.com)",
+    "parked": "2026-12-10",
+    "deadline": "2026-12-13",
+    "deadline_passed": false,
+    "blocker": "Saved vault login REJECTED by Workday (\"You may have entered the wrong email address or password or your account might be locked.\") — vault filled [email] (AP92 typo).…",
+    "link": "https://jobs.assurant.com/en/jobs/job/cybersecurity-compliance-analyst-florida-virtual-r-116507"
+   },
    {
     "role": "Florida State University — Systems Administrator",
     "req": "63977",
@@ -1008,6 +1073,114 @@
     "deadline_passed": false,
     "blocker": "Fully completed except the required \"I certify\" attestation — after pressing \"Submit application\" once, the form returned inline validation on that final question only…",
     "link": "https://job-boards.greenhouse.io/surgerypartners/jobs/4531617009"
+   },
+   {
+    "role": "Strata Clean Energy — System Administrator 3",
+    "req": "4492215678 (UKG Pro, Requisition SYSTE002095)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UKG sign-in rejected the saved login (\"Invalid email or password\"). Autonomous reset ran — reset email arrived 15:11 ET from [email], reset page reached in tab t5 — but…",
+    "link": "https://www.linkedin.com/jobs/view/4492215678/"
+   },
+   {
+    "role": "The Church of Eleven22 — IT Systems Administrator",
+    "req": "4500612530 (Jobvite)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NOT Easy Apply — \"Apply on company website\" via Jobvite. Form fully filled, résumé uploaded FIRST and filename verified; blocked on 3 required fields (two Send…",
+    "link": "https://jobs.jobvite.com/coe22/job/oAjcBfwq/apply"
+   },
+   {
+    "role": "Verizon — Cyber Threat Intelligence Analyst",
+    "req": "R-1104811 (Workday, verizon.wd12.myworkdayjobs.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login rejected (\"You may have entered the wrong email address or password or your account might be locked.\") — vault filled [email] (AP92 typo). Autonomous…",
+    "link": "https://mycareer.verizon.com/jobs/r-1104811/cyber-threat-intelligence-analyst/"
+   },
+   {
+    "role": "Nordstrom — Security Platform Engineer II (Hybrid - Seattle)",
+    "req": "R-903222 (Workday, nordstrom.wd501.myworkdayjobs.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login REJECTED twice by Workday (\"You may have entered the wrong email address or password or your account might be locked.\") — vault filled [email] (AP92…",
+    "link": "https://nordstrom.wd501.myworkdayjobs.com/en-US/nordstrom_careers/job/Seattle-WA/Security-Platform-Engineer-II--Hybrid---Seattle-_R-903222"
+   },
+   {
+    "role": "AmTrust Financial — Business Systems Analyst II",
+    "req": "24313 (iCIMS, careers-amtrustgroup.icims.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "First hCaptcha (pipe-drag puzzle) solved by the captcha solver exactly once (permitted). Saved vault password then REJECTED (\"Wrong username or password\"); autonomous…",
+    "link": "https://careers-amtrustgroup.icims.com/jobs/24313/business-systems-analyst-ii/login"
+   },
+   {
+    "role": "Apple — Software Engineer (Platform Software Engineer), G&A Solutions Engineering (GSE)",
+    "req": "200693547 (AppleAccount, idmsa.apple.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "AppleAccount sign-in required before applying; no saved Secure Vault login for idmsa.apple.com / apple.com for [email] No new Apple ID created, no personal account used,…",
+    "link": "https://jobs.apple.com/en-us/details/200693547/software-engineer-platform-software-engineer-g-a-solutions-engineering-gse"
+   },
+   {
+    "role": "X-energy — Cyber DevSecOps Engineer, IV",
+    "req": "R101453 (Workday, xenergy.wd5.myworkdayjobs.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login REJECTED by Workday (\"You may have entered the wrong email address or password or your account might be locked.\") — vault filled [email] (AP92 typo). A…",
+    "link": "https://xenergy.wd5.myworkdayjobs.com/wday/cxs/xenergy/x-energy/job/cyber-devsecops-engineer--iv_r101453"
+   },
+   {
+    "role": "Relatient — Information Security Analyst",
+    "req": "4719865 (Paylocity, recruiting.paylocity.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked on Step 1 of 4: \"Next Step\" disabled because Work History 2 (HCL Technologies, Network Engineer, Hyderabad, May 2021-Aug 2022) requires Address Line 1 + Postal…",
+    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4719865"
+   },
+   {
+    "role": "YUM — Sr. IT Security Analyst I",
+    "req": "5721 (Oracle HCM, eczd.fa.us2.oraclecloud.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "First Yum code sent 17:43 EST, 10-min expiry; protected-entry returned \"code unavailable for this step\" after expiry; no code entered, VERIFY never clicked; resume not…",
+    "link": "https://jobs.yum.com/jobs/general/louisville-ky-united-states/sr-it-security-analyst-i/5721"
+   },
+   {
+    "role": "MTE — Systems Administrator",
+    "req": "1345470 (ApplicantPool, mtemc.applicantpool.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No saved vault login for applicantpool.com; email-verification flow used. Code sent 17:46 EST; protected-entry token issued but code-entry returned \"code unavailable for…",
+    "link": "https://mtemc.applicantpool.com/jobs/1345470"
+   },
+   {
+    "role": "Brown Brothers Harriman — Cyber Detection Engineer",
+    "req": "73745 (Workday, bbh.wd5.myworkdayjobs.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked at step 5 of 7 (Voluntary Disclosures): Terms and Conditions checkbox is mandatory and states verbatim \"I certify that all the information I have provided to BBH…",
+    "link": "https://bbh.wd5.myworkdayjobs.com/en-US/bbh/job/Jersey-City/Cyber-Detection-Engineer_73745-1"
+   },
+   {
+    "role": "CSC — Senior CyberSecurity Engineer",
+    "req": "17696 (Oracle HCM, hczw.fa.us2.oraclecloud.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked at step 4 of 4 (More About You): E-Signature section requires typing a Full Name to certify \"the information I have provided on this application and its…",
+    "link": "https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/17696/"
    },
    {
     "role": "CACI — Systems Engineer - Monitoring & Operations",
@@ -4234,15 +4407,6 @@
     "link": ""
    },
    {
-    "role": "Valsoft Corporation — Cloud Engineer - Remote - US",
-    "req": "kgNWQkpbenXVcUFc6x3Ew3 (Workable)",
-    "parked": "2026-12-07",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Cloudflare Turnstile blocked at Submit — solver attempted exactly once (5 approaches, all failed; widget \"Verification failed\" + red banner). Form fully filled, résumé…",
-    "link": "https://jobs.workable.com/view/kgNWQkpbenXVcUFc6x3Ew3/cloud-engineer---remote---us-in-united-states-at-valsoft-corporation"
-   },
-   {
     "role": "Nebius — L3 Support Engineer, Data Center Infrastructure (New Jersey, Vineland, onsite)",
     "req": "4990044101 (Greenhouse)",
     "parked": "2026-12-07",
@@ -4747,15 +4911,6 @@
     "link": ""
    },
    {
-    "role": "Nebius — Senior Network Engineer",
-    "req": "4817202101 (Greenhouse)",
-    "parked": "2026-11-23",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Cloudflare Turnstile verification FAILED on the single allowed solver attempt (\"Verification failed\", ~16:28 ET); form fully filled + tailored résumé uploaded, NOT…",
-    "link": "https://careers.nebius.com/?gh_jid=4817202101"
-   },
-   {
     "role": "ByteDance — Infrastructure Delivery Engineer Graduate (Server Delivery) - 2027 Start",
     "req": "Job Code A05264 (joinbytedance.com)",
     "parked": "2026-11-23",
@@ -5132,15 +5287,6 @@
     "deadline_passed": true,
     "blocker": "UKG login rejected; reset requested ~3:45 PM ET, no reset email arrived. Closes Dec 5, 2026 - time-sensitive. Manual: Varun creates the account himself or taps a later…",
     "link": "https://SAGCHIP.rec.pro.ukg.net/sag1008scit/JobBoard/3125842b-c887-4ea3-97b4-d99a01a92a53/OpportunityDetail?opportunityId=4d7fcf04-450f-41a1-97e2-051b029cb1ce"
-   },
-   {
-    "role": "City of Friendswood — IT Senior Systems & Network Administrator",
-    "req": "ApplicantPro 4280957 (LinkedIn 4493373958)",
-    "parked": "2026-11-23",
-    "deadline": "2026-12-09",
-    "deadline_passed": true,
-    "blocker": "Direct route verified via the City's official site (no Adzuna). Email-verification gate: first code 13:29:49 ET (Gmail 1a209abe561f08d8) treated as expired; Resend 13:38…",
-    "link": "https://cifriendswoodtx.applicantpro.com/jobs/4280957"
    }
   ],
   "quota": [
@@ -7584,6 +7730,15 @@
     "link": ""
    },
    {
+    "role": "Valsoft Corporation — Cloud Engineer - Remote - US",
+    "req": "kgNWQkpbenXVcUFc6x3Ew3 (Workable)",
+    "parked": "2026-12-07",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile blocked at Submit — solver attempted exactly once (5 approaches, all failed; widget \"Verification failed\" + red banner). Form fully filled, résumé…",
+    "link": "https://jobs.workable.com/view/kgNWQkpbenXVcUFc6x3Ew3/cloud-engineer---remote---us-in-united-states-at-valsoft-corporation"
+   },
+   {
     "role": "AGS — Technical Operations Specialist",
     "req": "4620253",
     "parked": "2026-12-06",
@@ -8059,6 +8214,15 @@
     "deadline_passed": false,
     "blocker": "Saved Paycom login REJECTED (\"Error when signing into account\"), never retried; hCaptcha on sign-in modal CLEARED by bot-challenge specialist (drag-letter rounds, then…",
     "link": ""
+   },
+   {
+    "role": "Nebius — Senior Network Engineer",
+    "req": "4817202101 (Greenhouse)",
+    "parked": "2026-11-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile verification FAILED on the single allowed solver attempt (\"Verification failed\", ~16:28 ET); form fully filled + tailored résumé uploaded, NOT…",
+    "link": "https://careers.nebius.com/?gh_jid=4817202101"
    },
    {
     "role": "City of Bixby — Network Engineer",
@@ -9103,6 +9267,15 @@
     "deadline_passed": true,
     "blocker": "12:00 attempt: saved vault login rejected 4 times; vault username mistyped [email]; reset failed server-side (\"Failed to initiate password reset, please contact…",
     "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007"
+   },
+   {
+    "role": "City of Friendswood — IT Senior Systems & Network Administrator",
+    "req": "ApplicantPro 4280957 (LinkedIn 4493373958)",
+    "parked": "2026-11-23",
+    "deadline": "2026-12-09",
+    "deadline_passed": true,
+    "blocker": "Direct route verified via the City's official site (no Adzuna). Email-verification gate: first code 13:29:49 ET (Gmail 1a209abe561f08d8) treated as expired; Resend 13:38…",
+    "link": "https://cifriendswoodtx.applicantpro.com/jobs/4280957"
    }
   ],
   "superseded": [
@@ -9123,7 +9296,7 @@
   "Ledger submission counts are the verified floor: some run reports claimed more on certain days than ever got ledger lines.",
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
-  "LinkedIn (Feed C) is live as a second apply channel since 2026-11-18 — Easy Apply and general Apply under the same gates. 8 roles staged from the latest batch, applies start one at a time.",
+  "LinkedIn (Feed C) is live as a second apply channel since 2026-12-10 — Easy Apply and general Apply under the same gates. 10 roles staged from the latest batch, applies start one at a time.",
   "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 169 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
