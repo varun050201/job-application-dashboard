@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-11 09:32 ET",
+ "generated_at_et": "2026-12-11 12:12 ET",
  "summary": {
-  "total_submitted_ledger": 1632,
-  "today_submitted": 1,
+  "total_submitted_ledger": 1643,
+  "today_submitted": 12,
   "backfill_count": 169,
-  "human_gate": 393,
+  "human_gate": 389,
   "watch_reset": 0,
-  "pipeline_owned": 119,
+  "pipeline_owned": 118,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
-  "closed": 179,
-  "registry_rows": 956
+  "closed": 187,
+  "registry_rows": 959
  },
  "daily": [
   {
@@ -617,7 +617,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 1
+   "count": 12
   }
  ],
  "today": [
@@ -625,6 +625,83 @@
    "company": "Genpact",
    "role": "Senior Network Engineer | req 4497487104 | source browser-task | date 2026-12-11 | url https://www.linkedin.com/jobs/view/4497487104/ | Tailored resume: Genpact_Senior_Network_Engineer_4c89cb36_phase727.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Exact confirmation on job page after submit: \"Application status",
    "req": "4497487104",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "Coinbase",
+   "role": "Site Reliability Engineer | req 8460910 | source Greenhouse | date 2026-12-11 | url https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910 | Tailored resume: Coinbase_SiteReliabilityEngineer_803eec91_phase732.pdf | unheld_skills_added: endpoint management platforms, Jamf, FleetDM, Intune, macOS fleet management, ChromeOS device management, Google Workspace administration, device hardening, software deployment, configuration management | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Main-chat completion of Dec 10 park per Varun OTP rule; code read from signed-in Gmail in same Chrome session, entered once, confirmation page verified 10:37 ET | phase732",
+   "req": "8460910",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "YUM Brands",
+   "role": "Sr. IT Security Analyst I | req 5721 | source Oracle HCM | date 2026-12-11 | url https://jobs.yum.com/jobs/general/louisville-ky-united-states/sr-it-security-analyst-i/5721 | Tailored resume: YUM_SrITSecurityAnalystI_91e98546_phase735.pdf | unheld_skills_added: third-party risk management, vendor risk assessment, residual risk, risk acceptance, risk escalation, compensating controls, vendor intake, supplier risk, GRC platforms, TPRM workflows, enterprise risk management, NIST CSF, regulatory requirements, security contracts, AI-assisted automation, generative AI tools, data integrations, approval workflows, assessment SLAs, continuous monitoring | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Main-chat completion of Dec 10 park; code via Gmail in Chrome accepted, typed-name E-Signature entered per Varun direct authorization Dec 11, status Under Consideration | phase735",
+   "req": "5721",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "Middle Tennessee Electric",
+   "role": "Systems Administrator | req 1345470 | source ApplicantPool | date 2026-12-11 | url https://mtemc.applicantpool.com/jobs/1345470 | Tailored resume: MTE_SystemsAdministrator_d9f8a4db_phase735.pdf | unheld_skills_added: virtualization, cloud infrastructure, storage technologies, disaster recovery, Azure, AWS, VMware, Nutanix, Veeam, Windows Server, hybrid cloud, cloud integrations, multi-server environments | ats: ApplicantPool | first_response_at: | outcome_stage: no reply | note Main-chat completion of Dec 10 park; code via Gmail in Chrome accepted, Applicant Statement ticked + typed-name signature per Varun standing authorization Dec 11, confirmation Application Submitted Successfully | phase735",
+   "req": "1345470",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mondelēz International",
+   "role": "Security Infrastructure Engineer | req R-182550 | source Workday | date 2026-12-11 | url https://www.mondelezinternational.com/careers/jobs/job?jobid=R-182550&jobtitle=Security+Infrastructure+Engineer | Tailored resume: Mondelez_SecurityInfrastructureEngineer_901abc89_phase735.pdf | unheld_skills_added: security platforms, API integrations, vulnerability management, AWS CLI, Docker, Bash, PowerShell, security governance, security awareness, security architecture, security roadmaps, security strategies, certificate management | ats: Workday | first_response_at: | outcome_stage: no reply | note Main-chat completion of Dec 10 park; draft resumed, certify checkbox ticked + Self Identify signed per Varun standing authorization Dec 11, status In Process | phase735",
+   "req": "R-182550",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "CACI",
+   "role": "Business Systems Analyst / Accounting Operations | req 1443154450355 | source CACI careers | date 2026-12-11 | url https://searchcareers.caci.com/careers/job/1443154450355 | Tailored resume: CACI_Business_Systems_Analyst_Accounting_9bda79f6_phase731.pdf | unheld_skills_added: business requirements, BRDs, functional specifications, process flows, user stories, requirements workshops, Momentum Financials, General Ledger, Accounts Payable, Financial Reporting, month-end close, UAT, test plans, test scripts, defect management, process improvement, internal controls, audit support, compliance reviews, SDLC, Agile, Waterfall | ats: Eightfold | first_response_at: | outcome_stage: no reply | note Main-chat completion of Dec 9 park via guest application, no sign-in card used; consent checkbox ticked per Varun standing authorization Dec 11, confirmation Your application is submitted | phase731",
+   "req": "1443154450355",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "Pizza Hut",
+   "role": "Application Security Engineer | req 5606 | source Oracle HCM | date 2026-12-11 | url https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5606 | Tailored resume: PizzaHut_ApplicationSecurityEngineer_b3ad1600_phase732.pdf | unheld_skills_added: vulnerability management, secure software development, cybersecurity | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Main-chat completion of Dec 10 park; fresh code read from Gmail tab in Chrome and typed manually, e-signature typed per Varun standing authorization Dec 11, status Under Consideration | phase732",
+   "req": "5606",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "CSC",
+   "role": "Senior CyberSecurity Engineer | req [zip] | source Oracle HCM | date 2026-12-11 | url https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/17696/ | Tailored resume: CSC_SeniorCyberSecurityEngineer_ac07bfb5_phase735.pdf | unheld_skills_added: CI security, Azure DevOps, GitHub Actions, policy-as-code, secret scanning, container image scanning, SAST, Kubernetes, Red Hat OpenShift, CNAPP, container security, pod security, image provenance, cluster hardening, vulnerability assessment, vulnerability triage, CVSS, DAST, penetration testing, PowerShell, API integrations, OWASP Top 10 | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Main-chat completion of Dec 10 park; code read from Gmail tab in Chrome, typed-name E-Signature per Varun standing authorization Dec 11, status Under Consideration | phase735",
+   "req": "17696",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "Blue Sea Dental LLC",
+   "role": "Network Specialist | req 4722567 | source Paylocity | date 2026-12-11 | url https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4722567 | Tailored resume: EsteroBayDental_NetworkSpecialist_f64fec75_phase732.pdf | unheld_skills_added: Windows Server, Windows workstations, dental practice management software, digital dental imaging, healthcare IT, third-party software integrations, VoIP phone systems | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Main-chat completion of Dec 10 park; acknowledgement checkbox ticked per Varun standing authorization Dec 11, confirmation Your application has been received | phase732",
+   "req": "4722567",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "WithCoverage",
+   "role": "Offensive Security Engineer | req 4529052009 | source Greenhouse | date 2026-12-11 | url https://job-boards.greenhouse.io/withcoverage/jobs/4529052009 | Tailored resume: WithCoverage_OffensiveSecurityEngineer_9c2af774_phase738.pdf | unheld_skills_added: penetration testing, vulnerability discovery, adversary simulation, application security, API security, social engineering, reverse engineering, agentic systems, LLM tooling, Kubernetes | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation Thank you for applying, application received; Greenhouse email security code entered once protected | 738",
+   "req": "4529052009",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "Alo",
+   "role": "SOC Analyst | req 6281137004 | source Greenhouse | date 2026-12-11 | url https://job-boards.greenhouse.io/aloyoga/jobs/6281137004 | Tailored resume: Alo_SOCAnalyst_8a8c511f_phase738.pdf | unheld_skills_added: Exabeam, CrowdStrike Falcon, Vectra, Tines, Obsidian, Netskope, Wiz, SIEM, endpoint detection and response, PowerShell | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation Thank you for applying, application received | 738",
+   "req": "6281137004",
+   "date": "2026-12-11",
+   "email_confirmed": false
+  },
+  {
+   "company": "Protective",
+   "role": "Security GRC Analyst | req b6f427bc-8d82-440e-b7f8-2310f990524e | source Lever | date 2026-12-11 | url https://jobs.lever.co/protective/b6f427bc-8d82-440e-b7f8-2310f990524e | Tailored resume: Protective_SecurityGRCAnalyst_cb241ac6_phase738.pdf | unheld_skills_added: GRC, TPRM, regulatory compliance, risk assessments, audit processes, security awareness, Archer, Power BI, SharePoint, UpGuard | ats: Lever | first_response_at: | outcome_stage: no reply | note confirmation Application submitted; hCaptcha cleared first attempt; comp expectation [zip] | 738",
+   "req": "b6f427bc-8d82-440e-b7f8-2310f990524e",
    "date": "2026-12-11",
    "email_confirmed": false
   }
@@ -886,6 +963,33 @@
     "link": ""
    },
    {
+    "role": "CrowdStrike — Security Compliance Engineer (Remote)",
+    "req": "R29936",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault-typo gmil.com Workday sign-in rejected; reset clicked twice no confirmation; resume ; https:",
+    "link": "https://crowdstrike.wd5.myworkdayjobs.com/CrowdStrikeCareers/job/USA---Remote/Sr-Governance--Risk--and-Compliance-Specialist--Remote-_R29936"
+   },
+   {
+    "role": "Johnson Controls — Autonomous Operations Engineer - Data Centers",
+    "req": "WD30286051",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault-typo gmil.com Workday create-account blocked; resume ; https:",
+    "link": "https://jci.wd5.myworkdayjobs.com/JCI/job/Milwaukee-Wisconsin-United-States-of-America/Autonomous-Operations-Engineer---Data-Centers_WD30286051"
+   },
+   {
+    "role": "iT1 — Network Engineer II, ACI",
+    "req": "388541F155",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "required agree-not-to-use-AI attestation; resume ; https:",
+    "link": "https://apply.workable.com/it1/j/388541F155/apply"
+   },
+   {
     "role": "AT&T — Sr Specialist Wireless Cloud Engineer",
     "req": "R-130984",
     "parked": "2026-12-10",
@@ -902,24 +1006,6 @@
     "deadline_passed": false,
     "blocker": "Saved vault login fills \"[email]\" (typo); Workday rejects sign-in. Autonomous reset blocked too: browser refuses the correct email [email] even on the fresh Forgot…",
     "link": "https://equinix.wd1.myworkdayjobs.com/External/job/Dallas/Data-Center-Customer-Operations-Technicians_JR-165205"
-   },
-   {
-    "role": "Blue Sea Dental LLC (Estero Bay Dental) — Network Specialist",
-    "req": "4722567",
-    "parked": "2026-12-10",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Application FULLY filled Steps 1-4 on Paylocity, NOT submitted — final Step 4 Acknowledgement \"By submitting your application you hereby certify that the facts set forth…",
-    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4722567"
-   },
-   {
-    "role": "Coinbase — Site Reliability Engineer",
-    "req": "8460910 (Greenhouse P79074)",
-    "parked": "2026-12-10",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Application FULLY filled on the Greenhouse form, NOT submitted — email-verification code gate: Greenhouse emailed an 8-char security code 10:51 AM ET Dec 10…",
-    "link": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910"
    },
    {
     "role": "Office Practicum — DevOps Engineer",
@@ -956,15 +1042,6 @@
     "deadline_passed": false,
     "blocker": "Workday sign-in failed + reset flow blocked — saved Secure Vault login holds the mistyped email \"[email]\" (gmil, not gmail); Workday rejected it (\"You may have entered…",
     "link": "https://lennar.wd1.myworkdayjobs.com/en-US/Lennar_Jobs/job/Miami%2C-FL-(Job-Posting-Location"
-   },
-   {
-    "role": "Pizza Hut — Application Security Engineer",
-    "req": "5606",
-    "parked": "2026-12-10",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Identity-verification code could not be entered — the code email arrived 13:00:42 ET from the Yum! portal to [email] and a protected code token was issued, but when…",
-    "link": "https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5606"
    },
    {
     "role": "Waupaca Foundry — IT Systems Engineer",
@@ -1057,15 +1134,6 @@
     "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4719865"
    },
    {
-    "role": "YUM — Sr. IT Security Analyst I",
-    "req": "5721 (Oracle HCM, eczd.fa.us2.oraclecloud.com)",
-    "parked": "2026-12-10",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "First Yum code sent 17:43 EST, 10-min expiry; protected-entry returned \"code unavailable for this step\" after expiry; no code entered, VERIFY never clicked; resume not…",
-    "link": "https://jobs.yum.com/jobs/general/louisville-ky-united-states/sr-it-security-analyst-i/5721"
-   },
-   {
     "role": "MTE — Systems Administrator",
     "req": "1345470 (ApplicantPool, mtemc.applicantpool.com)",
     "parked": "2026-12-10",
@@ -1082,24 +1150,6 @@
     "deadline_passed": false,
     "blocker": "Parked at step 5 of 7 (Voluntary Disclosures): Terms and Conditions checkbox is mandatory and states verbatim \"I certify that all the information I have provided to BBH…",
     "link": "https://bbh.wd5.myworkdayjobs.com/en-US/bbh/job/Jersey-City/Cyber-Detection-Engineer_73745-1"
-   },
-   {
-    "role": "CSC — Senior CyberSecurity Engineer",
-    "req": "17696 (Oracle HCM, hczw.fa.us2.oraclecloud.com)",
-    "parked": "2026-12-10",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Parked at step 4 of 4 (More About You): E-Signature section requires typing a Full Name to certify \"the information I have provided on this application and its…",
-    "link": "https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/17696/"
-   },
-   {
-    "role": "Mondelēz — Security Infrastructure Engineer",
-    "req": "R-182550 (Workday, wd3.myworkdaysite.com)",
-    "parked": "2026-12-10",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Parked at step 6 of 8 (Voluntary Disclosures): Terms and Conditions checkbox begins \"I certify that the information given on this application is true and complete.\" Per…",
-    "link": "https://www.mondelezinternational.com/careers/jobs/job?jobid=R-182550&jobtitle=Security+Infrastructure+Engineer"
    },
    {
     "role": "Focus Technology — Network Engineer (Boston)",
@@ -1226,15 +1276,6 @@
     "deadline_passed": false,
     "blocker": "Saved vault login rejected (\"Error when signing into account\") — same rejection as sibling req 7300 (Dec 2). Reset run twice (1:27 PM + resend 1:33 PM), Paycom showed…",
     "link": "https://www.paycomonline.net/v4/ats/web.php/portal/E208574E271D180B27F578654032D107/jobs/213470"
-   },
-   {
-    "role": "CACI — Business Systems Analyst/ Accounting Operations",
-    "req": "1443154450355 (iCIMS searchcareers.caci.com)",
-    "parked": "2026-12-09",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Terms and Conditions \"I certify...\" checkbox — attestation, Varun-only per Dec 7 ruling; form fully filled, submit blocked on that single checkbox",
-    "link": "https://searchcareers.caci.com/careers/apply?pid=1443154450355"
    },
    {
     "role": "Hawaii Pacific Health — Business Systems Analyst - IT",
@@ -4279,15 +4320,6 @@
     "deadline_passed": false,
     "blocker": "Cloudflare Turnstile: one solver attempt failed (checkbox returned unchecked); form fully filled + resume attached on retained tab, NOT submitted. Privacy-policy Yes was…",
     "link": "https://careers.nebius.com/job?gh_jid=5072917101"
-   },
-   {
-    "role": "Blue Sea Dental LLC (Estero Bay Dental) — Network Specialist",
-    "req": "4722567 (Paylocity)",
-    "parked": "2026-12-11",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "Final attestation checkbox Varun-only; form filled steps 1-4 on retained tab, resume attached, NOT submitted; reference placeholders need review",
-    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4722567"
    },
    {
     "role": "Partners In Health — IT Systems Administrator",
@@ -7766,6 +7798,69 @@
     "link": ""
    },
    {
+    "role": "Blue Sea Dental LLC (Estero Bay Dental) — Network Specialist",
+    "req": "4722567 (Paylocity)",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Final attestation checkbox Varun-only; form filled steps 1-4 on retained tab, resume attached, NOT submitted; reference placeholders need review",
+    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4722567"
+   },
+   {
+    "role": "Blue Sea Dental LLC (Estero Bay Dental) — Network Specialist",
+    "req": "4722567",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Application FULLY filled Steps 1-4 on Paylocity, NOT submitted — final Step 4 Acknowledgement \"By submitting your application you hereby certify that the facts set forth…",
+    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4722567"
+   },
+   {
+    "role": "Coinbase — Site Reliability Engineer",
+    "req": "8460910 (Greenhouse P79074)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Application FULLY filled on the Greenhouse form, NOT submitted — email-verification code gate: Greenhouse emailed an 8-char security code 10:51 AM ET Dec 10…",
+    "link": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910"
+   },
+   {
+    "role": "Pizza Hut — Application Security Engineer",
+    "req": "5606",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Identity-verification code could not be entered — the code email arrived 13:00:42 ET from the Yum! portal to [email] and a protected code token was issued, but when…",
+    "link": "https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5606"
+   },
+   {
+    "role": "YUM — Sr. IT Security Analyst I",
+    "req": "5721 (Oracle HCM, eczd.fa.us2.oraclecloud.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "First Yum code sent 17:43 EST, 10-min expiry; protected-entry returned \"code unavailable for this step\" after expiry; no code entered, VERIFY never clicked; resume not…",
+    "link": "https://jobs.yum.com/jobs/general/louisville-ky-united-states/sr-it-security-analyst-i/5721"
+   },
+   {
+    "role": "CSC — Senior CyberSecurity Engineer",
+    "req": "17696 (Oracle HCM, hczw.fa.us2.oraclecloud.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked at step 4 of 4 (More About You): E-Signature section requires typing a Full Name to certify \"the information I have provided on this application and its…",
+    "link": "https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/17696/"
+   },
+   {
+    "role": "Mondelēz — Security Infrastructure Engineer",
+    "req": "R-182550 (Workday, wd3.myworkdaysite.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked at step 6 of 8 (Voluntary Disclosures): Terms and Conditions checkbox begins \"I certify that the information given on this application is true and complete.\" Per…",
+    "link": "https://www.mondelezinternational.com/careers/jobs/job?jobid=R-182550&jobtitle=Security+Infrastructure+Engineer"
+   },
+   {
     "role": "Genpact — Senior Network Engineer",
     "req": "4497487104",
     "parked": "2026-12-09",
@@ -7773,6 +7868,15 @@
     "deadline_passed": false,
     "blocker": "LinkedIn Easy Apply screening question \"How many years of experience do you have in Fortinet?\" — no grounded years figure exists (résumé records only introductory,…",
     "link": "https://www.linkedin.com/jobs/view/4497487104/"
+   },
+   {
+    "role": "CACI — Business Systems Analyst/ Accounting Operations",
+    "req": "1443154450355 (iCIMS searchcareers.caci.com)",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Terms and Conditions \"I certify...\" checkbox — attestation, Varun-only per Dec 7 ruling; form fully filled, submit blocked on that single checkbox",
+    "link": "https://searchcareers.caci.com/careers/apply?pid=1443154450355"
    },
    {
     "role": "Valsoft Corporation — Cloud Engineer - Remote - US",
