@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-10 21:34 ET",
+ "generated_at_et": "2026-12-11 09:32 ET",
  "summary": {
-  "total_submitted_ledger": 1631,
-  "today_submitted": 24,
+  "total_submitted_ledger": 1632,
+  "today_submitted": 1,
   "backfill_count": 169,
   "human_gate": 393,
   "watch_reset": 0,
-  "pipeline_owned": 114,
+  "pipeline_owned": 119,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
-  "closed": 178,
-  "registry_rows": 950
+  "closed": 179,
+  "registry_rows": 956
  },
  "daily": [
   {
@@ -614,175 +614,18 @@
   {
    "date": "2026-12-10",
    "count": 24
+  },
+  {
+   "date": "2026-12-11",
+   "count": 1
   }
  ],
  "today": [
   {
-   "company": "Assort Health",
-   "role": "Senior Software Engineer, Infrastructure | req 55c7ec8a-1404-42d6-84cc-cef9ee0cc88d | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/assorthealth/55c7ec8a-1404-42d6-84cc-cef9ee0cc88d/application | Tailored resume: AssortHealth_SeniorSoftwareEngineerInfrastructure_35106d02_phase732.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note com> at 9:50 AM, Dec 10, 2026: \"Hi Varun, Thank you for applying for the Senior Software Engineer, Infrastructure role at Assort Health! We appreciate your interest in joining the team. | 732",
-   "req": "55c7ec8a-1404-42d6-84cc-cef9ee0cc88d",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "CGS Federal",
-   "role": "Network Engineer | req c1c8aa6d-6fa9-4ffd-ad77-d87d0bb35abc | source feed_b_freehire | date 2026-12-10 | url https://jobs.lever.co/cgsfederal/c1c8aa6d-6fa9-4ffd-ad77-d87d0bb35abc | Tailored resume: CGSFederal_NetworkEngineer_44284919_phase732.pdf | unheld_skills_added: none | ats: Lever | first_response_at: | outcome_stage: no reply | note co shows \"Application submitted!\" for Network Engineer, Los Angeles, CA / Remote / Hybrid / San Francisco, CA, Information Technology / Full Time Hybrid. | 732",
-   "req": "c1c8aa6d-6fa9-4ffd-ad77-d87d0bb35abc",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "CoreWeave",
-   "role": "Senior Cloud Infrastructure Engineer | req 4734795006 | source feed_d_ats | date 2026-12-10 | url https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006 | Tailored resume: CoreWeave_SeniorCloudInfrastructureEngineer_3e769716_phase732.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Email confirmation: A new email with subject \"Thank you for applying to CoreWeave\" from no-reply@us. | 732",
-   "req": "4734795006",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "CoreWeave",
-   "role": "Software Engineer, Infrastructure Execute | req 4734118006 | source feed_d_ats | date 2026-12-10 | url https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006 | Tailored resume: CoreWeave_SoftwareEngineerInfrastructureExecute_4dc5d720_phase732.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note com) received an email with subject \"Thank you for applying to CoreWeave\" from no-reply@us. | 732",
-   "req": "4734118006",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Robinhood",
-   "role": "Network Engineer | req 8458813 | source feed_b_freehire | date 2026-12-10 | url https://boards.greenhouse.io/robinhood/jobs/8458813 | Tailored resume: Robinhood_NetworkEngineer_7613fe23_phase732.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note io is titled \"Thank you for applying\" and states: \"Thank you for your interest in joining our world-class team at Robinhood!\"",
-   "req": "8458813",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Lightning AI",
-   "role": "Senior Network Engineer, Edge & Backbone | req 8230246003 | source feed_b_freehire | date 2026-12-10 | url https://job-boards.greenhouse.io/lightningai/jobs/8230246003 | Tailored resume: LightningAI_SeniorNetworkEngineerEdgeBackbone_0111a08c_phase732.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note io[phone] with the heading \"Thank you for applying. | 732",
-   "req": "8230246003",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "12twenty",
-   "role": "Tier 2 Technical Support Specialist | req 4761428005 | source feed_g_himalayas | date 2026-12-10 | url https://job-boards.greenhouse.io/12twenty/jobs/4761428005 | Tailored resume: 12twenty_Tier2TechnicalSupportSpecialist_e7c0e3c7_phase732.pdf | unheld_skills_added: SSO, SAML, API troubleshooting, integration troubleshooting, identity federation, B2B SaaS support, escalation management, technical account management | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: portal \"Thank you for applying. Fully remote within the US. Pay $55,000-$65,000 posted",
-   "req": "4761428005",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "IREN",
-   "role": "Site Reliability Engineer I | req 0e97d927-423b-454c-b488-9e6ba3d5ffa1 | source feed_g_himalayas | date 2026-12-10 | url https://iren.careers.hibob.com/jobs/0e97d927-423b-454c-b488-9e6ba3d5ffa1/apply | Tailored resume: IREN_SiteReliabilityEngineerI_831230fe_phase732.pdf | unheld_skills_added: Nexus switching, RoCE v2, NetBox, hardware site reliability engineering, GPU data center operations, data center hardware diagnostics, production infrastructure operations, data center network operations, Fortinet, network troubleshooting | ats: HiBob | first_response_at: | outcome_stage: no reply | note Confirmation: portal \"Application submitted",
-   "req": "0e97d927-423b-454c-b488-9e6ba3d5ffa1",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "TensorPass",
-   "role": "Security Engineer | req n | source feed_g_himalayas | date 2026-12-10 | url https://tensorpass.app/careers/security-engineer | Tailored resume: TensorPass_SecurityEngineer_470f4801_phase732.pdf | unheld_skills_added: applied cryptography, penetration testing, LLM application security, AI security, wallet security, SDK security, adversarial testing, cryptographic protocols, secure development | ats: TensorPass | first_response_at: | outcome_stage: no reply | note Confirmation email expected at [email] Remote, pay not stated. Role published Dec 9, 2026, valid until Jan 9, 2027. No account needed. | 733",
-   "req": "n",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Standard Motor Products",
-   "role": "IT - Sr. Systems Administrator | req n | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4491175900/ | Tailored resume: StandardMotorProducts_IT-SrSystemsAdministrator_15086bea_phase732.pdf | unheld_skills_added: Azure VNets, hybrid networking, SOX compliance, disaster recovery, business continuity, backup connectivity, Track-IT, VMware, SAN management, voice technologies | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn confirmation dialog \"Your application was sent to Standard Motor Products!\" and job page \"Application status\" / \"Application submitted\" / \"now\". Lewisville TX, on-site, full-time, Mid-Senior level, reposted 2 weeks ago. No req number shown. AZ-900",
-   "req": "n",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Digital Forge Cyber Assurance Group",
-   "role": "Cybersecurity and Compliance Professional | req 743999805694712 | source feed_g_himalayas | date 2026-12-10 | url https://jobs.smartrecruiters.com/DigitalForgeCyberAssuranceGroup/743999805694712-cybersecurity-and-compliance-professional | Tailored resume: DigitalForgeCyberAssuranceGroup_CybersecurityAndComplianceProfessional_c77f7763_phase732.pdf | unheld_skills_added: vulnerability testing, HITRUST, HIPAA, PCI DSS, security audit | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted! Your application for Cybersecurity and Compliance Professional at Digital Forge Cyber Assurance Group has been submitted successfully. SmartRecruiters Easy Apply; resume uploaded FIRST and filename verified on the review page before submitting. No screening, work-auth, sponsorship, or \"How did you hear about us?\" questions asked; no account creation, no code, n | 733",
-   "req": "743999805694712",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "insightsoftware",
-   "role": "Technical Support Engineer | req REQ001083 | source feed_g_himalayas | date 2026-12-10 | url https://magnitudesoftware.wd1.myworkdayjobs.com/External/job/USA---Remote/Technical-Support-Engineer_REQ001083 | Tailored resume: insightsoftware_TechnicalSupportEngineer_4ac56fb0_phase732.pdf | unheld_skills_added: SQL, FTP, data feeds, data management, database querying, file transfer protocols, equity-management platforms, defect triage | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Congratulations! Your application was submitted successfully! Workday application completed; resume uploaded FIRST via Autofill with Resume and verified on the Review page",
-   "req": "REQ001083",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Arakÿta",
-   "role": "System Engineer | req 4499696374 | job_id 23ea8a5b726b5a15 | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4499696374/ | Tailored resume: Arakyta_SystemEngineer_23ea8a5b_phase733.pdf | unheld_skills_added: server administration, cloud infrastructure, virtualization, NIST compliance, disaster recovery, backups, system maintenance, managed IT services, help desk, project planning | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: Easy Apply dialog \"Your application was sent to Arakÿta!\" and job page \"Application status",
-   "req": "4499696374",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Lucid Software",
-   "role": "Sr. Security Assurance Analyst",
-   "req": "6285326004",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "TerraFirma",
-   "role": "Cybersecurity Engineer | req 859725e8-03b7-4055-b612-7a1ae721e7a0 | job_id 0910c14e2fb91e9c | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/terrafirma-inc/859725e8-03b7-4055-b612-7a1ae721e7a0 | Tailored resume: TerraFirma_CybersecurityEngineer_0910c14e_phase735.pdf | unheld_skills_added: secure boot, code signing, PKI, hardware roots of trust, signed updates, device certificates, embedded systems, RTOS, secure networking, encrypted connectivity, applied cryptography, key management, identity and access management, certificate management, threat modeling, fleet remediation | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Success",
-   "req": "859725e8-03b7-4055-b612-7a1ae721e7a0",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "tonies",
-   "role": "Integration Specialist - iPaaS & Enterprise Systems | req 2d4b3766-6b4b-40b1-81e7-4aaeea2a41a4 | job_id 64685ed18afbf80d | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/tonies/2d4b3766-6b4b-40b1-81e7-4aaeea2a41a4 | Tailored resume: tonies_IntegrationSpecialistIPaaSEnterpriseSystems_64685ed1_phase735.pdf | unheld_skills_added: Celigo iPaaS, iPaaS architecture, integration flows, field mapping, data transformations, API connectors, REST APIs, SOAP APIs, webhooks, SFTP, ERP systems, NetSuite, Salesforce, Shopify, 3PL logistics, JavaScript, JSON, XML | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Application Received",
-   "req": "2d4b3766-6b4b-40b1-81e7-4aaeea2a41a4",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Numeral",
-   "role": "GTM Systems Engineer | req c99ebb1f-d2de-446b-bda6-eaa991ed877d | job_id 4f94f93c | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/numeral/c99ebb1f-d2de-446b-bda6-eaa991ed877d | Tailored resume: Numeral_GTMSystemsEngineer_4f94f93c_phase735.pdf | unheld_skills_added: Salesforce administration, Salesforce configuration, revenue operations, GTM systems, enterprise Salesforce instances, data structure design, permission management, system integrations, data flows, billing integrations, finance integrations, API integrations, data modeling, AI agents, agentic workflows | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Thanks for applying!\" page",
-   "req": "c99ebb1f-d2de-446b-bda6-eaa991ed877d",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "WHOOP",
-   "role": "Security Analyst | req 7f5cc7fe-c18e-4296-b3d7-80d0b7d8414f | job_id 4f84e89e | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/whoop/7f5cc7fe-c18e-4296-b3d7-80d0b7d8414f | Tailored resume: WHOOP_SecurityAnalyst_4f84e89e_phase735.pdf | unheld_skills_added: security event investigation, threat hunting, threat intelligence, phishing simulation, vulnerability management, SIEM platforms, endpoint detection and response, cloud logging, SaaS security monitoring, identity systems, detection coverage, AI-enabled security tools, MITRE ATT&CK, digital risk monitoring | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Success\" page",
-   "req": "7f5cc7fe-c18e-4296-b3d7-80d0b7d8414f",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Mangomint",
-   "role": "DevOps Engineer | req fdc2835c-7dd4-4bbe-b39a-b297c2530492 | job_id 5b668f79484d82dc | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492/application | Tailored resume: Mangomint_DevOpsEngineer_5b668f79_phase735.pdf | unheld_skills_added: AWS, AWS Lambda, Amazon SQS, Amazon RDS, EC2, PostgreSQL, REST APIs, API integrations, Bash, JavaScript, TypeScript, Java, Kotlin, SAST, DAST, Snyk, SonarQube, SIEM platforms, SOC 2, Zapier, Okta, SCIM | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Success\" page",
-   "req": "fdc2835c-7dd4-4bbe-b39a-b297c2530492",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Carter LOGISTEED Logistics, LLC",
-   "role": "System Engineer | req n | job_id 638854807c62ec14 | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4500611764/ | Tailored resume: CarterLOGISTEED_SystemEngineer_63885480_phase735.pdf | unheld_skills_added: Azure DevOps, CI pipelines, data pipelines, EDI transactions, X12, EDIFACT, T-SQL, SQL stored procedures, SQL views, SQL reports, relational databases, data quality checks, data integrity, data mappings, PowerShell, REST APIs, OAuth, API tokens | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn \"Application submitted",
-   "req": "n",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Gogo",
-   "role": "AI Platform Engineer | req R4294 | job_id 1e88521b75570d33 | source feed_a_applynxt | date 2026-12-10 | url https://gogo.wd503.myworkdayjobs.com/careers/job/Remote---United-States/AI-Platform-Engineer_R4294-1 | Tailored resume: Gogo_AIPlatformEngineer_1e88521b_phase735.pdf | unheld_skills_added: enterprise AI platforms, tenant configuration, user provisioning, license management, policy administration, connector lifecycle, OAuth 2.0, SSO, service principals, REST APIs, API integrations, SharePoint, Salesforce, internal APIs, Application Insights, Azure Monitor, Power BI, FinOps, PowerShell, Bash, Azure DevOps, AI governance | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Workday \"Congratulations! Thank you for your interest in a career at Gogo. We have received your application.\" Job Application ID 64d5922b0efd9001cf2b681a1c410000. Remote US / Broomfield CO; $116,000-$145,000 + 5% bonus; applications through Jan 3, 2027. Expected base pay [zip]; sponsorship future Yes. No sign-in was required",
-   "req": "R4294",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "IERUS Technologies Inc",
-   "role": "Systems Administrator | req n | job_id bf2eb78070d1b0a3 | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4500469962/ | Tailored resume: IERUSTechnologies_SystemsAdministrator_bf2eb780_phase735.pdf | unheld_skills_added: Windows Server, Windows desktop platforms, RHEL, VMware, Hyper-V, virtualization platforms, storage solutions, backup solutions, disaster recovery, system hardening, CMMC compliance, NIST SP 800-171, vulnerability management, endpoint protection, antivirus, SIEM, patch management, security controls, PowerShell, Bash, Jira, Confluence | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn \"Application status",
-   "req": "n",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Etched",
-   "role": "Systems Engineer | req n | job_id d85ef3d6222d2fb7 | source feed_c_linkedin | date 2026-12-10 | url https://jobs.ashbyhq.com/Etched/37798f2c-d2d8-4911-bd5a-41b0f6f7c238/application | Tailored resume: Etched_SystemsEngineer_d85ef3d6_phase735.pdf | unheld_skills_added: Linux installation, Linux debugging, Linux performance tuning, BMC, hardware diagnostics, field engineering, datacenter deployments, RDMA, low-latency Ethernet, high-speed Ethernet, ultra-high-speed Ethernet, network stacks, diagnostics, telemetry systems, dashboards, known-issues documentation, deployment workflows, customer deployments | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Your application was successfully submitted. We'll contact you if there are next steps.\" No application ID shown. San Jose on-site, $150K-$240K. Sponsorship future Yes",
-   "req": "n",
-   "date": "2026-12-10",
-   "email_confirmed": false
-  },
-  {
-   "company": "Vinebrook Technology",
-   "role": "Field Network Engineer | req n | job_id 7232676bc1c68d00 | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4489820336/ | Tailored resume: VinebrookTechnology_FieldNetworkEngineer_7232676b_phase735.pdf | unheld_skills_added: Meraki switches, PoE, network refreshes, cutovers, multi-site rollouts, field engineering | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn \"Application status",
-   "req": "n",
-   "date": "2026-12-10",
+   "company": "Genpact",
+   "role": "Senior Network Engineer | req 4497487104 | source browser-task | date 2026-12-11 | url https://www.linkedin.com/jobs/view/4497487104/ | Tailored resume: Genpact_Senior_Network_Engineer_4c89cb36_phase727.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Exact confirmation on job page after submit: \"Application status",
+   "req": "4497487104",
+   "date": "2026-12-11",
    "email_confirmed": false
   }
  ],
@@ -4429,6 +4272,51 @@
     "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
    },
    {
+    "role": "Nebius — Field Network Engineer",
+    "req": "5072917101 (Greenhouse)",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile: one solver attempt failed (checkbox returned unchecked); form fully filled + resume attached on retained tab, NOT submitted. Privacy-policy Yes was…",
+    "link": "https://careers.nebius.com/job?gh_jid=5072917101"
+   },
+   {
+    "role": "Blue Sea Dental LLC (Estero Bay Dental) — Network Specialist",
+    "req": "4722567 (Paylocity)",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Final attestation checkbox Varun-only; form filled steps 1-4 on retained tab, resume attached, NOT submitted; reference placeholders need review",
+    "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4722567"
+   },
+   {
+    "role": "Partners In Health — IT Systems Administrator",
+    "req": "owhbBfwj (Jobvite)",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare Turnstile one attempt failed, NOT submitted, resume not uploaded",
+    "link": "https://www.pih.org/employment?p=job/owhbBfwj&nl=1"
+   },
+   {
+    "role": "Ellucian — Systems Administrator (Oakwood University)",
+    "req": "8011 (iCIMS)",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "iCIMS hCaptcha one attempt failed, NOT submitted",
+    "link": "https://usa-ellucian.icims.com/jobs/8011/login"
+   },
+   {
+    "role": "Optimum — Network Engineer (Plano TX)",
+    "req": "1439555200 (SuccessFactors 12554)",
+    "parked": "2026-12-11",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Typed Signature attestation Varun-only, form filled retained tab NOT submitted",
+    "link": "https://optimumcareers.com/job/Plano-Network-Engineer-TX-75024/1439555200/"
+   },
+   {
     "role": "Price Industries — Network Administrator",
     "req": "453034",
     "parked": "2026-12-10",
@@ -7876,6 +7764,15 @@
     "deadline_passed": false,
     "blocker": "PageUp requires THREE professional references (only Gopi Y + Viswani K authorized; Shashank never a reference) + mandatory cover letter. Draft saved, Application ID…",
     "link": ""
+   },
+   {
+    "role": "Genpact — Senior Network Engineer",
+    "req": "4497487104",
+    "parked": "2026-12-09",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "LinkedIn Easy Apply screening question \"How many years of experience do you have in Fortinet?\" — no grounded years figure exists (résumé records only introductory,…",
+    "link": "https://www.linkedin.com/jobs/view/4497487104/"
    },
    {
     "role": "Valsoft Corporation — Cloud Engineer - Remote - US",
