@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-10 18:29 ET",
+ "generated_at_et": "2026-12-10 21:29 ET",
  "summary": {
-  "total_submitted_ledger": 1625,
-  "today_submitted": 18,
+  "total_submitted_ledger": 1631,
+  "today_submitted": 24,
   "backfill_count": 169,
-  "human_gate": 382,
+  "human_gate": 393,
   "watch_reset": 0,
   "pipeline_owned": 114,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 178,
-  "registry_rows": 939
+  "registry_rows": 950
  },
  "daily": [
   {
@@ -613,7 +613,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 18
+   "count": 24
   }
  ],
  "today": [
@@ -742,11 +742,53 @@
    "req": "7f5cc7fe-c18e-4296-b3d7-80d0b7d8414f",
    "date": "2026-12-10",
    "email_confirmed": false
+  },
+  {
+   "company": "Mangomint",
+   "role": "DevOps Engineer | req fdc2835c-7dd4-4bbe-b39a-b297c2530492 | job_id 5b668f79484d82dc | source feed_a_applynxt | date 2026-12-10 | url https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492/application | Tailored resume: Mangomint_DevOpsEngineer_5b668f79_phase735.pdf | unheld_skills_added: AWS, AWS Lambda, Amazon SQS, Amazon RDS, EC2, PostgreSQL, REST APIs, API integrations, Bash, JavaScript, TypeScript, Java, Kotlin, SAST, DAST, Snyk, SonarQube, SIEM platforms, SOC 2, Zapier, Okta, SCIM | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Success\" page",
+   "req": "fdc2835c-7dd4-4bbe-b39a-b297c2530492",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Carter LOGISTEED Logistics, LLC",
+   "role": "System Engineer | req n | job_id 638854807c62ec14 | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4500611764/ | Tailored resume: CarterLOGISTEED_SystemEngineer_63885480_phase735.pdf | unheld_skills_added: Azure DevOps, CI pipelines, data pipelines, EDI transactions, X12, EDIFACT, T-SQL, SQL stored procedures, SQL views, SQL reports, relational databases, data quality checks, data integrity, data mappings, PowerShell, REST APIs, OAuth, API tokens | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn \"Application submitted",
+   "req": "n",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Gogo",
+   "role": "AI Platform Engineer | req R4294 | job_id 1e88521b75570d33 | source feed_a_applynxt | date 2026-12-10 | url https://gogo.wd503.myworkdayjobs.com/careers/job/Remote---United-States/AI-Platform-Engineer_R4294-1 | Tailored resume: Gogo_AIPlatformEngineer_1e88521b_phase735.pdf | unheld_skills_added: enterprise AI platforms, tenant configuration, user provisioning, license management, policy administration, connector lifecycle, OAuth 2.0, SSO, service principals, REST APIs, API integrations, SharePoint, Salesforce, internal APIs, Application Insights, Azure Monitor, Power BI, FinOps, PowerShell, Bash, Azure DevOps, AI governance | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Workday \"Congratulations! Thank you for your interest in a career at Gogo. We have received your application.\" Job Application ID 64d5922b0efd9001cf2b681a1c410000. Remote US / Broomfield CO; $116,000-$145,000 + 5% bonus; applications through Jan 3, 2027. Expected base pay [zip]; sponsorship future Yes. No sign-in was required",
+   "req": "R4294",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "IERUS Technologies Inc",
+   "role": "Systems Administrator | req n | job_id bf2eb78070d1b0a3 | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4500469962/ | Tailored resume: IERUSTechnologies_SystemsAdministrator_bf2eb780_phase735.pdf | unheld_skills_added: Windows Server, Windows desktop platforms, RHEL, VMware, Hyper-V, virtualization platforms, storage solutions, backup solutions, disaster recovery, system hardening, CMMC compliance, NIST SP 800-171, vulnerability management, endpoint protection, antivirus, SIEM, patch management, security controls, PowerShell, Bash, Jira, Confluence | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn \"Application status",
+   "req": "n",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Etched",
+   "role": "Systems Engineer | req n | job_id d85ef3d6222d2fb7 | source feed_c_linkedin | date 2026-12-10 | url https://jobs.ashbyhq.com/Etched/37798f2c-d2d8-4911-bd5a-41b0f6f7c238/application | Tailored resume: Etched_SystemsEngineer_d85ef3d6_phase735.pdf | unheld_skills_added: Linux installation, Linux debugging, Linux performance tuning, BMC, hardware diagnostics, field engineering, datacenter deployments, RDMA, low-latency Ethernet, high-speed Ethernet, ultra-high-speed Ethernet, network stacks, diagnostics, telemetry systems, dashboards, known-issues documentation, deployment workflows, customer deployments | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Ashby \"Your application was successfully submitted. We'll contact you if there are next steps.\" No application ID shown. San Jose on-site, $150K-$240K. Sponsorship future Yes",
+   "req": "n",
+   "date": "2026-12-10",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vinebrook Technology",
+   "role": "Field Network Engineer | req n | job_id 7232676bc1c68d00 | source feed_c_linkedin | date 2026-12-10 | url https://www.linkedin.com/jobs/view/4489820336/ | Tailored resume: VinebrookTechnology_FieldNetworkEngineer_7232676b_phase735.pdf | unheld_skills_added: Meraki switches, PoE, network refreshes, cutovers, multi-site rollouts, field engineering | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn \"Application status",
+   "req": "n",
+   "date": "2026-12-10",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
   "batch_date": "2026-12-10",
-  "staged_count": 10,
+  "staged_count": 11,
   "staged": [
    {
     "company": "Carter LOGISTEED Logistics, LLC",
@@ -817,6 +859,13 @@
     "job_id": "",
     "apply_type": "—",
     "date": "2026-12-10"
+   },
+   {
+    "company": "Nature's Path Foods",
+    "role": "Systems and Network Administrator | req n | job_id 7e6d2a86f7c11ad5 | source feed_c_linkedin | date 2026-12-10 | gate VERIFY_PASS | url https://www.linkedin.com/jobs/view/4499754919/ | note LinkedIn JD fetched 2026-12-10",
+    "job_id": "4499754919",
+    "apply_type": "—",
+    "date": "2026-12-10"
    }
   ]
  },
@@ -850,6 +899,15 @@
     "link": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Remote/Principal-Cybersecurity-Analyst_R10262235-1/apply/autofillWithResume"
    },
    {
+    "role": "Southern Company — Cybersecurity Business Operations Analyst",
+    "req": "23146 (Oracle HCM, emje.fa.us6.oraclecloud.com)",
+    "parked": "2026-12-10",
+    "deadline": "2026-12-17",
+    "deadline_passed": false,
+    "blocker": "Parked at step 1 of 4: required attestation radio group (\"I have reviewed my answers ... and attest that they are accurate to the best of my knowledge\"). Per the S204…",
+    "link": "https://southerncompany.jobs/birmingham-al/cybersecurity-business-operations-analyst/C170EAF04CE44CCEAC6E6CC7CA260F86/job/"
+   },
+   {
     "role": "Louisiana Secretary of State — IT TECHNICAL SPECIALIST 1 or 2 (Network Administrator)",
     "req": "229279 (governmentjobs.com)",
     "parked": "2026-12-08",
@@ -875,6 +933,15 @@
     "deadline_passed": false,
     "blocker": "Cloudflare Turnstile on NEOGOV sign-in failed 5x across two browser environments (\"Verifying…\" then \"Verification failed. Please try again.\"); further environment move…",
     "link": "https://www.governmentjobs.com/careers/louisiana/jobs/5572460/it-technical-specialist-1-or-2-network-administrator"
+   },
+   {
+    "role": "NC Education Lottery — Cybersecurity Architect - Raleigh",
+    "req": "82002605 (ADP Workforce Now, workforcenow.adp.com)",
+    "parked": "2026-12-10",
+    "deadline": "2026-12-20",
+    "deadline_passed": false,
+    "blocker": "Parked at the final Self-Attest & Submit step: \"Self Attestation is required\" + checkbox \"Yes, I agree to sign electronically.\" Per the S204 guard the agent did not…",
+    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=971f7b0e-2fef-4ed4-94c5-7dfd413e63d0&ccId=19000101_000001&type=JS&lang=en_US&jobId=601286"
    },
    {
     "role": "State of Connecticut DAS — Software Application Developer, Information Technology Analyst 1 (40 Hour)",
@@ -1181,6 +1248,87 @@
     "deadline_passed": false,
     "blocker": "Parked at step 4 of 4 (More About You): E-Signature section requires typing a Full Name to certify \"the information I have provided on this application and its…",
     "link": "https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/17696/"
+   },
+   {
+    "role": "Mondelēz — Security Infrastructure Engineer",
+    "req": "R-182550 (Workday, wd3.myworkdaysite.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked at step 6 of 8 (Voluntary Disclosures): Terms and Conditions checkbox begins \"I certify that the information given on this application is true and complete.\" Per…",
+    "link": "https://www.mondelezinternational.com/careers/jobs/job?jobid=R-182550&jobtitle=Security+Infrastructure+Engineer"
+   },
+   {
+    "role": "Focus Technology — Network Engineer (Boston)",
+    "req": "1920366 (isolved Hire, focustsi.isolvedhire.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked at sign-in: no saved Secure Vault login for isolvedhire.com; the universal job-portal credential was not available to this window's login service. No account…",
+    "link": "https://focustsi.isolvedhire.com/jobs/1920366"
+   },
+   {
+    "role": "Electronic Arts — Threat Intelligence Analyst",
+    "req": "216859 (EA careers, jobs.ea.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked on the Register form: required account password cannot be set — no saved universal job-portal credential exists for ea.com and none could be entered in this…",
+    "link": "https://jobs.ea.com/en_US/careers/JobDetail/Threat-Intelligence-Analyst/216859"
+   },
+   {
+    "role": "Corewell Health — Enterprise Network Systems Engineer Associate",
+    "req": "R235047 (Workday, spectrumhealth.wd5.myworkdayjobs.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Parked at step 1 of 8 (Create Account In): saved vault login filled \"[email]\" (AP92 typo); Workday rejected it. The browser blocks typing an email different from the…",
+    "link": "https://spectrumhealth.wd5.myworkdayjobs.com/CorewellHealthCareers/job/Grand-Rapids-MI/Enterprise-Network-Systems-Engineer-Associate_R235047-1/apply"
+   },
+   {
+    "role": "FlatironDragados — IT Systems Administrator",
+    "req": "10556 (iCIMS)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha on the iCIMS login page — one permitted attempt failed (Verify button disappeared, widget collapsed to blank grey rectangle, Next disabled). Resume NOT…",
+    "link": "https://careers-fdcorp.icims.com/jobs/10556/it-systems-administrator/login"
+   },
+   {
+    "role": "HMS Products Co — Junior Systems Engineer",
+    "req": "34021 (ADP)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ADP Workforce Now ATS DOWN — 502 Bad Gateway / openresty on all 5 routes tried. Resume never uploaded, nothing submitted. Tailored resume:",
+    "link": "https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c420761b-ebbd-4f05-a856-feedc6ed3246&ccId=19000101_000001&jobId=34021&lang=en_US"
+   },
+   {
+    "role": "Brooks Automation — Systems Engineer",
+    "req": "R3243-1 (Workday, brooksauto.wd1.myworkdayjobs.com)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Saved vault login filled \"[email]\" (AP92 typo) — Workday rejected sign-in. \"Forgot your password?\" blocked by the credential service (would not let the agent enter a…",
+    "link": "https://brooksauto.wd1.myworkdayjobs.com/en-US/Brooks_External_Site/job/Chelmsford-MA/Systems-Engineer_R3243-1/apply/autofillWithResume?source=LinkedIn"
+   },
+   {
+    "role": "Amperity — IT Systems Engineer",
+    "req": "8466522 (Greenhouse, via amperity.com/careers)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Forced optional-cookie consent gate — job detail page withholds the posting behind \"This content requires preferences and statistics cookies to be enabled.\" Applier…",
+    "link": "https://amperity.com/careers/8466522?gh_jid=8466522"
+   },
+   {
+    "role": "Nature's Path Foods — Systems and Network Administrator",
+    "req": "n/a (LinkedIn 4499754919; UKG NAT5000NATUR)",
+    "parked": "2026-12-10",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UKG password-reset email never arrived — reset requested twice (~21:18 + ~21:22 ET), inbox + spam checked after each, no fresh mail. No saved vault login for ultipro.ca.…",
+    "link": "https://recruiting.ultipro.ca/NAT5000NATUR/JobBoard/f32a4823-7a4a-4dae-bbf4-126440439ae1/OpportunityDetail?opportunityId=b976388c-220e-4989-8a13-6f3d5b2d8fbc"
    },
    {
     "role": "CACI — Systems Engineer - Monitoring & Operations",
@@ -9296,7 +9444,7 @@
   "Ledger submission counts are the verified floor: some run reports claimed more on certain days than ever got ledger lines.",
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
-  "LinkedIn (Feed C) is live as a second apply channel since 2026-12-10 — Easy Apply and general Apply under the same gates. 10 roles staged from the latest batch, applies start one at a time.",
+  "LinkedIn (Feed C) is live as a second apply channel since 2026-12-10 — Easy Apply and general Apply under the same gates. 11 roles staged from the latest batch, applies start one at a time.",
   "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 169 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
