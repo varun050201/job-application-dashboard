@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-12 13:35 ET",
+ "generated_at_et": "2026-12-12 16:20 ET",
  "summary": {
-  "total_submitted_ledger": 1723,
-  "today_submitted": 38,
+  "total_submitted_ledger": 1734,
+  "today_submitted": 49,
   "backfill_count": 169,
-  "human_gate": 389,
+  "human_gate": 401,
   "watch_reset": 0,
   "pipeline_owned": 121,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 989
+  "registry_rows": 1001
  },
  "daily": [
   {
@@ -621,7 +621,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 38
+   "count": 49
   }
  ],
  "today": [
@@ -888,6 +888,83 @@
    "company": "Akamai",
    "role": "Platform Operations Engineer Remote US | req 4732 | source browser-task | date 2026-12-12 | url https://jobs.akamai.com/en/sites/CX_1/job/4732 | Tailored resume: Akamai_PlatformOperationsEngineer_4732_phase743.pdf | unheld_skills_added: status pages, Linux servers, virtualized environments, hosting platforms, IaaS, SaaS, Bash, Perl, Slack, Webex | ats: Oracle CX | first_response_at: | outcome_stage: no reply | note My Applications ACTIVE Status Under Consideration Applied 12 no confirmation number; pay range USD 60,000-108,000; sponsorship now-or-future Yes | 743",
    "req": "4732",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Galen College",
+   "role": "IT Support Technician | req 18506228 | source browser-task | date 2026-12-12 | url https://careers.hcahealthcare.com/jobs/18506228-it-support-technician | Tailored resume: GalenCollege_ITSupportTechnician_18506228_phase744.pdf | unheld_skills_added: Tier 1 desktop support, desktop support, laptop support, user account management, permissions management, audio support, video conferencing, mobile provisioning, Active Directory, Outlook, Windows OS installation, desktop applications, remote desktop support | ats: Talemetry | first_response_at: | outcome_stage: no reply | note Confirmation: \"Thank you for submitting your application! Application Received\". Pay $32 HCA assessment link may email. | 744",
+   "req": "18506228",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "GLI",
+   "role": "Security Analyst II | req a5383d5f | source browser-task | date 2026-12-12 | url https://jobs.deel.com/GLI/job-details/a5383d5f-4c06-4603-9987-f68026b9feae/overview | Tailored resume: GLI_SecurityAnalystII_phase744.pdf | unheld_skills_added: penetration testing, web penetration testing, application security testing, test cases, defect reporting, source code review, cryptography, threat landscape assessment, security frameworks, compliance standards | ats: Deel | first_response_at: | outcome_stage: no reply | note Confirmation: \"Thanks for applying! Your application was successfully submitted.\" Pay [zip]. | 744",
+   "req": "a5383d5f",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Collectivus Holdings",
+   "role": "Network Engineer II | req 654813252 | source browser-task | date 2026-12-12 | url https://secure7.saashr.com/ta/6207834.careers?ShowJob=654813252&lang=en-US | Tailored resume: CollectivusHoldings_NetworkEngineerII_252729f1_phase744.pdf | unheld_skills_added: Juniper EX switching, Junos, Mist wireless, Palo Alto NGFW, App-ID, User-ID, Strata Cloud Manager, Cloudflare Zero Trust, WARP client, AWS Transit Gateway, security groups, DCIM | ats: UKG SaaShr | first_response_at: | outcome_stage: no reply | note Confirmation: \"We got it! Thanks for taking the time to apply\" 8, Culture Index survey done. Pay [zip]. | 744",
+   "req": "654813252",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mirantis",
+   "role": "Senior Corporate Security Engineer | req 744000166217109 | source browser-task | date 2026-12-12 | url unknown | Tailored resume: Varun_Korlapati_Mirantis_Senior_Corporate_Security_Engineer_phase744.pdf | unheld_skills_added: MDM, device compliance, macOS endpoints, detection rules, SOC coordination, containment, ISO [zip], SOC 2, control evidence, phishing simulations, security awareness, PowerShell | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Confirmation: \"Application submitted! successfully\". Posting URL not recorded in phase744 files. | 744",
+   "req": "744000166217109",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Staritas",
+   "role": "Site Reliability Engineer | req 1070 | source browser-task | date 2026-12-12 | url unknown | Tailored resume: Varun_Korlapati_Staritas_Site_Reliability_Engineer_phase744.pdf | unheld_skills_added: New Relic, PromQL, distributed tracing, APM, SLIs, SLOs, error budgets, postmortems, EC2, EKS, RDS, CloudWatch, CloudFormation, GitHub Actions, Jenkins, deployment rollback | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation: \"Thank You! We have received your application.\" Pay 120000. Posting URL not recorded in phase744 files. | 744",
+   "req": "1070",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Medpace",
+   "role": "Systems Engineer | req [zip] | source browser-task | date 2026-12-12 | url unknown | Tailored resume: Varun_Korlapati_Medpace_Systems_Engineer_Enterprise_Applications_phase744.pdf | unheld_skills_added: Remote Desktop Services, RemoteApp, Group Policy, file servers, NTFS permissions, load balancers, IIS, Apache, SSL certificates, PKI, Citrix | ats: iCIMS | first_response_at: | outcome_stage: no reply | note Confirmation: \"Your application was submitted successfully.\" Pay [zip]. Posting URL not recorded in phase744 files. | 744",
+   "req": "13002",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kendal Corporation",
+   "role": "Security Engineer | req SECUR004981 | source browser-task | date 2026-12-12 | url https://recruiting.ultipro.com/KEN1007KENDL/JobBoard/4bccc8ee-ba72-4153-867a-cd2583c2b239/OpportunityDetail?opportunityId=25bb0938-3f25-4dd8-b955-d7065613b61e | Tailored resume: Kendal_SecurityEngineer_SECUR004981_phase744.pdf | unheld_skills_added: security engineering, security operations, endpoint security, endpoint management, Intune, mobile device management, device compliance, identity and access management, vulnerability management, patch management | ats: UKG UltiPro | first_response_at: | outcome_stage: no reply | note Confirmation: \"You applied for Security Engineer / Thank you! Your application was submitted.\" ApplicationId 29f8ee7d-2d6c-4283-9ad9-28afc24d02c8. Pay field absent",
+   "req": "SECUR004981",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Super Micro Computer",
+   "role": "Service Engineer - Data Center | req [zip] | source browser-task | date 2026-12-12 | url https://jobs.supermicro.com/job/Odessa-Service-Engineer-",
+   "req": "30115",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kravet",
+   "role": "Cyber Security Help Desk Specialist | req n | source browser-task | date 2026-12-12 | url https://kravet.recruitee.com/o/cyber-security-help-desk-specialist | Tailored resume: Kravet_CyberSecurityHelpDeskSpecialist_phase744.pdf | unheld_skills_added: endpoint detection and response, file integrity monitoring, data loss prevention, SentinelOne, NinjaOne, vulnerability scanning, security awareness, proxy software | ats: Recruitee | first_response_at: | outcome_stage: no reply | note Confirmation: \"ALL DONE! Your application has been successfully submitted!\" | 744",
+   "req": "n",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "NTT DATA",
+   "role": "Senior IT Clinical Service Desk Associate - REMOTE | req 385311 | source browser-task | date 2026-12-12 | url https://careers-inc.nttdata.com/job/Fort-Worth-Senior-IT-Clinical-Service-Desk-Associate-REMOTE-TX-76101/1417779100/ | Tailored resume: Varun_Korlapati_NTT_DATA_Senior_IT_Clinical_Service_Desk_Associate_phase744.pdf | unheld_skills_added: Epic, Cerner, McKesson, Meditech, clinical workflows, inbound call handling, knowledge articles | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Candidate Profile Jobs Applied",
+   "req": "385311",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Twenty5",
+   "role": "IT Support Engineer | req 866230000000590070 | source browser-task | date 2026-12-12 | url https://twenty5.zohorecruit.com/jobs/Careers/866230000000590070/ | Tailored resume: Varun_Korlapati_Twenty5_IT_Support_Engineer_phase744.pdf | unheld_skills_added: SAP BTP, SAP HANA, Apache Tomcat, ExtJS, service bindings, destinations, SAML authentication, SSO | ats: Zoho Recruit | first_response_at: | outcome_stage: no reply | note Confirmation: \"Success! Thank you. We will get back to you soon...\" Pay band [zip]-[zip]. | 744",
+   "req": "866230000000590070",
    "date": "2026-12-12",
    "email_confirmed": false
   }
@@ -1246,6 +1323,114 @@
     "deadline_passed": false,
     "blocker": "auth_code_expired_one_attempt_used, registration+resume uploaded, application NOT submitted, no resend per one-code rule. Resume https:?vacancyNo=VN1783&portal=US+Portal",
     "link": "https://corza-hr.my.salesforce-sites.com/Recruit/fRecruit__ApplyJob?vacancyNo=VN1783&portal=US+Portal"
+   },
+   {
+    "role": "Home Depot — Cybersecurity Engineer Operational Assurance Resiliency",
+    "req": "Req200517",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92. Resume https:",
+    "link": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/TEXAS---VIRTUAL---TX01/Cybersecurity-Engineer---Operational-Assurance-Resiliency--Remote-_Req200517"
+   },
+   {
+    "role": "M&T Bank — Cybersecurity Configuration Management Specialist",
+    "req": "R91936",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92 known-wall not launched. Resume https:",
+    "link": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB/details/Cybersecurity-Configuration-Management-Specialist_R91936"
+   },
+   {
+    "role": "Federal Reserve Bank of Cleveland — Information Security Associate",
+    "req": "R-0000034272",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92 known-wall not launched. Resume [phone]_phase744.pdf https:[phone]",
+    "link": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Information-Security-Associate-Analyst_R-0000034272"
+   },
+   {
+    "role": "Neovera — Security Analyst I",
+    "req": "230132",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "paycom_captcha account creation failed, one attempt. Resume https:",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/8A54BFB61674E834F210E5881F3B7A70/jobs/230132"
+   },
+   {
+    "role": "FirstBank Southwest — Network Administrator",
+    "req": "416644",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "paycom_captcha account creation failed, one attempt. Resume https:",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/599f8862f680ce8963c97f04ebb3ca2f/jobs/416644"
+   },
+   {
+    "role": "Quantum Industrial — IT Support Specialist II",
+    "req": "0d845984",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "rippling_turnstile_verification_failed, form complete resume uploaded. Resume https:",
+    "link": "https://ats.rippling.com/quantum-industrial-services/jobs/0d845984-1be7-4c78-b533-1c8ebc3d53af"
+   },
+   {
+    "role": "DMI — Incident Coordinator",
+    "req": "2026-29463",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived (iCIMS), second hCaptcha not attempted. Resume https:[zip]",
+    "link": "https://careers-dminc.icims.com/jobs/29463/incident-coordinator/job"
+   },
+   {
+    "role": "SBA Communications — Infrastructure Engineer II",
+    "req": "JR102635",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92 known-wall. Resume https:",
+    "link": "https://sbasite.wd5.myworkdayjobs.com/es/SBA_Communications_Careers/job/Infrastructure-Engineer-II_JR102635"
+   },
+   {
+    "role": "Quadax — IT-Security Analyst 1",
+    "req": "ITSEC001866",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ukg_ultipro_saved_login_rejected_reset_incomplete. Resume https:?opportunityId=cafe29ae-9281-4ed7-9fbc-62c6347ab1a2",
+    "link": "https://recruiting.ultipro.com/qua1015qdx/JobBoard/6c3a5901-71eb-469e-bc54-32e75ea40735/OpportunityDetail?opportunityId=cafe29ae-9281-4ed7-9fbc-62c6347ab1a2"
+   },
+   {
+    "role": "Labcorp — IT Specialist",
+    "req": "2641693",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92. Resume https:",
+    "link": "https://careers.labcorp.com/it-specialist/job/2641693"
+   },
+   {
+    "role": "M Financial Group — Cyber Security Analyst",
+    "req": "CYBER002077",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived (UKG). Resume https:?opportunityId=47070aea-db67-4cb9-93b5-c474586fbd8d",
+    "link": "https://recruiting.ultipro.com/mfi1000mfhi/JobBoard/135f8d66-f478-8413-6900-9f66b4f46be2/OpportunityDetail?opportunityId=47070aea-db67-4cb9-93b5-c474586fbd8d"
+   },
+   {
+    "role": "Upperline Health — Systems Administrator",
+    "req": "SYSTE004028",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ukg_too_many_attempts + Google Verify its you number 57 needs Varun device tap, resume not uploaded. Resume https:?opportunityId=5c522660-4d4b-41b7-9288-929cb24a364c",
+    "link": "https://upperline.rec.pro.ukg.net/UPP1500ULHI/JobBoard/1d4a537c-ab61-4491-8a1b-781f6bd12501/OpportunityDetail?opportunityId=5c522660-4d4b-41b7-9288-929cb24a364c"
    },
    {
     "role": "CrowdStrike — Security Compliance Engineer (Remote)",
