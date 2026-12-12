@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-12 16:20 ET",
+ "generated_at_et": "2026-12-12 17:59 ET",
  "summary": {
-  "total_submitted_ledger": 1734,
-  "today_submitted": 49,
+  "total_submitted_ledger": 1740,
+  "today_submitted": 55,
   "backfill_count": 169,
-  "human_gate": 401,
+  "human_gate": 406,
   "watch_reset": 0,
-  "pipeline_owned": 121,
+  "pipeline_owned": 122,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1001
+  "registry_rows": 1007
  },
  "daily": [
   {
@@ -621,7 +621,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 49
+   "count": 55
   }
  ],
  "today": [
@@ -965,6 +965,48 @@
    "company": "Twenty5",
    "role": "IT Support Engineer | req 866230000000590070 | source browser-task | date 2026-12-12 | url https://twenty5.zohorecruit.com/jobs/Careers/866230000000590070/ | Tailored resume: Varun_Korlapati_Twenty5_IT_Support_Engineer_phase744.pdf | unheld_skills_added: SAP BTP, SAP HANA, Apache Tomcat, ExtJS, service bindings, destinations, SAML authentication, SSO | ats: Zoho Recruit | first_response_at: | outcome_stage: no reply | note Confirmation: \"Success! Thank you. We will get back to you soon...\" Pay band [zip]-[zip]. | 744",
    "req": "866230000000590070",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "sweetgreen",
+   "role": "Systems Analyst, People Technology | req 8178243 | source feed_a_applynxt | date 2026-12-12 | url https://careers.sweetgreen.com/jobs/8178243 | Tailored resume: sweetgreen_SystemsAnalystPeopleTechnology_8178243_phase745.pdf | unheld_skills_added: people technology, HR systems, HCM administration, HRIS administration, payroll systems, workforce management, applicant tracking systems, learning management systems, business systems configuration, systems integration | ats: other | first_response_at: | outcome_stage: no reply | note confirmation \"Thank you for applying! Sweetgreen will contact you if we believe you are a fit.\" pay caveat 110000 phase-745 | 745",
+   "req": "8178243",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Sendero Consulting",
+   "role": "Business Applications and Integration Analyst | req kW1JdqmgNU | source feed_a_applynxt | date 2026-12-12 | url https://senderoconsulting.applytojob.com/apply/kW1JdqmgNU/Business-Applications-And-Integration-Analyst | Tailored resume: Sendero_BusinessApplicationsIntegrationAnalyst_kW1JdqmgNU_phase745.pdf | unheld_skills_added: Salesforce administration, NetSuite ERP, enterprise business applications, business applications administration, application integration, ERP support, CRM administration, application configuration, business process analysis, systems integration | ats: other | first_response_at: | outcome_stage: no reply | note confirmation \"Your application has been received.\" pay caveat 100000 phase-745 | 745",
+   "req": "kW1JdqmgNU",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Boys & Girls Homes of NC",
+   "role": "IT Administrator | req 1050 | source feed_c_linkedin | date 2026-12-12 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e69898e1-6437-48c3-a21d-bdc6e1a45a45&ccId=19000101_000001&jobId=9201366048042_1 | Tailored resume: BoysGirlsHomesNC_ITAdministrator_1050_phase745.pdf | unheld_skills_added: SharePoint administration, OneDrive, Outlook support, KnowBe4, IT budget planning, vendor contract management, database administration, help desk management, telephone systems, information systems planning | ats: other | first_response_at: | outcome_stage: no reply | note confirmation \"Application Submitted! Thank You! We have received your application.\" pay caveat [zip] phase-745 | 745",
+   "req": "1050",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "JELD-WEN",
+   "role": "IT Site Support Specialist | req 1445229100 | source feed_c_linkedin | date 2026-12-12 | url https://jobs.jeld-wen.com/job/Stayton-IT-Site-Support-Specialist-OR-97383/1445229100/ | Tailored resume: JELDWEN_ITSiteSupportSpecialist_1445229100_phase745.pdf | unheld_skills_added: Titan, L2L, manufacturing applications, shop-floor technology, scanner support, tablet support, OT systems, plant IT support, hypercare support, cutover coordination | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation \"Successfully Applied to IT Site Support Specialist",
+   "req": "1445229100",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "MSS Solutions",
+   "role": "IT Support Administrator | req 9634f28d | source feed_c_linkedin | date 2026-12-12 | url https://apply.clearcompany.com/msssolutions?jobId=9634f28d-608a-3c5e-b302-e4c0dbb26ef3 | Tailored resume: MSSSolutions_ITSupportAdministrator_9634f28d_phase745.pdf | unheld_skills_added: desktop support, mobile device management, Intune, Exchange administration, Duo Mobile, endpoint protection, IPS monitoring, IP telephony, Active Directory, patch panel termination | ats: other | first_response_at: | outcome_stage: no reply | note confirmation \"We have received your application for the IT Support Administrator position at MSS Solutions.\" pay caveat [zip] phase-745 | 745",
+   "req": "9634f28d",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "University of Utah Health",
+   "role": "IT Systems Administrator | req PRN46996B | source feed_c_linkedin | date 2026-12-12 | url https://employment.utah.edu/salt-lake-city-ut/it-systems-administrator/318FE1633AFA438FB9BE91E6CA6A8E2D/job/ | Tailored resume: UnivUtahHealth_ITSystemsAdministrator_PRN46996B_phase745.pdf | unheld_skills_added: Windows server administration, SCCM, Jamf, Tanium, asset inventory, knowledge base articles, host firewalls, security audits, patch management, user access controls | ats: other | first_response_at: | outcome_stage: no reply | note confirmation \"Your Application has been submitted.\" code CN004134556 pay caveat [zip] phase-745 | 745",
+   "req": "PRN46996B",
    "date": "2026-12-12",
    "email_confirmed": false
   }
@@ -1431,6 +1473,51 @@
     "deadline_passed": false,
     "blocker": "ukg_too_many_attempts + Google Verify its you number 57 needs Varun device tap, resume not uploaded. Resume https:?opportunityId=5c522660-4d4b-41b7-9288-929cb24a364c",
     "link": "https://upperline.rec.pro.ukg.net/UPP1500ULHI/JobBoard/1d4a537c-ab61-4491-8a1b-781f6bd12501/OpportunityDetail?opportunityId=5c522660-4d4b-41b7-9288-929cb24a364c"
+   },
+   {
+    "role": "FreshDirect — IT Support Operations Analyst",
+    "req": "2185062723 (Kronos)",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "kronos_resume_parse_hang_after_captcha_cleared_one_attempt_used_no_saved_mykronos_login. Resume [phone]_phase745.pdf https:?ShowJob=[phone]",
+    "link": "https://prd01-hcm01.prd.mykronos.com/ta/6071600.careers?ShowJob=2185062723"
+   },
+   {
+    "role": "OU Health — Network Operations Analyst",
+    "req": "R0070160 (Workday)",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92 known-wall not launched. Resume https:",
+    "link": "https://oumedicine.wd5.myworkdayjobs.com/en-US/OUHealthCareers/details/Network-Operations-Analyst_R0070160"
+   },
+   {
+    "role": "First Community Credit Union (FCCU) — Security Analyst I",
+    "req": "SECUR002825 (UKG)",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived after resend. Resume https:?opportunityId=6c8c1ef6-8692-49d6-b203-de99e10d66fa",
+    "link": "https://recruiting.ultipro.com/FIR1030FCCU/JobBoard/85400acd-0000-4949-8a8d-b257b414d923/OpportunityDetail?opportunityId=6c8c1ef6-8692-49d6-b203-de99e10d66fa"
+   },
+   {
+    "role": "First Community Credit Union (FCCU) — Security Engineer I",
+    "req": "SECUR002827 (UKG)",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived same tenant not launched. Resume https:?opportunityId=a8cc6f7d-3d2a-49eb-903f-02f5cb19b426",
+    "link": "https://recruiting.ultipro.com/FIR1030FCCU/JobBoard/85400acd-0000-4949-8a8d-b257b414d923/OpportunityDetail?opportunityId=a8cc6f7d-3d2a-49eb-903f-02f5cb19b426"
+   },
+   {
+    "role": "Burke Inc — Network Engineer",
+    "req": "NETWO001018 (UKG)",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived after resend. Resume https:?opportunityId=1f9e1aba-3bfa-4201-ba93-598e5e32f913",
+    "link": "https://burkeinc.rec.pro.ukg.net/BUR1501BRKI/JobBoard/640efb56-50f9-466c-a5d7-8c89131b73d0/OpportunityDetail?opportunityId=1f9e1aba-3bfa-4201-ba93-598e5e32f913"
    },
    {
     "role": "CrowdStrike — Security Compliance Engineer (Remote)",
@@ -4718,6 +4805,15 @@
     "deadline_passed": false,
     "blocker": "cloudflare_verify_human wall. Resume https:",
     "link": "https://careers.aristocrat.com/en/jobs/r0023353/network-engineer-ii/"
+   },
+   {
+    "role": "Midland Health — End User Systems Analyst",
+    "req": "2026-7949 (iCIMS)",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "icims_hcaptcha_one_attempt_failed. Resume https:?in_iframe=1",
+    "link": "https://hospital-midlandhealth.icims.com/jobs/7949/end-user-systems-analyst/job?in_iframe=1"
    },
    {
     "role": "Nebius — Field Network Engineer",
