@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-13 13:09 ET",
+ "generated_at_et": "2026-12-13 16:03 ET",
  "summary": {
-  "total_submitted_ledger": 1747,
-  "today_submitted": 4,
+  "total_submitted_ledger": 1750,
+  "today_submitted": 7,
   "backfill_count": 169,
   "human_gate": 411,
   "watch_reset": 0,
@@ -625,7 +625,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 4
+   "count": 7
   }
  ],
  "today": [
@@ -654,6 +654,27 @@
    "company": "Tower Research Capital",
    "role": "Systems Engineer II, New York NY | req 7359179 | source feed_c_linkedin | date 2026-12-13 | url https://www.tower-research.com/open-positions/?gh_jid=7359179 | Tailored resume: TowerResearchCapital_SystemsEngineerII_7359179_phase748.pdf | unheld_skills_added: HPC infrastructure, trading infrastructure, HTCondor, Slurm, GPU systems, Kubernetes, Docker, LDAP, cluster operations, workload scheduling | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation \"Thank you for applying. You should receive an email confirmation shortly.\" phase-748",
    "req": "7359179",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "Advanced Computer Technologies (ACT)",
+   "role": "System Engineer, East Hanover NJ | req 4501764434 | source feed_c_linkedin | date 2026-12-13 | url https://www.linkedin.com/jobs/view/4501764434/ | resume [phone]_phase749.pdf | confirmation \"Your application was sent to Advanced Computer Technologies, LLC!\" | phase-749",
+   "req": "4501764434",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "Perry Ellis International",
+   "role": "Systems Administrator | req 4707936006 | source feed_c_linkedin | date 2026-12-13 | url https://job-boards.greenhouse.io/perryellisinternational/jobs/4707936006 | resume [phone]_phase749.pdf | confirmation \"We've received your application\" | phase-749",
+   "req": "4707936006",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "Virta Health",
+   "role": "IT Engineer | req fff5fa63-0d0c-4f41-9d98-86d764de4c19 | source feed_c_linkedin | date 2026-12-13 | url https://jobs.ashbyhq.com/virtahealth/fff5fa63-0d0c-4f41-9d98-86d764de4c19 | resume | confirmation \"Success",
+   "req": "fff5fa63-0d0c-4f41-9d98-86d764de4c19",
    "date": "2026-12-13",
    "email_confirmed": false
   }
