@@ -1,12 +1,12 @@
 {
- "generated_at_et": "2026-12-13 11:07 ET",
+ "generated_at_et": "2026-12-13 13:09 ET",
  "summary": {
-  "total_submitted_ledger": 1745,
-  "today_submitted": 2,
+  "total_submitted_ledger": 1747,
+  "today_submitted": 4,
   "backfill_count": 169,
-  "human_gate": 412,
+  "human_gate": 411,
   "watch_reset": 0,
-  "pipeline_owned": 123,
+  "pipeline_owned": 124,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
@@ -625,7 +625,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 2
+   "count": 4
   }
  ],
  "today": [
@@ -640,6 +640,20 @@
    "company": "Vail Resorts",
    "role": "Analyst IT Support | req 519283 | source LinkedIn | date 2026-12-13 | url https://jobs.vailresortscareers.com/corporate/job/Broomfield-Analyst-IT-Support-CO-80020/1458046800/ | Tailored resume: VailResorts_AnalystITSupport_519283_phase747.pdf | unheld_skills_added: none | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Thank you for applying! Application submitted successfully. | 747",
    "req": "519283",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "DPR Construction",
+   "role": "IT Field Engineer, Durham NC | req JR-[zip] | source feed_c_linkedin | date 2026-12-13 | url https://www.dpr.com/careers | Tailored resume: DPRConstruction_ITFieldEngineer_RaleighDurham_phase748.pdf | unheld_skills_added: mobile devices, printers, peripherals, endpoint configurations, conference room systems, asset recovery, project startup support, project closeout support | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation \"Thank you! You've successfully applied for the position of IT Field Engineer.\" Application Processing Dec13 phase-748",
+   "req": "JR-17241",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Systems Engineer II, New York NY | req 7359179 | source feed_c_linkedin | date 2026-12-13 | url https://www.tower-research.com/open-positions/?gh_jid=7359179 | Tailored resume: TowerResearchCapital_SystemsEngineerII_7359179_phase748.pdf | unheld_skills_added: HPC infrastructure, trading infrastructure, HTCondor, Slurm, GPU systems, Kubernetes, Docker, LDAP, cluster operations, workload scheduling | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation \"Thank you for applying. You should receive an email confirmation shortly.\" phase-748",
+   "req": "7359179",
    "date": "2026-12-13",
    "email_confirmed": false
   }
@@ -890,15 +904,6 @@
     "deadline_passed": false,
     "blocker": "jobscore_no_saved_login_duplicate_detected_login_required, resume uploaded+verified, NOT submitted. Resume https:?job_id=dyopZYYkDpUAs47shr78Eo",
     "link": "https://careers.jobscore.com/apply_flow/applications/go?job_id=dyopZYYkDpUAs47shr78Eo"
-   },
-   {
-    "role": "Landmark Medical Center — IT Tech",
-    "req": "2026-281082 (iCIMS)",
-    "parked": "2026-12-13",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "in_flight_reconcile_required at 105-min fence: iCIMS login rejected, reset email sent, applier directed to signed-in Gmail reset; outcome unknown, NOT claimed submitted…",
-    "link": "https://careers-primehealthcare.icims.com/jobs/281082/it-tech/job"
    },
    {
     "role": "Intercontinental Exchange — Engineer Cybersecurity",
@@ -4465,6 +4470,15 @@
     "deadline_passed": false,
     "blocker": "cloudflare_verify_human_failed_one_attempt at sign-in, resume not uploaded. Resume https:",
     "link": "https://www.schooljobs.com/jobs/5570485-0/network-administrator-i"
+   },
+   {
+    "role": "Landmark Medical Center — IT Tech",
+    "req": "2026-281082 (iCIMS)",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "icims_hcaptcha_failed_one_attempt_on_relogin; reset completed, signed in, session timeout on resume upload, NOT submitted. Resume https:",
+    "link": "https://careers-primehealthcare.icims.com/jobs/281082/it-tech/job"
    },
    {
     "role": "Runware — Senior Site Reliability Engineer",
