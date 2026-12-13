@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-13 16:03 ET",
+ "generated_at_et": "2026-12-13 17:31 ET",
  "summary": {
-  "total_submitted_ledger": 1750,
-  "today_submitted": 7,
+  "total_submitted_ledger": 1753,
+  "today_submitted": 10,
   "backfill_count": 169,
-  "human_gate": 411,
+  "human_gate": 414,
   "watch_reset": 0,
   "pipeline_owned": 124,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1014
+  "registry_rows": 1017
  },
  "daily": [
   {
@@ -625,7 +625,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 7
+   "count": 10
   }
  ],
  "today": [
@@ -675,6 +675,27 @@
    "company": "Virta Health",
    "role": "IT Engineer | req fff5fa63-0d0c-4f41-9d98-86d764de4c19 | source feed_c_linkedin | date 2026-12-13 | url https://jobs.ashbyhq.com/virtahealth/fff5fa63-0d0c-4f41-9d98-86d764de4c19 | resume | confirmation \"Success",
    "req": "fff5fa63-0d0c-4f41-9d98-86d764de4c19",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "Heir Media Corp / HM Strategic Consulting",
+   "role": "Network Administrator",
+   "req": "ea2328e5-bdbe-479b-a4d5-db913a2bbba2",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "HelloFresh",
+   "role": "Systems Analyst, Irving TX | req 8331574 | source feed_c_linkedin | date 2026-12-13 | resume | unheld_skills_added: none | confirmation \"successfully applied Systems Analyst",
+   "req": "8331574",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "Beth Israel Lahey Health",
+   "role": "Field Support Technician, Burlington MA | req JR106636 | source feed_c_linkedin | date 2026-12-13 | resume | unheld_skills_added: none | confirmation Workday Application Submitted, In Progress Dec13 | pay $23-35 | note AP92 typo bypassed via manual correct-email reset | phase-750",
+   "req": "JR106636",
    "date": "2026-12-13",
    "email_confirmed": false
   }
@@ -934,6 +955,33 @@
     "deadline_passed": false,
     "blocker": "careers.ice.com 403 bot wall, official gates unverified; mirror 3+yr no ban. No resume yet https:[zip]",
     "link": "https://careers.ice.com/jobs/13852"
+   },
+   {
+    "role": "Storm Creek — Help Desk Specialist",
+    "req": "342818",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code_reference_unavailable human-only. Resume https:",
+    "link": "https://stormcreek.prevueaps.com/jobs/342818.html"
+   },
+   {
+    "role": "Fairfield University — Workday System Administrator",
+    "req": "JR0003659",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92. Resume",
+    "link": ""
+   },
+   {
+    "role": "Akerman LLP — IT Technician",
+    "req": "ITTEC004032",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived UKG. Resume",
+    "link": ""
    },
    {
     "role": "NetJets — Software Engineer, Senior Platform Engineer (NJUS)",
