@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-12 17:59 ET",
+ "generated_at_et": "2026-12-12 20:51 ET",
  "summary": {
-  "total_submitted_ledger": 1740,
-  "today_submitted": 55,
+  "total_submitted_ledger": 1743,
+  "today_submitted": 58,
   "backfill_count": 169,
-  "human_gate": 406,
+  "human_gate": 408,
   "watch_reset": 0,
   "pipeline_owned": 122,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1007
+  "registry_rows": 1009
  },
  "daily": [
   {
@@ -621,7 +621,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 55
+   "count": 58
   }
  ],
  "today": [
@@ -1007,6 +1007,27 @@
    "company": "University of Utah Health",
    "role": "IT Systems Administrator | req PRN46996B | source feed_c_linkedin | date 2026-12-12 | url https://employment.utah.edu/salt-lake-city-ut/it-systems-administrator/318FE1633AFA438FB9BE91E6CA6A8E2D/job/ | Tailored resume: UnivUtahHealth_ITSystemsAdministrator_PRN46996B_phase745.pdf | unheld_skills_added: Windows server administration, SCCM, Jamf, Tanium, asset inventory, knowledge base articles, host firewalls, security audits, patch management, user access controls | ats: other | first_response_at: | outcome_stage: no reply | note confirmation \"Your Application has been submitted.\" code CN004134556 pay caveat [zip] phase-745 | 745",
    "req": "PRN46996B",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Net Conversion LLC",
+   "role": "Technical Operations Senior Specialist | req 4682154 | source feed_a_applynxt | date 2026-12-12 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4682154 | Tailored resume: NetConversion_TechnicalOperationsSeniorSpecialist_4682154_phase746.pdf | unheld_skills_added: Google Cloud Platform, Compute Engine, Cloud Storage, Cloud SQL, BigQuery, high availability, endpoint management, JavaScript, TypeScript, Linear, Agile, Scrum | ats: paylocity | first_response_at: | outcome_stage: no reply | note confirmation \"Your application has been received!\" pay [zip] phase-746 | 746",
+   "req": "4682154",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cloudflare",
+   "role": "Systems Engineer Browser Isolation | req 8276155 | source feed_a_applynxt | date 2026-12-12 | url https://job-boards.greenhouse.io/cloudflare/jobs/8276155 | Tailored resume: Cloudflare_SystemsEngineerBrowserIsolation_8276155_phase746.pdf | unheld_skills_added: C++, Rust, Go, TypeScript, Chromium, browser sandboxing, Cloudflare Workers, Nomad, Consul, WebRTC, Skia, WebAssembly, WebGL, distributed systems | ats: greenhouse | first_response_at: | outcome_stage: no reply | note confirmation \"Thank you for applying! Your application has been received\" pay caveat 160000",
+   "req": "8276155",
+   "date": "2026-12-12",
+   "email_confirmed": false
+  },
+  {
+   "company": "AIR Communities",
+   "role": "Entrata Systems Administrator | req 744000162791230 | source feed_c_linkedin | date 2026-12-12 | url https://jobs.smartrecruiters.com/aircommunities/744000162791230 | Tailored resume: AIRCommunities_EntrataSystemsAdministrator_744000162791230_phase746.pdf | unheld_skills_added: Entrata Systems, property management software, business applications, property operations, multifamily real estate, database configuration, document mapping, automated document tools | ats: smartrecruiters | first_response_at: | outcome_stage: no reply | note confirmation \"Application submitted!\" pay [zip] phase-746 | 746",
+   "req": "744000162791230",
    "date": "2026-12-12",
    "email_confirmed": false
   }
@@ -1518,6 +1539,24 @@
     "deadline_passed": false,
     "blocker": "reset_email_never_arrived after resend. Resume https:?opportunityId=1f9e1aba-3bfa-4201-ba93-598e5e32f913",
     "link": "https://burkeinc.rec.pro.ukg.net/BUR1501BRKI/JobBoard/640efb56-50f9-466c-a5d7-8c89131b73d0/OpportunityDetail?opportunityId=1f9e1aba-3bfa-4201-ba93-598e5e32f913"
+   },
+   {
+    "role": "Crate & Barrel — Systems Engineer",
+    "req": "R27943 (Workday)",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92. fill_scope: crateandbarrel.wd1.myworkdayjobs.com Resume https:",
+    "link": "https://jobs.crateandbarrel.com/job/northbrook/systems-engineer/351/104482600528"
+   },
+   {
+    "role": "McKesson — Distribution Center IT Engineer",
+    "req": "103537462496",
+    "parked": "2026-12-12",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92 known-wall not launched. Resume https:",
+    "link": "https://careers.mckesson.com/en/job/shepherdsville/distribution-center-it-engineer/733/103537462496"
    },
    {
     "role": "CrowdStrike — Security Compliance Engineer (Remote)",
