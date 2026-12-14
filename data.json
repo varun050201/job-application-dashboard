@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-13 20:25 ET",
+ "generated_at_et": "2026-12-14 10:44 ET",
  "summary": {
-  "total_submitted_ledger": 1754,
-  "today_submitted": 11,
+  "total_submitted_ledger": 1757,
+  "today_submitted": 3,
   "backfill_count": 169,
-  "human_gate": 414,
+  "human_gate": 415,
   "watch_reset": 0,
-  "pipeline_owned": 124,
+  "pipeline_owned": 141,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1017
+  "registry_rows": 1035
  },
  "daily": [
   {
@@ -626,84 +626,32 @@
   {
    "date": "2026-12-13",
    "count": 11
+  },
+  {
+   "date": "2026-12-14",
+   "count": 3
   }
  ],
  "today": [
   {
-   "company": "Balchem Corporation",
-   "role": "IT Service Desk Technician | req 4458652102 | source LinkedIn | date 2026-12-13 | url https://www.linkedin.com/jobs/view/4458652102/ | Tailored resume: Balchem_ITServiceDeskTechnician_4458652102_phase747.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note pdf / ats: LinkedIn Easy Apply / note Your application was sent to Balchem Corporation! pay caveat 23-28 email-lock korlapativarun05@gmail. | 747",
-   "req": "4458652102",
-   "date": "2026-12-13",
+   "company": "Anyscale",
+   "role": "Site Reliability Engineer, Platform Infrastructure | req 23733eb9-f839-4209-b191-36cb0ff5b973 | source browser-task | date 2026-12-14 | url https://jobs.ashbyhq.com/anyscale/23733eb9-f839-4209-b191-36cb0ff5b973/application | Tailored resume: Anyscale_SRE_PlatformInfrastructure_23733eb9_phase752.pdf | unheld_skills_added: Ray, Kubernetes, container orchestration, heterogeneous compute scheduling, distributed AI workloads, AWS, Azure, GCP, cloud-native infrastructure, containers, container image management, GPUs, TPUs, Go, Prometheus, Grafana, Linux kernel | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: \"Success",
+   "req": "23733eb9-f839-4209-b191-36cb0ff5b973",
+   "date": "2026-12-14",
    "email_confirmed": false
   },
   {
-   "company": "Vail Resorts",
-   "role": "Analyst IT Support | req 519283 | source LinkedIn | date 2026-12-13 | url https://jobs.vailresortscareers.com/corporate/job/Broomfield-Analyst-IT-Support-CO-80020/1458046800/ | Tailored resume: VailResorts_AnalystITSupport_519283_phase747.pdf | unheld_skills_added: none | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Thank you for applying! Application submitted successfully. | 747",
-   "req": "519283",
-   "date": "2026-12-13",
+   "company": "Ensono",
+   "role": "Associate Mainframe Systems Programmer Network | req JR014571 | source browser-task | date 2026-12-14 | url https://www.ensono.com/careers/associate-mainframe-systems-programmer-network/ | Tailored resume: Ensono_AssocMainframeSysProgNetwork_JR014571_phase752.pdf | unheld_skills_added: VTAM, z, mainframe TCP, Enterprise Extender, Session Manager, NetView, Connect:Direct, XCOM, CA, LRS VPS, FTP, SFTP, InfoPrint, CICS, MQ, RACF, Z | ats: unknown | first_response_at: | outcome_stage: no reply | note Confirmation: \"Thank you for applying. | 752",
+   "req": "JR014571",
+   "date": "2026-12-14",
    "email_confirmed": false
   },
   {
-   "company": "DPR Construction",
-   "role": "IT Field Engineer, Durham NC | req JR-[zip] | source feed_c_linkedin | date 2026-12-13 | url https://www.dpr.com/careers | Tailored resume: DPRConstruction_ITFieldEngineer_RaleighDurham_phase748.pdf | unheld_skills_added: mobile devices, printers, peripherals, endpoint configurations, conference room systems, asset recovery, project startup support, project closeout support | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation \"Thank you! You've successfully applied for the position of IT Field Engineer.\" Application Processing Dec13 phase-748",
-   "req": "JR-17241",
-   "date": "2026-12-13",
-   "email_confirmed": false
-  },
-  {
-   "company": "Tower Research Capital",
-   "role": "Systems Engineer II, New York NY | req 7359179 | source feed_c_linkedin | date 2026-12-13 | url https://www.tower-research.com/open-positions/?gh_jid=7359179 | Tailored resume: TowerResearchCapital_SystemsEngineerII_7359179_phase748.pdf | unheld_skills_added: HPC infrastructure, trading infrastructure, HTCondor, Slurm, GPU systems, Kubernetes, Docker, LDAP, cluster operations, workload scheduling | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation \"Thank you for applying. You should receive an email confirmation shortly.\" phase-748",
-   "req": "7359179",
-   "date": "2026-12-13",
-   "email_confirmed": false
-  },
-  {
-   "company": "Advanced Computer Technologies (ACT)",
-   "role": "System Engineer, East Hanover NJ | req 4501764434 | source feed_c_linkedin | date 2026-12-13 | url https://www.linkedin.com/jobs/view/4501764434/ | resume [phone]_phase749.pdf | confirmation \"Your application was sent to Advanced Computer Technologies, LLC!\" | phase-749",
-   "req": "4501764434",
-   "date": "2026-12-13",
-   "email_confirmed": false
-  },
-  {
-   "company": "Perry Ellis International",
-   "role": "Systems Administrator | req 4707936006 | source feed_c_linkedin | date 2026-12-13 | url https://job-boards.greenhouse.io/perryellisinternational/jobs/4707936006 | resume [phone]_phase749.pdf | confirmation \"We've received your application\" | phase-749",
-   "req": "4707936006",
-   "date": "2026-12-13",
-   "email_confirmed": false
-  },
-  {
-   "company": "Virta Health",
-   "role": "IT Engineer | req fff5fa63-0d0c-4f41-9d98-86d764de4c19 | source feed_c_linkedin | date 2026-12-13 | url https://jobs.ashbyhq.com/virtahealth/fff5fa63-0d0c-4f41-9d98-86d764de4c19 | resume | confirmation \"Success",
-   "req": "fff5fa63-0d0c-4f41-9d98-86d764de4c19",
-   "date": "2026-12-13",
-   "email_confirmed": false
-  },
-  {
-   "company": "Heir Media Corp / HM Strategic Consulting",
-   "role": "Network Administrator",
-   "req": "ea2328e5-bdbe-479b-a4d5-db913a2bbba2",
-   "date": "2026-12-13",
-   "email_confirmed": false
-  },
-  {
-   "company": "HelloFresh",
-   "role": "Systems Analyst, Irving TX | req 8331574 | source feed_c_linkedin | date 2026-12-13 | resume | unheld_skills_added: none | confirmation \"successfully applied Systems Analyst",
-   "req": "8331574",
-   "date": "2026-12-13",
-   "email_confirmed": false
-  },
-  {
-   "company": "Beth Israel Lahey Health",
-   "role": "Field Support Technician, Burlington MA | req JR106636 | source feed_c_linkedin | date 2026-12-13 | resume | unheld_skills_added: none | confirmation Workday Application Submitted, In Progress Dec13 | pay $23-35 | note AP92 typo bypassed via manual correct-email reset | phase-750",
-   "req": "JR106636",
-   "date": "2026-12-13",
-   "email_confirmed": false
-  },
-  {
-   "company": "ŌURA",
-   "role": "IT Support Specialist II, San Francisco CA | req 4438102009 | job_id 1a6170d36e113245 | source feed_c_linkedin | date 2026-12-13 | url https://job-boards.greenhouse.io/oura/jobs/4438102009 | Tailored resume: OURA_ITSupportSpecialistII_1a6170d3_phase751.pdf | unheld_skills_added: macOS, Mosyle, Jamf, Kandji, Intune, Okta, Google Workspace, AV support, Google Meet, Zoom Rooms, Atomicwork, AI-assisted support | confirmation \"Thank you for applying to ŌURA\" Greenhouse confirmation page, security code entered once accepted | pay $96-113k | caveat applier entered unverified LinkedIn slug varun-korlapati",
-   "req": "4438102009",
-   "date": "2026-12-13",
+   "company": "Baker Electric",
+   "role": "IT Helpdesk Administrator | req 2026-[zip] | source browser-task | date 2026-12-14 | url https://careers-emcorgroup.icims.com/jobs/53211/it-helpdesk-administrator/job | Tailored resume: BakerElectric_ITHelpdeskAdministrator_2026-53211_phase752.pdf | unheld_skills_added: IT helpdesk support, field employee support, office employee support, Active Directory maintenance, new hire access, termination access, account provisioning, access removal, company property coordination, asset coordination, security updates, maintenance updates | ats: iCIMS | first_response_at: | outcome_stage: no reply | note Confirmation: \"Your application was submitted successfully. | 752",
+   "req": "2026-53211",
+   "date": "2026-12-14",
    "email_confirmed": false
   }
  ],
@@ -934,6 +882,15 @@
     "deadline": "2027-15-01",
     "deadline_passed": false,
     "blocker": "waiting for login entry — saved Secure Vault login for myworkdayjobs.com fills the typo'd email \"[email]\", rejected \"You may have entered the wrong email address or…",
+    "link": ""
+   },
+   {
+    "role": "Google — Security Engineer Enterprise Infrastructure",
+    "req": "120080062857781958",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Google 30-day quota full until ~2027-01-03",
     "link": ""
    },
    {
@@ -4539,6 +4496,51 @@
     "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
    },
    {
+    "role": "Qualcomm Atheros — WLAN Senior Engineer",
+    "req": "446721159440",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "No saved vault login qualcomm.com, code-excluded",
+    "link": "https://careers.qualcomm.com/careers/apply?pid=446721159440"
+   },
+   {
+    "role": "Commonwealth PA — Systems Administrator PHIEA",
+    "req": "5573959",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Turnstile failed one attempt + transcript required none on file, closes 2026-12-14 23:59 ET",
+    "link": "https://www.governmentjobs.com/careers/pabureau/jobs/5573959/systems-administrator-phiea"
+   },
+   {
+    "role": "Holiday Vacations — IT Systems Support Specialist",
+    "req": "4501920039",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Turnstile failed one attempt holidayvacations.com",
+    "link": "https://www.holidayvacations.com/careers"
+   },
+   {
+    "role": "Sonaca — Jr Systems Admin",
+    "req": "R0015894",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil AP92",
+    "link": ""
+   },
+   {
+    "role": "NJ Courts — IT Analyst 1 Mercer",
+    "req": "2026-13741",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Turnstile failed one attempt governmentjobs, closes 2026-12-15",
+    "link": "https://www.governmentjobs.com/careers/njjudiciary/jobs/5556189/information-technology-analyst-1"
+   },
+   {
     "role": "Tyler Junior College — Network Administrator I",
     "req": "5570485 (SchoolJobs/NEOGOV)",
     "parked": "2026-12-13",
@@ -4555,6 +4557,114 @@
     "deadline_passed": false,
     "blocker": "icims_hcaptcha_failed_one_attempt_on_relogin; reset completed, signed in, session timeout on resume upload, NOT submitted. Resume https:",
     "link": "https://careers-primehealthcare.icims.com/jobs/281082/it-tech/job"
+   },
+   {
+    "role": "Sub — Zero Group — Network Engineer",
+    "req": "NETWO007364",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): reset_email_never_arrived UKG. fill_scope: recruiting2.ultipro.com \\",
+    "link": "https://recruiting2.ultipro.com/sub1000subz/jobboard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=1b05af37-30f1-4dfe-9d4f-5fd6ef258515"
+   },
+   {
+    "role": "Post University — ICT Systems Technician Level I",
+    "req": "jt-dwawuhbv04",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): approval_flip_connector in_flight_reconcile_required — stopped, submission unknown, verify Gmail next run, do NOT claim…",
+    "link": "https://www.jobtarget.com/jobs/jt-dwawuhbv04/ict-systems-technician-level-i-waterbury-connecticut"
+   },
+   {
+    "role": "Bitdeer — AI & Cloud Infra Software Engineer (Fresh Grad)",
+    "req": "611f14be34db",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): approval_flip_connector in_flight_reconcile_required — submission unknown, verify Gmail next run, do NOT claim…",
+    "link": "https://bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad"
+   },
+   {
+    "role": "Cooper University Health Care — Application Analyst I",
+    "req": "82324",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): iCIMS login approval stuck after hCaptcha cleared, not submitted, resume not uploaded. fill_scope: jobs.cooperhealth.org…",
+    "link": "https://jobs.cooperhealth.org/job/camden/application-analyst-i/338/104474248240"
+   },
+   {
+    "role": "Uniti — Network Technician Field Operations",
+    "req": "7844",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): Dayforce account locked. fill_scope: jobs.dayforcehcm.com \\",
+    "link": "https://jobs.dayforcehcm.com/uniti/candidateportal/jobs/35654"
+   },
+   {
+    "role": "Selective Insurance — IT Early Career Associate",
+    "req": "n/a",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): careers site down until Dec 16 2026, retry then. fill_scope: www.selective.com \\",
+    "link": "https://www.Selective.com/careers/early-career/it-early-career-development-program"
+   },
+   {
+    "role": "DEXIS (Envista) — Technical Support Representative",
+    "req": "R5028087",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): DEXIS (Envista) — Technical Support Representative \\",
+    "link": "https://envista.wd1.myworkdayjobs.com/en-US/envistacareers/job/United-States-of-America--Pennsylvania--Quakertown/Technical-Support-Representative_R5028087"
+   },
+   {
+    "role": "UHS Diamond Grove — IT Specialist",
+    "req": "372981",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): UHS Diamond Grove — IT Specialist \\",
+    "link": "https://jobs.uhsinc.com/careers/jobs/372981?lang=en-us"
+   },
+   {
+    "role": "L&S Electric — On-Site IT Technician",
+    "req": "4485397183",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): L&S Electric — On-Site IT Technician \\",
+    "link": "https://www.linkedin.com/jobs/view/4485397183/"
+   },
+   {
+    "role": "Canvas Worldwide — IT Support Analyst",
+    "req": "bf9ea7c7-4112-4fdd-b31d-a1c283cc96f5",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): Canvas Worldwide — IT Support Analyst \\",
+    "link": "https://jobs.lever.co/canvasww/bf9ea7c7-4112-4fdd-b31d-a1c283cc96f5/apply"
+   },
+   {
+    "role": "SWBC — Systems Administrator",
+    "req": "R0015553",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): SWBC — Systems Administrator \\",
+    "link": "https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Systems-Administrator_R0015553-1"
+   },
+   {
+    "role": "Capgemini — Desktop EUC Support Engineer, Berwyn PA",
+    "req": "614057",
+    "parked": "2026-12-13",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-14): Capgemini — Desktop EUC Support Engineer, Berwyn PA \\",
+    "link": ""
    },
    {
     "role": "Runware — Senior Site Reliability Engineer",
@@ -8024,15 +8134,6 @@
   ],
   "closed": [
    {
-    "role": "Assurant — Cybersecurity Compliance Analyst",
-    "req": "R-116507 (Workday, assurant.wd1.myworkdayjobs.com)",
-    "parked": "2026-12-10",
-    "deadline": "2026-12-13",
-    "deadline_passed": false,
-    "blocker": "Saved vault login REJECTED by Workday (\"You may have entered the wrong email address or password or your account might be locked.\") — vault filled [email] (AP92 typo).…",
-    "link": "https://jobs.assurant.com/en/jobs/job/cybersecurity-compliance-analyst-florida-virtual-r-116507"
-   },
-   {
     "role": "Delaware Office of Defense Services — Telecommunications Network Technician",
     "req": "120226-MUAD19-150200 (JobAPS jobapscloud.com/DE; closes 12/1",
     "parked": "2026-12-03",
@@ -9948,6 +10049,15 @@
     "deadline_passed": true,
     "blocker": "Direct route verified via the City's official site (no Adzuna). Email-verification gate: first code 13:29:49 ET (Gmail 1a209abe561f08d8) treated as expired; Resend 13:38…",
     "link": "https://cifriendswoodtx.applicantpro.com/jobs/4280957"
+   },
+   {
+    "role": "Assurant — Cybersecurity Compliance Analyst",
+    "req": "R-116507 (Workday, assurant.wd1.myworkdayjobs.com)",
+    "parked": "2026-12-10",
+    "deadline": "2026-12-13",
+    "deadline_passed": true,
+    "blocker": "Saved vault login REJECTED by Workday (\"You may have entered the wrong email address or password or your account might be locked.\") — vault filled [email] (AP92 typo).…",
+    "link": "https://jobs.assurant.com/en/jobs/job/cybersecurity-compliance-analyst-florida-virtual-r-116507"
    }
   ],
   "superseded": [
