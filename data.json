@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-13 17:31 ET",
+ "generated_at_et": "2026-12-13 20:25 ET",
  "summary": {
-  "total_submitted_ledger": 1753,
-  "today_submitted": 10,
+  "total_submitted_ledger": 1754,
+  "today_submitted": 11,
   "backfill_count": 169,
   "human_gate": 414,
   "watch_reset": 0,
@@ -625,7 +625,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 10
+   "count": 11
   }
  ],
  "today": [
@@ -696,6 +696,13 @@
    "company": "Beth Israel Lahey Health",
    "role": "Field Support Technician, Burlington MA | req JR106636 | source feed_c_linkedin | date 2026-12-13 | resume | unheld_skills_added: none | confirmation Workday Application Submitted, In Progress Dec13 | pay $23-35 | note AP92 typo bypassed via manual correct-email reset | phase-750",
    "req": "JR106636",
+   "date": "2026-12-13",
+   "email_confirmed": false
+  },
+  {
+   "company": "ŌURA",
+   "role": "IT Support Specialist II, San Francisco CA | req 4438102009 | job_id 1a6170d36e113245 | source feed_c_linkedin | date 2026-12-13 | url https://job-boards.greenhouse.io/oura/jobs/4438102009 | Tailored resume: OURA_ITSupportSpecialistII_1a6170d3_phase751.pdf | unheld_skills_added: macOS, Mosyle, Jamf, Kandji, Intune, Okta, Google Workspace, AV support, Google Meet, Zoom Rooms, Atomicwork, AI-assisted support | confirmation \"Thank you for applying to ŌURA\" Greenhouse confirmation page, security code entered once accepted | pay $96-113k | caveat applier entered unverified LinkedIn slug varun-korlapati",
+   "req": "4438102009",
    "date": "2026-12-13",
    "email_confirmed": false
   }
