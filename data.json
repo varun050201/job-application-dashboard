@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-14 12:22 ET",
+ "generated_at_et": "2026-12-14 14:16 ET",
  "summary": {
-  "total_submitted_ledger": 1763,
-  "today_submitted": 9,
+  "total_submitted_ledger": 1771,
+  "today_submitted": 17,
   "backfill_count": 169,
   "human_gate": 415,
   "watch_reset": 0,
@@ -629,7 +629,7 @@
   },
   {
    "date": "2026-12-14",
-   "count": 9
+   "count": 17
   }
  ],
  "today": [
@@ -693,6 +693,62 @@
    "company": "BNY",
    "role": "Specialist, Information Security Analyst | req [zip] | source bny-careers | date 2026-12-14 | url https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/78128/ | Tailored resume: BNY_SpecialistInformationSecurityAnalyst_a4521e93_phase753.pdf | unheld_skills_added: none | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Draft saved 2026-12-14 completed and submitted in cloud browser at Varun direction; confirmation You're all set, Varun; My Applications Status Application Received, Applied on 12; comp band selected [zip]-100000; sponsorship now-or-future Yes | phase-753",
    "req": "78128",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "BNY",
+   "role": "Senior Specialist, Site Reliability Engineer | req [zip] | source bny-careers | date 2026-12-14 | url https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/80012/ | Tailored resume: Varun_Korlapati_BNY_SeniorSpecialistSRE_80012.pdf | unheld_skills_added: Java, internal tooling, ServiceNow integration, CI pipelines, automated deployments, Kubernetes, Docker, container technologies, cloud infrastructure, REST APIs, system integrations, capacity forecasting, rightsizing | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Applied in cloud browser at Varun direction; confirmation You are all set Varun; My Applications Status Application Received Applied 12; JD 1-2 years, salary range [zip]-124000, comp band selected [zip]-100000 [CAVEAT: pay_note=[zip], pay_source=posted]; form certs field listed CCNA, CCNP, CompTIA Security+",
+   "req": "80012",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "DigiDoc",
+   "role": "Help Desk Specialist | req 4501257043 | source feed_c_linkedin | date 2026-12-14 | url https://www.linkedin.com/jobs/view/4501257043/ | Tailored resume: DigiDocPSSG_HelpDeskSpecialist_68c7a7cb_phase754.pdf | unheld_skills_added: first-level technical support, phone support, email support, in-person support, desktop support, printer troubleshooting, workstation setup, software installation, mobile device support, peripheral support, new-hire setup, hardware repairs | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted",
+   "req": "4501257043",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Signature Estate Investment Advisors",
+   "role": "IT Support Specialist | req 4501250856 | source feed_c_linkedin | date 2026-12-14 | url https://www.linkedin.com/jobs/view/4501250856/ | Tailored resume: SignatureEstateInvestmentAdvisors_ITSupportSpecialist_c93e001c_phase754.pdf | unheld_skills_added: Active Directory, desktop support, workstation configuration, printer troubleshooting, peripheral support, software installation, new-hire setup, mobile device support, A support, conference room support, endpoint patching, user onboarding support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted",
+   "req": "4501250856",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Minuteman Security Technologies",
+   "role": "IT Support Technician I | req 4692459 | source feed_c_linkedin | date 2026-12-14 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692459 | Tailored resume: MinutemanSecurityTechnologies_ITSupportTechnicianI_2d249a08_phase754.pdf | unheld_skills_added: ConnectWise PSA, ConnectWise CPQ, license management, user onboarding, user offboarding, data migration, data mapping, business intelligence dashboards, integrated AI systems, acquisition integrations | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been received! plus Gmail confirmation 13:35 ET. | 754",
+   "req": "4692459",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Tensor",
+   "role": "DevSecOps | req jd58 | source feed_a_applynxt | date 2026-12-14 | url https://www.tensor.auto/careers/jd58 | Tailored resume: Tensor_DevSecOps_a3d9e620_phase754.pdf | unheld_skills_added: Java, Shell scripting, Chef, source code scanning, web application scanning, system scanning, Linux hardening, vulnerability scanning, cryptography, PKI systems | ats: other | first_response_at: | outcome_stage: no reply | note Confirmation: application successfully processed. | 754",
+   "req": "jd58",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Brooksource",
+   "role": "SDWAN Technician | req a1Wcv000001GbvtEAC | source feed_b_freehire | date 2026-12-14 | url https://freehire.me/api/v1/go/sdwan-technician-brooksource-mhre3lho?src=web | Tailored resume: Brooksource_SDWAN_Technician_de09f645_phase754.pdf | unheld_skills_added: Palo Alto Prisma SD-WAN, Prisma ION devices, NX-OS switching, switch software upgrades, site assessments, cutover windows, cable testers, test equipment, equipment staging, as-built documentation, device inventory, legacy WAN migration | ats: other | first_response_at: | outcome_stage: no reply | note Confirmation: THANK YOU FOR YOUR APPLICATION. Contract W2 USD 35-40",
+   "req": "a1Wcv000001GbvtEAC",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "GDH",
+   "role": "Network Engineer Junior | req 114199 | source feed_b_freehire | date 2026-12-14 | url https://freehire.me/api/v1/go/network-engineer-gdh-57fpoi62?src=web | Tailored resume: GDH_Network_Engineer_c2a2a955_phase754.pdf | unheld_skills_added: Azure disaster recovery, hybrid networking, CJIS Security Policy, CJIS compliance, WAN refresh initiatives, network modernization, network compliance, public safety network operations, statewide network support, configuration records | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: application is on its way",
+   "req": "114199",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Robert Half",
+   "role": "Network Administrator | req [zip]-[phone] | source feed_b_freehire | date 2026-12-14 | url https://freehire.me/api/v1/go/network-administrator-robert-half-ijtxkqie?src=web | Tailored resume: RobertHalf_Network_Administrator_09da08ec_phase754.pdf | unheld_skills_added: Active Directory, directory services, firewall administration, network design, regulatory compliance, authentication services, business systems connectivity, infrastructure improvements, system transition support, network scalability | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: Dice submission plus Gmail confirmation 14:09 ET. Contract W2 USD 42.75-49.50",
+   "req": "02800-0013556414",
    "date": "2026-12-14",
    "email_confirmed": false
   }
