@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-14 10:44 ET",
+ "generated_at_et": "2026-12-14 12:22 ET",
  "summary": {
-  "total_submitted_ledger": 1757,
-  "today_submitted": 3,
+  "total_submitted_ledger": 1763,
+  "today_submitted": 9,
   "backfill_count": 169,
   "human_gate": 415,
   "watch_reset": 0,
@@ -629,7 +629,7 @@
   },
   {
    "date": "2026-12-14",
-   "count": 3
+   "count": 9
   }
  ],
  "today": [
@@ -651,6 +651,48 @@
    "company": "Baker Electric",
    "role": "IT Helpdesk Administrator | req 2026-[zip] | source browser-task | date 2026-12-14 | url https://careers-emcorgroup.icims.com/jobs/53211/it-helpdesk-administrator/job | Tailored resume: BakerElectric_ITHelpdeskAdministrator_2026-53211_phase752.pdf | unheld_skills_added: IT helpdesk support, field employee support, office employee support, Active Directory maintenance, new hire access, termination access, account provisioning, access removal, company property coordination, asset coordination, security updates, maintenance updates | ats: iCIMS | first_response_at: | outcome_stage: no reply | note Confirmation: \"Your application was submitted successfully. | 752",
    "req": "2026-53211",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "AbbVie",
+   "role": "Data Protection Specialist | req R00151758 | source feed_a_applynxt | date 2026-12-14 | url https://careers.abbvie.com/en/job/data-protection-specialist-in-north-chicago-il-jid-34225 | Tailored resume: AbbVie_DataProtectionSpecialist_ffb5d448_phase753.pdf | unheld_skills_added: NIST Cybersecurity Framework, ISO security standards, PCI-DSS, SWIFT, Cloud Controls Matrix, HITRUST, NIST 800-171, CIS Controls, GDPR, HIPAA, CCPA, data protection controls, control auditing, file labeling, third-party vendor assessment, security logging | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted! Your application for Data Protection Specialist at AbbVie has been submitted successfully. Sponsorship Q answered future Yes truthful. pay USD 84,500-162,000 | 753",
+   "req": "R00151758",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Motion Visual Productions",
+   "role": "System Administrator | req 4501936930 | source feed_c_linkedin | date 2026-12-14 | url https://www.linkedin.com/jobs/view/4501936930/ | Tailored resume: MotionVisualProductions_SystemAdministrator_750d930b_phase753.pdf | unheld_skills_added: server management, workstation configuration, NAS, SAN, media production support, video editing systems, post-production workflows, media management, high-capacity storage, backup and recovery, macOS, cloud services, remote access tools, collaboration platforms | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted - now. No sponsorship questions asked. | 753",
+   "req": "4501936930",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "RW Dake Construction",
+   "role": "Junior Help Desk Associate | req 4501976730 | source feed_c_linkedin | date 2026-12-14 | url https://www.linkedin.com/jobs/view/4501976730/ | Tailored resume: RWDake_JuniorHelpDeskAssociate_595ce42c_phase753.pdf | unheld_skills_added: first-level technical support, workstation deployment, IT equipment inventory, onboarding technology, offboarding technology, conference room equipment, telecommunications equipment, multifactor authentication support, endpoint security, patch management, software installation, hardware upgrades, office moves, user account management | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Your application was sent to RW Dake Construction. No screening questions. pay USD 48,000-65,000 caveat | 753",
+   "req": "4501976730",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Choate Construction Company",
+   "role": "Help Desk Support | req 4501994288 | source feed_c_linkedin | date 2026-12-14 | url https://www.linkedin.com/jobs/view/4501994288/ | Tailored resume: ChoateConstruction_HelpDeskSupport_105049ca_phase753.pdf | unheld_skills_added: hardware procurement, hardware repairs, new-hire setup, printer troubleshooting, mobile device support, computer setup, office equipment support, process improvement, in-person support, phone support, email support, IT project support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Your application was sent to Choate Construction Company. No screening questions. | 753",
+   "req": "4501994288",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Wilson Elser",
+   "role": "On-Site IT Support Analyst | req 4485425474 | source feed_c_linkedin | date 2026-12-14 | url https://www.linkedin.com/jobs/view/4485425474/ | Tailored resume: WilsonElser_OnSiteITSupportAnalyst_e1cd212b_phase753.pdf | unheld_skills_added: desktop imaging, equipment deployment, A support, document management systems, remote conferencing, financial systems support, Zoom Rooms, Virtual Desktop, SD-WAN support, ITSM, ITIL, Active Directory, peripheral troubleshooting, on-site technology support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Your application was sent to Wilson Elser. Sponsorship future Yes answered, salary [zip], pay USD 70,000-80,000 | 753",
+   "req": "4485425474",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "BNY",
+   "role": "Specialist, Information Security Analyst | req [zip] | source bny-careers | date 2026-12-14 | url https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/78128/ | Tailored resume: BNY_SpecialistInformationSecurityAnalyst_a4521e93_phase753.pdf | unheld_skills_added: none | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note Draft saved 2026-12-14 completed and submitted in cloud browser at Varun direction; confirmation You're all set, Varun; My Applications Status Application Received, Applied on 12; comp band selected [zip]-100000; sponsorship now-or-future Yes | phase-753",
+   "req": "78128",
    "date": "2026-12-14",
    "email_confirmed": false
   }
