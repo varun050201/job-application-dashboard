@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-14 14:16 ET",
+ "generated_at_et": "2026-12-14 16:38 ET",
  "summary": {
-  "total_submitted_ledger": 1771,
-  "today_submitted": 17,
+  "total_submitted_ledger": 1776,
+  "today_submitted": 22,
   "backfill_count": 169,
   "human_gate": 415,
   "watch_reset": 0,
@@ -629,7 +629,7 @@
   },
   {
    "date": "2026-12-14",
-   "count": 17
+   "count": 22
   }
  ],
  "today": [
@@ -749,6 +749,41 @@
    "company": "Robert Half",
    "role": "Network Administrator | req [zip]-[phone] | source feed_b_freehire | date 2026-12-14 | url https://freehire.me/api/v1/go/network-administrator-robert-half-ijtxkqie?src=web | Tailored resume: RobertHalf_Network_Administrator_09da08ec_phase754.pdf | unheld_skills_added: Active Directory, directory services, firewall administration, network design, regulatory compliance, authentication services, business systems connectivity, infrastructure improvements, system transition support, network scalability | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: Dice submission plus Gmail confirmation 14:09 ET. Contract W2 USD 42.75-49.50",
    "req": "02800-0013556414",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Bullpen Strategy Group",
+   "role": "IT Operations Specialist | req 4502242007 | source feed_c_linkedin | date 2026-12-14 | url https://www.linkedin.com/jobs/view/4502242007/ | Tailored resume: BullpenStrategyGroup_ITOperationsSpecialist_f8857f07_phase755.pdf | unheld_skills_added: macOS support, iOS support, Android support, Jamf, Kandji, Device management, Asset inventory, Google Workspace, SaaS provisioning, MFA enforcement, Endpoint protection, Phishing response, Video conferencing, AV support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Your application was sent to Bullpen Strategy Group! Application submitted now. No screening questions asked. | 755",
+   "req": "4502242007",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mountain Park Health Center",
+   "role": "Network and Telecom Engineer II | req 4501264734 | source feed_c_linkedin | date 2026-12-14 | url https://www.linkedin.com/jobs/view/4501264734/ | Tailored resume: MountainParkHealth_NetworkAndTelecomEngineerII_90f97458_phase755.pdf | unheld_skills_added: Telecommunications systems, Internet services, Intranet services, Platform administration, Datacenter networking, SaaS platforms, Aruba wireless, Network monitoring systems, System performance tuning, Architectural improvements, Hardware procurement, Asset inventory | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted now. Sponsorship now-or-future Yes answered. pay USD 77,483-98,946 | 755",
+   "req": "4501264734",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Clear Street",
+   "role": "Security Operations Engineer | req 8331641 | source feed_a_applynxt | date 2026-12-14 | url https://job-boards.greenhouse.io/clearstreet/jobs/8331641 | Tailored resume: ClearStreet_SecurityOperationsEngineer_37fc384a_phase755.pdf | unheld_skills_added: Security operations, Security investigations, Threat hunting, Anomaly detection, SIEM, Endpoint detection and response, Fraud detection, AI SOC, AI agents, DevSecOps, Cloud infrastructure, Open source contributions | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying to Clear Street, application received. Sponsorship now-or-future Yes with explanation. pay USD 125,000-145,000 | 755",
+   "req": "8331641",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Minuteman Security Technologies",
+   "role": "Solutions Engineer II | req 4645856 | source feed_a_applynxt | date 2026-12-14 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645856 | Tailored resume: MinutemanSecurityTechnologies_SolutionsEngineerII_4d654503_phase755.pdf | unheld_skills_added: Solutions engineering, Security solution design, Client needs analysis, Product demonstrations, Tailored proposals, Sales cycle support, Site surveys, Security assessments, Customized configurations, Competitor analysis, Salesforce, CRM tools, Account management collaboration, Project management | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been received! Sponsorship now-or-future Yes. pay USD 82,700-125,000 | 755",
+   "req": "4645856",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Minuteman Security Technologies",
+   "role": "Support Engineer II | req 4649429 | source feed_a_applynxt | date 2026-12-14 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4649429 | Tailored resume: MinutemanSecurityTechnologies_SupportEngineerII_8cb3de66_phase755.pdf | unheld_skills_added: Tier-2 support, Surveillance systems, Access control systems, Intrusion systems, Nurse call systems, Fire alarm systems, Endpoint protection, Intrusion detection, Security tools deployment, Manufacturer product support, Cybersecurity principles, Knowledge base articles, Mentoring junior engineers | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been received! Sponsorship now-or-future Yes. pay USD 60,000-97,100 | 755",
+   "req": "4649429",
    "date": "2026-12-14",
    "email_confirmed": false
   }
