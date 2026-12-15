@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-14 16:38 ET",
+ "generated_at_et": "2026-12-14 20:42 ET",
  "summary": {
-  "total_submitted_ledger": 1776,
-  "today_submitted": 22,
+  "total_submitted_ledger": 1777,
+  "today_submitted": 23,
   "backfill_count": 169,
   "human_gate": 415,
   "watch_reset": 0,
@@ -629,7 +629,7 @@
   },
   {
    "date": "2026-12-14",
-   "count": 22
+   "count": 23
   }
  ],
  "today": [
@@ -784,6 +784,13 @@
    "company": "Minuteman Security Technologies",
    "role": "Support Engineer II | req 4649429 | source feed_a_applynxt | date 2026-12-14 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4649429 | Tailored resume: MinutemanSecurityTechnologies_SupportEngineerII_8cb3de66_phase755.pdf | unheld_skills_added: Tier-2 support, Surveillance systems, Access control systems, Intrusion systems, Nurse call systems, Fire alarm systems, Endpoint protection, Intrusion detection, Security tools deployment, Manufacturer product support, Cybersecurity principles, Knowledge base articles, Mentoring junior engineers | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been received! Sponsorship now-or-future Yes. pay USD 60,000-97,100 | 755",
    "req": "4649429",
+   "date": "2026-12-14",
+   "email_confirmed": false
+  },
+  {
+   "company": "Minuteman Security Technologies",
+   "role": "Applications Engineer | req 4696320 | source feed_needs_drain | date 2026-12-14 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696320 | Tailored resume: MinutemanSecurity_ApplicationsEngineer_4696320_phase757.pdf | unheld_skills_added: Security systems, Surveillance systems, Access control, Intrusion detection, Security solutions, Pre-sales support, Product demonstrations, Presentations, Solution customization, Manuals, Product development collaboration, Customer requirements | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been received! pay USD 78,300-126,500 Remote US | 757",
+   "req": "4696320",
    "date": "2026-12-14",
    "email_confirmed": false
   }
