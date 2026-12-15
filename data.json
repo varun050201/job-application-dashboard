@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-15 10:27 ET",
+ "generated_at_et": "2026-12-15 13:14 ET",
  "summary": {
-  "total_submitted_ledger": 1801,
-  "today_submitted": 24,
+  "total_submitted_ledger": 1810,
+  "today_submitted": 33,
   "backfill_count": 169,
   "human_gate": 421,
   "watch_reset": 0,
-  "pipeline_owned": 144,
+  "pipeline_owned": 168,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1044
+  "registry_rows": 1068
  },
  "daily": [
   {
@@ -633,7 +633,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 24
+   "count": 33
   }
  ],
  "today": [
@@ -802,6 +802,69 @@
    "company": "TEKsystems",
    "role": "Data Center Technician I | req 330bc336-7c4b-4acb-95d7-2abaeb03ef55 | source feed_j_w2 | date 2026-12-15 | url https://www.dice.com/job-detail/330bc336-7c4b-4acb-95d7-2abaeb03ef55 | Tailored resume: TEKsystems_DataCenterTechnicianI_13bb9508_phase757.pdf | unheld_skills_added: Data center operations, Server support, Hardware installation, Hardware replacements, Cable installation, Cable tech, Preventive maintenance, Cooling systems, Power distribution, Queue priority, Server hardware, Ticketing systems | ats: Dice | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: Data center operations, Server support, Hardware installation, Hardware replacements, Cable installation, Cable tech, Preventive maintenance, Cooling systems, Power distribution, Queue priority, Server hardware, Ticketing systems / ats: Dice / source feed_j_w2 / note Confirmation: \"Thank you for submitting!\" application submitted confirmation page W2 | 758",
    "req": "330bc336-7c4b-4acb-95d7-2abaeb03ef55",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Socure",
+   "role": "IT Support Engineer | req 15ab2eef-115f-405a-9cb8-cf2f5ed3339d | job_id cd9d7df51f71e4d7 | source feed_a_applynxt | date 2026-12-15 | url https://jobs.ashbyhq.com/socure/15ab2eef-115f-405a-9cb8-cf2f5ed3339d | Tailored resume: Socure_ITSupportEngineer_cd9d7df5_phase759.pdf | unheld_skills_added: macOS, Jamf, Intune, MDM, Device lifecycle, Asset inventory, Okta, Google Workspace, Slack administration, Zoom Rooms, MFA enrollment, Jira Service Management, PowerShell | ats: Ashby | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: Ashby success + confirmation email 12:24 ET",
+   "req": "15ab2eef-115f-405a-9cb8-cf2f5ed3339d",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Burson",
+   "role": "Data Platform Engineer | req 5511453008 | job_id 4b3210b21ce760de | source feed_a_applynxt | date 2026-12-15 | url https://www.bursonglobal.com/careers/jobs?gh_jid=5511453008 | Tailored resume: Burson_DataPlatformEngineer_4b3210b2_phase759.pdf | unheld_skills_added: Google Cloud Platform, Cloud Run, GKE, Artifact Registry, Cloud Storage, Cloud Build, BigQuery, Cloud Dataflow, Docker, Dockerfiles, GitHub Actions, ETL, dbt, SQL | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: Greenhouse thank-you confirmation",
+   "req": "5511453008",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Onco360",
+   "role": "IT Systems Support Specialist II | req 4493972842 | job_id ffdc36b0db39ca38 | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4493972842 | Tailored resume: Onco360_ITSystemsSupportSpecialistII_ffdc36b0_phase759.pdf | unheld_skills_added: Active Directory, Group Policy Objects, Exchange administration, PowerShell, VBScript, Client encryption, Endpoint security, HIPAA compliance, CPR+ pharmacy systems, VoIP PBX, Call Center applications, Asset management, Software deployment | ats: Paycor | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: Paycor resume uploaded + confirmation email 12:37 ET",
+   "req": "4493972842",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Voloridge",
+   "role": "IT Support Administrator | req 4552856009 | job_id 9e7e50daf502e7f0 | source feed_d_ats | date 2026-12-15 | url https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4552856009 | Tailored resume: Voloridge_ITSupportAdministrator_9e7e50da_phase759.pdf | unheld_skills_added: First-line technical support, Helpdesk ticket management, Windows 11 desktop support, macOS desktop support, VMware Horizon, Virtual desktop environments, Computer imaging, Equipment deployment, User account administration, Active Directory, Hardware inventory, IT procurement, Standard operating procedures | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: Greenhouse confirmation",
+   "req": "4552856009",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Trace3",
+   "role": "Cloud Engineer I | req 8444460 | job_id e30e71e5f0d5f057 | source feed_d_ats | date 2026-12-15 | url https://job-boards.greenhouse.io/trace3/jobs/8444460 | Tailored resume: Trace3_CloudEngineerI_e30e71e5_phase759.pdf | unheld_skills_added: Cloud migrations, Windows Active Directory, Identity and access management, Cloud security, IaaS, PaaS, Cloud-native solutions, Infrastructure as code, Containerized workloads, Hybrid cloud systems, Multi-cloud networks, AI service implementation, Secure system baselines | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: Greenhouse confirmation",
+   "req": "8444460",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Trace3",
+   "role": "Cloud Engineer II | req 8444465 | job_id 380ecb1de65190b5 | source feed_d_ats | date 2026-12-15 | url https://job-boards.greenhouse.io/trace3/jobs/8444465 | Tailored resume: Trace3_CloudEngineerII_380ecb1d_phase759.pdf | unheld_skills_added: AWS EC2, AWS VPC, IAM policies, AWS S3, AWS RDS, AWS Lambda, Amazon CloudWatch, Zero Trust architecture, Role-based access control, Security assessments, Vulnerability remediation, Observability tools, Proof-of-concept testing | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: Greenhouse confirmation",
+   "req": "8444465",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Allegheny County",
+   "role": "IT Support Specialist 1 | req 4500367194 | job_id 302ec6d885c75f13 | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4500367194 | Tailored resume: AlleghenyCounty_ITSupportSpecialist1_302ec6d8_phase759.pdf | unheld_skills_added: PC hardware support, Printer hardware support, Device drivers, Desktop applications, Windows environment, PowerShell, End-user training, Issues log triage, Network security measures, Security access administration, Data backups, Disaster recovery operations, Equipment inventory | ats: other | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: confirmation #444143",
+   "req": "4500367194",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Reynolds and Reynolds",
+   "role": "Proton System Administrator | req 4392888520 | job_id 3c7831aa396f6afd | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4392888520 | Tailored resume: ReynoldsAndReynolds_ProtonSystemAdministrator_3c7831aa_phase759.pdf | unheld_skills_added: Active Directory, Windows Active Directory domains, Intune, Google Workspace, Server administration, Tier II support, Workstation support, Laptop support, Mobile device support, Ticketing systems, Printer troubleshooting, Scanner troubleshooting, VoIP phones | ats: other | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: thank-you + confirmation email 12:47 ET",
+   "req": "4392888520",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "The Bancorp",
+   "role": "Information Security Analyst I | req 6823 | job_id 35f2b73df21f0b0c | source unknown | date 2026-12-15 | url https://bancorpbank.jibeapply.com/jobs/6823 | Tailored resume: TheBancorp_InformationSecurityAnalystI_35f2b73d_phase759.pdf | unheld_skills_added: Cybersecurity GRC, Risk assessments, Control assessments, Audit support, Evidence collection, Policy compliance, Third-party risk assessments, Access reviews, Security awareness, Control monitoring, NIST Cybersecurity Framework, PCI DSS, GLBA, SOX, Security control frameworks, OWASP Top 10 | ats: iCIMS | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: iCIMS submitted successfully",
+   "req": "6823",
    "date": "2026-12-15",
    "email_confirmed": false
   }
@@ -4728,6 +4791,114 @@
     "link": "https://main-princeton.icims.com/jobs/24418/technical-support-specialist/job?in_iframe=1"
    },
    {
+    "role": "AssurX — IT Operations System Administrator",
+    "req": "4501496552",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ea_email_locked phase-759; LinkedIn Easy Apply email locked to [email]; do not re-stage while parked; resume ; url https:[phone]/",
+    "link": "https://www.linkedin.com/jobs/view/4501496552/"
+   },
+   {
+    "role": "GDT — Systems Administrator",
+    "req": "4501402229",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ea_email_locked phase-759; LinkedIn Easy Apply email locked to [email]; do not re-stage while parked; resume ; url https:[phone]/",
+    "link": "https://www.linkedin.com/jobs/view/4501402229/"
+   },
+   {
+    "role": "Professional Employment Group — Network Administrator",
+    "req": "4502239189",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ea_email_locked phase-759; LinkedIn Easy Apply email locked to [email]; do not re-stage while parked; resume ; url https:[phone]/",
+    "link": "https://www.linkedin.com/jobs/view/4502239189/"
+   },
+   {
+    "role": "Sentara Health — System Administrator",
+    "req": "JR-109399",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil phase-759; AP92 vault gmil typo; LinkedIn [phone]; do not re-stage while parked; resume ; url https:[phone]/; fill_scope myworkdayjobs.com",
+    "link": "https://www.linkedin.com/jobs/view/4494309566/;"
+   },
+   {
+    "role": "QTS Data Centers — Data Center Critical Operations Technician",
+    "req": "R2026-2705-1",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil phase-759; held AP92, not launched; do not re-stage while parked; resume ; url https:; fill_scope myworkdayjobs.com",
+    "link": "https://qtsdatacenters.wd5.myworkdayjobs.com/QTS/job/US-TX-Turkey-1-DC1/Data-Center-Critical-Operations-Technicians---TX--GA--OH--IA--VA_R2026-2705-1;"
+   },
+   {
+    "role": "Fannie Mae — Senior Cloud Engineer",
+    "req": "JR3060",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil phase-759; held AP92, not launched; do not re-stage while parked; resume ; url https:; fill_scope myworkdayjobs.com",
+    "link": "https://fanniemae.wd1.myworkdayjobs.com/en-US/FannieMaeCareers/job/Reston-VA/Senior-Windows-Server-Engineer---Cloud-Infrastructure--AWS-_JR3060;"
+   },
+   {
+    "role": "Amazon Data Services — Data Center Network Deploy Technician",
+    "req": "10626460",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login phase-759; no saved login amazon.work; do not re-stage while parked; resume ; url https:; fill_scope amazon.work",
+    "link": "https://www.amazon.jobs/en/jobs/10626460/data-center-network-deploy-technician-dcc-communities;"
+   },
+   {
+    "role": "Riot Platforms — Network Engineer II",
+    "req": "54983695-7841-4ee5-8c8f-a5357b7c1f40",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_turnstile_failed phase-759; Turnstile failed, form complete; do not re-stage while parked; resume ; url https:",
+    "link": "https://ats.rippling.com/riot-platforms-careers/jobs/54983695-7841-4ee5-8c8f-a5357b7c1f40"
+   },
+   {
+    "role": "Mattr — Power Platform Developer, DevOps",
+    "req": "JR-10835",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived phase-759; reset email never arrived; do not re-stage while parked; resume ; url…",
+    "link": "https://career4.successfactors.com/career?company=Shawcor&career_ns=job_listing&career_job_req_id=36639;"
+   },
+   {
+    "role": "Black Box — Infrastructure Technician I",
+    "req": "7153",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "verification_code_never_supplied phase-759; verification code never supplied; apply before 12; do not re-stage while parked; resume ; url https:",
+    "link": "https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7153"
+   },
+   {
+    "role": "Oracle — Software Engineer, Core Infrastructure",
+    "req": "352947",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "verification_code_never_supplied phase-759; verification code never supplied; do not re-stage while parked; resume ; url https:",
+    "link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/352947"
+   },
+   {
+    "role": "Cowley College — SQL Systems Administrator",
+    "req": "624366",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha_failed phase-759; hCaptcha failed one attempt; resume ; url https:",
+    "link": "https://paycomonline.net/v4/ats/web.php/portal/D735C44B01F6404D0C91B262228D396A/jobs/624366"
+   },
+   {
     "role": "Qualcomm Atheros — WLAN Senior Engineer",
     "req": "446721159440",
     "parked": "2026-12-14",
@@ -4771,6 +4942,114 @@
     "deadline_passed": false,
     "blocker": "Turnstile failed one attempt governmentjobs, closes 2026-12-15",
     "link": "https://www.governmentjobs.com/careers/njjudiciary/jobs/5556189/information-technology-analyst-1"
+   },
+   {
+    "role": "Stripe — IT Support Engineer",
+    "req": "8328323",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): Stripe — IT Support Engineer \\",
+    "link": "https://stripe.com/careers/listing/it-support-engineer/8328323"
+   },
+   {
+    "role": "JPMorgan Chase — Security Operations Associate",
+    "req": "210813713",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): JPMorgan Chase — Security Operations Associate \\",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210813713"
+   },
+   {
+    "role": "OhioHealth — IT Endpoint Support Technician",
+    "req": "JR162773",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): OhioHealth — IT Endpoint Support Technician \\",
+    "link": "https://ohiohealth.wd5.myworkdayjobs.com/OhioHealthJobs/job/GRANT-MEDICAL-CENTER/IT-Endpoint-Support-Technician_JR162773"
+   },
+   {
+    "role": "Motorola Solutions — Systems Engineer",
+    "req": "R71279",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): Motorola Solutions — Systems Engineer \\",
+    "link": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/details/Systems-Engineer_R71279"
+   },
+   {
+    "role": "Motorola Solutions — Cloud Infrastructure Engineer",
+    "req": "R70569",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): Motorola Solutions — Cloud Infrastructure Engineer \\",
+    "link": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/details/Cloud-Infrastructure-Engineer_R70569"
+   },
+   {
+    "role": "City of Baltimore — Security Operations Specialist, IT Specialist I",
+    "req": "R0021110",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): City of Baltimore — Security Operations Specialist, IT Specialist I \\",
+    "link": "https://baltimorecity.wd1.myworkdayjobs.com/en-US/External/details/Security-Operations-Specialist--IT-Speciali"
+   },
+   {
+    "role": "First Citizens Bank — Cyber Security Analyst II SailPoint",
+    "req": "4488448445",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): First Citizens Bank — Cyber Security Analyst II SailPoint \\",
+    "link": "https://www.linkedin.com/jobs/view/cyber-security-analyst-ii-sailpoint-remote-nc-az-at-first-citizens-bank-4488448445"
+   },
+   {
+    "role": "Sonata Software — Infrastructure Analyst",
+    "req": "a6b1a54ee17fa4",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): Sonata Software — Infrastructure Analyst \\",
+    "link": "https://sonataone.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b1a54ee17fa"
+   },
+   {
+    "role": "Xanterra — IT Deskside Support Specialist",
+    "req": "40157",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): Xanterra — IT Deskside Support Specialist \\",
+    "link": "https://corporateapply-xanterra.icims.com/jobs/40157/it-deskside-support-specialist/login"
+   },
+   {
+    "role": "Harris Computer — Systems Engineer",
+    "req": "R0047404",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): Harris Computer — Systems Engineer \\",
+    "link": "https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/Iowa-United-States/Systems-Engineer_R0047404"
+   },
+   {
+    "role": "Motorola Solutions — Cyber Security Engineer",
+    "req": "R70568",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): Motorola Solutions — Cyber Security Engineer \\",
+    "link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Cyber-Security-Engineer_R70568"
+   },
+   {
+    "role": "CGI — AWS Application Production Support Analyst II",
+    "req": "J1226-1082",
+    "parked": "2026-12-14",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-15): CGI — AWS Application Production Support Analyst II \\",
+    "link": "https://cgi.jobs/plano-tx/aws-application-production-support-analyst-ii/5CCA13B3A4184BFF8"
    },
    {
     "role": "Tyler Junior College — Network Administrator I",
