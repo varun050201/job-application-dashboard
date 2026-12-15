@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-15 13:14 ET",
+ "generated_at_et": "2026-12-15 16:01 ET",
  "summary": {
-  "total_submitted_ledger": 1810,
-  "today_submitted": 33,
+  "total_submitted_ledger": 1827,
+  "today_submitted": 50,
   "backfill_count": 169,
   "human_gate": 421,
   "watch_reset": 0,
-  "pipeline_owned": 168,
+  "pipeline_owned": 175,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1068
+  "registry_rows": 1075
  },
  "daily": [
   {
@@ -633,7 +633,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 33
+   "count": 50
   }
  ],
  "today": [
@@ -865,6 +865,125 @@
    "company": "The Bancorp",
    "role": "Information Security Analyst I | req 6823 | job_id 35f2b73df21f0b0c | source unknown | date 2026-12-15 | url https://bancorpbank.jibeapply.com/jobs/6823 | Tailored resume: TheBancorp_InformationSecurityAnalystI_35f2b73d_phase759.pdf | unheld_skills_added: Cybersecurity GRC, Risk assessments, Control assessments, Audit support, Evidence collection, Policy compliance, Third-party risk assessments, Access reviews, Security awareness, Control monitoring, NIST Cybersecurity Framework, PCI DSS, GLBA, SOX, Security control frameworks, OWASP Top 10 | ats: iCIMS | first_response_at: | outcome_stage: no reply | note phase-759 confirmation: iCIMS submitted successfully",
    "req": "6823",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mullen Coughlin",
+   "role": "IT Support Engineer I | req 4493058126 | job_id 5f3db8e04c972413 | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4493058126 | Tailored resume: MullenCoughlin_ITSupportEngineerI_5f3db8e0_phase760.pdf | unheld_skills_added: Desktop support, End-user support, Ticket triage, Windows 11, Active Directory, Group Policy, Endpoint support, Laptop provisioning, Peripheral support, Remote support, Legal IT support, Incident intake, Account administration | ats: Paycor | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: Paycor confirmation \"Thank you for applying to Mullen Coughlin! We received your application.\"",
+   "req": "4493058126",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Reyes Holdings",
+   "role": "Field IT Analyst | req 2026-[zip] | job_id 629b0968af5a34aa | source feed_c_linkedin | date 2026-12-15 | url https://careers-reyescocacola.icims.com/jobs/45086/field-it-analyst/job | Tailored resume: ReyesHoldings_FieldITAnalyst_c072246b_phase760.pdf | unheld_skills_added: Field IT support, Warehouse IT support, Handheld device support, RF scanner support, Printer support, Desktop deployment, Asset inventory, Site surveys, Structured cabling, Network activation, End-user training, Travel site support, Distribution center IT | ats: iCIMS | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: iCIMS confirmation \"Your application was submitted successfully.\"",
+   "req": "2026-45086",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cloud Destinations LLC",
+   "role": "Wired Network Engineer - Physical | req 9c9337e3-6648-4ca4-bf23-db5852f5f912 | job_id e37be1b892eec4dd | source feed_j_w2 | date 2026-12-15 | url https://www.dice.com/job-detail/9c9337e3-6648-4ca4-bf23-db5852f5f912 | Tailored resume: CloudDestinations_WiredNetworkEngineerPhysical_e37be1b8_phase760.pdf | unheld_skills_added: Wired network support, Physical layer troubleshooting, Wired LAN support, Physical network diagnostics, Structured cabling support, Copper cabling diagnostics, Patch panel support, Cable plant support, Wired connectivity support, Physical layer testing, On-site wired support, Network cabling support, Wired infrastructure support | ats: Dice | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: Dice W2 confirmation Huzzah",
+   "req": "9c9337e3-6648-4ca4-bf23-db5852f5f912",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "iTek People, Inc.",
+   "role": "Tier 2 LAN Engineer | req f9b77963-37ce-4b7f-9163-b5312068e6df | job_id c0ed43d9abd513ad | source feed_j_w2 | date 2026-12-15 | url https://www.dice.com/job-detail/f9b77963-37ce-4b7f-9163-b5312068e6df | Tailored resume: iTekPeople_Tier2LANWiFiEngineer_c0ed43d9_phase760.pdf | unheld_skills_added: Tier 2 LAN support, Tier 2 WiFi support, LAN network support, Wireless LAN engineering, WiFi network support, LAN engineering support, Tier 2 network escalation, WLAN site support, Access point deployment support, Wireless coverage diagnostics, LAN incident support, On-site LAN support, On-site WiFi support | ats: Dice | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: Dice W2 confirmation Huzzah",
+   "req": "f9b77963-37ce-4b7f-9163-b5312068e6df",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems c Allegis Group",
+   "role": "Datacenter Technician | req 773c0af4-0a7e-4538-adf0-cf9a6dc8f3a0 | job_id 21d2995ea55df433 | source feed_j_w2 | date 2026-12-15 | url https://www.dice.com/job-detail/773c0af4-0a7e-4538-adf0-cf9a6dc8f3a0 | Tailored resume: TEKsystems_DatacenterTechnician_21d2995e_phase760.pdf | unheld_skills_added: Rack and stack, Server break, Firmware updates, Optics replacement, Cat6 cabling, Data center maintenance, Server parts replacement, Rack cabling, Cabinet racking, L2 break support, Server hardware diagnostics, Switch optics support, Data center lab support | ats: Dice | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: Dice W2 Appcast confirmation Thank you for submitting",
+   "req": "773c0af4-0a7e-4538-adf0-cf9a6dc8f3a0",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Virtual Networx",
+   "role": "Data Center Technician",
+   "req": "c0ef992f-e03d-4132-8858-55fa3edc505f",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "CPI OpenFox",
+   "role": "Support Center Technician | req 4501808798 | job_id 8b1769dae8d0d029 | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4501808798 | Tailored resume: CPIOpenFox_SupportCenterTechnician_8b1769da_phase760.pdf | unheld_skills_added: Support center operations, Support center support, Support center triage, Support center ticketing, Technical support center, Support center escalation, Support center documentation, First-line support center, Support center diagnostics, Support center incident intake, Customer support center, End-user support center, Support center service delivery | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: LinkedIn Easy Apply Application submitted",
+   "req": "4501808798",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "CoreWeave",
+   "role": "Data Center Technician | req 4500763106 | job_id 2b05f13a73faba28 | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4500763106 | Tailored resume: CoreWeave_DataCenterTechnician_2b05f13a_phase760.pdf | unheld_skills_added: Data center technician support, Data center operations support, Server rack support, Data center hardware support, Rack infrastructure support, Data center site support, Data center diagnostics, Data center incident support, Data center shift operations, Data center facility support, Data center cabling support, Data center equipment support, Data center monitoring support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: LinkedIn Easy Apply submitted",
+   "req": "4500763106",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Arvato",
+   "role": "Data Center Technician | req 4500731851 | job_id 03ecd4f7b5a9f4f0 | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4500731851 | Tailored resume: Arvato_DataCenterTechnician_03ecd4f7_phase760.pdf | unheld_skills_added: Data center technician operations, Data center hardware operations, Rack equipment support, Data center infrastructure support, Data center site operations, Data center service support, Data center technical support, Data center rack operations, Data center systems support, Data center field support, Data center support queue, Data center hardware diagnostics, Data center operations center | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: LinkedIn Easy Apply submitted",
+   "req": "4500731851",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Fiberwave",
+   "role": "Network Field Technician | req 4501499906 | job_id 2f98b5c41c876916 | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4501499906 | Tailored resume: Fiberwave_NetworkFieldTechnician_2f98b5c4_phase760.pdf | unheld_skills_added: Fiber optic networks, GPON, ONT provisioning, Optical power testing, OTDR testing, Fiber troubleshooting, Customer premises equipment, Field installation, Site surveys, Structured cabling, Low-voltage cabling, Network activation, Service provisioning | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: LinkedIn Easy Apply submitted",
+   "req": "4501499906",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vincit Group",
+   "role": "Technical Support Analyst I | req 4500744965 | job_id 7299a485e588e65b | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4500744965 | Tailored resume: VincitGroup_TechnicalSupportAnalystI_7299a485_phase760.pdf | unheld_skills_added: Technical support triage, End-user support, Windows troubleshooting, PC hardware support, Printer support, Ticket documentation, Password reset support, Software installation, Remote desktop support, Escalation documentation, User account support, Desktop applications, Hardware diagnostics | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: LinkedIn Easy Apply submitted",
+   "req": "4500744965",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Switch",
+   "role": "Network Field Engineer I | req 4502744581 | job_id bc6f68af59d41fb4 | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4502744581 | Tailored resume: Switch_NetworkFieldEngineerI_bc6f68af_phase760.pdf | unheld_skills_added: OSP fiber networks, ISP fiber troubleshooting, Fiber optic testing, OTDR testing, Optical power meter, SFP transceivers, Fiber patch panels, Data center cabling, Structured cabling, Field installations, Site surveys, Rack and stack, Link turn-up testing | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: LinkedIn Easy Apply submitted",
+   "req": "4502744581",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "NYC OTI",
+   "role": "Cybersecurity Engineer ICS | req 809095 | job_id a32df487ed05f223 | source feed_a_applynxt | date 2026-12-15 | url https://cityjobs.nyc.gov/job/809095 | Tailored resume: NYCOTI_CybersecurityEngineerICSOT_a32df487_phase760.pdf | unheld_skills_added: ICS security, SCADA systems, PLCs, RTUs, Modbus, DNP3, BACnet, OPC UA, NIST ICS security guidance, ISA [zip], Network segmentation, Secure remote access, ICS incident response | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: SmartRecruiters Application submitted",
+   "req": "809095",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Tallgrass",
+   "role": "IT Field Technician | req 4556 | job_id 44000a49643cabfc | source feed_c_linkedin | date 2026-12-15 | url https://careers.tallgrass.com/en/sites/cx_1/job/4556 | Tailored resume: Tallgrass_ITFieldTechnician_b7c8e186_phase760.pdf | unheld_skills_added: IT field service, Field IT support, Telecom field support, IT infrastructure support, On-site infrastructure support, Field network support, Remote-site IT support, Field hardware support, Traveling technician support, Infrastructure field diagnostics, Telecom infrastructure support, Field installation support, Site IT support | ats: Oracle | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: Oracle confirmation Thank you for your job application, Under Consideration",
+   "req": "4556",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "UNT System",
+   "role": "Systems Administrator | req 515723 | job_id e7ade4466bee5f4e | source feed_c_linkedin | date 2026-12-15 | url https://careers.untsystem.edu/jobs/systems-administrator-denton-texas-united-states | Tailored resume: UNTSystem_SystemsAdministrator_1812bb7f_phase760.pdf | unheld_skills_added: Systems administration, Computer programming, Programming support, University systems support, Academic IT systems, Higher-education IT support, Systems administrator support, Server systems administration, Application systems support, Campus systems support, IT systems administration, Programming troubleshooting, Systems support operations | ats: PageUp | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: PageUp Application submitted, app 389288",
+   "req": "515723",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Reflex Robotics",
+   "role": "Network Engineer | req a339dd2b-3fae-4406-aa57-bbf143c91989 | job_id 601702d3dc412ec9 | source feed_a_applynxt | date 2026-12-15 | url https://jobs.ashbyhq.com/reflexrobotics/a339dd2b-3fae-4406-aa57-bbf143c91989 | Tailored resume: ReflexRobotics_NetworkEngineer_601702d3_phase760.pdf | unheld_skills_added: Robot-to-cloud connectivity, Cloud networking, Low-latency networking, Jitter optimization, Long-distance private circuits, Cellular networks, Time-sensitive networking, On-robot connection tools, Wi-Fi performance tuning, 802.11r roaming, Channel mapping, Customer cybersecurity requirements, Certificate provisioning | ats: Ashby | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: Ashby Success confirmation",
+   "req": "a339dd2b-3fae-4406-aa57-bbf143c91989",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Choctaw Nation",
+   "role": "Network Engineer 2 | req [zip] | job_id 35d5e06d47d6e0f7 | source feed_a_applynxt | date 2026-12-15 | url http://sysadminjobs.com/jobs/network-engineer-2-commerce-it-2d721b17 | Tailored resume: ChoctawNation_NetworkEngineer2_6e37f9d9_phase760.pdf | unheld_skills_added: VoIP infrastructure, Cisco VoIP support, Network design, Network implementation, LAN design solutions, WAN design solutions, WiFi implementation, VoIP implementation, Commerce IT support, IDS devices, IPS devices, Firewall configuration, Network security devices | ats: Oracle | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: Oracle confirmation Thank you, Recruiter Review",
+   "req": "33812",
    "date": "2026-12-15",
    "email_confirmed": false
   }
@@ -4791,33 +4910,6 @@
     "link": "https://main-princeton.icims.com/jobs/24418/technical-support-specialist/job?in_iframe=1"
    },
    {
-    "role": "AssurX — IT Operations System Administrator",
-    "req": "4501496552",
-    "parked": "2026-12-15",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ea_email_locked phase-759; LinkedIn Easy Apply email locked to [email]; do not re-stage while parked; resume ; url https:[phone]/",
-    "link": "https://www.linkedin.com/jobs/view/4501496552/"
-   },
-   {
-    "role": "GDT — Systems Administrator",
-    "req": "4501402229",
-    "parked": "2026-12-15",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ea_email_locked phase-759; LinkedIn Easy Apply email locked to [email]; do not re-stage while parked; resume ; url https:[phone]/",
-    "link": "https://www.linkedin.com/jobs/view/4501402229/"
-   },
-   {
-    "role": "Professional Employment Group — Network Administrator",
-    "req": "4502239189",
-    "parked": "2026-12-15",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "ea_email_locked phase-759; LinkedIn Easy Apply email locked to [email]; do not re-stage while parked; resume ; url https:[phone]/",
-    "link": "https://www.linkedin.com/jobs/view/4502239189/"
-   },
-   {
     "role": "Sentara Health — System Administrator",
     "req": "JR-109399",
     "parked": "2026-12-15",
@@ -4897,6 +4989,96 @@
     "deadline_passed": false,
     "blocker": "captcha_hcaptcha_failed phase-759; hCaptcha failed one attempt; resume ; url https:",
     "link": "https://paycomonline.net/v4/ats/web.php/portal/D735C44B01F6404D0C91B262228D396A/jobs/624366"
+   },
+   {
+    "role": "M.C. Dean — Physical Security System Administrator 1",
+    "req": "35494",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha_failed phase-760; hCaptcha one attempt failed (characters partly blocked by line, 2pg); manual step: solve hCaptcha and submit; do not re-stage while…",
+    "link": "https://careers-mcdean.icims.com/jobs/35494/login"
+   },
+   {
+    "role": "Harris — System Engineer, Managed IT Services",
+    "req": "R0047404",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_ap92 phase-760; AP92 vault typo [email]; Iowa; LinkedIn [phone]; manual step: Varun re-save myworkdayjobs login with correct email (AP92); do not re-stage…",
+    "link": "https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/details/Systems-Engineer_R0047404;"
+   },
+   {
+    "role": "LightEdge — Data Center Operations Tier II Technician (Weekend Shift)",
+    "req": "b0627b9b-6ca9-4671-b094-48ba320887e5",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha_failed phase-760; Lever hCaptcha second challenge on submit; manual step: solve hCaptcha and submit; do not re-stage while parked; resume ; url https:",
+    "link": "https://jobs.lever.co/lightedge/b0627b9b-6ca9-4671-b094-48ba320887e5"
+   },
+   {
+    "role": "Ferguson — Associate Systems Administrator - Supply Chain Rapid Response Team",
+    "req": "R-142885",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_ap92 phase-760; AP92 vault typo; Himalayas req [phone]; manual step: Varun re-save myworkdayjobs login with correct email (AP92); do not re-stage while…",
+    "link": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/Associate-Systems-Administrator---Supply-Chain-Rapid-Response-Team--Remote-_R-142885-1;"
+   },
+   {
+    "role": "Tusker — Security Platform Engineer I",
+    "req": "120313d4-cacf-423c-b8c9-abd5ff35acba",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha_failed phase-760; Lever hCaptcha one attempt failed; manual step: solve hCaptcha and submit; do not re-stage while parked; resume ; url https:",
+    "link": "https://himalayas.app/companies/tusker/jobs/security-platform-engineer-i"
+   },
+   {
+    "role": "ExxonMobil — Cybersecurity Technologist Associate Pen Tester",
+    "req": "109908",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "password_policy_14char phase-760; portal password policy requires 14-char password (universal credential rejected by policy); manual step: set 14-char password / capture…",
+    "link": "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Cybersecurity-Technologist-Associate-Penetration-Tester-TX-77389/1446966900/;"
+   },
+   {
+    "role": "Ntiva — Systems Administrator I",
+    "req": "4501802838",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived phase-760; UltiPro reset email never arrived; manual step: retry reset / submit; do not re-stage while parked; resume ; url https:[phone]",
+    "link": "https://www.linkedin.com/jobs/view/4501802838"
+   },
+   {
+    "role": "Childrens Healthcare of Atlanta — Solution Center Technician",
+    "req": "R-40120",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "phenom_silent_submit phase-760; Phenom silent Next, no signature field renders; LinkedIn [phone]; manual step: complete submit in browser; do not re-stage while parked;…",
+    "link": "https://careers.choa.org/us/en/apply?jobSeqNo=CHOAUSR40120EXTERNALENUS"
+   },
+   {
+    "role": "VTX1 — Network Administrator",
+    "req": "29115",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived phase-760; Paycom reset never arrived / no account + signup captcha; BuiltIn 12622431; manual step: create account past captcha and submit; do…",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/9A14864AA7723E6068EB02D2F80D7666/jobs/29115"
+   },
+   {
+    "role": "Fox Communities CU — Information Security Engineer",
+    "req": "1595",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code_resend_not_arrived phase-760; ADP verification code resend not arrived; manual step: retry code and submit; do not re-stage while parked; resume ; url…",
+    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5f5554a8-7386-4ae3-aa8b-b38c1fdba172&ccId=9200465847275_2&lang=en_US&jobId=9202125397383_21;"
    },
    {
     "role": "Qualcomm Atheros — WLAN Senior Engineer",
