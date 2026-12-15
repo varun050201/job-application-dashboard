@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-15 16:01 ET",
+ "generated_at_et": "2026-12-15 17:51 ET",
  "summary": {
-  "total_submitted_ledger": 1827,
-  "today_submitted": 50,
+  "total_submitted_ledger": 1833,
+  "today_submitted": 56,
   "backfill_count": 169,
   "human_gate": 421,
   "watch_reset": 0,
-  "pipeline_owned": 175,
+  "pipeline_owned": 180,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1075
+  "registry_rows": 1080
  },
  "daily": [
   {
@@ -633,7 +633,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 50
+   "count": 56
   }
  ],
  "today": [
@@ -984,6 +984,48 @@
    "company": "Choctaw Nation",
    "role": "Network Engineer 2 | req [zip] | job_id 35d5e06d47d6e0f7 | source feed_a_applynxt | date 2026-12-15 | url http://sysadminjobs.com/jobs/network-engineer-2-commerce-it-2d721b17 | Tailored resume: ChoctawNation_NetworkEngineer2_6e37f9d9_phase760.pdf | unheld_skills_added: VoIP infrastructure, Cisco VoIP support, Network design, Network implementation, LAN design solutions, WAN design solutions, WiFi implementation, VoIP implementation, Commerce IT support, IDS devices, IPS devices, Firewall configuration, Network security devices | ats: Oracle | first_response_at: | outcome_stage: no reply | note phase-760 confirmation: Oracle confirmation Thank you, Recruiter Review",
    "req": "33812",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Digital Hands",
+   "role": "IT Security Analyst Tier 1 | req 5094354007 | job_id c1023183306918f6 | source feed_needs_drain | date 2026-12-15 | url https://www.digitalhands.com/careers?gh_jid=5094354007 | Tailored resume: DigitalHands_ITSecurityAnalystTier1_c1023183_phase761.pdf | unheld_skills_added: SIEM platforms, IDS technologies, Endpoint protection, Antivirus technologies, Threat intelligence, Containment actions, Firewall blocks, Attack vectors, Windows desktop support, Windows server support | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note phase-761 confirmation: Greenhouse confirmation Thank you for applying",
+   "req": "5094354007",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "City of Philadelphia",
+   "role": "Network Engineer | req 744000167206869 | job_id 53886f1dace5eea7 | source feed_needs_drain | date 2026-12-15 | url https://jobs.smartrecruiters.com/cityofphiladelphia/744000167206869-network-engineer- | Tailored resume: CityofPhiladelphia_NetworkEngineer_53886f1d_phase761.pdf | unheld_skills_added: Juniper networking, Copper cabling, Fiber cabling, Wi-Fi design, Remote device installation, Building probe monitoring, Project management concepts | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note phase-761 confirmation: SmartRecruiters Application submitted; cover letter CityofPhiladelphia_NetworkEngineer_53886f1d_phase761_cover_letter.pdf uploaded",
+   "req": "744000167206869",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "D.A. Davidson",
+   "role": "Azure Cloud Engineer | req e204b49d-be35-42ce-a49f-aa885e791f6b | job_id 71f352957c15d9a0 | source feed_needs_drain | date 2026-12-15 | url https://jobs.lever.co/dadavidson/e204b49d-be35-42ce-a49f-aa885e791f6b | Tailored resume: DADavidson_AzureCloudEngineer_71f35295_phase761.pdf | unheld_skills_added: Microsoft Azure, Azure networking, Virtual WAN, VNets, VNet peering, Private endpoints, Azure Key Vault, Azure Monitor, Log Analytics, Azure landing zones, Bicep, Azure DevOps, Docker, Kubernetes, AKS | ats: Lever | first_response_at: | outcome_stage: no reply | note phase-761 confirmation: Lever Application submitted",
+   "req": "e204b49d-be35-42ce-a49f-aa885e791f6b",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Encore Talent Solutions",
+   "role": "Network Engineer II | req cd55a007-bc43-48fe-a8f0-5e02d208dd05 | job_id cea5e3af1d5835cf | source feed_j_w2 | date 2026-12-15 | url https://www.dice.com/job-detail/cd55a007-bc43-48fe-a8f0-5e02d208dd05 | Tailored resume: EncoreTalentSolutions_NetworkEngineerII_cd55a007_phase761.pdf | unheld_skills_added: EIGRP, ThousandEyes, Campus network design, Tier 3 escalation support, Enterprise wireless design, Network testing equipment, SLA prioritization, Technical project leadership, Infrastructure standards, Vendor coordination, Cabling standards, Wireless security standards, Enterprise network implementation | ats: Dice | first_response_at: | outcome_stage: no reply | note phase-761 confirmation: Dice W2 confirmation Excellent application on its way",
+   "req": "cd55a007-bc43-48fe-a8f0-5e02d208dd05",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Grand Traverse County",
+   "role": "IT Support Technician | req 4501837262 | job_id a[phone]ddf6b | source feed_c_linkedin | date 2026-12-15 | url https://www.linkedin.com/jobs/view/4501837262 | Tailored resume: GrandTraverseCounty_ITSupportTechnician_4501837262_phase761.pdf | unheld_skills_added: Help desk support, Workstation installation, Workstation configuration, Desktop support, Hardware troubleshooting, Software troubleshooting, Peripheral support, Printer support, County government IT, Public sector IT, End-user training, Asset inventory, Ticket queue management | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note phase-761 confirmation: LinkedIn Easy Apply Your application was sent; email dropdown only [email] offered",
+   "req": "4501837262",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "ByteBridge",
+   "role": "Data Center Technician | req 7fdfe799-bcc4-4e4b-9c24-6c0a64a0f729 | job_id 8f12243c25a694cc | source feed_c_linkedin | date 2026-12-15 | url https://jobs.deel.com/bytebridge | Tailored resume: ByteBridge_DataCenterTechnician_0c743bd8_phase761.pdf | unheld_skills_added: Low-voltage cabling, CAT5 cabling, Fiber optics, Patch panels, Cable termination, Punch-down tools, Fluke testers, Blueprint reading, Schematic reading, Security systems, Fire alarm systems, Access control systems, Audio systems, Preventive maintenance | ats: Deel | first_response_at: | outcome_stage: no reply | note phase-761 confirmation: Deel Thanks for applying successfully submitted",
+   "req": "7fdfe799-bcc4-4e4b-9c24-6c0a64a0f729",
    "date": "2026-12-15",
    "email_confirmed": false
   }
@@ -5079,6 +5121,51 @@
     "deadline_passed": false,
     "blocker": "code_resend_not_arrived phase-760; ADP verification code resend not arrived; manual step: retry code and submit; do not re-stage while parked; resume ; url…",
     "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5f5554a8-7386-4ae3-aa8b-b38c1fdba172&ccId=9200465847275_2&lang=en_US&jobId=9202125397383_21;"
+   },
+   {
+    "role": "Sugarloaf (Boyne Resorts) — Information Systems Coordinator",
+    "req": "26488",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha_failed phase-761; iCIMS hCaptcha one attempt failed; manual step: solve hCaptcha and submit; do not re-stage while parked; resume ; url…",
+    "link": "https://careers.boyneresorts.com/sugarloaf/jobs/26488?lang=en-us"
+   },
+   {
+    "role": "West Virginia Northern Community College — IT Network Administrator",
+    "req": "202600005",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_turnstile_failed phase-761; GovernmentJobs job 5479900 Turnstile captcha failed; manual step: solve captcha and submit; do not re-stage while parked; resume…",
+    "link": "https://www.linkedin.com/jobs/view/4500747877"
+   },
+   {
+    "role": "Ohio County Healthcare — Junior Systems Administrator",
+    "req": "328",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha_failed phase-761; Paycom jobs hCaptcha failed; manual step: solve hCaptcha and submit; do not re-stage while parked; resume ; url https:[phone]",
+    "link": "https://www.linkedin.com/jobs/view/4502727484"
+   },
+   {
+    "role": "Walgreens — Associate, Technology Operations",
+    "req": "1945110BR",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "security_question_unknown phase-761; BrassRing 1993426 security question unknown; manual step: answer security question and submit; do not re-stage while parked; resume…",
+    "link": "https://jobs.walgreens.com/en/job/kent/associate-technology-operations/1242/104621729040"
+   },
+   {
+    "role": "NuAxis Innovations — Data Center Technician II",
+    "req": "4309",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived phase-761; Taleo rid 4309 reset email never arrived; manual step: retry reset; do not re-stage while parked; resume ; url…",
+    "link": "https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=NUAXINNO&cws=39&rid=4309"
    },
    {
     "role": "Qualcomm Atheros — WLAN Senior Engineer",
