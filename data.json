@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-16 12:35 ET",
+ "generated_at_et": "2026-12-16 15:58 ET",
  "summary": {
-  "total_submitted_ledger": 1854,
-  "today_submitted": 14,
-  "backfill_count": 169,
+  "total_submitted_ledger": 1875,
+  "today_submitted": 35,
+  "backfill_count": 170,
   "human_gate": 421,
   "watch_reset": 0,
-  "pipeline_owned": 186,
+  "pipeline_owned": 189,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1086
+  "registry_rows": 1089
  },
  "daily": [
   {
@@ -637,7 +637,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 14
+   "count": 35
   }
  ],
  "today": [
@@ -736,6 +736,153 @@
    "company": "Hologic",
    "role": "Connectivity Engineer 2 | req 300000496489131 | source feed_a_applynxt | date 2026-12-16 | Tailored resume: Hologic_ConnectivityEngineer2_28bfec66_phase1200.pdf | unheld_skills_added: none | variant: ops-led | ats: Oracle | first_response_at: | outcome_stage: no reply | note Oracle Job12907 confirmation: Thank you for your job application; status To be Reviewed",
    "req": "300000496489131",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Armadin",
+   "role": "Red Team Operator, Applications | req 3519ebc7-1a13-4ba7-96ba-[phone]c1 | job_id adaa0c0c88121057 | source feed_a_applynxt | date 2026-12-16 | url https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1 | Tailored resume: Armadin_RedTeamOperatorApplications_adaa0c0c_phase1500.pdf | unheld_skills_added: Web application penetration testing, API penetration testing, OWASP Top 10, Business logic abuse, Authentication bypass, Authorization bypass, Injection attacks, Burp Suite, Caido, OWASP ZAP, Frida, jadx, Ghidra, Source code review, Traffic interception | variant: security-led | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: \"Your application was successfully submitted\"",
+   "req": "3519ebc7-1a13-4ba7-96ba-3604080099c1",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Verisign",
+   "role": "Data Center Engineer | req 8231546003 | job_id 28dd6dfcaeeb87e8 | source feed_a_applynxt | date 2026-12-16 | url https://job-boards.greenhouse.io/verisign/jobs/8231546003 | Tailored resume: Verisign_DataCenterEngineer_28dd6dfc_phase1500.pdf | unheld_skills_added: Data center operations, Rack installation, Cable installation, Server installation, Hardware repairs, Hardware decommissioning, Data center audits, Copper Ethernet LAN, Fiber Ethernet LAN, Data entry | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: Greenhouse confirmation received; pay caveat JD $55,400-$75,000, night shift New Castle DE",
+   "req": "8231546003",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "HiddenLayer",
+   "role": "AI Red Teamer | req 5327751007 | job_id c1215ad8d38fe74e | source feed_a_applynxt | date 2026-12-16 | url https://job-boards.greenhouse.io/hiddenlayer/jobs/5327751007 | Tailored resume: HiddenLayer_AIRedTeamer_c1215ad8_phase1500.pdf | unheld_skills_added: AI red teaming, Penetration testing, Prompt injection, Jailbreaking, Data poisoning, Inference attacks, Model injection, Evasion attacks, Adversarial machine learning, Foolbox, CleverHans, TensorFlow, PyTorch, Keras | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: Greenhouse confirmation received",
+   "req": "5327751007",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Deloitte",
+   "role": "Cloud Engineer, Azure | req 6128 | job_id d2ff7fc1fbf9bfd5 | source feed_a_applynxt | date 2026-12-16 | url https://applyglobal.deloitte.com/job/not-available-cloud-engineer%2c-azure/1377856055 | Tailored resume: Deloitte_CloudEngineerAzure_d2ff7fc1_phase1500.pdf | unheld_skills_added: Azure Virtual Machines, Azure Kubernetes Service AKS, Azure App Services, Azure Storage, Azure networking, virtual networks VNet, network security groups NSG, Azure Firewall, VPN Gateway, ExpressRoute, Azure Policy, Azure Monitor, Log Analytics, Azure Backup, Azure Key Vault, Azure RBAC, Terraform, Bicep, Azure DevOps | variant: cloud-led | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation: \"Your application has been sent\"",
+   "req": "6128",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Data Theorem",
+   "role": "Application Security Analyst - ISO | req QzuL5nyiT2 | job_id 3baeb6564fa24c12 | source feed_a_applynxt | date 2026-12-16 | url https://datatheorem.applytojob.com/apply/qzul5nyit2/application-security-analyst-iso | Tailored resume: DataTheorem_ApplicationSecurityAnalystISO_3baeb656_phase1500.pdf | unheld_skills_added: SAST, DAST, RASP, OWASP Top 10, Burp Suite, API security testing, secure SDLC, threat modeling, SAML, OIDC, authentication testing, authorization testing | variant: security-led | ats: JazzHR | first_response_at: | outcome_stage: no reply | note confirmation: JazzHR confirmation received; comp submitted [zip]; pay caveat JD $60,000-$80,000",
+   "req": "QzuL5nyiT2",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Deloitte",
+   "role": "Azure DevOps Engineer | req 6487 | job_id 6f93aa6780cf98b4 | source feed_a_applynxt | date 2026-12-16 | url https://applyglobal.deloitte.com/job/cincinnati-azure-devops-engineer-oh-45201/1374462955 | Tailored resume: Deloitte_AzureDevOpsEngineer_6f93aa67_phase1500.pdf | unheld_skills_added: Microsoft Azure, Azure infrastructure, Azure Core Platform, Azure Compute, Azure Storage, Azure Networking, Redis Cache, Service Bus, Event Hub, Mongo Atlas, Azure DevOps, ARM templates, Kubernetes, Docker, ExpressRoute | variant: cloud-led | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation: SuccessFactors application sent",
+   "req": "6487",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "IDMe",
+   "role": "Product Security Engineer | req 8211018003 | job_id ee896b2824a6ea4e | source feed_a_applynxt | date 2026-12-16 | url https://job-boards.greenhouse.io/idme/jobs/8211018003 | Tailored resume: IDMe_ProductSecurityEngineer_ee896b28_phase1500.pdf | unheld_skills_added: Product security, API security assessments, Security automation, Vulnerability remediation, Google Cloud Platform, GKE security controls, VPC Service Controls, Private Service Connect, Cloud Armor, Secret Manager, Terraform, Docker, Kubernetes, Image scanning, SBOM | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: Greenhouse confirmation received",
+   "req": "8211018003",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "GMI Cloud",
+   "role": "Infra Network Operation Engineer | req f16dc634-cee3-4ccf-af48-03213f2dea8d | job_id 26781de89fc257eb | source feed_c_linkedin | date 2026-12-16 | url https://jobs.ashbyhq.com/gmi-cloud/f16dc634-cee3-4ccf-af48-03213f2dea8d | Tailored resume: GMICloud_InfraNetworkOperationEngineer_26781de8_phase1500.pdf | unheld_skills_added: InfiniBand, RoCEv2, RDMA, GPU cluster environments, GPU fabrics, CRC errors, Optical transceivers, DAC cables, Light levels, Optical testing, ToR switches, Leaf switches, Spine switches, NVIDIA, Arista | variant: ops-led | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: Ashby success",
+   "req": "f16dc634-cee3-4ccf-af48-03213f2dea8d",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Nscale",
+   "role": "Infrastructure Engineer - Operations and Reliability | req 4945788101 | job_id cbf8489684556420 | source feed_c_linkedin | date 2026-12-16 | url https://job-boards.eu.greenhouse.io/nscaleoperationsukltd/jobs/4945788101 | Tailored resume: Nscale_InfrastructureEngineerOperationsReliability_cbf84896_phase1500.pdf | unheld_skills_added: OpenStack, OpenStack Neutron, OpenStack Ironic, Bare-metal provisioning, KVM, Proxmox, Hypervisors, Virtualization technologies, Level 2 incidents, Follow-the-sun coverage, Kubernetes | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: Greenhouse confirmation received",
+   "req": "4945788101",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ivo",
+   "role": "Infrastructure Engineer | req 888ab541-e8a3-4acf-a468-59950641590c | job_id 1dedfbdf4705ec06 | source feed_c_linkedin | date 2026-12-16 | url https://jobs.ashbyhq.com/ivo-inc/888ab541-e8a3-4acf-a468-59950641590c | Tailored resume: Ivo_InfrastructureEngineer_1dedfbdf_phase1500.pdf | unheld_skills_added: Kubernetes, Multi-cluster deployments, Multi-region deployments, Docker, Namespaces, Isolated workloads, AWS, GCP, Azure, Pulumi, GitHub Actions, RBAC, Workload identity, Secrets management, SLO targets | variant: cloud-led | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: Ashby success",
+   "req": "888ab541-e8a3-4acf-a468-59950641590c",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Aroha Technologies",
+   "role": "Network Technician | req ca44f399-b298-42c3-a130-37959e9f0303 | job_id b9c09a8a4631713f | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/ca44f399-b298-42c3-a130-37959e9f0303 | Tailored resume: ArohaTechnologies_NetworkTechnician_b9c09a8a_phase1500.pdf | unheld_skills_added: Racking and stacking, Decommissioning, Site Services support, Console access, IMAC activities, Smarthands support, Fiber optic cabling, Copper cabling, Patching cable installation, Power leads, Demark location tagging, Microwave systems, VSAT systems, LoRaWAN | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice Huzzah; W2 contract",
+   "req": "ca44f399-b298-42c3-a130-37959e9f0303",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Virtual Tech Gurus Inc",
+   "role": "Senior Network Engineer - Cisco and Network Infrastructure | req 48464dbf-df00-4c94-8a04-cb0ea980106a | job_id f070cb0fc423ef19 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/48464dbf-df00-4c94-8a04-cb0ea980106a | Tailored resume: VirtualTechGurus_SeniorNetworkEngineerCisco_f070cb0f_phase1500.pdf | unheld_skills_added: Cisco Nexus, Cisco ACI, EVPN, VXLAN, Spine-Leaf, Arista, Cisco SDA, Catalyst Center, DNA Center, Cisco ISE, Palo Alto, Zero Trust, SASE, IPv6, Dual-Stack, AWS, Azure, AIOps, GPU Networking | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice Excellent; W2 contract; coordinator override of 12:00 surface kill",
+   "req": "48464dbf-df00-4c94-8a04-cb0ea980106a",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "TrueCode Inc.",
+   "role": "Technician Data Center",
+   "req": "0a766b4c-0476-455c-98d5-5db0664c4105",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mersoft Technology LLC",
+   "role": "Senior Systems Administrator | req 23af62a1-261e-4d05-98e0-dc4e04e26a67 | job_id f568f648cc951ab8 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/23af62a1-261e-4d05-98e0-dc4e04e26a67 | Tailored resume: Mersoft_SeniorSystemsAdministrator_f568f648_phase1500.pdf | unheld_skills_added: Red Hat Enterprise Linux, Red Hat Linux Administration, Windows Administration, AWS System Administration, AWS networking, Red Hat OpenShift Administration, Docker, LXC, VMware, KVM, Xen, Hyper-V, SAS, NVMe, iSCSI, Object storage S3 | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice Awesome; W2 contract",
+   "req": "23af62a1-261e-4d05-98e0-dc4e04e26a67",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "NEXIFY INFOSYSTEMS LLC",
+   "role": "Site Reliability Engineer | req 5db310f7-290b-4364-abcb-97b915a98ac4 | job_id 20f358c1a462034e | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/5db310f7-290b-4364-abcb-97b915a98ac4 | Tailored resume: Nexify_SiteReliabilityEngineer_20f358c1_phase1500.pdf | unheld_skills_added: Site Reliability Engineering, Systems analysis, Microservices, Azure cloud services, Kubernetes, Containerized systems, Java, Spring Boot, Splunk, Prometheus, Grafana, Okta, SLIs, SLOs | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice Awesome; W2 contract",
+   "req": "5db310f7-290b-4364-abcb-97b915a98ac4",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Laiba Technologies LLC",
+   "role": "Google Cloud Platform Infrastructure Lead | req dc0e48ff-8b36-43c7-a66d-5239e8e8dd49 | job_id ccb1dd7b4ffea954 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/dc0e48ff-8b36-43c7-a66d-5239e8e8dd49 | Tailored resume: Laiba_GCPInfrastructureLead_ccb1dd7b_phase1500.pdf | unheld_skills_added: Google Cloud Platform, GCP, VPC, Shared VPC, Private Services Access, Kubernetes, Kubernetes architecture, Docker, Containerized services, Workload scaling, Go, Observability | variant: cloud-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice Hooray; W2 contract",
+   "req": "dc0e48ff-8b36-43c7-a66d-5239e8e8dd49",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Randstad Digital",
+   "role": "Infrastructure Engineer",
+   "req": "42109a35-96d4-4d7a-8e43-a6d612b819e0",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Global Bridge InfoTech Inc.",
+   "role": "Deployment Technician - Data Center | req d96416d2-90a4-4dd1-95db-0d8f9714cd38 | job_id 03cb064f3ab7c60a | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/d96416d2-90a4-4dd1-95db-0d8f9714cd38 | Tailored resume: GlobalBridge_DeploymentTechnicianDataCenter_03cb064f_phase1500.pdf | unheld_skills_added: Server setup, Server configuration, Server deployment, Data center operations, Server settings verification, Operating system installation, Firmware installation | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice Excellent; W2 contract $40-45",
+   "req": "d96416d2-90a4-4dd1-95db-0d8f9714cd38",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Computer Enterprises, Inc.",
+   "role": "Network Engineer | req 4bd6a073-5e61-4e6b-9254-8305894d4b61 | job_id 58cc097ab7b311d5 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/4bd6a073-5e61-4e6b-9254-8305894d4b61 | Tailored resume: ComputerEnterprises_NetworkEngineer_58cc097a_phase1500.pdf | unheld_skills_added: Juniper networking equipment, Customer premises equipment CPE, Equipment staging, Juniper SRX, Check Point, Arista, HP networking hardware, Advantech, Server hardware troubleshooting, Network lab | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice Hooray; W2 contract $45",
+   "req": "4bd6a073-5e61-4e6b-9254-8305894d4b61",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems c Allegis Group",
+   "role": "Data Center Technician | req a5084d94-8cb6-4dde-b72a-fbe7a93e39ec | job_id b368d9a45aadfe03 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/a5084d94-8cb6-4dde-b72a-fbe7a93e39ec | Tailored resume: TEKsystems_DataCenterTechnician_b368d9a4_phase1500.pdf | unheld_skills_added: Servers, Racks, Power distribution units PDUs, Structured cabling, Optical fiber, Fiber optic systems, CAT5, CAT6, Coax cabling, Punch downs, Cable termination, Cooling systems checks, Backup power checks | variant: ops-led | ats: Appcast | first_response_at: | outcome_stage: no reply | note confirmation: Appcast Thank you; W2 contract; pay caveat submitted $25",
+   "req": "a5084d94-8cb6-4dde-b72a-fbe7a93e39ec",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems c Allegis Group",
+   "role": "IT Support Technician - Second Shift | req 2650a1f9-2166-4c3e-9024-0f44a749740e | job_id 56c4685f63a06697 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/2650a1f9-2166-4c3e-9024-0f44a749740e | Tailored resume: TEKsystems_ITSupportTechnicianSecondShift_56c4685f_phase1500.pdf | unheld_skills_added: Tier 1 support, Tier 2 support, Desktop support, Break repairs, Barcode scanners, Label printers, Mobile device management, Active Directory, Warehouse environment, Manufacturing environment, IT asset tracking, Lifecycle management | variant: ops-led | ats: Appcast | first_response_at: | outcome_stage: no reply | note confirmation: Appcast Thank you; W2 contract; pay caveat submitted $27",
+   "req": "2650a1f9-2166-4c3e-9024-0f44a749740e",
    "date": "2026-12-16",
    "email_confirmed": false
   }
@@ -4660,6 +4807,33 @@
     "deadline_passed": false,
     "blocker": "waiting-for-login-entry phase-763; AppliTrack SSN secure entry unavailable; closes 12; manual step: Varun secure entry on applitrack.com, then submit; do not re-stage…",
     "link": "https://www.applitrack.com/Lyoncsd/onlineapp/default.aspx?Category=Technology"
+   },
+   {
+    "role": "WOW — Engineer II, PON",
+    "req": "REQ-2026-4553",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo AP92 phase-1500; saved vault username has gmil.com typo, login rejected; not submitted; manual step: Varun correct vault username to [email] (AP92…",
+    "link": "https://wow.wd503.myworkdayjobs.com/wowcareers/job/Michigan---Madison-Heights/Engineer-II--PON_REQ-2026-4553-1;"
+   },
+   {
+    "role": "Deloitte — Cyber OT Security Senior Consultant",
+    "req": "378526",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login phase-1500; waiting-for-login-entry: no saved deloitte.com login and universal credential unavailable; not submitted; manual step: Varun secure password…",
+    "link": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-OT-Security-Senior-Consultant/378526;"
+   },
+   {
+    "role": "Astreya Partners — Network Engineer (Cellular)",
+    "req": "R0018870",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo AP92 phase-1500; saved vault username typo AP92, login rejected; Dice req 9dab6a46-b4cf-4982-b8fa-a0b158119be8; not submitted; manual step: Varun…",
+    "link": "https://astreya.wd5.myworkdayjobs.com/en-US/life-at-astreya-opportunities/job/Fremont%2C-CA/Network-Engineer--Cellular-_R0018870;"
    },
    {
     "role": "PDI Technologies — Network Operations Analyst II",
@@ -10623,6 +10797,6 @@
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-12-10 — Easy Apply and general Apply under the same gates. 11 roles staged from the latest batch, applies start one at a time.",
-  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 169 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
+  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 170 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
