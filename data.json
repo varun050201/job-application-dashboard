@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-16 10:18 ET",
+ "generated_at_et": "2026-12-16 12:35 ET",
  "summary": {
-  "total_submitted_ledger": 1850,
-  "today_submitted": 10,
+  "total_submitted_ledger": 1854,
+  "today_submitted": 14,
   "backfill_count": 169,
   "human_gate": 421,
   "watch_reset": 0,
-  "pipeline_owned": 184,
+  "pipeline_owned": 186,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1084
+  "registry_rows": 1086
  },
  "daily": [
   {
@@ -637,7 +637,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 10
+   "count": 14
   }
  ],
  "today": [
@@ -708,6 +708,34 @@
    "company": "SMBC Group",
    "role": "Cyber Resilience Associate | req 8542 | source feed_a_applynxt | date 2026-12-16 | url https://careers.smbcgroup.com/smbc/job/Charlotte-Cyber-Resilience-Associate-NC-28202/1447022700/ | Tailored resume: SMBC_CyberResilienceAssociate_1447022700_phase763.pdf | unheld_skills_added: Cyber resilience, Operational resilience, Threat modeling, Secure design, Technology risk, GRC tools, NIST CSF, NIST 800-53, ISO [zip], ISO [zip], OWASP, MITRE ATT&CK, MITRE ATLAS, API security, IAM | ats: unknown | first_response_at: | outcome_stage: no reply | note pdf / confirmation: Application submitted successfully - Successfully Applied Your application has been sent Thank you / unheld_skills_added: Cyber resilience, Operational resilience, Threat modeling, Secure design, Technology risk, GRC tools, NIST CSF, NIST 800-53, ISO [zip], ISO [zip], OWASP, MITRE ATT&CK, MITRE ATLAS, API security, IAM | 763",
    "req": "8542",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Sourcepass",
+   "role": "Service Desk Technician | req 4732906 | source feed_g_himalayas | date 2026-12-16 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732906 | Tailored resume: Sourcepass_ServiceDeskTechnician_20261216.pdf | unheld_skills_added: none | variant: ops-led | ats: Paylocity | first_response_at: | outcome_stage: no reply | note confirmation: \"Your application has been received!\" Success | pay submitted [zip] | source feed_g_himalayas carryover",
+   "req": "4732906",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Armadin",
+   "role": "Red Team Operator, Network | req 1d8d32aa-f108-402b-8769-f3f426126395 | source feed_a_applynxt | date 2026-12-16 | url https://jobs.ashbyhq.com/armadin/1d8d32aa-f108-402b-8769-f3f426126395 | Tailored resume: Varun_Korlapati_Armadin_Red_Team_Operator_Network.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: Success application successfully submitted | 763",
+   "req": "1d8d32aa-f108-402b-8769-f3f426126395",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "LG Electronics",
+   "role": "IT Security Administrator | req 5492150008 | source feed_a_applynxt | date 2026-12-16 | Tailored resume: Varun_Korlapati_LG_Electronics_IT_Security_Administrator.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: successfully submitted | pay submitted [zip]",
+   "req": "5492150008",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Hologic",
+   "role": "Connectivity Engineer 2 | req 300000496489131 | source feed_a_applynxt | date 2026-12-16 | Tailored resume: Hologic_ConnectivityEngineer2_28bfec66_phase1200.pdf | unheld_skills_added: none | variant: ops-led | ats: Oracle | first_response_at: | outcome_stage: no reply | note Oracle Job12907 confirmation: Thank you for your job application; status To be Reviewed",
+   "req": "300000496489131",
    "date": "2026-12-16",
    "email_confirmed": false
   }
@@ -4607,6 +4635,33 @@
     "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
    },
    {
+    "role": "Abbott — Senior Cyber Security Specialist",
+    "req": "31169813",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "waiting-for-login-entry AP92 vault_email_typo phase-763; Workday vault typo email; manual step: Varun re-save myworkdayjobs.com login with correct [email], then submit;…",
+    "link": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Virginia---Charlottesville/Senior-Cyber-Security-Specialist_31169813-1"
+   },
+   {
+    "role": "Chief Industries — Network Administrator",
+    "req": "NETWO001347",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived phase-1200; UltiPro reset email never arrived; manual step: complete UltiPro reset and submit; do not re-stage while parked; resume ; url…",
+    "link": "https://recruiting2.ultipro.com/CHI1008CII/JobBoard/61d4f967-a99b-4295-8c0d-e2de983829c4/OpportunityDetail?opportunityId=aba60e2b-39f4-4c51-ab30-058e33c4a3cd;"
+   },
+   {
+    "role": "Lyon County School District — I.T. Network Systems Assistant",
+    "req": "JobID1905",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "waiting-for-login-entry phase-763; AppliTrack SSN secure entry unavailable; closes 12; manual step: Varun secure entry on applitrack.com, then submit; do not re-stage…",
+    "link": "https://www.applitrack.com/Lyoncsd/onlineapp/default.aspx?Category=Technology"
+   },
+   {
     "role": "PDI Technologies — Network Operations Analyst II",
     "req": "56f66a9d-8766-40bd-91bc-3be14ba8cd72",
     "parked": "2026-12-15",
@@ -4848,15 +4903,6 @@
     "deadline_passed": false,
     "blocker": "reset_email_never_arrived phase-761; Taleo rid 4309 reset email never arrived; manual step: retry reset; do not re-stage while parked; resume ; url…",
     "link": "https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=NUAXINNO&cws=39&rid=4309"
-   },
-   {
-    "role": "Schwab Industries — Network Engineer",
-    "req": "4501807903",
-    "parked": "2026-12-15",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "resume-upload-failed phase-762; LinkedIn Easy Apply resume upload failed Failed to get upload URL x4; manual step: retry Easy Apply upload and submit; do not re-stage…",
-    "link": "https://www.linkedin.com/jobs/view/4501807903"
    },
    {
     "role": "University of Akron — Network Engineer",
