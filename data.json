@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-15 17:51 ET",
+ "generated_at_et": "2026-12-15 22:28 ET",
  "summary": {
-  "total_submitted_ledger": 1833,
-  "today_submitted": 56,
+  "total_submitted_ledger": 1840,
+  "today_submitted": 63,
   "backfill_count": 169,
   "human_gate": 421,
   "watch_reset": 0,
-  "pipeline_owned": 180,
+  "pipeline_owned": 184,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1080
+  "registry_rows": 1084
  },
  "daily": [
   {
@@ -633,7 +633,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 56
+   "count": 63
   }
  ],
  "today": [
@@ -1026,6 +1026,55 @@
    "company": "ByteBridge",
    "role": "Data Center Technician | req 7fdfe799-bcc4-4e4b-9c24-6c0a64a0f729 | job_id 8f12243c25a694cc | source feed_c_linkedin | date 2026-12-15 | url https://jobs.deel.com/bytebridge | Tailored resume: ByteBridge_DataCenterTechnician_0c743bd8_phase761.pdf | unheld_skills_added: Low-voltage cabling, CAT5 cabling, Fiber optics, Patch panels, Cable termination, Punch-down tools, Fluke testers, Blueprint reading, Schematic reading, Security systems, Fire alarm systems, Access control systems, Audio systems, Preventive maintenance | ats: Deel | first_response_at: | outcome_stage: no reply | note phase-761 confirmation: Deel Thanks for applying successfully submitted",
    "req": "7fdfe799-bcc4-4e4b-9c24-6c0a64a0f729",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "City of Paducah",
+   "role": "Cybersecurity Specialist | req 4678526 | job_id 29739cc54e99308e | source feed_needs_drain | date 2026-12-15 | url https://recruiting.paylocity.com/recruiting/jobs/details/4678526 | Tailored resume: CityOfPaducah_CybersecuritySpecialist_29739cc5_phase762.pdf | unheld_skills_added: Antivirus protection systems, Security awareness training, Third-party risk assessments, Access control systems, Confidential data encryption, Data security protocols, Security policy documentation, Emergency measures documentation, IP security camera systems, Microsoft Office Suite | ats: Paylocity | first_response_at: | outcome_stage: no reply | note phase-762 confirmation: Paylocity confirmation Your application has been received!",
+   "req": "4678526",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Geopaq Logic",
+   "role": "Network Engineer with Cisco ACI | req 77b63eb5-68a8-4343-b97a-e8b509d7d09a | job_id d0bff33ae2a18e42 | source feed_j_w2 | date 2026-12-15 | url https://www.dice.com/job-detail/77b63eb5-68a8-4343-b97a-e8b509d7d09a | Tailored resume: GeopaqLogic_NetworkEngineerCiscoACI_b485e800_phase762.pdf | unheld_skills_added: Cisco ACI, Azure ExpressRoute, ExpressRoute provisioning, Azure Firewall, Private DNS Resolver, NSGs, UDRs, Hub-and-spoke networking, Colo cross-connects, EDI partner connectivity, Route weighting, Palo Alto firewalls | ats: Dice | first_response_at: | outcome_stage: no reply | note phase-762 confirmation: Dice W2 confirmation Huzzah! Your application is on its way!",
+   "req": "77b63eb5-68a8-4343-b97a-e8b509d7d09a",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "B12 Consulting",
+   "role": "NOC Operator",
+   "req": "b8bec232-ea04-4c94-a0ba-9a9562a50098",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "All Lines Technology",
+   "role": "Desktop Support Technician | req 5JW4FhVjhh | job_id 784b273c568025af | source feed_c_linkedin | date 2026-12-15 | url https://alllinestechnology.applytojob.com/apply/5jw4fhvjhh/desktop-support-technician | Tailored resume: AllLinesTechnology_DesktopSupportTechnician_784b273c_phase762.pdf | unheld_skills_added: Desktop support, Windows desktop support, Printer support, Peripheral support, Workstation setup, Audio-visual support, Conference room technology, Zoom support, Crestron, AirMedia, Interactive displays, Apple macOS support, iOS device support | ats: JazzHR | first_response_at: | outcome_stage: no reply | note phase-762 confirmation: JazzHR confirmation Your application has been received.",
+   "req": "5JW4FhVjhh",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mars Technominds",
+   "role": "Cisco Meraki Deployment Engineer | req d8527f18-66b8-41fd-9d08-0b2f242ae1e4 | job_id 71bb8fdf7fbb885e | source feed_needs_drain | date 2026-12-15 | url https://www.dice.com/job-detail/d8527f18-66b8-41fd-9d08-0b2f242ae1e4 | Tailored resume: MarsTechnominds_CiscoMerakiDeploymentEngineer_71bb8fdf_phase762.pdf | unheld_skills_added: Meraki switches, Retail network deployments, Network cutovers, Cutover validation, Installation runbooks, Cut sheets, Multi-site deployments, Structured cabling, Patch panels, Cable testing, CRC error troubleshooting, Repeater-mode AP issues, Overnight cutover support | ats: Dice | first_response_at: | outcome_stage: no reply | note phase-762 confirmation: Dice W2 confirmation Awesome! Your application is on its way!",
+   "req": "d8527f18-66b8-41fd-9d08-0b2f242ae1e4",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ford",
+   "role": "SRE Engineer | req 563568454397711 | job_id 14247a97bee6e261 | source feed_needs_drain | date 2026-12-15 | url https://jobs.ford.com/careers/job/563568454397711 | Tailored resume: Ford_SREEngineer_563568454397711_phase762.pdf | unheld_skills_added: Terraform, Infrastructure as Code, Dynatrace, Splunk, Prometheus, Datadog, OpenTelemetry, Site reliability engineering, Service level objectives, Service level indicators, Application performance monitoring, Distributed systems support, Disaster recovery processes | ats: Oracle | first_response_at: | outcome_stage: no reply | note phase-762 confirmation: Oracle req [zip] status Under Consideration, Applied on 12",
+   "req": "563568454397711",
+   "date": "2026-12-15",
+   "email_confirmed": false
+  },
+  {
+   "company": "ASRC Federal",
+   "role": "Wireless Network Engineer, Jr | req 6636 | job_id 67c6257b74377d6f | source feed_needs_drain | date 2026-12-15 | url https://jobs.dayforcehcm.com/en-us/asrcfh/candidateportal/jobs/32855 | Tailored resume: ASRCFederal_WirelessNetworkEngineerJr_6636_phase762.pdf | unheld_skills_added: Aruba wireless, Aruba ClearPass, WLAN administration, Guest wireless, Wireless performance monitoring, IAVA patching, Information assurance configuration, Major incident management, eNMS, RMF processes, DHA workflows, Wireless site coordination, Configuration management | ats: Dayforce | first_response_at: | outcome_stage: no reply | note phase-762 confirmation: Dayforce confirmation VjBVI50Q",
+   "req": "6636",
    "date": "2026-12-15",
    "email_confirmed": false
   }
@@ -5166,6 +5215,42 @@
     "deadline_passed": false,
     "blocker": "reset_email_never_arrived phase-761; Taleo rid 4309 reset email never arrived; manual step: retry reset; do not re-stage while parked; resume ; url…",
     "link": "https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=NUAXINNO&cws=39&rid=4309"
+   },
+   {
+    "role": "Schwab Industries — Network Engineer",
+    "req": "4501807903",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "resume-upload-failed phase-762; LinkedIn Easy Apply resume upload failed Failed to get upload URL x4; manual step: retry Easy Apply upload and submit; do not re-stage…",
+    "link": "https://www.linkedin.com/jobs/view/4501807903"
+   },
+   {
+    "role": "University of Akron — Network Engineer",
+    "req": "JR103507-1",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo phase-762; Workday vault email typo [email] (AP92); manual step: Varun re-save vault login with correct email [email] for uakron.wd1.myworkdayjobs.com,…",
+    "link": "https://uakron.wd1.myworkdayjobs.com/UACareers"
+   },
+   {
+    "role": "Repsol — OT Networking and Security Engineer",
+    "req": "84812",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo phase-762; Workday vault email typo (AP92); manual step: Varun re-save vault login with correct email [email] for repsol.wd3.myworkdayjobs.com, then…",
+    "link": "https://repsol.wd3.myworkdayjobs.com/Repsol/job/Downtown-Houston/OT-Networking-and-Security-Engineer_84812"
+   },
+   {
+    "role": "Kaukauna Utilities — Information Technology Specialist",
+    "req": "4307479",
+    "parked": "2026-12-15",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code_unavailable_notfound phase-762; ApplicantPro verification code unavailable found, one attempt, nothing entered; manual step: fresh code attempt and submit; do not…",
+    "link": "https://kaukaunautilities.applicantpro.com/jobs/4307479-538305"
    },
    {
     "role": "Qualcomm Atheros — WLAN Senior Engineer",
