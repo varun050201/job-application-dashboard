@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-16 15:58 ET",
+ "generated_at_et": "2026-12-16 17:23 ET",
  "summary": {
-  "total_submitted_ledger": 1875,
-  "today_submitted": 35,
+  "total_submitted_ledger": 1879,
+  "today_submitted": 39,
   "backfill_count": 170,
   "human_gate": 421,
   "watch_reset": 0,
@@ -637,7 +637,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 35
+   "count": 39
   }
  ],
  "today": [
@@ -883,6 +883,34 @@
    "company": "TEKsystems c Allegis Group",
    "role": "IT Support Technician - Second Shift | req 2650a1f9-2166-4c3e-9024-0f44a749740e | job_id 56c4685f63a06697 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/2650a1f9-2166-4c3e-9024-0f44a749740e | Tailored resume: TEKsystems_ITSupportTechnicianSecondShift_56c4685f_phase1500.pdf | unheld_skills_added: Tier 1 support, Tier 2 support, Desktop support, Break repairs, Barcode scanners, Label printers, Mobile device management, Active Directory, Warehouse environment, Manufacturing environment, IT asset tracking, Lifecycle management | variant: ops-led | ats: Appcast | first_response_at: | outcome_stage: no reply | note confirmation: Appcast Thank you; W2 contract; pay caveat submitted $27",
    "req": "2650a1f9-2166-4c3e-9024-0f44a749740e",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Etched",
+   "role": "Systems Engineer, Datacenter Networking | req b3df12eb-21b0-4111-8c2b-983747fed89e | job_id 4ac6a2bc2d8fadea | source feed_a_applynxt | date 2026-12-16 | url https://jobs.ashbyhq.com/etched/b3df12eb-21b0-4111-8c2b-983747fed89e | Tailored resume: Etched_Systems_Engineer_Datacenter_Networking_phase1700.pdf | unheld_skills_added: Leaf-spine fabric, EVPN, VXLAN, RDMA, RoCE, InfiniBand, PFC, ECN, Congestion tuning, Link bring-up, Optics, SmartNIC, DPU, Bash scripting, Kubernetes networking, CNI | variant: ops-led | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: \"Your application was successfully submitted.\"",
+   "req": "b3df12eb-21b0-4111-8c2b-983747fed89e",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Sovos",
+   "role": "Site Reliability Engineer III, AI Reliability | req US-913 | job_id 3e808a6bbc0b8f13 | source feed_a_applynxt | date 2026-12-16 | url https://recruit.hirebridge.com/jobseeker2/viewdetail.asp?acceptshift=0&cid=6875&come=&joblistid=613130&logo=yes&page=1&s= | Tailored resume: Sovos_Site_Reliability_Engineer_III_AI_Reliability_phase1700.pdf | unheld_skills_added: OpenTelemetry, Grafana, Loki, Tempo, Mimir, Prometheus, LLM observability, AI agents, SLOs, Error budgets, MCP, Kubernetes, Docker Swarm | variant: automation-led | ats: HireBridge | first_response_at: | outcome_stage: no reply | note confirmation: \"Profile Submission Completed!\"",
+   "req": "US-913",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kforce Technology Staffing",
+   "role": "Field Technician | req 2453ff8b-6509-425c-96ad-66baeba00b2a | job_id 24a1dc604ba4aeda | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/2453ff8b-6509-425c-96ad-66baeba00b2a | Tailored resume: Kforce_FieldTechnician_phase1700.pdf | unheld_skills_added: mobile devices, peripherals, device imaging, hardware deployment, new site setups, site relocations, asset management, cellular scans, site surveys, endpoint compliance, device validation, inventory awareness | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: \"Thank You for Applying\"",
+   "req": "2453ff8b-6509-425c-96ad-66baeba00b2a",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kaizen Soft Solutions LLC",
+   "role": "Data Center Technician | req a977e71f-2a7e-42cb-be6c-f6bc5a6e013b | job_id 89a02f1c8a085099 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/a977e71f-2a7e-42cb-be6c-f6bc5a6e013b | Tailored resume: KaizenSoftSolutions_DataCenterTechnician_phase1700.pdf | unheld_skills_added: break-fix repair, server replacement, rack installation, cabinet installation, equipment staging, equipment energization, fiber-optic installation, OTDR testing, cable tracing, cable remediation, power path analysis, BMS familiarity, EPMS familiarity | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: \"Excellent! Your application is on its way!\"",
+   "req": "a977e71f-2a7e-42cb-be6c-f6bc5a6e013b",
    "date": "2026-12-16",
    "email_confirmed": false
   }
