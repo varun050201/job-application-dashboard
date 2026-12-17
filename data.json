@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-17 16:42 ET",
+ "generated_at_et": "2026-12-17 18:23 ET",
  "summary": {
-  "total_submitted_ledger": 1907,
-  "today_submitted": 20,
+  "total_submitted_ledger": 1918,
+  "today_submitted": 31,
   "backfill_count": 170,
   "human_gate": 422,
   "watch_reset": 0,
-  "pipeline_owned": 212,
+  "pipeline_owned": 219,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1116
+  "registry_rows": 1123
  },
  "daily": [
   {
@@ -641,7 +641,7 @@
   },
   {
    "date": "2026-12-17",
-   "count": 20
+   "count": 31
   }
  ],
  "today": [
@@ -782,6 +782,83 @@
    "company": "Axiom Care",
    "role": "Data Analyst I-IT | req 4740095 | job_id 8b3b17103e2ea9a9 | source feed_a_applynxt | date 2026-12-17 | url https://recruiting.paylocity.com/recruiting/jobs/details/4740095 | Tailored resume: AxiomCare_DataAnalystIIT_8b3b1710_phase1500.pdf | unheld_skills_added: Power BI, DAX, Power Query, Excel, PivotTables, Tableau, Qlik, SQL, data modeling, data dictionary, KPI catalog, EHR data, clinical data, grant reporting, de-identification | note Confirmation: 'Your application has been received! Thank you for applying.'",
    "req": "4740095",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "HPC Operations Engineer | req 8099778 | job_id 10a637d76b0ac050 | source feed_a_applynxt | date 2026-12-17 | url https://job-boards.greenhouse.io/towerresearchcapital/jobs/8099778 | Tailored resume: TowerResearchCapital_HPCOperationsEngineer_10a637d7_phase1700.pdf | unheld_skills_added: HPC fleet operations, Job scheduling, Slurm, HTCondor, LSF, RHEL-family Linux, Ubuntu, NFS, Automounter, LDAP, PXE network boot, Kickstart installs, Bash scripting, Prometheus, Grafana | note Confirmation: 'Thank you for applying'",
+   "req": "8099778",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "MHK",
+   "role": "Security Engineer Hybrid Tampa | req 4557223009 | job_id 150099b7ec5f668c | source feed_a_applynxt | date 2026-12-17 | url https://job-boards.greenhouse.io/hearst/jobs/4557223009 | Tailored resume: MHK_SecurityEngineer_150099b7_phase1700.pdf | unheld_skills_added: IDS tuning, SIEM platforms, Detection rules, Correlation logic, Threat modeling, Vulnerability assessments, Veracode, AWS Inspector, Wiz, HIPAA Security Rule, Cloud security controls, Windows troubleshooting, Web server hardening | note Confirmation page",
+   "req": "4557223009",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Intone Networks",
+   "role": "Network Security Engineer Zscaler | req 3f211f70-da86-47fa-8d1d-d786f44dd703 | job_id b542a7e2ab43780a | source feed_j_w2 | date 2026-12-17 | url https://www.dice.com/job-detail/3f211f70-da86-47fa-8d1d-d786f44dd703 | Tailored resume: IntoneNetworks_NetworkSecurityEngineer_b542a7e2_phase1700.pdf | unheld_skills_added: Zscaler ZPA, Zscaler ZIA, App segments, Access policies, App Connector deployment, Client Connector, Cloud Connector, Secure egress design, Traffic inspection, AWS VPC design, Transit Gateway, PrivateLink, NACLs, East-west inspection | note Confirmation: Dice application submitted; W2 contract 12mo remote | 1700",
+   "req": "3f211f70-da86-47fa-8d1d-d786f44dd703",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kronospan",
+   "role": "IT Systems Technician Level I | req 744000165997149 | job_id f6f175bf88e86cab | source feed_c_linkedin | date 2026-12-17 | url https://jobs.smartrecruiters.com/kronospan/744000165997149 | Tailored resume: Kronospan_ITSystemsTechnicianLevelI_f6f175bf_phase1700.pdf | unheld_skills_added: Windows desktop support, Windows troubleshooting, Windows Server basics, Help desk ticketing, Hardware imaging, Printer and label support, Asset inventory, Mobile device support, Manufacturing IT support, Plant floor connectivity, OT network awareness, SCADA network basics, PLC network basics, Barcode scanner support | note Confirmation: SmartRecruiters submitted; Simsboro LA | 1700",
+   "req": "744000165997149",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "MCIT",
+   "role": "IT Support Technician Help Desk L1 | req 4503277836 | job_id 7ce0c0685d9bbc89 | source feed_c_linkedin | date 2026-12-17 | url https://www.linkedin.com/jobs/view/4503277836 | Tailored resume: MCIT_ITSupportTechnicianHelpDeskLevel1_phase1700.pdf | unheld_skills_added: Windows troubleshooting, macOS troubleshooting, Printer troubleshooting, Google Workspace, MSP support, Onsite client visits, User onboarding support, Device setup | note Confirmation: LinkedIn Easy Apply submitted; caveat: email [email] was only option | 1700",
+   "req": "4503277836",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kforce",
+   "role": "Data Center Technician II | req 31a9ec92-95fe-49d8-abd4-612962f13306 | job_id 5b324c72c8060b62 | source feed_j_w2 | date 2026-12-17 | url https://www.dice.com/job-detail/31a9ec92-95fe-49d8-abd4-612962f13306 | Tailored resume: Kforce_DataCenterTechnicianII_5b324c72_phase1700.pdf | unheld_skills_added: network documentation, optical fiber, fiber cabling, computer hardware support, hardware infrastructure issues, remote system administration, virtual team operations, junior staff mentoring, knowledge passdown, escalation support | note Confirmation: Dice submitted; W2; Position ITTVT2197004; caveat: mandatory text-permission accepted | 1700",
+   "req": "31a9ec92-95fe-49d8-abd4-612962f13306",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kforce",
+   "role": "Route Network Engineer | req dea300a6-c041-47cd-b765-512bf0ff43be | job_id 76ed51cd2104a5ff | source feed_j_w2 | date 2026-12-17 | url https://www.dice.com/job-detail/dea300a6-c041-47cd-b765-512bf0ff43be | Tailored resume: Kforce_RouteSwitchNetworkEngineer_76ed51cd_phase1700.pdf | unheld_skills_added: data centre network design, lab network environments, fibre connectivity, structured cabling, rack connectivity, hardware lifecycle management, network migrations, equipment installation, network redundancy design, connectivity infrastructure | note Confirmation: Dice submitted; W2; Position ITTVT2196967 | 1700",
+   "req": "dea300a6-c041-47cd-b765-512bf0ff43be",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Dexian",
+   "role": "Network Engineer II | req 1b02bf83-78cb-4422-b156-91b75f6faedf | job_id 07820f6e26e0d6b7 | source feed_j_w2 | date 2026-12-17 | url https://www.dice.com/job-detail/1b02bf83-78cb-4422-b156-91b75f6faedf | Tailored resume: Dexian_NetworkEngineerII_07820f6e_phase1700.pdf | unheld_skills_added: Arista EOS, Juniper routing, voice systems support, server maintenance, rack and stack, server installation, Layer 1 troubleshooting, data center operations, telephony CPE, communication links | note Confirmation: Dice submitted; W2 | 1700",
+   "req": "1b02bf83-78cb-4422-b156-91b75f6faedf",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Northwestern Medicine",
+   "role": "Network Engineer Associate | req 4502032409 | job_id a7a7f[phone]a | source feed_c_linkedin | date 2026-12-17 | url https://www.linkedin.com/jobs/view/4502032409 | Tailored resume: NorthwesternMedicine_NetworkEngineerAssociate_a7a7f020_phase1700.pdf | unheld_skills_added: Wireless site surveys, RF channel planning, Healthcare IT support, HIPAA Security Rule, Cisco ISE, Aruba ClearPass, Infoblox DDI, Cisco Catalyst Center, Ekahau surveys | note Confirmation: LinkedIn Easy Apply submitted; caveat: HCL dates entered Feb2021-Mar2022 vs actual May2021-Aug2022 | 1700",
+   "req": "4502032409",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mitchell Martin",
+   "role": "Network Engineer II | req 6b59ea78-2f59-46e2-bebc-defca19861a8 | job_id 2bf2d[phone]e | source feed_j_w2 | date 2026-12-17 | url https://www.dice.com/job-detail/6b59ea78-2f59-46e2-bebc-defca19861a8 | Tailored resume: MitchellMartin_NetworkEngineerII_2bf2d567_phase1700.pdf | unheld_skills_added: network documentation, video services support, wireless network services, communication links, network performance optimization, infrastructure enhancements, network releases, training guides, reference materials, regional site troubleshooting | note Confirmation: Dice submitted; W2 contract 6mo Poughkeepsie NY hybrid | 1700",
+   "req": "6b59ea78-2f59-46e2-bebc-defca19861a8",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Dartmouth College",
+   "role": "Infrastructure Engineer II | req 1128776 | job_id 53dd2d96100ed454 | source feed_a_applynxt | date 2026-12-17 | url https://searchjobs.dartmouth.edu/postings/88184 | Tailored resume: DartmouthCollege_InfrastructureEngineerII_53dd2d96_phase1700.pdf | unheld_skills_added: Windows troubleshooting, VMware virtualization, Nutanix, Kubernetes, Containers, HPC clusters, Slurm, PowerShell, CIS Benchmarks, Vulnerability management, SIEM, EDR, NIST 800-53, Backup and disaster recovery | note Confirmation CN000460322; cover letter DartmouthCollege_InfrastructureEngineerII_53dd2d96_phase1700_cover_letter.pdf submitted | 1700",
+   "req": "1128776",
    "date": "2026-12-17",
    "email_confirmed": false
   }
@@ -4769,6 +4846,69 @@
     "deadline_passed": false,
     "blocker": "site-maintenance — site maintenance at apply; recheck; no resume tailored yet; sponsorship status still to live-confirm; Do not re-stage while parked URL: https:[zip]…",
     "link": "https://careers.firstcitizens.com/jobs/36593"
+   },
+   {
+    "role": "Park Hill School District — Network Engineer",
+    "req": "729",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login — Applitrack no saved login; Do not re-stage while parked URL: https:?AppliTrackJobId=729 Resume:",
+    "link": "https://www.applitrack.com/parkhillk12/onlineapp/jobpostings/view.asp?AppliTrackJobId=729"
+   },
+   {
+    "role": "Isle of Wight County Public Schools — Network Technician",
+    "req": "1079",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login — Applitrack no saved login; Do not re-stage while parked URL: https:?AppliTrackJobId=1079 Resume:",
+    "link": "https://www.applitrack.com/iwcs/onlineapp/jobpostings/view.asp?AppliTrackJobId=1079"
+   },
+   {
+    "role": "LocknCharge — Smart Locker Support Specialist",
+    "req": "594530",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code-entry-unavailable — ADP Req1042 code entry unavailable; Do not re-stage while parked URL: n Resume:",
+    "link": ""
+   },
+   {
+    "role": "ACI-Herzog — IT Technician",
+    "req": "4672362",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "security-question-unknown — AppOne security question unknown; JobCode 4672362; Do not re-stage while parked URL: https:?Ad=0&R_ID=7234077&Refer=https:&B_ID=91 Resume:",
+    "link": "https://www.appone.com/maininforeq.asp?Ad=0&R_ID=7234077&Refer=https://www.linkedin.com/&B_ID=91"
+   },
+   {
+    "role": "Pennant — IT Engineer Field Services",
+    "req": "JR66779",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo — Workday vault email typo AP92; Do not re-stage while parked URL: https: Resume:",
+    "link": "https://pennant.wd1.myworkdayjobs.com"
+   },
+   {
+    "role": "City of Midlothian — IT Technician",
+    "req": "2627-00700B",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login — governmentjobs no login + Cloudflare captcha failed; Do not re-stage while parked URL: https: Resume:",
+    "link": "https://www.governmentjobs.com/careers/midlothiantx/jobs/5583806/it-technician"
+   },
+   {
+    "role": "Rockland Trust — IT Field Technician I",
+    "req": "3075",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code-expired-unavailable — Oracle code expired; Do not re-stage while parked URL: n Resume:",
+    "link": ""
    },
    {
     "role": "Abbott — Senior Cyber Security Specialist",
