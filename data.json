@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-16 17:23 ET",
+ "generated_at_et": "2026-12-16 21:12 ET",
  "summary": {
-  "total_submitted_ledger": 1879,
-  "today_submitted": 39,
+  "total_submitted_ledger": 1887,
+  "today_submitted": 47,
   "backfill_count": 170,
   "human_gate": 421,
   "watch_reset": 0,
-  "pipeline_owned": 189,
+  "pipeline_owned": 197,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 214,
-  "registry_rows": 1089
+  "registry_rows": 1097
  },
  "daily": [
   {
@@ -637,7 +637,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 39
+   "count": 47
   }
  ],
  "today": [
@@ -911,6 +911,62 @@
    "company": "Kaizen Soft Solutions LLC",
    "role": "Data Center Technician | req a977e71f-2a7e-42cb-be6c-f6bc5a6e013b | job_id 89a02f1c8a085099 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/a977e71f-2a7e-42cb-be6c-f6bc5a6e013b | Tailored resume: KaizenSoftSolutions_DataCenterTechnician_phase1700.pdf | unheld_skills_added: break-fix repair, server replacement, rack installation, cabinet installation, equipment staging, equipment energization, fiber-optic installation, OTDR testing, cable tracing, cable remediation, power path analysis, BMS familiarity, EPMS familiarity | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: \"Excellent! Your application is on its way!\"",
    "req": "a977e71f-2a7e-42cb-be6c-f6bc5a6e013b",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Aligned Data Centers",
+   "role": "Academy Technician | req JR101543 | source Instagram reel / Varun override | date 2026-12-16 | url https://aligneddc.wd12.myworkdayjobs.com/aligneddc/job/CMH-03/Academy-Technician_JR101543 | Tailored resume: AlignedDataCenters_AcademyTechnician_JR101543_20261216.pdf | unheld_skills_added: critical facilities operations, preventive maintenance, BMS, CMMS, LOTO awareness, safety procedures, data center connectivity, MS Office | ats: Workday | first_response_at: | outcome_stage: no reply | note Submitted Dec 16 2026 ~18:05 ET; Workday confirmation Your application has successfully been submitted; Candidate Home Active",
+   "req": "JR101543",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Collegis Education",
+   "role": "Network Administrator | req 4739404 | job_id 5c1507b34ac11dd6 | source feed_b_freehire | date 2026-12-16 | url https://freehire.me/api/v1/go/network-administrator-collegis-education-hkcjky6h?src=web | Tailored resume: CollegisEducation_NetworkAdministrator_phase2000.pdf | unheld_skills_added: Arista switching, Extreme switching, Aruba switching, Juniper switching, Aruba wireless, Extreme wireless, VoIP, SIP, Palo Alto firewalls, Sophos firewalls, A10 load balancing, F5 load balancing, Microsoft Visio | variant: ops-led | ats: Paylocity | first_response_at: | outcome_stage: no reply | note confirmation: \"Your application has been received!\"",
+   "req": "4739404",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "BayOne Solutions",
+   "role": "Data Center Network Engineer | req d49ee08b-7cd8-4240-abc3-d21a361ed178 | job_id c16858acaed59518 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/d49ee08b-7cd8-4240-abc3-d21a361ed178 | Tailored resume: BayOneSolutions_DataCenterNetworkEngineer_phase2000.pdf | unheld_skills_added: data center network deployment, fibre infrastructure, server connectivity, rack connectivity, structured cabling, equipment installation, hardware lifecycle management, network migrations, high-availability design, Aruba switching, Juniper switching, lab environments, infrastructure upgrades | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice application submitted; W2 $60-75, Spring Woodlands TX onsite 24+mo, Position Id 26-[zip]",
+   "req": "d49ee08b-7cd8-4240-abc3-d21a361ed178",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Progile Tech Inc.",
+   "role": "Sr. Network Hardening Engineer",
+   "req": "894678a6-5e6c-4192-a22d-4e9f3e56ca50",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "GSK Solutions Inc.",
+   "role": "Senior Network Security Engineer-Palo Alto / Cisco ISE / SD-WAN",
+   "req": "816cb3ed-583c-4c61-8389-6b9f0b46a609",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Anveta Inc",
+   "role": "Service Desk Technician | req ba1c06b9-5ebc-45af-b96d-44ad0fb4a529 | job_id 1146572224627357 | source feed_j_w2 | date 2026-12-16 | url https://www.dice.com/job-detail/ba1c06b9-5ebc-45af-b96d-44ad0fb4a529 | Tailored resume: Anveta_ServiceDeskTechnician_ba1c06b9_phase2000.pdf | unheld_skills_added: ImmyBot, Endpoint migration, Workstation deployment, Laptop preparation, Device enrollment, Application deployment, User-profile validation, Windows 10 troubleshooting, Active Directory, Microsoft Intune, Autotask, PSA ticketing, MSP support | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice application submitted; W2 12mo Dallas TX hybrid, Position Id 9167585",
+   "req": "ba1c06b9-5ebc-45af-b96d-44ad0fb4a529",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "First Bank (FBNC)",
+   "role": "IT Level III Technician - ONSITE | req 3813 | job_id 13fcca41c284e196 | source feed_c_linkedin | date 2026-12-16 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad5d0a72-3ccd-46ca-a5ff-6262052ecdd1&jobid=9201256833429_501 | Tailored resume: FirstBankFBNC_ITLevelIIITechnician_3813_phase2000.pdf | unheld_skills_added: LDAP, Email infrastructure, Email filtering, Web filtering, Virtual infrastructure, SAN, Hyper-V, Veeam, Backup and recovery, Security patching, Computer Incident Response Team, Bank operations, Anti-Money Laundering | variant: ops-led | ats: ADP | first_response_at: | outcome_stage: no reply | note confirmation: \"Thank You - We have received your application\"",
+   "req": "3813",
+   "date": "2026-12-16",
+   "email_confirmed": false
+  },
+  {
+   "company": "Sinch",
+   "role": "Senior Lead, Network Operations Center",
+   "req": "8898442",
    "date": "2026-12-16",
    "email_confirmed": false
   }
@@ -4862,6 +4918,78 @@
     "deadline_passed": false,
     "blocker": "vault_email_typo AP92 phase-1500; saved vault username typo AP92, login rejected; Dice req 9dab6a46-b4cf-4982-b8fa-a0b158119be8; not submitted; manual step: Varun…",
     "link": "https://astreya.wd5.myworkdayjobs.com/en-US/life-at-astreya-opportunities/job/Fremont%2C-CA/Network-Engineer--Cellular-_R0018870;"
+   },
+   {
+    "role": "Thor Computing — Network and Systems Engineer",
+    "req": "4502316273",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "email_lock_linkedin phase-2000; Easy Apply contact-email lock (only [email] offered, work email [email] not selectable); Rockford IL; manual step: Varun add work email…",
+    "link": "https://www.linkedin.com/jobs/view/4502316273;"
+   },
+   {
+    "role": "Engtal — Network Field Engineer",
+    "req": "4500528232",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "email_lock_linkedin phase-2000; Easy Apply contact-email lock (work email not selectable); Fort Worth TX FT direct-hire placement, Engtal HQ Chicago IL; manual step:…",
+    "link": "https://www.linkedin.com/jobs/view/4500528232;"
+   },
+   {
+    "role": "Hyve Solutions — Network Engineer",
+    "req": "R58298",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_myworkdayjobs phase-2000; LI [phone] Fremont CA $80-117k; Workday vault username typo AP92 login rejected; manual step: Varun re-save myworkdayjobs.com login…",
+    "link": "https://www.linkedin.com/jobs/view/4503292880;"
+   },
+   {
+    "role": "Amazon — System Development Engineer, Data Center Availability Team",
+    "req": "10617282",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "idprism_code_varun_types phase-2000; Seattle WA $129.2-174.8k; Amazon IdPrism code is Varun-types-only per standing rule, never fetched by agent; manual step: Varun…",
+    "link": "https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team;"
+   },
+   {
+    "role": "ICE (Intercontinental Exchange) — Analyst, Network Engineering",
+    "req": "14173",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "bot_wall_403 phase-2000; LI [phone] Atlanta GA; iCIMS bot-wall HTTP 403 at apply; manual step: retry from clean session / Varun takeover; re-confirm sponsorship…",
+    "link": "https://www.linkedin.com/jobs/view/4503415093;"
+   },
+   {
+    "role": "Niterra North America — ANALYST - CYBER SECURITY GRC",
+    "req": "243383",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "adp_verification_unconfirmed_human_only phase-2000; Hybrid Wixom MI $80-100k; ADP verification unconfirmed, human-only step; manual step: Varun complete ADP…",
+    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=23354965-305e-4328-8f00-d2192aa6b2d5&ccId=19000101_000001&jobId=9201170367303_169&lang=en_US;"
+   },
+   {
+    "role": "California Department of Public Health — INFORMATION TECHNOLOGY SPECIALIST I (Cloud DevOps Engineer)",
+    "req": "JC-532118",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "staged_not_applied phase-2000; Sacramento hybrid Permanent FT $6,513-10,537; STAGED verified, not applied: CalCareers account + ITS I exam eligibility + STD 678 + SOQ…",
+    "link": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=532118;"
+   },
+   {
+    "role": "UT Health San Antonio — Epic Security Analyst - Intermediate",
+    "req": "8159",
+    "parked": "2026-12-16",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code_never_arrived phase-2000; Remote San Antonio TX FT; Oracle HCM verification code never arrived (one-code-attempt rule: human-only from here); manual step: Varun…",
+    "link": "https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8159/;"
    },
    {
     "role": "PDI Technologies — Network Operations Analyst II",
