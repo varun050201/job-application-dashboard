@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-17 13:49 ET",
+ "generated_at_et": "2026-12-17 16:42 ET",
  "summary": {
-  "total_submitted_ledger": 1902,
-  "today_submitted": 15,
+  "total_submitted_ledger": 1907,
+  "today_submitted": 20,
   "backfill_count": 170,
   "human_gate": 422,
   "watch_reset": 0,
-  "pipeline_owned": 203,
+  "pipeline_owned": 212,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1107
+  "registry_rows": 1116
  },
  "daily": [
   {
@@ -641,7 +641,7 @@
   },
   {
    "date": "2026-12-17",
-   "count": 15
+   "count": 20
   }
  ],
  "today": [
@@ -747,6 +747,41 @@
    "company": "Vibrant Emotional Health",
    "role": "Technical Support Specialist I | req JR100357 | job_id 5d7926c0a65bbc89 | source feed_c_linkedin | date 2026-12-17 | url https://vibrant.wd5.myworkdayjobs.com/en-us/veh_external_career_site/details/technical-support-specialist-i_jr100357-2 | Tailored resume: VibrantEmotionalHealth_TechnicalSupportSpecialistI_5d7926c0_phase1200.pdf | unheld_skills_added: Frontline technical support, Primary user contact, End-user support, Remote user support, Technical issue resolution, 24 user support | note Confirmation: 'Application Submitted Thank you for applying'; caveat: pay submitted $32 | 1200",
    "req": "JR100357",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Strategic Staffing Solutions",
+   "role": "Network Engineer | req db9d1248-d838-45f9-ae23-64423a58a24a | job_id c5427e345aab8a24 | source feed_j_w2 | date 2026-12-17 | url https://www.dice.com/job-detail/db9d1248-d838-45f9-ae23-64423a58a24a | Tailored resume: StrategicStaffingSolutions_NetworkEngineer_e13ca037_phase1500.pdf | unheld_skills_added: Cisco IOS upgrades, Wireless LAN infrastructure, LAN architecture, NERC-CIP standards, Network scanning, Utility network infrastructure | note Confirmation: 'Excellent! Your application is on its way!'",
+   "req": "db9d1248-d838-45f9-ae23-64423a58a24a",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Tekcel8",
+   "role": "Jr. Network Engineer | req 246bd36e-b095-4882-922a-22417cbc8caf | job_id 76747b05ea691422 | source feed_j_w2 | date 2026-12-17 | url https://www.dice.com/job-detail/246bd36e-b095-4882-922a-22417cbc8caf | Tailored resume: Tekcel8_JrNetworkEngineer_858bfada_phase1500.pdf | unheld_skills_added: Juniper networking, Network administration, Routing protocols, Switching protocols, Wireless networking, Problem-solving | note Confirmation: 'Hooray! Your application is on its way!'",
+   "req": "246bd36e-b095-4882-922a-22417cbc8caf",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Factory",
+   "role": "Infrastructure Engineer | req 14449619 | job_id c7c19e031d912803 | source feed_a_applynxt | date 2026-12-17 | url https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e | Tailored resume: Factory_InfrastructureEngineer_8494fdd3_phase1500.pdf | unheld_skills_added: cloud infrastructure, Docker, container orchestration, AWS, Azure, GCP, VPC, EC2, Lambda, Amazon RDS, S3, GitHub Actions, Jenkins | note Confirmation: 'Success",
+   "req": "14449619",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Arrive Logistics",
+   "role": "Platform Engineer | req 4558512009 | job_id 040227b0470d5961 | source feed_a_applynxt | date 2026-12-17 | url https://job-boards.greenhouse.io/arrivelogistics/jobs/4558512009 | Tailored resume: ArriveLogistics_PlatformEngineer_040227b0_phase1500.pdf | unheld_skills_added: internal developer platform, Kubernetes, containerized workloads, Azure, GCP, distributed systems, event-based architectures, Azure DevOps, CircleCI, GitHub Actions, Chef, Puppet, .NET, Java, Kotlin | note Confirmation: 'Thank you for applying. Your application has been received.'",
+   "req": "4558512009",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Axiom Care",
+   "role": "Data Analyst I-IT | req 4740095 | job_id 8b3b17103e2ea9a9 | source feed_a_applynxt | date 2026-12-17 | url https://recruiting.paylocity.com/recruiting/jobs/details/4740095 | Tailored resume: AxiomCare_DataAnalystIIT_8b3b1710_phase1500.pdf | unheld_skills_added: Power BI, DAX, Power Query, Excel, PivotTables, Tableau, Qlik, SQL, data modeling, data dictionary, KPI catalog, EHR data, clinical data, grant reporting, de-identification | note Confirmation: 'Your application has been received! Thank you for applying.'",
+   "req": "4740095",
    "date": "2026-12-17",
    "email_confirmed": false
   }
@@ -4653,6 +4688,87 @@
     "deadline_passed": false,
     "blocker": "Workday site down — employer apply link redirected to community.workday.com (\"Workday is currently unavailable. We are experiencing a service interruption.\"), confirmed…",
     "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
+   },
+   {
+    "role": "State of Mississippi — Network Infrastructure Specialist I",
+    "req": "5576212",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha — captcha at NEOGOV sign-in; closes 2026-12-23; Job Number 9547-0331-20261210MADI; Do not re-stage while parked URL: https: Resume:",
+    "link": "https://www.governmentjobs.com/careers/mississippi/jobs/5576212/network-infrastructure-specialist-i"
+   },
+   {
+    "role": "Amazon — Security Engineer I, RTA Security Engineering",
+    "req": "10631544",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code-entry-unavailable — IdPrism code is Varun-types (never fetched by agent); Do not re-stage while parked URL: https: Resume:",
+    "link": "https://www.amazon.jobs/en/jobs/10631544"
+   },
+   {
+    "role": "ByteDance — Software Engineer - AI Compute Infrastructure",
+    "req": "7553580852757661960",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived — vault login rejected; reset code never arrived + captcha; Do not re-stage while parked URL: https: Resume:",
+    "link": "https://joinbytedance.com/search/7553580852757661960"
+   },
+   {
+    "role": "ByteDance — Network Software Development Engineer, High Speed Network",
+    "req": "7434055760949217546",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault-rejected-captcha-timeout — vault login rejected + captcha timeout; Do not re-stage while parked URL: https: Resume:",
+    "link": "https://joinbytedance.com/search/7434055760949217546"
+   },
+   {
+    "role": "Microsoft — Cyber Security Threat Hunter - Incident Response",
+    "req": "1970393557138979",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "account-creation-bot-wall — account-creation bot-wall; mirror-provisional gates to live-confirm on retry; Do not re-stage while parked URL: https: Resume:",
+    "link": "https://apply.careers.microsoft.com/careers/job/1970393557138979/"
+   },
+   {
+    "role": "Lumen Technologies — IT Operations Technician II",
+    "req": "1425941000",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived — vault login rejected; reset mail never arrived; internal req 343236; Do not re-stage while parked URL: https:[zip]/[phone]/ Resume:",
+    "link": "https://internaljobs.centurylink.com/job/WEEHAWKEN-IT-Operations-Technician-II-NJ-07086/1425941000/"
+   },
+   {
+    "role": "Shift4 — Field Operations Technician, Sr Associate",
+    "req": "JR0001091",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo — vault typo gmil.com AP92; Do not re-stage while parked URL: https: Resume:",
+    "link": "https://shift4payments.wd108.myworkdayjobs.com/Shift4_External_CareerSite/job/Remote-Worker---NY/Field-Operations-Technician--Sr-Associate_JR0001091"
+   },
+   {
+    "role": "Superior Beverage Group — Business Systems & Data Analyst",
+    "req": "233084",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived — Paycom login fail; reset mail never arrived; Do not re-stage while parked URL: https: Resume:",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/portal/31EAF22FBF7652DD94A0AEE001C76AD6/jobs/233084"
+   },
+   {
+    "role": "First Citizens — Business Systems Analyst II",
+    "req": "36593",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "site-maintenance — site maintenance at apply; recheck; no resume tailored yet; sponsorship status still to live-confirm; Do not re-stage while parked URL: https:[zip]…",
+    "link": "https://careers.firstcitizens.com/jobs/36593"
    },
    {
     "role": "Abbott — Senior Cyber Security Specialist",
