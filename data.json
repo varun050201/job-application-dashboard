@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-17 10:31 ET",
+ "generated_at_et": "2026-12-17 13:49 ET",
  "summary": {
-  "total_submitted_ledger": 1896,
-  "today_submitted": 9,
+  "total_submitted_ledger": 1902,
+  "today_submitted": 15,
   "backfill_count": 170,
   "human_gate": 422,
   "watch_reset": 0,
@@ -641,7 +641,7 @@
   },
   {
    "date": "2026-12-17",
-   "count": 9
+   "count": 15
   }
  ],
  "today": [
@@ -705,6 +705,48 @@
    "company": "Motion Recruitment",
    "role": "Data Center Technician | req ef3fb0e1 | source browser-task | date 2026-12-17 | url https://www.dice.com/job-detail/ef3fb0e1-436f-4c67-8317-5ed7ae50bf3c | Tailored resume: Motion_Recruitment_Data_Center_Technician_ef3fb0e1_phase0900.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Confirmation page evidence: Hooray! Your application is on its way! Dice success page | 0900",
    "req": "ef3fb0e1",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Neovia Logistics",
+   "role": "IT Analyst I | req 4503284859 | job_id ab96a8577831e634 | source feed_c_linkedin | date 2026-12-17 | url https://www.linkedin.com/jobs/view/4503284859 | Tailored resume: NeoviaLogistics_ITAnalystI_ab96a857_phase1200.pdf | unheld_skills_added: IT field services, End-user support, On-site IT support, Asset inventory, Hardware inventory, ITIL v4 | note Confirmation: 'Your application was sent to Neovia Logistics!'",
+   "req": "4503284859",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Nexus Family Healing",
+   "role": "IT Technician | req 4739695 | job_id c04a11ce466263be | source feed_c_linkedin | date 2026-12-17 | url https://recruiting.paylocity.com/recruiting/jobs/details/4739695 | Tailored resume: NexusFamilyHealing_ITTechnician_85b4eb00_phase1200.pdf | unheld_skills_added: End-user support, Desktop support, Workstation support, Peripheral support, On-site IT support, Hardware support | note Confirmation: 'Your application has been received!'",
+   "req": "4739695",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "AmeriGas",
+   "role": "Junior Desktop Engineer | req [zip] | job_id 831d2c0da038f754 | source feed_c_linkedin | date 2026-12-17 | url https://careers.ugicorp.com/amerigas/job/king-of-prussia-junior-desktop-engineer-pa-19406/1447412100 | Tailored resume: AmeriGas_JuniorDesktopEngineer_831d2c0d_phase1200.pdf | unheld_skills_added: desktop support, service-desk support, server maintenance, network documentation, Active Directory, F5 BIG-IP, patch management, PowerShell | note Confirmation: 'Your Application has been sent. Thank you!' caveat: pay submitted [zip] | 1200",
+   "req": "31039",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Plutus21",
+   "role": "Platform Engineer | req c9177132 | job_id 7550f0da417d5b23 | source feed_a_applynxt | date 2026-12-17 | url https://plutus21.careers-page.com/jobs/c9177132-1106-4649-b069-42369120ec2d | Tailored resume: Plutus21_PlatformEngineer_291b5205_phase1200.pdf | unheld_skills_added: Google Cloud Platform, Cloud Run, BigQuery, Firestore, Vertex AI Search, FastAPI, Next.js, Vercel | note Confirmation: 'successfully submitted' caveat: pay submitted [zip]; full req c9177132-1106-4649-b069-42369120ec2d | 1200",
+   "req": "c9177132",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "VC3",
+   "role": "IT Systems Engineer I | req 4501655114 | job_id 706109949fbf2413 | source feed_c_linkedin | date 2026-12-17 | url https://careers.vc3.com/postings/e54b6e2e-0154-45d3-a95d-9762ad9d9f68 | Tailored resume: VC3_ITSystemsEngineerI_70610994_phase1200.pdf | unheld_skills_added: Windows administration, Active Directory, Group Policy",
+   "req": "4501655114",
+   "date": "2026-12-17",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vibrant Emotional Health",
+   "role": "Technical Support Specialist I | req JR100357 | job_id 5d7926c0a65bbc89 | source feed_c_linkedin | date 2026-12-17 | url https://vibrant.wd5.myworkdayjobs.com/en-us/veh_external_career_site/details/technical-support-specialist-i_jr100357-2 | Tailored resume: VibrantEmotionalHealth_TechnicalSupportSpecialistI_5d7926c0_phase1200.pdf | unheld_skills_added: Frontline technical support, Primary user contact, End-user support, Remote user support, Technical issue resolution, 24 user support | note Confirmation: 'Application Submitted Thank you for applying'; caveat: pay submitted $32 | 1200",
+   "req": "JR100357",
    "date": "2026-12-17",
    "email_confirmed": false
   }
