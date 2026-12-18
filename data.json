@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-18 12:40 ET",
+ "generated_at_et": "2026-12-18 18:13 ET",
  "summary": {
-  "total_submitted_ledger": 1938,
-  "today_submitted": 11,
+  "total_submitted_ledger": 1948,
+  "today_submitted": 21,
   "backfill_count": 170,
-  "human_gate": 422,
+  "human_gate": 429,
   "watch_reset": 0,
   "pipeline_owned": 232,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1136
+  "registry_rows": 1143
  },
  "daily": [
   {
@@ -645,7 +645,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 11
+   "count": 21
   }
  ],
  "today": [
@@ -723,6 +723,76 @@
    "company": "STAND 8",
    "role": "Global Network Operations NOC Tech | req 83171459 | source browser-task | date 2026-12-18 | url https://www.dice.com/job-detail/83171459-a10b-49dc-b103-cdaf1005b0a5 | Tailored resume: STAND8_GlobalNetworkOperationsNOCTech_80160717_phase1200.pdf | unheld_skills_added: see build report | ats: Dice | first_response_at: | outcome_stage: no reply | note Hooray application on its way W2 | 1200",
    "req": "83171459",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Appian",
+   "role": "Business Technology Analyst II | req 8499570 | source feed_a_applynxt | date 2026-12-18 | url https://job-boards.greenhouse.io/appian/jobs/8499570 | Tailored resume: Appian_BusinessTechnologyAnalystII_8499570_phase1700.pdf | unheld_skills_added: Microsoft Intune, Jamf Pro, Addigy, Okta, Duo Security, OneLogin, NinjaOne, ConnectWise Control, macOS support, Google Workspace, Active Directory administration, PowerShell | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying",
+   "req": "8499570",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "CoreWeave",
+   "role": "Associate AI Operations Engineer | req 4736351006 | source feed_a_applynxt | date 2026-12-18 | url https://job-boards.greenhouse.io/coreweave/jobs/4736351006 | Tailored resume: CoreWeave_AssociateAIOperationsEngineer_4736351006_phase1700.pdf | unheld_skills_added: AI agent operations, Digital worker monitoring, Evaluation routines, Output sampling, Hallucination detection, Scope drift detection, Evaluation rubrics, Prompt design, Retrieval-augmented generation, SQL, JavaScript, Observability concepts | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation-verified 17:00 sweep",
+   "req": "4736351006",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Seagate",
+   "role": "Test Infrastructure Software Engineer Early Career | req [zip] | source feed_a_applynxt | date 2026-12-18 | url https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-",
+   "req": "15817",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Twilio",
+   "role": "Technical Support Engineer 3 | req 8484656 | source feed_d_ats | date 2026-12-18 | url https://job-boards.greenhouse.io/twilio/jobs/8484656 | Tailored resume: Twilio_TechnicalSupportEngineer3_8484656_phase1700.pdf | unheld_skills_added: JavaScript, Full-Stack JavaScript, Node.js, React.js, Client-side code, Server-side code, SQL, Query writing, SIP, VoIP, IP telephony, WebRTC, Serverless, Lambda, Contact center products, Live chat support | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation-verified 17:00 sweep | 1700",
+   "req": "8484656",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Code Beacons Inc",
+   "role": "Network Engineer | req 6f5a86d0 | source feed_w2staffing | date 2026-12-18 | url https://www.dice.com/job-detail/6f5a86d0-1cd9-4ff6-b721-0d8ded62b19e | Tailored resume: CodeBeacons_NetworkEngineer_6f5a86d0_phase1700.pdf | unheld_skills_added: Cisco Nexus, Arista, Nexus switching, Arista switching, DDoS mitigation, DDoS Virtual Connect, Data Center networking, Data center switching, Network design, Visio Professional, Atlassian Jira, YAML | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 confirmation-verified 17:00 sweep | 1700",
+   "req": "6f5a86d0",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "iSphere",
+   "role": "Systems Engineer | req c553f45c | source feed_w2staffing | date 2026-12-18 | url https://www.dice.com/job-detail/c553f45c-5e3d-4ed6-899c-4b9ec08e0d78 | Tailored resume: iSphere_SystemsEngineer_c553f45c_phase1700.pdf | unheld_skills_added: Windows Server, Active Directory, Group Policy, VMware vSphere, vSphere, Azure, Hybrid environments, Veeam, PowerShell, Backup and recovery, Infrastructure migrations, SOC 2 exposure, Endpoint support, Printer support | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 confirmation-verified 17:00 sweep | 1700",
+   "req": "c553f45c",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "E-Solutions, Inc.",
+   "role": "Senior Network Engineer With SONiC | req cb8b025c | source feed_w2staffing | date 2026-12-18 | url https://www.dice.com/job-detail/cb8b025c-cedd-40ef-97fb-1625d0c47162 | Tailored resume: ESolutions_SeniorNetworkEngineerSONiC_cb8b025c_phase1700.pdf | unheld_skills_added: SONiC, Open networking, Bare-metal switches, White-box switches, High-throughput data centres, Data center routing, Data center switching, Switch operating systems, Linux-based switching, Disaggregated networking, Data center operations, Capacity awareness | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 confirmation-verified 17:00 sweep | 1700",
+   "req": "cb8b025c",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Black Box",
+   "role": "Infrastructure Technician II - Data Center | req 7157 | source feed_h_dcjobhub | date 2026-12-18 | url https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7157 | Tailored resume: BlackBox_InfrastructureTechnicianII_7157_phase1700.pdf | unheld_skills_added: Structured cabling, Fiber optics, Copper cabling, Low voltage systems, Cable splicing, Fusion splicing, Ribbon splicing, Air blown fiber, OTDR, Viavi testers, Fluke testers, VFL | ats: Oracle | first_response_at: | outcome_stage: no reply | note Confirmation: Application Received",
+   "req": "7157",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Dahl Consulting",
+   "role": "Service Desk Representative | req af9e351a | source feed_w2staffing | date 2026-12-18 | url https://www.dice.com/job-detail/af9e351a-c063-44a4-97b3-35b8a3be4d2e | Tailored resume: DahlConsulting_ServiceDeskRepresentative_af9e351a_phase1500.pdf | unheld_skills_added: iOS devices, Mobile applications, ChromeOS, macOS environments, Google Workspace, Active Directory administration, Group Policy concepts, Single Sign-On",
+   "req": "af9e351a",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Abhyanth Solutions",
+   "role": "Data Center Technician | req 7b9a2f87 | source feed_w2staffing | date 2026-12-18 | url https://www.dice.com/job-detail/7b9a2f87-4f65-4600-8fd3-edcd43b58276 | Tailored resume: AbhyanthSolutions_DataCenterTechnician_7b9a2f87_phase1500.pdf | unheld_skills_added: Structured cabling, Fiber optic installation, Cat6A, OM4 fiber, OS2 fiber, MPO connectors, OTDR testing, Optical power meter, Cable certifiers, Liquid cooling systems, AALC rack systems, DCIM tools, Rack and stack, Barcode scanning | ats: Dice | first_response_at: | outcome_stage: no reply | note BACKFILL: 15:00 sweep role, Dice confirmation 15:39 ET found unledgered by 17:00 inbox lane; ledgered now, do not double | 1500",
+   "req": "7b9a2f87",
    "date": "2026-12-18",
    "email_confirmed": false
   }
@@ -927,6 +997,69 @@
     "deadline": "2027-15-01",
     "deadline_passed": false,
     "blocker": "waiting for login entry — saved Secure Vault login for myworkdayjobs.com fills the typo'd email \"[email]\", rejected \"You may have entered the wrong email address or…",
+    "link": ""
+   },
+   {
+    "role": "Children's Museum of Indianapolis — Application Support Analyst",
+    "req": "APPLI002522",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ultipro_reset_email_not_arrived",
+    "link": ""
+   },
+   {
+    "role": "Network Health — IS Business Systems QA Analyst I",
+    "req": "ISBUS002396",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ultipro_reset_email_not_arrived",
+    "link": ""
+   },
+   {
+    "role": "Werner Electric Supply — Product Database Administrator",
+    "req": "PRODU002174",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ultipro_reset_email_not_arrived",
+    "link": ""
+   },
+   {
+    "role": "Nicklaus Children's — Network Technician",
+    "req": "302593",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "taleo_reset_code_handle_notfound",
+    "link": ""
+   },
+   {
+    "role": "Thrive — Systems Administrator",
+    "req": "THRIVE502/9D68144750",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "cloudflare_verify_failed_workable",
+    "link": ""
+   },
+   {
+    "role": "JLL — Data Center Operator Jr Technician",
+    "req": "REQ555870",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo AP92",
+    "link": ""
+   },
+   {
+    "role": "JLL — Data Center Operator Technician",
+    "req": "REQ555874",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo AP92",
     "link": ""
    },
    {
