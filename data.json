@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-18 09:50 ET",
+ "generated_at_et": "2026-12-18 12:40 ET",
  "summary": {
-  "total_submitted_ledger": 1932,
-  "today_submitted": 5,
+  "total_submitted_ledger": 1938,
+  "today_submitted": 11,
   "backfill_count": 170,
   "human_gate": 422,
   "watch_reset": 0,
-  "pipeline_owned": 226,
+  "pipeline_owned": 232,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1130
+  "registry_rows": 1136
  },
  "daily": [
   {
@@ -645,7 +645,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 5
+   "count": 11
   }
  ],
  "today": [
@@ -681,6 +681,48 @@
    "company": "River AI",
    "role": "Data Center Operations Technician | req 4480720009 | source browser-task | date 2026-12-18 | url https://job-boards.greenhouse.io/embed/job_app?for=riverai&token=4480720009 | Tailored resume: RiverAI_DataCenterOperationsTechnician_4480720009_phase0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying. [title parenthetical removed: 'Data Center Operations Technician",
    "req": "4480720009",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Dyopath",
+   "role": "Desktop Support Analyst I | req 4737291006 | source browser-task | date 2026-12-18 | url https://job-boards.greenhouse.io/dyopath/jobs/4737291006 | Tailored resume: Dyopath_DesktopSupportAnalystI_3ecf08c3_phase1200.pdf | unheld_skills_added: see build report | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Thank you for applying confirmation | 1200",
+   "req": "4737291006",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "DC BLOX",
+   "role": "Business Systems Administrator | req b35ba505 | source browser-task | date 2026-12-18 | url https://jobs.ashbyhq.com/dcblox/b35ba505-534c-4303-9397-7c99879dfc02/application | Tailored resume: DCBLOX_BusinessSystemsAdministrator_568835f7_phase1200.pdf | unheld_skills_added: see build report | ats: Ashby | first_response_at: | outcome_stage: no reply | note Success thank you; salary [zip] | 1200",
+   "req": "b35ba505",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ford",
+   "role": "Cyber Defense Analyst | req [zip] | source browser-task | date 2026-12-18 | url https://www.careers.ford.com/en/job/dearborn/cyber-defense-analyst/48560/104739692576 | Tailored resume: Ford_CyberDefenseAnalyst_f911f15a_phase1200.pdf | unheld_skills_added: see build report | ats: Oracle | first_response_at: | outcome_stage: no reply | note Under Consideration applied 2026-12-18 | 1200",
+   "req": "75504",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "Golden State Water",
+   "role": "Cybersecurity Analyst | req 2616 | source browser-task | date 2026-12-18 | url https://phg.tbe.taleo.net/phg01/ats/careers/v2/viewRequisition?cws=51&org=ASWC&rid=2616 | Tailored resume: GoldenStateWater_CybersecurityAnalyst_40538273_phase1200.pdf | unheld_skills_added: see build report | ats: Taleo | first_response_at: | outcome_stage: no reply | note Application Complete thank you | 1200",
+   "req": "2616",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems",
+   "role": "Data Center Deployment Technician | req 3873b2c1 | source browser-task | date 2026-12-18 | url https://www.dice.com/job-detail/3873b2c1-a933-4436-adae-326bfcc3f4c9 | Tailored resume: TEKsystems_DataCenterDeploymentTechnician_3f2b5fc3_phase1200.pdf | unheld_skills_added: see build report | ats: Dice | first_response_at: | outcome_stage: no reply | note Thank you for submitting W2 | 1200",
+   "req": "3873b2c1",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "STAND 8",
+   "role": "Global Network Operations NOC Tech | req 83171459 | source browser-task | date 2026-12-18 | url https://www.dice.com/job-detail/83171459-a10b-49dc-b103-cdaf1005b0a5 | Tailored resume: STAND8_GlobalNetworkOperationsNOCTech_80160717_phase1200.pdf | unheld_skills_added: see build report | ats: Dice | first_response_at: | outcome_stage: no reply | note Hooray application on its way W2 | 1200",
+   "req": "83171459",
    "date": "2026-12-18",
    "email_confirmed": false
   }
@@ -4794,6 +4836,60 @@
     "deadline_passed": false,
     "blocker": "no_saved_login — careers.jacobs.com no saved login; form filled except password; FT Dallas TX remote-office; Do not re-stage while parked URL: https:?src=web Resume:",
     "link": "https://freehire.me/api/v1/go/senior-network-engineer-jacobs-uozqxpka?src=web"
+   },
+   {
+    "role": "Glendive Medical Center — IS Support Specialist",
+    "req": "4307591",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-18): Glendive Medical Center — IS Support Specialist \\",
+    "link": "https://www.gmc.org/careers"
+   },
+   {
+    "role": "Marriott — Network and Desk Technician",
+    "req": "P1-7966447-0",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-18): Marriott — Network and Desk Technician \\",
+    "link": "https://careers.marriott.com/network-and-desk-technician/job/p1-7966447-0"
+   },
+   {
+    "role": "EvergreenHealth — Service Desk Technician - Telecommunications",
+    "req": "4501616482",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-18): EvergreenHealth — Service Desk Technician - Telecommunications \\",
+    "link": "https://careers.evergreenhealth.com"
+   },
+   {
+    "role": "Amazon — Data Center Operations Technician IV",
+    "req": "10631372",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-18): no_saved_login \\",
+    "link": "https://www.amazon.jobs/en/jobs/10631372/data-center-operations-technician-iv"
+   },
+   {
+    "role": "Wausau Supply Company — Helpdesk I",
+    "req": "705322574",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-18): Wausau Supply Company — Helpdesk I \\",
+    "link": "https://www.linkedin.com/jobs/view/4479085132"
+   },
+   {
+    "role": "Par Health — Cybersecurity Operations Associate Analyst",
+    "req": "R003538",
+    "parked": "2026-12-17",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-18): Par Health — Cybersecurity Operations Associate Analyst \\",
+    "link": "https://endo.wd1.myworkdayjobs.com/en-us/external/details/cybersecurity-operations-associate-analyst_r003538"
    },
    {
     "role": "Abbott — Senior Cyber Security Specialist",
