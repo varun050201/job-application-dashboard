@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-19 10:17 ET",
+ "generated_at_et": "2026-12-19 13:24 ET",
  "summary": {
-  "total_submitted_ledger": 1980,
-  "today_submitted": 31,
-  "backfill_count": 170,
-  "human_gate": 453,
+  "total_submitted_ledger": 1999,
+  "today_submitted": 50,
+  "backfill_count": 171,
+  "human_gate": 474,
   "watch_reset": 0,
-  "pipeline_owned": 232,
+  "pipeline_owned": 235,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1167
+  "registry_rows": 1191
  },
  "daily": [
   {
@@ -649,7 +649,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 31
+   "count": 50
   }
  ],
  "today": [
@@ -867,6 +867,139 @@
    "company": "E-Solutions, Inc",
    "role": "Aruba Network Engineer | req c0014849 | source browser-task | date 2026-12-19 | url https://www.dice.com/job-detail/c0014849-fd88-4b9c-9804-110a67596ca5 | Tailored resume: ESolutions_ArubaNetworkEngineer_1abb9f4d_phase0900.pdf | unheld_skills_added: Aruba, Aruba wireless, Aruba access points, Aruba wireless controllers, Aruba WLAN, Aruba wireless troubleshooting | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted. Guadalupe AZ hybrid, W2 stated no tax-term selector presented, submitted 9:53 AM ET | 0900",
    "req": "c0014849",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mirantis",
+   "role": "AI Infrastructure & Platform Operations Engineer | req 744000138380407 | job_id 833555ac32d4f287 | source feed_g_himalayas | date 2026-12-19 | url https://jobs.smartrecruiters.com/mirantis/744000138380407-ai-infrastructure-platform-operations-engineer-remote-in-the-us- | Tailored resume: Mirantis_AIInfrastructurePlatformOperationsEngineer_833555ac_phase1200.pdf | unheld_skills_added: NVIDIA GPU infrastructure, GPU orchestration, HPC environments, Kubernetes, k0rdent AI platform, InfiniBand networking, NVIDIA UFM, Grafana, Prometheus, OpenTelemetry, ELK, Accelerated computing | ats: SmartRecruiters | confirmation: portal \"Application submitted!\" 12:18 ET | sweep-1200 scribe",
+   "req": "744000138380407",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "NICE",
+   "role": "Senior DevOps Engineer | req 5079824101 | job_id 4944052e2826b07d | source feed_g_himalayas | date 2026-12-19 | url https://boards.eu.greenhouse.io/nice/jobs/5079824101?gh_jid=5079824101 | Tailored resume: NICE_SeniorDevOpsEngineer_4944052e_phase1200.pdf | unheld_skills_added: Jenkins, GitHub Actions, AWS EKS, AWS Lambda, AWS KMS, Kubernetes, Helm, ArgoCD, PowerShell scripting, Windows Server, FedRAMP Moderate, Grafana | ats: Greenhouse | confirmation: portal \"Woohoo! We received your application!\" 12:19 ET | sweep-1200 scribe",
+   "req": "5079824101",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "AHEAD",
+   "role": "Senior Technical Consultant Enterprise Networking | req 30da7fa5-7c70-4c92-bcba-0509a9ebb704 | job_id 549362011673c1d1 | source feed_g_himalayas | date 2026-12-19 | url https://jobs.lever.co/thinkahead/30da7fa5-7c70-4c92-bcba-0509a9ebb704 | Tailored resume: AHEAD_SeniorTechnicalConsultantEnterpriseNetworking_54936201_phase1200.pdf | unheld_skills_added: Cisco Catalyst Center, Cisco Nexus Dashboard, Cisco ACI, Data center fabric, VXLAN, EVPN, Enterprise wireless, Wireless design, Network assessments, Estimation support, Technical presentations, Architecture reviews | ats: Lever | confirmation: portal \"Application submitted!\" 12:20 ET | sweep-1200 scribe",
+   "req": "30da7fa5-7c70-4c92-bcba-0509a9ebb704",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Pebbs yard",
+   "role": "IT Specialist | req 4502577881 | job_id bb638d293c1815e3 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4502577881 | Tailored resume: PebbsYard_ITSpecialist_bb638d29_phase1200.pdf | unheld_skills_added: Windows desktop support, macOS support, Office productivity suites, Server administration, User account administration, Endpoint management, Hardware support, Software support, Onboarding support, Data backup and recovery, Vendor coordination, Data protection compliance | ats: LinkedIn EasyApply | confirmation: portal \"Application submitted\"; caveat: email dropdown only [email] offered | sweep-1200 scribe",
+   "req": "4502577881",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Guardian Industries",
+   "role": "IT Administrator | req 4486606114 | job_id 6fe4d3ba918c13b4 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4486606114 | Tailored resume: GuardianIndustries_ITOTAdministrator_6fe4d3ba_phase1200.pdf | unheld_skills_added: OT infrastructure, Manufacturing technology, Shop-floor connectivity, Industrial automation networks, Purdue Model, Process-control systems, Industrial Internet of Things, Edge computing, Equipment lifecycle management, Plant cybersecurity, Endpoint protection, Patch management | ats: LinkedIn EasyApply | confirmation: portal \"Your application was sent\"; caveat: email dropdown only [email] offered | sweep-1200 scribe",
+   "req": "4486606114",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Information Delivery Systems",
+   "role": "Junior System Administrator | req 4504355615 | job_id 9cd3493bd1a8f29d | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4504355615 | Tailored resume: InformationDeliverySystems_JuniorSystemAdministrator_9cd3493b_phase1200.pdf | unheld_skills_added: User account management, Windows server administration, Linux server administration, Active Directory, Operating system administration, System updates and patching, Enterprise applications support, Desktop support, Hardware troubleshooting, Software troubleshooting, Backup and recovery, Security best practices | ats: LinkedIn EasyApply | confirmation: portal application submitted confirmation recorded in shift roster 2026-12-19-12 | sweep-1200 scribe",
+   "req": "4504355615",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Synechron",
+   "role": "Network Engineer | req 4502570181 | job_id 60264a22c3b82eac | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4502570181 | Tailored resume: Synechron_NetworkEngineer_60264a22_phase1200.pdf | unheld_skills_added: VMware NSX Advanced Load Balancer",
+   "req": "4502570181",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Teltonika",
+   "role": "Pre-Sales Technical Support Engineer | req 4504155416 | job_id 24d23fefa82489c4 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4504155416 | Tailored resume: Teltonika_PreSalesTechnicalSupportEngineer_24d23fef_phase1200.pdf | unheld_skills_added: Pre-sales engineering, Solution design, Proof-of-concept deployments, Product demonstrations, Deal qualification, IoT solutions, L2TP, OpenVPN, DMVPN, Cellular technologies",
+   "req": "4504155416",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Dinsmore & Shohl",
+   "role": "Systems Engineer | req Req10674 | job_id 29954d0d56be1436 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4477063134 | Tailored resume: Dinsmore_SystemsEngineer_8bf4697e_phase1200.pdf | unheld_skills_added: Windows Server, Microsoft Hyper-V, Active Directory, Group Policy, PowerShell scripting, VBScript, Microsoft Intune, Defender for Endpoint, Exchange Server, Hybrid cloud migration, Disaster recovery planning, Storage platforms | ats: Dayforce | confirmation: Dayforce confirmation 4YVVgYvL | sweep-1200 scribe",
+   "req": "Req10674",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ambrell",
+   "role": "Network and Information Systems Administrator | req 4727762 | job_id e0d7c2b2d865e550 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4504337609 | Tailored resume: Ambrell_NetworkAndInformationSystemsAdministrator_353a16ce_phase1200.pdf | unheld_skills_added: SYSPRO ERP, Microsoft Dynamics CRM, Windows endpoint administration, Endpoint protection, Patch management, Backup administration, Asset inventory management, User account provisioning, Directory services, Vulnerability remediation, Business application support, ERP testing | ats: Paylocity | confirmation: portal \"Your application has been received!\"",
+   "req": "4727762",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Upstart",
+   "role": "Infrastructure Security Engineer | req 8397860 | job_id 2d67c3a97c453a5d | source feed_a_applynxt | date 2026-12-19 | url https://careers.upstart.com/jobs?gh_jid=8397860 | Tailored resume: Upstart_InfrastructureSecurityEngineer_2d67c3a9_phase1200.pdf | unheld_skills_added: Cloud IAM, Kubernetes security, Container security, Workload identity, Runtime security, Secrets management, CI security, Cloud security posture management, AI-assisted developer workflows, GenAI-enabled systems security, Coding assistant security, Agentic automation security | ats: Greenhouse | confirmation: portal \"Thank you for applying!\" | sweep-1200 scribe",
+   "req": "8397860",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ford",
+   "role": "Cybersecurity AI Engineer | req 563568454366820 | job_id d715cbe96637d3f0 | source feed_f_eightfold | date 2026-12-19 | url https://www.careers.ford.com/en/job/allen-park/cybersecurity-ai-engineer/48560/104769223440 | Tailored resume: Ford_CybersecurityAIEngineer_d715cbe9_phase1200.pdf | unheld_skills_added: LLM-based agentic systems, Multi-agent orchestration, MCP integrations, Google ADK, Gemini Enterprise Agent Platform, Retrieval-augmented generation, Embeddings, Vector search, BigQuery VECTOR_SEARCH, Prompt-injection defense, Model Armor screening, Deterministic guardrails | ats: Eightfold Careers | confirmation: portal status Under Consideration, applied 12",
+   "req": "563568454366820",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cargill",
+   "role": "Infrastructure Operations Engineer | req 339808 | job_id d11f0c14c7665ca5 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4502549865 | Tailored resume: Cargill_InfrastructureOperationsEngineer_658bbff3_phase1200.pdf | unheld_skills_added: Hosting operations, Server configuration, Infrastructure deployment, System upgrades, Migrations support, Backup planning, Disaster recovery planning, Performance reporting, Project co-leadership, Protocol analysis, Traffic analysis, Security measures implementation | ats: SuccessFactors | confirmation: portal \"Process completed\"",
+   "req": "339808",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "City of New York",
+   "role": "Senior Cyber Cloud Security Engineer | req 790855 | job_id 4425ba4c3774731d | source feed_a_applynxt | date 2026-12-19 | url https://cityjobs.nyc.gov/job/senior-cyber-cloud-security-engineer-in-brooklyn-jid-46930 | Tailored resume: CityofNewYork_SeniorCyberCloudSecurityEngineer_4425ba4c_phase1200.pdf | unheld_skills_added: Cloud security controls, Responder environments, Endpoint protection, Email filtering technology, Governance Risk and Compliance, Zero Trust framework, IAM posture analysis, SMTP routing, Email security concepts, Data loss prevention, LDAP, Scrum processes | ats: SmartRecruiters | confirmation: portal application submitted confirmation recorded in shift roster 2026-12-19-12 | sweep-1200 scribe",
+   "req": "790855",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Perdue Farms",
+   "role": "Operational Technology Systems Engineer | req [zip] | job_id 2125c1e51a68f797 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4483074090 | Tailored resume: PerdueFarms_OperationalTechnologySystemsEngineer_910bc5a6_phase1200.pdf | unheld_skills_added: SCADA systems, HMI systems, Historian platforms, Manufacturing Execution System, Programmable logic controllers, Industrial protocols, OT cybersecurity, Plant floor connectivity, Control system upgrades, Windows Server, Virtualization platforms, Industrial switches | ats: SuccessFactors | confirmation: portal application submitted confirmation recorded in shift roster 2026-12-19-12",
+   "req": "81611",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Roblox",
+   "role": "Senior Data Center Engineer | req 8287825 | job_id cefa94bdfd37fbba | source feed_a_applynxt | date 2026-12-19 | url https://careers.roblox.com/jobs/8287825?gh_jid=8287825 | Tailored resume: Roblox_SeniorDataCenterEngineer_cefa94bd_phase1200.pdf | unheld_skills_added: Edge data centers, Remote edge deployments, Smart hands coordination, Server provisioning, Network provisioning, Breakfix operations, Equipment installation, Equipment decommissioning, Data center power systems, Environmental systems, Hardware lifecycle management, Vendor project coordination | ats: Greenhouse | confirmation: portal application submitted confirmation recorded in shift roster 2026-12-19-12 | sweep-1200 scribe",
+   "req": "8287825",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Impiricus",
+   "role": "Cybersecurity Engineer | req 5515079008 | job_id a5b03560147f46ba | source feed_a_applynxt | date 2026-12-19 | url https://job-boards.greenhouse.io/impiricus/jobs/5515079008 | Tailored resume: Impiricus_CybersecurityEngineer_a5b03560_phase1200.pdf | unheld_skills_added: Penetration testing, Red team operations, Adversarial security assessments, Black-box testing, Exploitation validation, Threat modeling, API security testing, Cloud security testing, Vulnerability remediation validation, DevSecOps, CI security checks, AI-assisted security testing | ats: Greenhouse | confirmation: portal application submitted confirmation recorded in shift roster 2026-12-19-12 | sweep-1200 scribe",
+   "req": "5515079008",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Horizon Behavioral Health",
+   "role": "Network Administrator | req Req2170 | job_id 2c16b9cc365cb3e1 | source feed_b_freehire | date 2026-12-19 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=818da077-9f0f-4904-b92c-8194106ff3d3&ccId=19000101_000001&jobId=9202091797979_191&lang=en_US | Tailored resume: HorizonBehavioralHealth_NetworkAdministrator_f7996e09_phase1200.pdf | unheld_skills_added: Fortinet SD-WAN, VoIP devices, IP cameras, Active Directory, Group policies, Windows operating systems, IP Office, MS Visio, Antivirus administration, Encryption controls, ZenDesk, TrackIT | ats: ADP | confirmation: portal application submitted confirmation recorded in shift roster 2026-12-19-12",
+   "req": "Req2170",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Premier Inc",
+   "role": "Senior Site Reliability Engineer | req R0008653-1 | job_id 4c4214b0aa16d507 | source feed_g_himalayas | date 2026-12-19 | url https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Site-Reliability-Engineer_R0008653-1 | Tailored resume: PremierInc_SeniorSiteReliabilityEngineer_4c4214b0_phase1200.pdf | unheld_skills_added: SLIs, SLOs, Error budgets, Elastic, Kibana, ELK, OpenTelemetry, Prometheus, Grafana, Docker, Kubernetes, Azure DevOps Pipelines | ats: Workday | confirmation: portal status In Progress | sweep-1200 scribe",
+   "req": "R0008653-1",
    "date": "2026-12-19",
    "email_confirmed": false
   }
@@ -1261,6 +1394,195 @@
     "deadline_passed": false,
     "blocker": "needs_live_browser_verify",
     "link": "https://himalayas.app/companies/thrive/jobs/systems-engineer-9655071212;"
+   },
+   {
+    "role": "REPAY — Senior Cybersecurity GRC Analyst",
+    "req": "JR704",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo",
+    "link": "https://repay.wd115.myworkdayjobs.com/REPAYCareers/job/Atlanta-Headquarters/Senior-Cybersecurity-GRC-Analyst_JR704;"
+   },
+   {
+    "role": "Karman — Senior Product Security Engineer",
+    "req": "Jl4wV8SzCM",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_validation_date_format",
+    "link": "https://karman.applytojob.com/apply/Jl4wV8SzCM/Senior-Product-Security-Engineer;"
+   },
+   {
+    "role": "State of South Carolina — Network Administrator",
+    "req": "60019256",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_turnstile",
+    "link": "https://www.linkedin.com/jobs/view/4504319100;"
+   },
+   {
+    "role": "Amazon — Security Engineer, Ads Security",
+    "req": "10633884",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "idprism_code_varun_typed",
+    "link": "https://www.amazon.jobs/en/jobs/10633884/security-engineer-ads-security;"
+   },
+   {
+    "role": "Bluebird Fiber — NOC Engineer I",
+    "req": "4504188293",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "security_question_unknown",
+    "link": "https://www.linkedin.com/jobs/view/4504188293;"
+   },
+   {
+    "role": "Carpenter Health Network — Network Engineer",
+    "req": "09032ecb-418f-7bc8-a8b3-5ce76338476a",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "background_auth_ssn_dl",
+    "link": "https://apply.clearcompany.com/carpenterhealth?jobId=09032ecb-418f-7bc8-a8b3-5ce76338476a;"
+   },
+   {
+    "role": "REPAY — Senior Security Engineer",
+    "req": "JR661",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo_predicted_held",
+    "link": "https://repay.wd115.myworkdayjobs.com/repaycareers;"
+   },
+   {
+    "role": "JLL — Data Center Operator Sr. Technician",
+    "req": "REQ555875",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo_predicted_held",
+    "link": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Sterling-VA/Data-Center-Operator-Sr-Technician_REQ555875;"
+   },
+   {
+    "role": "Candescent — Sr. Security Engineer",
+    "req": "R0002548",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo_predicted_held",
+    "link": "https://candescent.wd501.myworkdayjobs.com/en-US/hiring/job/US---Georgia---Atlanta-Office/Sr-Security-Engineer_R0002548;"
+   },
+   {
+    "role": "Corewell Health — Clinical Systems Engineer",
+    "req": "4503314301",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo_predicted_held",
+    "link": "https://www.linkedin.com/jobs/view/4503314301;"
+   },
+   {
+    "role": "Support Tech LLC — Solutions Engineer – Physical Security & Network Systems",
+    "req": "n/a",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Indeed — Senior Security Engineer",
+    "req": "47570",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://careers-indeed.icims.com/jobs/47570/senior-security-engineer/job?in_iframe=1;"
+   },
+   {
+    "role": "INQUIFAR — Junior Cloud Administrator",
+    "req": "4502577972",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4502577972;"
+   },
+   {
+    "role": "Bluebird Fiber — NOC Engineer I 3rd Shift KC",
+    "req": "4504180696",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4504180696;"
+   },
+   {
+    "role": "Mission Bank — IT Systems Administrator",
+    "req": "4503328530",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4503328530;"
+   },
+   {
+    "role": "Oracle — Lead Principal Network Services Engineer, Oracle Video Edge",
+    "req": "n/a",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Nebius — Infrastructure Software Engineer",
+    "req": "4765610101",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_turnstile",
+    "link": "https://careers.nebius.com/job?gh_jid=4765610101;"
+   },
+   {
+    "role": "Fairfield University — Infrastructure Engineer",
+    "req": "JR0003733",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo",
+    "link": ""
+   },
+   {
+    "role": "SIU Medicine — Network Engineer",
+    "req": "5031",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login",
+    "link": ""
+   },
+   {
+    "role": "M&T Bank — Infrastructure Analyst",
+    "req": "R93031",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo",
+    "link": ""
+   },
+   {
+    "role": "Visa — Cybersecurity Engineer",
+    "req": "REF087840W",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo_predicted_held",
+    "link": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Cybersecurity-Engineer_REF087840W;"
    },
    {
     "role": "Children's Museum of Indianapolis — Application Support Analyst",
@@ -5097,6 +5419,33 @@
     "deadline_passed": false,
     "blocker": "dayforce_code_human — reset code Varun types; URL: https:[zip]-mobile-al Resume:",
     "link": "https://careers.uniti.com/jobs/36078-mobile-al"
+   },
+   {
+    "role": "Smith Howard — Technology Workplace Specialist",
+    "req": "E5YP0GClth",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-19): Smith Howard — Technology Workplace Specialist \\",
+    "link": ""
+   },
+   {
+    "role": "Nexcess — On-Site Data Center Technician",
+    "req": "309f4bda",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-19): Nexcess — On-Site Data Center Technician \\",
+    "link": ""
+   },
+   {
+    "role": "Little Caesars — Cybersecurity Risk and Compliance Engineer",
+    "req": "R9888",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-19): Little Caesars — Cybersecurity Risk and Compliance Engineer \\",
+    "link": ""
    },
    {
     "role": "State of Mississippi — Network Infrastructure Specialist I",
@@ -11483,6 +11832,6 @@
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-12-10 — Easy Apply and general Apply under the same gates. 11 roles staged from the latest batch, applies start one at a time.",
-  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 170 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
+  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 171 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
