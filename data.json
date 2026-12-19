@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-19 13:24 ET",
+ "generated_at_et": "2026-12-19 18:19 ET",
  "summary": {
-  "total_submitted_ledger": 1999,
-  "today_submitted": 50,
+  "total_submitted_ledger": 2007,
+  "today_submitted": 58,
   "backfill_count": 171,
-  "human_gate": 474,
+  "human_gate": 479,
   "watch_reset": 0,
   "pipeline_owned": 235,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1191
+  "registry_rows": 1196
  },
  "daily": [
   {
@@ -649,7 +649,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 50
+   "count": 58
   }
  ],
  "today": [
@@ -1000,6 +1000,62 @@
    "company": "Premier Inc",
    "role": "Senior Site Reliability Engineer | req R0008653-1 | job_id 4c4214b0aa16d507 | source feed_g_himalayas | date 2026-12-19 | url https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Site-Reliability-Engineer_R0008653-1 | Tailored resume: PremierInc_SeniorSiteReliabilityEngineer_4c4214b0_phase1200.pdf | unheld_skills_added: SLIs, SLOs, Error budgets, Elastic, Kibana, ELK, OpenTelemetry, Prometheus, Grafana, Docker, Kubernetes, Azure DevOps Pipelines | ats: Workday | confirmation: portal status In Progress | sweep-1200 scribe",
    "req": "R0008653-1",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Flatiron Health",
+   "role": "Detection and Response Engineer | req 8501899 | job_id 6f6b512085cf1729 | source feed_a_applynxt | date 2026-12-19 | url https://flatiron.com/careers/open-positions/job?gh_jid=8501899 | Tailored resume: FlatironHealth_DetectionAndResponseEngineer_6f6b5120_phase1700.pdf | unheld_skills_added: Detection engineering, SIEM, EDR, SOAR, MITRE ATT&CK, Threat hunting, Detection as code, Cloud log analysis, SQL, KQL, SPL, HIPAA | note confirmation received",
+   "req": "8501899",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Constellation Search Group",
+   "role": "Security Engineer | req 4504375651 | job_id b7246435ce3cdea6 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4504375651 | Tailored resume: ConstellationSearchGroup_SecurityEngineer_b7246435_phase1700.pdf | unheld_skills_added: Microsoft Sentinel, Microsoft Defender XDR, Intune, Endpoint security, Vulnerability remediation, Patch management, AWS GuardDuty, Azure security services, PowerShell, SOC 2, HIPAA, Security telemetry ingestion | note LinkedIn Easy Apply submitted",
+   "req": "4504375651",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Examinetics",
+   "role": "Help Desk Support Technician | req 760398 | job_id 72c2ecd30b156f91 | source feed_c_linkedin | date 2026-12-19 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ac38df5-d1f7-4de6-a7ad-54ba83b7bb6d&jobid=760398 | Tailored resume: Examinetics_HelpDeskSupportTechnician_72c2ecd3_sweep20261219_1700.pdf | unheld_skills_added: Windows laptops, iPads, Printers, Serial devices, Tablet devices, Bluetooth devices, Proprietary web applications, Proprietary desktop applications, Browser-based applications, IIS, SQL Express, Web-based ticketing | note ADP WorkforceNow req 760398 1835 submitted",
+   "req": "760398",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Northwestern Memorial Healthcare",
+   "role": "Technical Support Analyst | req 4502948870 | job_id 2c88fe0e48e86a21 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4502948870 | Tailored resume: NorthwesternMedicine_ITSpecialistII_2c88fe0e_phase1500.pdf | unheld_skills_added: Desktop support, Laptop support, Mobile device support, Endpoint hardware support, Operating system support, Peripheral support, Hardware deployment, Software deployment, Network printers, Label printers, Telephony support, Audio-visual support | note Gmail confirmation 15:37 ET 1a290060789e9ffa body-read \"We have received your Technical Support Analyst application\"",
+   "req": "4502948870",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "FIS",
+   "role": "Technical Support Engineer | req JR0308867 | job_id e028faddfe134523 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4462489561 | Tailored resume: FIS_ITOperationsEngineerII_b92404f3_phase1500.pdf | unheld_skills_added: L1 monitoring, System-level monitoring, Error alert investigation, Application support, SGN applications, Client connectivity monitoring, Network connectivity implementation, Windows Server OS, FTP management, WebSphere MQ, Connect Direct, Data transmission debugging | note Gmail confirmation 15:48 ET 1a2901067f6bd1ad body-read Application Received JR0308867",
+   "req": "JR0308867",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Oceans Healthcare",
+   "role": "Technical Support Specialist | req 4503364682 | job_id 8b618b6ee38fe7f0 | source feed_c_linkedin | date 2026-12-19 | url https://www.linkedin.com/jobs/view/4503364682 | Tailored resume: OceansHealthcare_TechnicalSupportSpecialist_8b618b6e_phase1500.pdf | unheld_skills_added: Phone support, Ticketing system support, Remote problem-solving, Laptop setup, Tablet setup, Desktop support, Hardware repair, Diagnostic programs, Active Directory administration, Account activation, Account deactivation, Daily ticket review | note Gmail 15:52 ET 1a2901376c643161 generic thank-you, caveat: body names no role, attribution rests on same-afternoon staged role + sender oceansjobboard",
+   "req": "4503364682",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Sophos",
+   "role": "Threat Intelligence Analyst | req 26f7fb91-6b65-4a88-8679-fb4f2d45dd5b | job_id 6cbdba41cd8fb594 | source feed_g_himalayas | date 2026-12-19 | url https://jobs.ashbyhq.com/sophos/26f7fb91-6b65-4a88-8679-fb4f2d45dd5b | Tailored resume: Sophos_ThreatIntelligenceAnalyst_6cbdba41_phase1500.pdf | unheld_skills_added: Cyber threat intelligence, OSINT collection, MITRE ATT&CK, Threat actor tracking, eCrime campaign analysis, Indicators of compromise, Threat Intelligence Platforms, Managed Detection and Response, Jupyter notebooks, SQL, Regex, YARA | note Gmail confirmation 15:53 ET 1a290149fb9a241c body-read Ashby thank-you for Threat Intelligence Analyst",
+   "req": "26f7fb91-6b65-4a88-8679-fb4f2d45dd5b",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kennebec Savings Bank",
+   "role": "Information Security Specialist | req 4739626 | job_id 195a3fbb621a6df5 | source feed_c_linkedin | date 2026-12-19 | url https://recruiting.paylocity.com/recruiting/jobs/details/4739626 | Tailored resume: KennebecSavingsBank_InformationSecuritySpecialist_195a3fbb_phase1500.pdf | unheld_skills_added: Vulnerability management, Security assessments, Penetration testing, SOC reviews, User access reviews, Privileged user activity reviews, Risk assessments, Cybersecurity frameworks, Security awareness training, Phishing education, Patch management, Configuration baselines | note Gmail confirmation 16:03 ET 1a2901e497717820 body-read Paylocity received application",
+   "req": "4739626",
    "date": "2026-12-19",
    "email_confirmed": false
   }
@@ -1583,6 +1639,51 @@
     "deadline_passed": false,
     "blocker": "vault_email_typo_predicted_held",
     "link": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Cybersecurity-Engineer_REF087840W;"
+   },
+   {
+    "role": "Amazon Web Services (AWS) — Network Install Technician",
+    "req": "10445862",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "amazon_idprism_varun_typed_code",
+    "link": "https://www.amazon.jobs/en/jobs/10445862/network-install-technician"
+   },
+   {
+    "role": "Amazon Data Services — Data Center Technician",
+    "req": "10633695",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "amazon_idprism_varun_typed_code",
+    "link": "https://www.amazon.jobs/en/jobs/10633695/data-center-technician"
+   },
+   {
+    "role": "GE Vernova — Site Reliability Engineer - GridOS",
+    "req": "R5062498",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo",
+    "link": "https://careers.gevernova.com/site-reliability-engineer-gridos/job/r5062498"
+   },
+   {
+    "role": "Bitsight — Security Engineer - Corporate Security",
+    "req": "JR101563",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo",
+    "link": "https://bitsight.wd1.myworkdayjobs.com/en-us/bitsight/job/boston-ma/security-engineer---corporate-security_jr101563-1"
+   },
+   {
+    "role": "lululemon — Cybersecurity Analyst - SOC",
+    "req": "66260",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login",
+    "link": "https://careers.lululemon.com/en_us/careers/jobdetail/cybersecurity-analyst-soc/66260"
    },
    {
     "role": "Children's Museum of Indianapolis — Application Support Analyst",
