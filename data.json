@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-18 18:13 ET",
+ "generated_at_et": "2026-12-18 21:02 ET",
  "summary": {
-  "total_submitted_ledger": 1948,
-  "today_submitted": 21,
+  "total_submitted_ledger": 1949,
+  "today_submitted": 22,
   "backfill_count": 170,
-  "human_gate": 429,
+  "human_gate": 432,
   "watch_reset": 0,
   "pipeline_owned": 232,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1143
+  "registry_rows": 1146
  },
  "daily": [
   {
@@ -645,7 +645,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 21
+   "count": 22
   }
  ],
  "today": [
@@ -793,6 +793,13 @@
    "company": "Abhyanth Solutions",
    "role": "Data Center Technician | req 7b9a2f87 | source feed_w2staffing | date 2026-12-18 | url https://www.dice.com/job-detail/7b9a2f87-4f65-4600-8fd3-edcd43b58276 | Tailored resume: AbhyanthSolutions_DataCenterTechnician_7b9a2f87_phase1500.pdf | unheld_skills_added: Structured cabling, Fiber optic installation, Cat6A, OM4 fiber, OS2 fiber, MPO connectors, OTDR testing, Optical power meter, Cable certifiers, Liquid cooling systems, AALC rack systems, DCIM tools, Rack and stack, Barcode scanning | ats: Dice | first_response_at: | outcome_stage: no reply | note BACKFILL: 15:00 sweep role, Dice confirmation 15:39 ET found unledgered by 17:00 inbox lane; ledgered now, do not double | 1500",
    "req": "7b9a2f87",
+   "date": "2026-12-18",
+   "email_confirmed": false
+  },
+  {
+   "company": "DataBank",
+   "role": "Jr Critical Infrastructure Engineer | req 11205687 | source browser-task | date 2026-12-18 | url https://apply.jobappnetwork.com/clients/14459/posting/11205687/en | Tailored resume: DataBank_JrCriticalInfrastructureEngineer_8ba33735_phase2000.pdf | unheld_skills_added: UPS systems, Generators, HVAC systems, Life safety systems, Fire safety systems, Building automation systems, Energy management, Control systems, Maintenance management software, Facility compliance reports, Customer installations, Space power cooling | ats: JobAppNetwork | first_response_at: | outcome_stage: no reply | note confirmation: Your DataBank Holdings application has been submitted! no confirmation number; pay entered [zip] | 2000",
+   "req": "11205687",
    "date": "2026-12-18",
    "email_confirmed": false
   }
@@ -1060,6 +1067,33 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "vault_email_typo AP92",
+    "link": ""
+   },
+   {
+    "role": "Prime Data Centers — Data Center Critical Operations Technician",
+    "req": "e7fb96d9-5ee8-425d-ba68-8b4b39d7abc5",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_cloudflare",
+    "link": "https://ats.rippling.com/prime-data-centers/jobs/e7fb96d9-5ee8-425d-ba68-8b4b39d7abc5"
+   },
+   {
+    "role": "NTT Global Data Centers — Data Center Technician L3",
+    "req": "JR102417",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo_AP92",
+    "link": ""
+   },
+   {
+    "role": "Cerris — Cybersecurity Governance & Risk Analyst",
+    "req": "CYBER001587",
+    "parked": "2026-12-18",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ukg_reset_email_not_arrived",
     "link": ""
    },
    {
