@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-20 15:38 ET",
+ "generated_at_et": "2026-12-20 17:45 ET",
  "summary": {
-  "total_submitted_ledger": 2026,
-  "today_submitted": 16,
+  "total_submitted_ledger": 2029,
+  "today_submitted": 19,
   "backfill_count": 171,
-  "human_gate": 490,
+  "human_gate": 491,
   "watch_reset": 0,
   "pipeline_owned": 235,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1207
+  "registry_rows": 1208
  },
  "daily": [
   {
@@ -653,7 +653,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 16
+   "count": 19
   }
  ],
  "today": [
@@ -766,6 +766,27 @@
    "company": "Deluxe",
    "role": "DNOC Technician | req R0016560 | job_id f6dde66499023e50 | source feed_c_linkedin | date 2026-12-20 | url https://bydeluxe.wd5.myworkdayjobs.com/deluxe_external/job/us-south-jordan-406-w-south-jordan/dnoc-technician_r0016560 | Tailored resume: Deluxe_DNOCTechnician_f6dde664_sweep20261220_1500.pdf | unheld_skills_added: Satellite content delivery, Theatrical content delivery, Digital cinema distribution, Live event monitoring, Content management, Exhibitor support, DCP, Multicast, IP encapsulations, RF modulation, VSAT, RAID, RDP, Database workflows | note confirmation \"Congratulations! Your application has been received.\" Job_Application_ID=c0dc0eee23c290007804753a95d40000",
    "req": "R0016560",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "CBTS",
+   "role": "Network Connectivity Engineer | req 4503618670 | job_id 0595885157728f53 | source feed_c_linkedin | date 2026-12-20 | url https://www.linkedin.com/jobs/view/4503618670 | Tailored resume: CBTS_NetworkConnectivityEngineer_sweep20261220_1700.pdf | unheld_skills_added: none | note confirmation \"Application submitted",
+   "req": "4503618670",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "ByteDance",
+   "role": "IT Management Engineer | req A104918B | job_id c6c52ed5c198925a | source feed_c_linkedin | date 2026-12-20 | url https://www.linkedin.com/jobs/view/4503621538 | Tailored resume: ByteDance_ITManagementEngineer_sweep20261220_1700.pdf | unheld_skills_added: none | note confirmation \"Application submitted",
+   "req": "A104918B",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Craftbridge Digital",
+   "role": "Systems Engineer | req 6ca70ebed31f425f8b9664ff0820a24a | job_id ae2ec4ede5c6f074 | source feed_c_linkedin | date 2026-12-20 | url https://www.linkedin.com/jobs/view/4503611301 | Tailored resume: CraftbridgeDigital_SystemsEngineer_bf411032_phase1700.pdf | unheld_skills_added: none | note confirmation \"Application sent / Your application has been sent\" TalentGlade ~17:36 ET; $80k expectation; sweep-1700",
+   "req": "6ca70ebed31f425f8b9664ff0820a24a",
    "date": "2026-12-20",
    "email_confirmed": false
   }
@@ -1025,6 +1046,15 @@
     "deadline_passed": false,
     "blocker": "captcha_hcaptcha",
     "link": "https://careers.driftwoodhospitality.com/jobs/4376360-systems-administrator"
+   },
+   {
+    "role": "Moses Lake Industries — Engineering Systems Administrator",
+    "req": "301093",
+    "parked": "2026-12-20",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha",
+    "link": "https://www.linkedin.com/jobs/view/4488450588/"
    },
    {
     "role": "StoneOne — Support Engineer",
