@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-19 18:19 ET",
+ "generated_at_et": "2026-12-19 21:26 ET",
  "summary": {
-  "total_submitted_ledger": 2007,
-  "today_submitted": 58,
+  "total_submitted_ledger": 2010,
+  "today_submitted": 61,
   "backfill_count": 171,
-  "human_gate": 479,
+  "human_gate": 486,
   "watch_reset": 0,
   "pipeline_owned": 235,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1196
+  "registry_rows": 1203
  },
  "daily": [
   {
@@ -649,7 +649,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 58
+   "count": 61
   }
  ],
  "today": [
@@ -1058,6 +1058,27 @@
    "req": "4739626",
    "date": "2026-12-19",
    "email_confirmed": false
+  },
+  {
+   "company": "Welker, Inc.",
+   "role": "System Administrator | req BambooHR79 | job_id cf7a4ba904d2c1e8 | source feed_c_linkedin | date 2026-12-19 | url n | Tailored resume: Welker_SystemAdministrator_sweep2000.pdf | unheld_skills_added: System administration, Network infrastructure design, Network infrastructure implementation, Network infrastructure maintenance, System upgrades, Hardware troubleshooting, Software troubleshooting, Help desk support, User training, System security procedures, Virus protection, Unauthorized-access protection, Data-loss protection, Backups, Disaster recovery | note Sugar Land, TX onsite; BambooHR confirmation Thank You application submitted successfully; $78k stated; sweep-2000 | sweep-2000 scribe",
+   "req": "BambooHR79",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "cloudIT",
+   "role": "System Administrator | req IfaWMhFm4C | job_id 3d8bc5729c349ae2 | source feed_c_linkedin | date 2026-12-19 | url n | Tailored resume: cloudIT_SystemAdministrator_4503349008_sweep2000.pdf | unheld_skills_added: Tier II escalation support, ConnectWise ticketing, Device inventory, Starlink satellite internet, Satellite internet restore, IP cameras, PoE checks, Windows systems, Tablets | note Totowa, NJ; JazzHR req IfaWMhFm4C",
+   "req": "IfaWMhFm4C",
+   "date": "2026-12-19",
+   "email_confirmed": false
+  },
+  {
+   "company": "cloudIT",
+   "role": "Onsite Systems Administrator | req sOqfME230E | job_id 6703be9e942dc6a7 | source feed_c_linkedin | date 2026-12-19 | url n | Tailored resume: cloudIT_OnsiteSystemsAdministrator_sweep2000.pdf | unheld_skills_added: Onsite client-site support, Hardware diagnosis, Software diagnosis, Server diagnosis, Field service support, Rack-and-stack, Cabling and labeling, Device inventory, Windows systems, macOS systems, Active Directory, Virtualization, System upgrades, Backups, Disaster recovery, PoE checks, IP cameras, CompTIA A+",
+   "req": "sOqfME230E",
+   "date": "2026-12-19",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
@@ -1182,6 +1203,15 @@
     "link": "https://www.jobapscloud.com/CT/newregpages/IDPass.asp?ImportResume="
    },
    {
+    "role": "City of Charlotte — Network Technician",
+    "req": "JR105087",
+    "parked": "2026-12-19",
+    "deadline": "2026-12-22",
+    "deadline_passed": false,
+    "blocker": "vault_email_typo",
+    "link": ""
+   },
+   {
     "role": "Thomson Reuters — Security Operations Analyst",
     "req": "JREQ204391 (Workday)",
     "parked": "2026-10-14",
@@ -1189,6 +1219,15 @@
     "deadline_passed": false,
     "blocker": "Saved vault login for myworkdayjobs.com REJECTED (\"wrong email or locked\"); autonomous forgot-password reset FAILED (\"Failed to initiate password reset, please contact…",
     "link": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Security-Operations-Analyst_JREQ204391"
+   },
+   {
+    "role": "California State Treasurer's Office — Cybersecurity Analyst",
+    "req": "JC-542918",
+    "parked": "2026-12-19",
+    "deadline": "2026-12-29",
+    "deadline_passed": false,
+    "blocker": "no_saved_login",
+    "link": "https://www.linkedin.com/jobs/view/information-technology-associate-at-california-state-treasurer-s-office-4502773692"
    },
    {
     "role": "Project Management Institute — Infrastructure Engineer III",
@@ -1684,6 +1723,51 @@
     "deadline_passed": false,
     "blocker": "no_saved_login",
     "link": "https://careers.lululemon.com/en_us/careers/jobdetail/cybersecurity-analyst-soc/66260"
+   },
+   {
+    "role": "Case Western Reserve University — IT Engineer 1",
+    "req": "15018",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login",
+    "link": "https://www.linkedin.com/jobs/view/it-engineer-1-at-case-western-reserve-university-4501115334"
+   },
+   {
+    "role": "Cogent Communications — NOC Engineer",
+    "req": "4504393127",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "linkedin_rate_limit",
+    "link": "https://www.linkedin.com/jobs/view/4504393127"
+   },
+   {
+    "role": "Guthrie (The Guthrie Clinic) — Technical Operations Coord",
+    "req": "24103",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code_expired",
+    "link": ""
+   },
+   {
+    "role": "Northwest Tri-County Intermediate Unit 5 (IU5) — Systems and Network Specialist",
+    "req": "n/a",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "AmpThink — Venue Technician",
+    "req": "n/a",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
    },
    {
     "role": "Children's Museum of Indianapolis — Application Support Analyst",
