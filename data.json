@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-20 12:59 ET",
+ "generated_at_et": "2026-12-20 15:38 ET",
  "summary": {
-  "total_submitted_ledger": 2013,
-  "today_submitted": 3,
+  "total_submitted_ledger": 2026,
+  "today_submitted": 16,
   "backfill_count": 171,
-  "human_gate": 486,
+  "human_gate": 490,
   "watch_reset": 0,
   "pipeline_owned": 235,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1203
+  "registry_rows": 1207
  },
  "daily": [
   {
@@ -653,7 +653,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 3
+   "count": 16
   }
  ],
  "today": [
@@ -675,6 +675,97 @@
    "company": "MP Materials",
    "role": "Engineer, Operational Technology | req 551092 | job_id a600a7e7252ebfb7 | source feed_c_linkedin | date 2026-12-20 | url https://www.linkedin.com/jobs/view/4443549354 | Tailored resume: MPMaterials_EngineerOperationalTechnology_4443549354_20261220.pdf | unheld_skills_added: SCADA, FactoryTalk View SE, Siemens WinCC, AVEVA PI, Rockwell AssetCentre, PLC integration, Data historian, FAT commissioning, EtherNet, Profinet, Modbus TCP, OPC UA, MQTT, Profibus, Purdue model, IEC [zip] | note confirmation per coordinator brief sweep-1200",
    "req": "551092",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "COMTECH TELECOMMUNICATIONS",
+   "role": "Field Technician Support II | req 5037 | job_id 9aafbf4ea1477df2 | source feed_c_linkedin | date 2026-12-20 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccid=9200365399883_2&cid=09a14fa2-30e8-49e6-80ed-82a5812bd326&jobid=9201082673984_1&lang=en_US | Tailored resume: Comtech_FieldTechnicianSupportII_5037_20261220.pdf | unheld_skills_added: NG911 systems, PSAP support, Field installation, Field configuration, Field testing, Communications systems, Server installation, Workstation installation, Site surveys, Client-site support, VoIP support, Vehicle-based field work | note confirmation email 2026-12-20 09:28 ET + applier report reports_2026-12-20_0900",
+   "req": "5037",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "State Industrial Products",
+   "role": "Operations & Support Analyst - IT | req 990 | job_id a5a5ceb1fece5ce7 | source feed_c_linkedin | date 2026-12-20 | url https://jobs.dayforcehcm.com/stateindustrial/candidateportal/jobs/12390 | Tailored resume: StateIndustrial_OperationsSupportAnalyst_12268_20261220.pdf | unheld_skills_added: Batch job monitoring, System integrity monitoring, Uptime monitoring, SAP operational jobs, SQL operational jobs, Scheduling tools, Infrastructure monitoring, EDR monitoring, Backup monitoring, Operational documentation, Corporate user support, Warehouse user support, Field associate support, Mobile device support | note confirmation email 2026-12-20 09:33 ET + applier report reports_2026-12-20_0900",
+   "req": "990",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Check Point Software Technologies",
+   "role": "Managed Services Consultant, Network Security | req REF797B | job_id a8ebd0f1cc8838c6 | source feed_g_himalayas | date 2026-12-20 | url https://careers.checkpoint.com/jobs/7685689/managed-services-consultant-network-security | Tailored resume: Varun_Korlapati_Check_Point_Managed_Services_Consultant.pdf | unheld_skills_added: Check Point Next-Gen Firewall, Check Point firewall configuration, IPsec VPN deployment, Managed security services, Client-facing troubleshooting, Security policy configuration, Firewall upgrades, Maestro environment, Cisco ASA support | note confirmation email 2026-12-20 09:55 ET + applier report reports_2026-12-20_0900",
+   "req": "REF797B",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Bold Penguin Inc",
+   "role": "Cloud Security Engineer | req 4728697 | job_id 2f6af3da6b6374fd | source feed_g_himalayas | date 2026-12-20 | url https://recruiting.paylocity.com/recruiting/jobs/apply/4728697 | Tailored resume: Varun_Korlapati_Bold_Penguin_Cloud_Security_Engineer.pdf | unheld_skills_added: Vulnerability management, Cloud security posture, CSPM tooling, EDR platform operations, MDR escalation triage, KEV response, CVSS remediation tracking, Penetration test remediation, AWS IAM, Container security, Kubernetes security, SOAR playbooks, Scan coverage management, SOC 2 controls | note confirmation email 2026-12-20 09:57 ET + applier report reports_2026-12-20_0900",
+   "req": "4728697",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Quantum World Technologies Inc.",
+   "role": "Network Security Engineer With DCS | req 0d1c514c-7f4f-4947-937b-6a2eb5d71b5d | job_id 9e20185ef4c56bca | source feed_w2staffing | date 2026-12-20 | url https://www.dice.com/job-detail/0d1c514c-7f4f-4947-937b-6a2eb5d71b5d | Tailored resume: Varun_Korlapati_Quantum_World_Technologies_Network_Security_Engineer.pdf | unheld_skills_added: DCS networks, SCADA systems, PLC-based networks, Industrial control systems, OT network security, IT segmentation, Historian data exchange, Control system monitoring, Industrial automation networks, Secure data bridging, ISA [zip], Windows systems administration, Unix systems administration, Patch management, Endpoint protection, Antivirus administration, Backup administration, Access inventories, Account inventories | note confirmation email 2026-12-20 09:57 ET",
+   "req": "0d1c514c-7f4f-4947-937b-6a2eb5d71b5d",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Tranzeal, Inc.",
+   "role": "Data Center IT Support Engineer L2 | req f24f900b-c943-4922-b056-bf0904d61f20 | job_id ecc9506e347f2bbd | source feed_w2staffing | date 2026-12-20 | url https://www.dice.com/job-detail/f24f900b-c943-4922-b056-bf0904d61f20 | Tailored resume: Varun_Korlapati_Tranzeal_Data_Center_IT_Support_Engineer_L2.pdf | unheld_skills_added: Dell server platforms, HPE server platforms, Supermicro platforms, GPU server infrastructure, HPC environments, BMC management, iDRAC, iLO, RAID, SAN storage, NAS storage, Virtualization support, Cloud infrastructure support, Server installation, Decommissioning support, Firmware updates | note confirmation email 2026-12-20 09:57 ET",
+   "req": "f24f900b-c943-4922-b056-bf0904d61f20",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Fieldwire by Hilti",
+   "role": "Security Engineer | req 8989352002 | job_id af1ef7a6dd82ba37 | source feed_g_himalayas | date 2026-12-20 | url https://job-boards.greenhouse.io/embed/job_board?for=fieldwire | Tailored resume: Varun_Korlapati_Fieldwire_Security_Engineer.pdf | unheld_skills_added: Multi-cloud security controls, Security automation, Endpoint security controls, SSO security controls, Data Loss Prevention, Compliance standards, AWS security, Azure security, GCP security, ISO [zip] audits, SOC 2 audits, FedRAMP controls, CMMC controls, Ruby scripting | note confirmation email 2026-12-20 09:57 ET",
+   "req": "8989352002",
+   "date": "2026-12-20",
+   "email_confirmed": true
+  },
+  {
+   "company": "DNAnexus",
+   "role": "Identity & DevOps Engineer | req 744000167976469 | job_id f0152de05adf5c0b | source feed_g_himalayas | date 2026-12-20 | url https://jobs.smartrecruiters.com/dnanexus/744000167976469-identity-devops-engineer?oga=true | Tailored resume: DNAnexus_IdentityDevOpsEngineer_f0152de0_phase0900.pdf | unheld_skills_added: Okta administration, SSO integrations, SAML 2.0, OIDC / OAuth 2.0, SCIM provisioning, Sign-on policies, Group rules, App assignments, Opal administration, Access requests, Approval workflows, Terraform, Identity as code, AWS Lambda, HRIS sync, Asset sync, ITGC evidence, Access review tagging | note confirmation email 2026-12-20 09:59 ET + applier report reports_2026-12-20_0900744000167976469.txt",
+   "req": "744000167976469",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Volexity",
+   "role": "SOC Analyst | req 4323123009 | job_id 6c8aa30f6b1f6c94 | source feed_g_himalayas | date 2026-12-20 | url https://job-boards.greenhouse.io/volexity/jobs/4323123009 | Tailored resume: Volexity_SOCAnalyst_6c8aa30f_phase0900.pdf | unheld_skills_added: Threat hunting, Detection tuning, Signature tuning, Network intrusion detection, EDR platforms, Endpoint detection and response, Antivirus platforms, SIEM platforms, SentinelOne, Microsoft Defender for Endpoint, Detection logic, Threat actor TTPs, YARA signatures, Suricata signatures, Malware analysis, Go programming | note confirmation email 2026-12-20 10:05 ET + applier report reports_2026-12-20_0900[phone].txt",
+   "req": "4323123009",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Lenoir City Utilities Board (LCUB)",
+   "role": "Operations Technology Associate | req 4502803751 | job_id c2ce02a05c5de89f | source feed_c_linkedin | date 2026-12-20 | url https://www.linkedin.com/jobs/view/4502803751 | Tailored resume: LCUB_OperationsTechnologyAssociate_4502803751_20261220.pdf | unheld_skills_added: SCADA systems, AMI systems, OMS systems, ADMS systems, GIS integrations, Utility billing integrations, Substation automation, Distribution automation, Power system monitoring, Outage management, Systems administration, Server support, Desktop support, Active Directory, Windows Server | note via email to [email] with tailored resume attached; confirmation: Gmail sent message id 1a293d445840b468; applier report reports_2026-12-20_0900[phone].txt; reconciled sweep-1500",
+   "req": "4502803751",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Lucid Computing",
+   "role": "Member of Technical Staff, Network Engineer",
+   "req": "n",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Johns Hopkins Health System",
+   "role": "Sr. Network Technician- Healthcare IT | req 685056 | job_id c7d0ef999056d3a1 | source feed_b_freehire | date 2026-12-20 | url https://jobs.hopkinsmedicine.org/job/105365/sr-network-technician-healthcare-it-information-technology-us-fl-st-petersburg-johns-hopkins-health-system | Tailored resume: JohnsHopkinsHealthSystem_SrNetworkTechnicianHealthcareIT_c7d0ef99_sweep20261220_1500.pdf | unheld_skills_added: Healthcare IT, Hospital network support, Outpatient clinic support, Department-level support, Floor-level outage resolution, Patch panels, Data jacks, Network hardware installation, Cabling installation, Device replacement, Network software installation, Small-to-medium network projects | note confirmation \"Your Application has been sent. Thank you!\"",
+   "req": "685056",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Deluxe",
+   "role": "DNOC Technician | req R0016560 | job_id f6dde66499023e50 | source feed_c_linkedin | date 2026-12-20 | url https://bydeluxe.wd5.myworkdayjobs.com/deluxe_external/job/us-south-jordan-406-w-south-jordan/dnoc-technician_r0016560 | Tailored resume: Deluxe_DNOCTechnician_f6dde664_sweep20261220_1500.pdf | unheld_skills_added: Satellite content delivery, Theatrical content delivery, Digital cinema distribution, Live event monitoring, Content management, Exhibitor support, DCP, Multicast, IP encapsulations, RF modulation, VSAT, RAID, RDP, Database workflows | note confirmation \"Congratulations! Your application has been received.\" Job_Application_ID=c0dc0eee23c290007804753a95d40000",
+   "req": "R0016560",
    "date": "2026-12-20",
    "email_confirmed": false
   }
@@ -837,6 +928,24 @@
     "link": "https://dfid.dayforcehcm.com/globalidentity/account/forgotpassword"
    },
    {
+    "role": "Midlands Technical College (State of South Carolina) — Network Technician I",
+    "req": "196577",
+    "parked": "2026-12-20",
+    "deadline": "2026-12-31",
+    "deadline_passed": false,
+    "blocker": "captcha_cloudflare",
+    "link": "https://www.governmentjobs.com/careers/sc/jobs/5583226/network-technician-i"
+   },
+   {
+    "role": "Texas Alcoholic Beverage Commission — Network Specialist II-III",
+    "req": "202700028",
+    "parked": "2026-12-20",
+    "deadline": "2027-01-07",
+    "deadline_passed": false,
+    "blocker": "captcha_cloudflare",
+    "link": "https://www.governmentjobs.com/careers/tabc/jobs/5583828/network-specialist-ii-iii"
+   },
+   {
     "role": "Invicta Software — Desktop Support Specialist",
     "req": "n/a (Himalayas)",
     "parked": "2026-11-21",
@@ -898,6 +1007,24 @@
     "deadline_passed": false,
     "blocker": "waiting for login entry — saved Secure Vault login for myworkdayjobs.com fills the typo'd email \"[email]\", rejected \"You may have entered the wrong email address or…",
     "link": ""
+   },
+   {
+    "role": "Jacobs — Jr OT Network Engineer",
+    "req": "47851",
+    "parked": "2026-12-20",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login",
+    "link": "https://careers.jacobs.com/en_US/careers/JobDetail/Jr-OT-Network-Engineer/47851"
+   },
+   {
+    "role": "Driftwood Hospitality Management — Systems Administrator",
+    "req": "4376360",
+    "parked": "2026-12-20",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha",
+    "link": "https://careers.driftwoodhospitality.com/jobs/4376360-systems-administrator"
    },
    {
     "role": "StoneOne — Support Engineer",
