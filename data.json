@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-20 17:45 ET",
+ "generated_at_et": "2026-12-20 20:53 ET",
  "summary": {
-  "total_submitted_ledger": 2029,
-  "today_submitted": 19,
+  "total_submitted_ledger": 2031,
+  "today_submitted": 21,
   "backfill_count": 171,
-  "human_gate": 491,
+  "human_gate": 492,
   "watch_reset": 0,
   "pipeline_owned": 235,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1208
+  "registry_rows": 1209
  },
  "daily": [
   {
@@ -653,7 +653,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 19
+   "count": 21
   }
  ],
  "today": [
@@ -787,6 +787,20 @@
    "company": "Craftbridge Digital",
    "role": "Systems Engineer | req 6ca70ebed31f425f8b9664ff0820a24a | job_id ae2ec4ede5c6f074 | source feed_c_linkedin | date 2026-12-20 | url https://www.linkedin.com/jobs/view/4503611301 | Tailored resume: CraftbridgeDigital_SystemsEngineer_bf411032_phase1700.pdf | unheld_skills_added: none | note confirmation \"Application sent / Your application has been sent\" TalentGlade ~17:36 ET; $80k expectation; sweep-1700",
    "req": "6ca70ebed31f425f8b9664ff0820a24a",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Craftbridge Digital",
+   "role": "Infrastructure Administrator | req 4503616936 | job_id 56731e148cf6e420 | source feed_c_linkedin | date 2026-12-20 | url https://www.linkedin.com/jobs/view/4503616936 | Tailored resume: CraftbridgeDigital_InfrastructureAdministrator_4503616936_sweep20261220_2000.pdf | unheld_skills_added: none | note confirmation \"Your application has been sent\" TalentGlade f698b83304c94b4d9a3e33ad29ebda3d ~20:19 ET; no tracking account; $80k; sweep-2000",
+   "req": "4503616936",
+   "date": "2026-12-20",
+   "email_confirmed": false
+  },
+  {
+   "company": "Specialized Computer Resources",
+   "role": "Help Desk Level 1 Network Technician | req 4503619810 | job_id 6e6e2a33112c98ac | source feed_c_linkedin | date 2026-12-20 | url https://www.linkedin.com/jobs/view/4503619810 | Tailored resume: SpecializedComputerResources_HelpDeskLevel1NetworkTechnician_4503619810_sweep20261220_2000.pdf | unheld_skills_added: none | note confirmation \"Application submitted",
+   "req": "4503619810",
    "date": "2026-12-20",
    "email_confirmed": false
   }
@@ -1055,6 +1069,15 @@
     "deadline_passed": false,
     "blocker": "captcha_hcaptcha",
     "link": "https://www.linkedin.com/jobs/view/4488450588/"
+   },
+   {
+    "role": "San José State University — Technology Support Specialist II",
+    "req": "562166",
+    "parked": "2026-12-20",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code_expired_loop",
+    "link": "https://careers.pageuppeople.com/873/cw/en-us/job/562166"
    },
    {
     "role": "StoneOne — Support Engineer",
