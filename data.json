@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-22 18:11 ET",
+ "generated_at_et": "2026-12-22 18:47 ET",
  "summary": {
-  "total_submitted_ledger": 2119,
-  "today_submitted": 56,
+  "total_submitted_ledger": 2127,
+  "today_submitted": 64,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
@@ -661,7 +661,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 56
+   "count": 64
   }
  ],
  "today": [
@@ -1054,6 +1054,62 @@
    "company": "23XI Racing",
    "role": "Trackside IT Technician | req 1132 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505459680/ | Tailored resume: 23XIRacing_TracksideITTechnician_linkedin20261222.pdf | unheld_skills_added: Trackside IT support, Motorola radios, IP intercom | ats: ADP | first_response_at: | outcome_stage: no reply | note confirmation: submitted per browser report Dec 22 LinkedIn pass; ADP req 1132; salary $80,000 | linkedin20261222",
    "req": "1132",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Piper Companies",
+   "role": "Data Center Technician | req 4504497967 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504497967/ | Tailored resume: PiperCompanies_DataCenterTechnician_Atlanta_linkedin20261222.pdf | unheld_skills_added: Data center deployment | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application submitted",
+   "req": "4504497967",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "ByteDance",
+   "role": "Network Engineer Optical Transport | req 4504424888 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504424888/ | Tailored resume: ByteDance_NetworkEngineerOpticalTransport_Seattle_linkedin20261222.pdf | unheld_skills_added: Optical transport networking | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application submitted",
+   "req": "4504424888",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "ByteDance",
+   "role": "Network Engineer Optical Transport | req 4504430604 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504430604/ | Tailored resume: ByteDance_NetworkEngineerOpticalTransport_SanJose_linkedin20261222.pdf | unheld_skills_added: Optical transport networking | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application submitted",
+   "req": "4504430604",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "RAZOR",
+   "role": "Junior Systems Engineer DevOps | req 4504471868 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504471868/ | Tailored resume: RAZOR_JuniorSystemsEngineerDevOps_linkedin20261222.pdf | unheld_skills_added: DevOps, systems engineering | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Applied now / Application submitted now\"; 7yr US history No, US bachelor-or-higher Yes, US citizen No; linkedin20261222 | linkedin20261222",
+   "req": "4504471868",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Universal Orlando",
+   "role": "Engineer I Information Systems | req 670560 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505478647/ | Tailored resume: UniversalOrlando_EngineerI_linkedin20261222.pdf | unheld_skills_added: Information systems engineering | ats: PageUp | first_response_at: | outcome_stage: no reply | note confirmation: PageUp \"Application Submitted\"; Application ID 3332747; Orlando FL; linkedin20261222 | linkedin20261222",
+   "req": "670560",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Boyd Gaming",
+   "role": "IT Field Engineer II | req 4505416493 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505416493/ | Tailored resume: BoydGaming_ITFieldEngineerII_linkedin20261222.pdf | unheld_skills_added: IT field support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Your application was sent to Boyd Gaming! Application submitted",
+   "req": "4505416493",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "NYSIF",
+   "role": "IT Specialist 2 | req 231165 | source linkedin_general_apply | date 2026-12-22 | url https://statejobsny.com/public/vacancyDetailsView.cfm?id=231165 | Tailored resume: NYSIF_ITSpecialist2_linkedin20261222.pdf | unheld_skills_added: IT specialist | ats: StateJobsNY email | first_response_at: | outcome_stage: no reply | note confirmation: Gmail \"Message sent\" verified in Sent Dec 22 6:44 PM ET to [email], Vacancy ID 231165; Albany NY; no-sponsorship posting applied anyway; linkedin20261222 | linkedin20261222",
+   "req": "231165",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "JFK International Air Terminal",
+   "role": "IT Desktop Support Analyst | req 4504089584 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504089584/ | Tailored resume: JFKInternationalAirTerminal_ITDesktopSupportAnalyst_linkedin20261222.pdf | unheld_skills_added: Desktop support | ats: JazzHR | first_response_at: | outcome_stage: no reply | note confirmation: JazzHR \"Your application has been received\"; Jamaica NY; linkedin20261222 | linkedin20261222",
+   "req": "4504089584",
    "date": "2026-12-22",
    "email_confirmed": false
   }
