@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-22 17:46 ET",
+ "generated_at_et": "2026-12-22 18:11 ET",
  "summary": {
-  "total_submitted_ledger": 2111,
-  "today_submitted": 48,
+  "total_submitted_ledger": 2119,
+  "today_submitted": 56,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
@@ -661,7 +661,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 48
+   "count": 56
   }
  ],
  "today": [
@@ -998,6 +998,62 @@
    "company": "Beth Israel Lahey Health",
    "role": "Network Engineer | req JR109228 | job_id 8d067644c05a8494 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.bilh.org/jobs/network-engineer-charlestown-ma-jr109228/ | Tailored resume: Beth_Israel_Lahey_Health_Network_Engineer_JR109228_sweep20261222_1700.pdf | unheld_skills_added: Brocade equipment, Metropolitan Ethernet, Multi-homed ISP environment, EIGRP, sFlow, WCCP, DWDM familiarity, Cat 5E and Cat 6 cabling, Patch panels, Fiber optics, Microsoft Visio diagrams, CiscoWorks, Brocade Network Advisor, Intermapper | variant: ops-led | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation: Workday \"Application Submitted / Congratulations! You've successfully submitted your application!\"; fresh Workday account correct email; siblings JR109204 same JD do not apply | sweep20261222_1700",
    "req": "JR109228",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Voltspan",
+   "role": "Data Center Deployment Engineer GPU Clusters | req 4504490862 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504490862/ | Tailored resume: Voltspan_Data_Center_Deployment_Engineer_GPU_Clusters_linkedin20261222.pdf | unheld_skills_added: GPU cluster deployment, Data center deployment | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application submitted / now\"; email [email] only dropdown option; form prefilled 6yr DC deployment | linkedin20261222",
+   "req": "4504490862",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Venteon",
+   "role": "IT Network Engineer | req 4504110322 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504110322/ | Tailored resume: Venteon_IT_Network_Engineer_linkedin20261222.pdf | unheld_skills_added: Network engineering | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"You applied on company site 12 / Submitted resume\"; sponsorship now-or-future Yes | linkedin20261222",
+   "req": "4504110322",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ledgent Technology",
+   "role": "NOC Systems Engineer | req 4504475290 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504475290/ | Tailored resume: Ledgent_NOC_Systems_Engineer_linkedin20261222.pdf | unheld_skills_added: NOC operations | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"You applied on company site 12 / Submitted resume\"; 2nd Shift; no screening questions | linkedin20261222",
+   "req": "4504475290",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Winter Services",
+   "role": "System Administrator I | req 4503531558 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4503531558/ | Tailored resume: Winter_Services_System_Administrator_I_linkedin20261222.pdf | unheld_skills_added: Windows administration, Active Directory | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application status / Application submitted / now\"; salary $80,000; Milwaukee on-site relocate Yes | linkedin20261222",
+   "req": "4503531558",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "First Rate Inc",
+   "role": "System Administrator I | req 4745073 | source linkedin_general_apply | date 2026-12-22 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745073?source=LinkedIn | Tailored resume: FirstRateInc_SystemAdministratorI_linkedin20261222.pdf | unheld_skills_added: System administration | ats: Paylocity | first_response_at: | outcome_stage: no reply | note confirmation: Paylocity \"Your application has been received! Thank you for applying.\"; Arlington TX; guest form no account offered | linkedin20261222",
+   "req": "4745073",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Planned Parenthood of Illinois",
+   "role": "IT Support Specialist | req dee9d5ac-19a8-45c3-aae5-10ed6c2f3106 | source linkedin_general_apply | date 2026-12-22 | url https://jobs.lever.co/ppil/dee9d5ac-19a8-45c3-aae5-10ed6c2f3106 | Tailored resume: PlannedParenthoodofIllinois_ITSupportSpecialist_linkedin20261222.pdf | unheld_skills_added: IT support, Windows 11 support | ats: Lever | first_response_at: | outcome_stage: no reply | note confirmation: Lever \"Application submitted!\"; Chicago hybrid; hCaptcha cleared one attempt | linkedin20261222",
+   "req": "dee9d5ac-19a8-45c3-aae5-10ed6c2f3106",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Turner Construction",
+   "role": "IS Services and Support Engineer | req 719 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504067570/ | Tailored resume: TurnerConstruction_ISServicesSupportEngineer_linkedin20261222.pdf | unheld_skills_added: IS services support | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation: submitted per browser report Dec 22 LinkedIn pass; account created; req 719 | linkedin20261222",
+   "req": "719",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "23XI Racing",
+   "role": "Trackside IT Technician | req 1132 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505459680/ | Tailored resume: 23XIRacing_TracksideITTechnician_linkedin20261222.pdf | unheld_skills_added: Trackside IT support, Motorola radios, IP intercom | ats: ADP | first_response_at: | outcome_stage: no reply | note confirmation: submitted per browser report Dec 22 LinkedIn pass; ADP req 1132; salary $80,000 | linkedin20261222",
+   "req": "1132",
    "date": "2026-12-22",
    "email_confirmed": false
   }
