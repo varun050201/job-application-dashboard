@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-22 14:14 ET",
+ "generated_at_et": "2026-12-22 17:46 ET",
  "summary": {
-  "total_submitted_ledger": 2094,
-  "today_submitted": 31,
+  "total_submitted_ledger": 2111,
+  "today_submitted": 48,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
@@ -661,7 +661,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 31
+   "count": 48
   }
  ],
  "today": [
@@ -879,6 +879,125 @@
    "company": "Logically",
    "role": "Security Implementation Technician | req 258 | job_id 4ef174a7163138b1 | source feed_a_applynxt | date 2026-12-22 | url https://mylogically.bamboohr.com/careers/258 | Tailored resume: Logically_Security_Implementation_Technician_258_sweep20261222_1200.pdf | unheld_skills_added: Firewall configurations, Endpoint security, SentinelOne, Huntress, SIEM integration, Linux log collectors, Security standards, SIEM | variant: security-led | ats: BambooHR | first_response_at: | outcome_stage: no reply | note confirmation: submitted successfully",
    "req": "258",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "NET2ASPIRE",
+   "role": "Datacenter Technician - Entry Level | req fe193cf5-c44f-42fc-8b54-8e9026e556a2 | job_id 00a267fa4ed46285 | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/fe193cf5-c44f-42fc-8b54-8e9026e556a2 | Tailored resume: NET2ASPIRE_Datacenter_Technician_sweep20261222_1500.pdf | unheld_skills_added: Server hardware, Rack installation, Component replacement, Preventive maintenance, Hardware inventory, Storage systems, RAM replacement, CPU replacement, Hard drive replacement, Power supply replacement, Patch panels, Cooling systems | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice confirmation \"Hooray! Your application is on its way!\"; tailored resume replaced profile resume; $28 W2 | sweep20261222_1500",
+   "req": "fe193cf5-c44f-42fc-8b54-8e9026e556a2",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Repli Gen AI",
+   "role": "Low Voltage Network Field Technician | req a1e034fa-06eb-440c-aa4d-57d3c7ae92fd | job_id 56226f34f39bcf4e | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/a1e034fa-06eb-440c-aa4d-57d3c7ae92fd | Tailored resume: Repli_Gen_AI_Low_Voltage_Network_Field_Technician_sweep20261222_1500.pdf | unheld_skills_added: Low voltage systems, Genetec Security Center, IP video cameras, Valcom IP public address, DMP systems, Cat6e cabling, Fiber patching, Site surveys, Aruba wireless controllers, Cisco VoIP, CUCM, Bill of materials, UPS installation, Asset workbooks | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice confirmation; tailored resume uploaded; no W2 field on form / no contrary claim; $40 W2-option | sweep20261222_1500",
+   "req": "a1e034fa-06eb-440c-aa4d-57d3c7ae92fd",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems",
+   "role": "Systems Administrator | req 386584b6-4d30-48e2-af62-47e40c195163 | job_id a61e6d3c065e156c | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/386584b6-4d30-48e2-af62-47e40c195163 | Tailored resume: TEKsystems_Systems_Administrator_sweep20261222_1500.pdf | unheld_skills_added: Windows Server, Active Directory, Group Policy, Ubuntu, Debian Linux, VMware vSphere, Proxmox VE, Backup administration, Patch management, PowerShell, Bash, Okta administration | variant: ops-led | ats: Appcast | first_response_at: | outcome_stage: no reply | note confirmation: Appcast \"Thank you for submitting!\"; $50 W2 | sweep20261222_1500",
+   "req": "386584b6-4d30-48e2-af62-47e40c195163",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ceribell",
+   "role": "Solutions Engineer | req 6268748004 | job_id d7c6d769b9070dc6 | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/ceribell/jobs/6268748004 | Tailored resume: Ceribell_SolutionsEngineer_sweep20261222_1500.pdf | unheld_skills_added: Pre-sales support, Post-sales support, Customer advocacy, Workflow integration, EMR orders integration, Proof-of-Concept, Vendor intake, Hospital implementation, HIPAA, FDA, SOC2, HITRUST, FedRAMP, Regulatory frameworks | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: Greenhouse Thank you for applying | sweep20261222_1500",
+   "req": "6268748004",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "ICP Group",
+   "role": "Cloud Infrastructure Systems Engineer | req Gd0l6Zcayy | job_id 259213a3cfdf2537 | source feed_a_applynxt | date 2026-12-22 | url https://icpgroup.applytojob.com/apply/gd0l6zcayy/cloud-infrastructure-systems-engineer | Tailored resume: ICPGroup_CloudInfrastructureSystemsEngineer_sweep20261222_1500.pdf | unheld_skills_added: Cloud infrastructure, Cloud-based solutions, Application servers, DevOps, Configuration management, Test-driven development, Release management, Risk applications, Service strategy, Vendor support, In-person support, Cross-functional influence | variant: cloud-led | ats: JazzHR | first_response_at: | outcome_stage: no reply | note confirmation: application received; captcha cleared 1st attempt | sweep20261222_1500",
+   "req": "Gd0l6Zcayy",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "nCino",
+   "role": "Cloud Operations Engineer | req 4560541009 | job_id 73bada8783eaba2a | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009 | Tailored resume: nCino_Cloud_Operations_Engineer_sweep20261222_1500.pdf | unheld_skills_added: AWS EC2, AWS RDS, AWS Lambda, AWS CloudFormation, Amazon Route 53, AWS IAM Policies, Amazon S3, AWS CDK, AWS GuardDuty, AWS Security Hub, AWS KMS, AWS WAF, Bash, Disaster recovery procedures | variant: cloud-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: Greenhouse received | sweep20261222_1500",
+   "req": "4560541009",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "McLeod Health",
+   "role": "Cybersecurity Engineer I | req [zip] | job_id 314d6a7d73b9d7ca | source feed_a_applynxt | date 2026-12-22 | url https://erym.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/29311 | Tailored resume: McLeodHealth_CybersecurityEngineerI_sweep20261222_1500.pdf | unheld_skills_added: Threat monitoring, Security tools, Security platforms, Enterprise security practices, Healthcare information security, Patient data protection, Healthcare compliance, Security event triage, Vulnerability awareness, Configuration hardening | variant: security-led | ats: Oracle | first_response_at: | outcome_stage: no reply | note confirmation: Oracle Under Consideration 12 | sweep20261222_1500",
+   "req": "29311",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Manatt's",
+   "role": "Cybersecurity Analyst | req 1022640 | job_id 0c7a814a3a0345e0 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.ourcareerpages.com/job/1022640 | Tailored resume: Manatts_Cybersecurity_Analyst_sweep20261222_1500.pdf | unheld_skills_added: SIEM systems, EDR, Vulnerability scanning, Endpoint protection, Email security, Antivirus software, Windows operating systems, Patch management, NIST Cybersecurity Framework, AI governance, Security awareness training, Simulated phishing exercises | variant: security-led | ats: OurCareerPages | first_response_at: | outcome_stage: no reply | note confirmation: submitted successfully; DL placeholder accepted; ref Gopi Y | sweep20261222_1500",
+   "req": "1022640",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Optimum",
+   "role": "Security Operations Engineer | req [zip] | job_id 4a75ba5d072b3597 | source feed_a_applynxt | date 2026-12-22 | url https://optimumcareers.com/job/bethpage-security-operations-engineer-ny-11714/1454443300 | Tailored resume: Optimum_Security_Operations_Engineer_sweep20261222_1500.pdf | unheld_skills_added: WAF operations, DDoS protection, SASE, PKI, HSM, Certificate lifecycle management, Security log pipelines, SIEM platforms, PCI audit evidence, SOX control testing, Disaster recovery planning, PowerShell, Bash | variant: security-led | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation: Applied Dec 22 2026, My Applications verified; URL id [phone] | sweep20261222_1500",
+   "req": "12830",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "CFM",
+   "role": "Production Support Analyst | req 1382083255 | job_id a4feaf62d109a3c0 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.cfm.com/job/new-york-production-support-analyst-ny-10001/1382083255 | Tailored resume: CFM_ProductionSupportAnalyst_sweep20261222_1500.pdf | unheld_skills_added: Night batch monitoring, Job scheduling, Data deliveries, Job reruns, Referential Data support, IT Risk support, IT Analytics support, ITIL practices, Problem management, Event management, Known-error base, Shell scripting, SQL data checks, Financial markets | variant: ops-led | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation: application sent; req also cited 1530 in roster | sweep20261222_1500",
+   "req": "1382083255",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Sligo Software Solutions",
+   "role": "Windows Systems Administrator Level II | req 864483bb-17f8-4a94-b332-0c90019f5941 | job_id 1a1859e16c3b36b5 | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/864483bb-17f8-4a94-b332-0c90019f5941 | Tailored resume: Sligo_Windows_Systems_Administrator_Level_II_sweep20261222_1700.pdf | unheld_skills_added: Windows Server, Active Directory, Windows Admin Center, Hyper-V, VMware vSphere, MECM, CIS Benchmarks, Microsoft Security Baselines, BitLocker encryption, Vulnerability remediation, PowerShell, Disaster recovery testing | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Huzzah! Your application is on its way!\" | sweep20261222_1700",
+   "req": "864483bb-17f8-4a94-b332-0c90019f5941",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Siri Infosolutions",
+   "role": "Network Engineer L2 | req cb1be208-4b5d-4090-8c66-842730819e9b | job_id 0ecd6c5568ad455e | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/cb1be208-4b5d-4090-8c66-842730819e9b | Tailored resume: Siri_Network_Engineer_L2_sweep20261222_1700.pdf | unheld_skills_added: Junos OS, Juniper SRX firewalls, Juniper EX switching, Juniper routing, Juniper JTAC escalation, VMware VeloCloud SD-WAN, VeloCloud edge provisioning, Overlay troubleshooting, Problem management, ITIL v4 practices, QoS, Network diagrams | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Hooray! Your application is on its way!\" | sweep20261222_1700",
+   "req": "cb1be208-4b5d-4090-8c66-842730819e9b",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "VYSoft Solutions",
+   "role": "Network Security Engineer | req 0f82e70f-bc10-4bcc-9c13-6606e1b519f3 | job_id 1d30642668a23ef7 | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/0f82e70f-bc10-4bcc-9c13-6606e1b519f3 | Tailored resume: VYSoft_Network_Security_Engineer_sweep20261222_1700.pdf | unheld_skills_added: Palo Alto, Check Point, Cisco Firepower, NGFW administration, SSL VPN, IDS, Zero Trust, SASE, Zscaler, Security log analysis, F5 load balancer, Cloud network security, Vulnerability remediation | variant: security-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Hooray!\" | sweep20261222_1700",
+   "req": "0f82e70f-bc10-4bcc-9c13-6606e1b519f3",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Alltech Consulting",
+   "role": "Network Engineer II | req 4445c2d2-585e-4e9f-ad97-72d1dd74774d | job_id 3f75f482be1f9db4 | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/4445c2d2-585e-4e9f-ad97-72d1dd74774d | Tailored resume: Alltech_Network_Engineer_II_sweep20261222_1700.pdf | unheld_skills_added: F5 LTM, VMware NSX Avi, Load balancing, Application delivery, Virtual services, Pool management, Health monitors, Traffic management policies, Application performance, Service availability | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Hooray! You applied to this job!\" | sweep20261222_1700",
+   "req": "4445c2d2-585e-4e9f-ad97-72d1dd74774d",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems",
+   "role": "NOC Analyst | req d4c13f1f-ad2e-40eb-80d3-9cb96bf7b4c2 | job_id 1fcd4d[phone] | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/d4c13f1f-ad2e-40eb-80d3-9cb96bf7b4c2 | Tailored resume: TEKsystems_NOC_Analyst_sweep20261222_1700.pdf | unheld_skills_added: Data center operations, Equipment maintenance, Hardware installation, Continuous improvement, Server administration, Storage management, Storage systems, Server maintenance, Software updates, Security patching, Environmental monitoring, Power systems monitoring | variant: ops-led | ats: Appcast | first_response_at: | outcome_stage: no reply | note confirmation: Appcast \"Thank you for submitting!\"; pay submitted $22 | sweep20261222_1700",
+   "req": "d4c13f1f-ad2e-40eb-80d3-9cb96bf7b4c2",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Javen Technologies",
+   "role": "IT Infrastructure Analyst Support | req e10a4d50-8d87-4ca1-a012-01cdb1bfe68a | job_id de9492925bcebebb | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/e10a4d50-8d87-4ca1-a012-01cdb1bfe68a | Tailored resume: Javen_IT_Infrastructure_Analyst_Desktop_Support_sweep20261222_1700.pdf | unheld_skills_added: Desktop support, Windows PCs, Workstation support, PC deployment, PC migration, PC patching, PC replacement, Site infrastructure support, Printer configuration, HP printers, Zebra printers, Manufacturing printers, Telecom support | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Awesome! Your application is on its way!\" | sweep20261222_1700",
+   "req": "e10a4d50-8d87-4ca1-a012-01cdb1bfe68a",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Beth Israel Lahey Health",
+   "role": "Network Engineer | req JR109228 | job_id 8d067644c05a8494 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.bilh.org/jobs/network-engineer-charlestown-ma-jr109228/ | Tailored resume: Beth_Israel_Lahey_Health_Network_Engineer_JR109228_sweep20261222_1700.pdf | unheld_skills_added: Brocade equipment, Metropolitan Ethernet, Multi-homed ISP environment, EIGRP, sFlow, WCCP, DWDM familiarity, Cat 5E and Cat 6 cabling, Patch panels, Fiber optics, Microsoft Visio diagrams, CiscoWorks, Brocade Network Advisor, Intermapper | variant: ops-led | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation: Workday \"Application Submitted / Congratulations! You've successfully submitted your application!\"; fresh Workday account correct email; siblings JR109204 same JD do not apply | sweep20261222_1700",
+   "req": "JR109228",
    "date": "2026-12-22",
    "email_confirmed": false
   }
