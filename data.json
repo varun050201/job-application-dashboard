@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-22 13:29 ET",
+ "generated_at_et": "2026-12-22 14:14 ET",
  "summary": {
-  "total_submitted_ledger": 2093,
-  "today_submitted": 30,
+  "total_submitted_ledger": 2094,
+  "today_submitted": 31,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
@@ -661,7 +661,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 30
+   "count": 31
   }
  ],
  "today": [
@@ -872,6 +872,13 @@
    "company": "Mindray North America",
    "role": "Network Support Engineer I | req 4737942 | job_id e1e7cab02d962d59 | source feed_a_applynxt | date 2026-12-22 | url https://recruiting.paylocity.com/recruiting/jobs/details/4737942/mindray-north-america/se0328-network-support-engineer-i | Tailored resume: Mindray_Network_Support_Engineer_I_4737942_sweep20261222_1200.pdf | unheld_skills_added: Aruba switching, Multicast, Field customer support, Case management, Medical device networking, Spanning Tree Protocol | variant: ops-led | ats: Paylocity | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
    "req": "4737942",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Logically",
+   "role": "Security Implementation Technician | req 258 | job_id 4ef174a7163138b1 | source feed_a_applynxt | date 2026-12-22 | url https://mylogically.bamboohr.com/careers/258 | Tailored resume: Logically_Security_Implementation_Technician_258_sweep20261222_1200.pdf | unheld_skills_added: Firewall configurations, Endpoint security, SentinelOne, Huntress, SIEM integration, Linux log collectors, Security standards, SIEM | variant: security-led | ats: BambooHR | first_response_at: | outcome_stage: no reply | note confirmation: submitted successfully",
+   "req": "258",
    "date": "2026-12-22",
    "email_confirmed": false
   }
