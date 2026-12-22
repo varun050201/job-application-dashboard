@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-22 10:36 ET",
+ "generated_at_et": "2026-12-22 13:29 ET",
  "summary": {
-  "total_submitted_ledger": 2085,
-  "today_submitted": 22,
+  "total_submitted_ledger": 2093,
+  "today_submitted": 30,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
@@ -661,7 +661,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 22
+   "count": 30
   }
  ],
  "today": [
@@ -816,6 +816,62 @@
    "company": "University of Michigan",
    "role": "Desktop Support Specialist Associate | req 287128 | source browser-task | date 2026-12-22 | url https://careers.umich.edu/job_detail/287128/desktop-support-specialist-associate | Tailored resume: VarunKorlapati_UMich287128.pdf | unheld_skills_added: none | ats: PeopleSoft | first_response_at: | outcome_stage: no reply | note edu / ats: PeopleSoft / confirmation: You have successfully submitted your job application [title parenthetical removed: 'Desktop Support Specialist Associate",
    "req": "287128",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Giga",
+   "role": "Security Engineer | req b5a48fee-24dd-4123-a216-da63a196e6e1 | job_id 1c746abe62643783 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.ashbyhq.com/gigaml/b5a48fee-24dd-4123-a216-da63a196e6e1 | Tailored resume: Giga_Security_Engineer_b5a48fee_sweep20261222_1200.pdf | unheld_skills_added: Application security, API security, Vulnerability scanning, Dependency auditing, Secrets management, Detection automation, Prompt injection, Audit logging, RBAC, Permissions models, Django, FastAPI, TypeScript, Node.js, AWS, Kubernetes | variant: security-led | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: Success submitted | sweep20261222_1200",
+   "req": "b5a48fee-24dd-4123-a216-da63a196e6e1",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Formlabs",
+   "role": "Cybersecurity Engineer | req 8509041 | job_id 924bbc17737b3887 | source feed_a_applynxt | date 2026-12-22 | url https://careers.formlabs.com/job/8509041/apply?gh_jid=8509041 | Tailored resume: Formlabs_Cybersecurity_Engineer_8509041_sweep20261222_1200.pdf | unheld_skills_added: EDR, Email and SaaS security, SIEM, Detection writing, Threat hunting, Cloud security posture, AWS, Google Cloud, SSO, MFA, Privileged access, Access reviews, Vulnerability management, Third-party risk, SOC 2, ISO [zip], Customer security questionnaires, PowerShell | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: confirmation received",
+   "req": "8509041",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vercel",
+   "role": "GRC Analyst | req 6102654004 | job_id 1a4d5dd89a20bd0c | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/vercel/jobs/6102654004 | Tailored resume: Vercel_GRC_Analyst_6102654004_sweep20261222_1200.pdf | unheld_skills_added: SOC 2, ISO [zip], PCI DSS, HIPAA, Internal controls, Audit lifecycle, Compliance training, Controls maturity, AI vendor risk assessment, Third-party risk, Treatment plans, Remediation tracking, Evidence automation, Customer security questionnaires, SDLC security controls, AI-assisted tooling | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
+   "req": "6102654004",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "1Password",
+   "role": "Security Engineer, Threat Intelligence | req 7b906b85-554c-4fbd-9d53-371e21aa882e | job_id 2a6d8b2751c1af73 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e | Tailored resume: 1Password_Security_Engineer_Threat_Intelligence_7b906b85_sweep20261222_1200.pdf | unheld_skills_added: Threat intelligence, Attacker TTPs, MITRE ATT&CK, IOC analysis, Threat briefs, Threat hunting, Detection engineering, SIEM, SOAR, Threat intelligence platforms, APIs, SQL | variant: security-led | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
+   "req": "7b906b85-554c-4fbd-9d53-371e21aa882e",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Reltio",
+   "role": "GRC Analyst | req 6232695004 | job_id 11e8b7f517b8aa98 | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/reltio/jobs/6232695004 | Tailored resume: Reltio_GRC_Analyst_6232695004_sweep20261222_1200.pdf | unheld_skills_added: SOC 1, SOC 2, ISO [zip], HITRUST CSF, GDPR, Privacy frameworks, Vendor risk lifecycle, Security questionnaires, Customer AI questionnaires, Trust centers, AI governance, AI risk assessments, Jira, Confluence | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
+   "req": "6232695004",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "PlanSource",
+   "role": "GRC Analyst | req 4532444009 | job_id fae0d26cd16411dc | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/plansource/jobs/4532444009 | Tailored resume: PlanSource_GRC_Analyst_4532444009_sweep20261222_1200.pdf | unheld_skills_added: NIST CSF, ISO [zip], SOC 2, HIPAA, CCPA, Internal controls, Audit lifecycle, Compliance training, Vendor risk assessment, SOC report review, Risk register, Business impact analysis, Third-party risk, Security awareness training, Phishing simulations, AWS | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
+   "req": "4532444009",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "EOS IT Solutions",
+   "role": "Network Engineer Tier 2 | req 8969924002 | job_id 3f0412e3aa0212d9 | source feed_a_applynxt | date 2026-12-22 | url https://eosits.com/about/careers?gh_jid=8969924002 | Tailored resume: EOS_IT_Solutions_Network_Engineer_Tier_2_8969924002_sweep20261222_1200.pdf | unheld_skills_added: Data center deployment, POP deployment, Office infrastructure deployment, Equipment handling, Rack and stack, Lifecycle management, Site surveys, Cutover support | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
+   "req": "8969924002",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mindray North America",
+   "role": "Network Support Engineer I | req 4737942 | job_id e1e7cab02d962d59 | source feed_a_applynxt | date 2026-12-22 | url https://recruiting.paylocity.com/recruiting/jobs/details/4737942/mindray-north-america/se0328-network-support-engineer-i | Tailored resume: Mindray_Network_Support_Engineer_I_4737942_sweep20261222_1200.pdf | unheld_skills_added: Aruba switching, Multicast, Field customer support, Case management, Medical device networking, Spanning Tree Protocol | variant: ops-led | ats: Paylocity | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
+   "req": "4737942",
    "date": "2026-12-22",
    "email_confirmed": false
   }
