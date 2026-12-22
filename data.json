@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-21 10:55 ET",
+ "generated_at_et": "2026-12-21 21:33 ET",
  "summary": {
-  "total_submitted_ledger": 2048,
-  "today_submitted": 17,
-  "backfill_count": 171,
-  "human_gate": 503,
+  "total_submitted_ledger": 2063,
+  "today_submitted": 32,
+  "backfill_count": 176,
+  "human_gate": 509,
   "watch_reset": 0,
-  "pipeline_owned": 235,
+  "pipeline_owned": 238,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 217,
-  "registry_rows": 1220
+  "registry_rows": 1229
  },
  "daily": [
   {
@@ -657,7 +657,7 @@
   },
   {
    "date": "2026-12-21",
-   "count": 17
+   "count": 32
   }
  ],
  "today": [
@@ -777,6 +777,111 @@
    "company": "UMass Dartmouth",
    "role": "Network Technician | req 530493 | source sweep-0900 | date 2026-12-21 | url https://careers.massachusetts.edu/mob/en-us/job/530493/network-technician | Tailored resume: UMass_Dartmouth_Network_Technician_sweep20261221_0900.pdf | unheld_skills_added: Rack stack and patch, Copper cable plant, Fiber optic cable plant, PCI compliance, Bandwidth optimization, Avaya IP Office, SBCs, Session Border Controllers, Media Servers, CDRs, Private 5G Network, Mac operating systems | ats: PageUp | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted, application 736503. | 0900",
    "req": "530493",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "Maintec Technologies Inc",
+   "role": "Network Mitigation Engineer | req dc9fe5d2 | source sweep-1500 | date 2026-12-21 | url https://www.dice.com/job-detail/dc9fe5d2-5d46-41f5-b263-33adcac55d6a | Tailored resume: Maintec_Network_DDoS_Mitigation_Engineer_sweep20261221_1500.pdf | unheld_skills_added: data center networking, network design, network implementation, DDoS mitigation, DDoS protection, DDoS Virtual Connect, Cisco Nexus, Arista, YAML, Visio Professional, regulatory collaboration, audit collaboration | ats: Dice | first_response_at: | outcome_stage: no reply | note Huzzah successfully submitted | sweep-1500",
+   "req": "dc9fe5d2",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "SRI Tech Solutions",
+   "role": "Senior AWS Infrastructure Engineer | req 4ebf0e00 | source sweep-1500 | date 2026-12-21 | url https://www.dice.com/job-detail/4ebf0e00-053f-45cc-b347-dd7e30420b29 | Tailored resume: SRITech_Senior_AWS_Infrastructure_Engineer_sweep20261221_1500.pdf | unheld_skills_added: Amazon Web Services, AWS infrastructure, AWS serverless, serverless, Amazon EKS, EKS, platform engineering, DevOps engineering, toolchain automation, deployment automation, GitHub setup, CI pipelines | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted confirmed sweep-1500 applier | sweep-1500",
+   "req": "4ebf0e00",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "Randstad Digital",
+   "role": "Senior Infrastructure Security Engineer | req 1390904 | source sweep-1500 | date 2026-12-21 | url https://www.dice.com/job-detail/5f7444d5-0f1d-4667-9ed6-14ee07a00acd | Tailored resume: RandstadDigital_Senior_Infrastructure_Security_Engineer_sweep20261221_1500.pdf | unheld_skills_added: secure posture engineering, exposure management, attack surface management, posture correlation, Wiz, Tenable, Armis, Zafran, Qualys, Veracode, data pipelines, configuration baseline compliance | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted confirmed sweep-1500 applier | sweep-1500",
+   "req": "1390904",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "TechSpace Solutions Inc",
+   "role": "PowerShell Developer | req a2618346 | source sweep-1500 | date 2026-12-21 | url https://www.dice.com/job-detail/a2618346-4b5f-47c9-b9e5-9aa6863ee46d | Tailored resume: TechSpace_PowerShell_Infrastructure_Developer_sweep20261221_1500.pdf | unheld_skills_added: PowerShell scripting, Windows PowerShell, Bash scripting, server automation, infrastructure automation tools, Windows Server administration, Microsoft Windows Server Administration, VDI, Virtual Desktop Infrastructure, Virtual Desktop, VMware, Citrix, Unix, IT infrastructure, enterprise IT infrastructure, system integration | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted confirmed sweep-1500 applier | sweep-1500",
+   "req": "a2618346",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "XFORIA Inc",
+   "role": "Sr AWS Infrastructure Architect | req cb229f44 | source sweep-1500 | date 2026-12-21 | url https://www.dice.com/job-detail/cb229f44-7260-4a14-a200-c56394909d01 | Tailored resume: XFORIA_Sr_AWS_Infrastructure_Architect_sweep20261221_1500.pdf | unheld_skills_added: AWS, EC2, S3, RDS, VPC, IAM, API Gateway, Lambda, cloud migration, cost optimization, EKS, Kubernetes, Docker, containerization, Xray, Dynatrace, AWS CloudFormation, Jenkins | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted confirmed sweep-1500 applier | sweep-1500",
+   "req": "cb229f44",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "K-Tek Resourcing LLC",
+   "role": "Infrastructure Specialist-Azure Platform | req c5b06714 | source sweep-1500 | date 2026-12-21 | url https://www.dice.com/job-detail/c5b06714-dd5a-489e-badd-f15704688ef5 | Tailored resume: K-Tek_Infrastructure_Specialist_Azure_Platform_sweep20261221_1500.pdf | unheld_skills_added: Microsoft Azure, Azure, cloud computing, cloud platform, platform infrastructure, enterprise cloud, solution design, requirements analysis, software design, technical writing, Kubernetes, automated testing, continuous delivery, Microsoft Windows, security reviews, performance reviews | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted confirmed sweep-1500 applier | sweep-1500",
+   "req": "c5b06714",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "Base Power",
+   "role": "Product Security Engineer | req 095df108 | source sweep-1500 | date 2026-12-21 | url https://jobs.ashbyhq.com/base-power/095df108-3edd-44d5-818e-86283d98705f/application | Tailored resume: BasePower_Product_Security_Engineer_sweep20261221_1500.pdf | unheld_skills_added: threat modeling, security design review, attack surface analysis, security standards, industrial control systems, device identity, factory provisioning, code signing, OTA signing, certificate lifecycle, embedded firmware, boot chains, variant analysis, exploitability analysis | ats: Ashby | first_response_at: | outcome_stage: no reply | note submitted confirmed sweep-1500 applier | sweep-1500",
+   "req": "095df108",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "Axon",
+   "role": "Deployment Engineer II Fusus | req 6592810003 | source sweep-1500 | date 2026-12-21 | url https://job-boards.greenhouse.io/axon/jobs/6592810003 | Tailored resume: Axon_Deployment_Engineer_II_Fusus_sweep20261221_1500.pdf | unheld_skills_added: integration architecture, technical project scoping, third-party solutions, public safety partners, agency systems integration, information security evaluations, architecture review boards, IP video, video management systems, camera management, Docker, containerization platforms, SOAP APIs, Java | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note submitted confirmed sweep-1500 applier | sweep-1500",
+   "req": "6592810003",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "Base Power",
+   "role": "Software Engineer Backend-Security | req 3fea4f0f | source sweep-1500 | date 2026-12-21 | url https://jobs.ashbyhq.com/base-power/3fea4f0f-4ff4-434a-8df7-53dc247a61b4 | Tailored resume: BasePower_Software_Engineer_Backend_Security_sweep20261221_1500.pdf | unheld_skills_added: Okta, SAML, OIDC, SCIM, RBAC, AWS IAM Identity Center, GCP Workforce Identity Federation, GitOps, entitlements-as-code, workload identity, PKI, mTLS, break-glass access, Go, Java | ats: Ashby | first_response_at: | outcome_stage: no reply | note submitted confirmed sweep-1500 applier | sweep-1500",
+   "req": "3fea4f0f",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "Redef Corp",
+   "role": "Sr Network Automation Engineer | req 4b6a11dc | source sweep-1700 | date 2026-12-21 | url https://www.dice.com/job-detail/4b6a11dc-7493-45bb-bb7c-e7bb02c0d1ff | Tailored resume: RedefCorp_Sr_Network_Automation_Engineer_sweep20261221_1700.pdf | unheld_skills_added: Infrastructure as Code, network provisioning, DevOps, CI pipelines, deployment automation, testing automation, Azure cloud networking, infrastructure deployment, enterprise network operations, configuration provisioning, automation workflows, release automation | ats: Dice | first_response_at: | outcome_stage: no reply | note Excellent! Your application is on its way! | sweep-1700",
+   "req": "4b6a11dc",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "ISite Technologies",
+   "role": "Windows Systems Administrator Level II | req d95dd511 | source sweep-1700 | date 2026-12-21 | url https://www.dice.com/job-detail/d95dd511-20ac-4c8f-82cc-2f57e80ccdac | Tailored resume: ISiteTechnologies_Windows_Systems_Administrator_Level_II_sweep20261221_1700.pdf | unheld_skills_added: Windows Server, VMware, Active Directory, AD administration, PowerShell, PowerShell scripting, Hyper-V, Windows Admin Center, MECM, Microsoft SCCM, CIS Benchmarks, BitLocker encryption | ats: Dice | first_response_at: | outcome_stage: no reply | note Awesome! application submitted confirmed sweep-1700 applier | sweep-1700",
+   "req": "d95dd511",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "Computer Enterprises",
+   "role": "Cyber Security Systems Administrator III | req abe60fad | source sweep-1700 | date 2026-12-21 | url https://www.dice.com/job-detail/abe60fad-6418-4d58-8f43-621a7a2a1291 | Tailored resume: ComputerEnterprises_Cyber_Security_Systems_Administrator_III_sweep20261221_1700.pdf | unheld_skills_added: Microsoft Purview, sensitivity labels, DLP, information protection, SigmaFlow, SigmaFlow administration, workflow configuration, DSPM, endpoint DLP, email DLP, cloud DLP, data classification | ats: Dice | first_response_at: | outcome_stage: no reply | note Excellent! application submitted confirmed sweep-1700 applier | sweep-1700",
+   "req": "abe60fad",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "InterSystems",
+   "role": "Technical Analyst | req 8221688003 | source sweep-1700 | date 2026-12-21 | url https://job-boards.greenhouse.io/intersystems/jobs/8221688003 | Tailored resume: InterSystems_Technical_Analyst_sweep20261221_1700.pdf | unheld_skills_added: InterSystems IRIS, Health Connect, Data Studio, IRIS data platform, Health Connect integration, healthcare interoperability, clinical data integration, HL7, FHIR, ObjectScript, InterSystems Professional Services, customer consulting, solution design, data modeling | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Thank you for applying. Your application has been received. | sweep-1700",
+   "req": "8221688003",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "GXO",
+   "role": "Build and Release Engineer | req 396596 | source sweep-2000 | date 2026-12-21 | url https://jobs.gxo.com/job/High-Point-Build-and-Release-Engineer-NC-27265-9402/1457125200/ | Tailored resume: GXO_Build_and_Release_Engineer_sweep20261221_2000.pdf | unheld_skills_added: CI pipelines, continuous integration, continuous delivery, build and release engineering, Jenkins, microservices-based applications, code analysis tools, PowerShell, Windows build systems, Java build systems, .NET technologies, VMware, PLSQL, Oracle, Microsoft SQL Server | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Your application has been successfully submitted. Our recruiting team will review it soon. Thank you for your interest! | sweep-2000",
+   "req": "396596",
+   "date": "2026-12-21",
+   "email_confirmed": false
+  },
+  {
+   "company": "Teleflex",
+   "role": "DevOps Engineer | req [zip] | source sweep-2000 | date 2026-12-21 | url https://careers.teleflex.com/job/Morrisville-DevOps-Engineer-NC-27560/1460259900 | Tailored resume: Teleflex_DevOps_Engineer_sweep20261221_2000.pdf | unheld_skills_added: GitHub Actions, CI pipelines, reusable workflows, branch protection, rulesets, self-hosted runners, release automation, rollback procedures, Microsoft Azure, Azure App Service, Azure Functions, Azure Container Apps, infrastructure as code, Docker, Kubernetes, enterprise AI agents, Microsoft Copilot Studio, Azure AI Foundry, Azure OpenAI, LLMOps, GitHub Advanced Security, code scanning, dependency scanning, secret scanning | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Your application has been successfully submitted. Thank you! | sweep-2000",
+   "req": "14918",
    "date": "2026-12-21",
    "email_confirmed": false
   }
@@ -1090,6 +1195,60 @@
     "deadline_passed": false,
     "blocker": "Cloudflare Turnstile: one permitted attempt failed, not submitted",
     "link": "https://ats.rippling.com/arine/jobs/1df79498-ec9f-45d4-977b-b57d0d665708"
+   },
+   {
+    "role": "Canonical — Telco Cloud Field Engineer",
+    "req": "3748266",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "own-words essays: form has own-words attestation + HS maths essays",
+    "link": "https://job-boards.greenhouse.io/canonical/jobs/3748266"
+   },
+   {
+    "role": "Aikido Security — Solutions Engineer, Pentesting",
+    "req": "solutions-engineer-pentesting-1",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "hCaptcha: one permitted attempt failed, not submitted",
+    "link": "https://aikidosecurity.recruitee.com/o/solutions-engineer-pentesting-1"
+   },
+   {
+    "role": "ByteDance — Senior Cloud Infrastructure Architect",
+    "req": "7626406137652234501",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code-entry blocked: fresh emailed verification code needs manual entry (human-only)",
+    "link": "https://joinbytedance.com/search/7626406137652234501"
+   },
+   {
+    "role": "Deloitte — Cyber Data Privacy Analyst",
+    "req": "379183",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login: no saved deloitte.com login and universal credential unavailable in detached run; form filled, resume uploaded",
+    "link": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Data-Privacy-Analyst/379183"
+   },
+   {
+    "role": "Pacsun — Junior Systems Engineer",
+    "req": "JUNIO011593",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived: Ultipro reset email not arrived",
+    "link": "https://recruiting2.ultipro.com/EDD1000EBLLC/JobBoard/6fb5a475-cea1-435e-89f4-fdc9d00253c1/OpportunityDetail?opportunityId=11b1f94d-9dee-440c-8066-34b05b1df932"
+   },
+   {
+    "role": "TikTok USDS — Third Party Risk Management (TPRM) Analyst",
+    "req": "7686965458504304949",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "SMS verification human-only; form filled",
+    "link": "https://careers.tiktokusds.com/usds/position/7686965458504304949/detail"
    },
    {
     "role": "Jacobs — Jr OT Network Engineer",
@@ -5421,6 +5580,33 @@
     "deadline_passed": false,
     "blocker": "Workday site down — employer apply link redirected to community.workday.com (\"Workday is currently unavailable. We are experiencing a service interruption.\"), confirmed…",
     "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
+   },
+   {
+    "role": "Amazon — Network Development Engineer, Network Capacity",
+    "req": "10633874",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "idprism_code_varun_types — Amazon IdPrism email verification code is Varun-types only (never agent-fetched); application not submitted",
+    "link": "https://atoz.amazon/en-us/jobs/job/10633874"
+   },
+   {
+    "role": "HOK — IT Support Specialist",
+    "req": "739 (Dayforce 3897)",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "dayforce_reset_code_varun_types — vault login rejected on Dayforce; password-reset code is Varun-types only; application not submitted",
+    "link": "https://jobs.dayforcehcm.com/en-US/hok/CANDIDATEPORTAL/jobs/3897"
+   },
+   {
+    "role": "Cleveland Brothers — IT Support Analyst II",
+    "req": "ADP 5001244048706 (dealertech 16435)",
+    "parked": "2026-12-21",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "adp_code_unconfirmed — one ADP code attempt made, result unconfirmed (Please-wait state); no second code attempt allowed; submission NOT confirmed",
+    "link": "https://dealertechjobs.caterpillar.com/job/16435/it_support_analyst_ii"
    },
    {
     "role": "Nebius — Field Network Engineer",
@@ -11870,6 +12056,6 @@
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-12-10 — Easy Apply and general Apply under the same gates. 11 roles staged from the latest batch, applies start one at a time.",
-  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 171 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
+  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 176 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
