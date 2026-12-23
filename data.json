@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-22 22:29 ET",
+ "generated_at_et": "2026-12-23 11:35 ET",
  "summary": {
-  "total_submitted_ledger": 2137,
-  "today_submitted": 74,
+  "total_submitted_ledger": 2149,
+  "today_submitted": 12,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
-  "pipeline_owned": 238,
+  "pipeline_owned": 248,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
-  "closed": 219,
-  "registry_rows": 1236
+  "closed": 221,
+  "registry_rows": 1248
  },
  "daily": [
   {
@@ -662,19 +662,23 @@
   {
    "date": "2026-12-22",
    "count": 74
+  },
+  {
+   "date": "2026-12-23",
+   "count": 12
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2137,
-  "total_staged_lines": 1338,
+  "total_submitted": 2149,
+  "total_staged_lines": 1343,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
     "submitted": 216,
-    "today_submitted": 17,
+    "today_submitted": 0,
     "staged": 88
    },
    {
@@ -688,7 +692,7 @@
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
     "submitted": 188,
-    "today_submitted": 20,
+    "today_submitted": 0,
     "staged": 56
    },
    {
@@ -737,7 +741,7 @@
     "key": "feed_j",
     "label": "Feed J (W2)",
     "submitted": 70,
-    "today_submitted": 15,
+    "today_submitted": 0,
     "staged": 0
    },
    {
@@ -890,9 +894,9 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 285,
-    "today_submitted": 22,
-    "staged": 14
+    "submitted": 297,
+    "today_submitted": 12,
+    "staged": 19
    },
    {
     "key": "unattributed",
@@ -905,521 +909,87 @@
  },
  "today": [
   {
-   "company": "PayIt",
-   "role": "Associate Cloud Engineer | req 8238222003 | source browser-task | date 2026-12-22 | url https://payitgov.com/careers-list?gh_jid=8238222003 | Tailored resume: PayIt_Associate_Cloud_Engineer_sweep20261221_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note com?gh_jid=[phone] / ats: Greenhouse / confirmation: Thank you for applying to PayIt! We've received your application and are excited about your interest in joining our team! If you're selected for an interview, we'll reach out soon. [title parenthetical removed: 'Associate Cloud Engineer",
-   "req": "8238222003",
-   "date": "2026-12-22",
+   "company": "Sonoma State University",
+   "role": "Network Engineer, Analyst III | req 564426 | source browser-task | date 2026-12-23 | url https://employment.sonoma.edu/en-us/job/564426/network-engineer-network-and-communications-analyst-iii-san-francisco-bay-region-network | Tailored resume: Varun_Korlapati_SonomaState_NetworkEngineer.pdf | unheld_skills_added: none | ats: PageUp | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted / Your application has been submitted. | 900",
+   "req": "564426",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Canonical",
-   "role": "Telco Cloud Field Engineer | req 3748266 | source browser-task | date 2026-12-22 | url https://job-boards.greenhouse.io/canonical/jobs/3748266 | Tailored resume: Canonical_Telco_Cloud_Field_Engineer_sweep20261221_1500.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note io / ats: Greenhouse / confirmation: Thank you for applying. [title parenthetical removed: 'Telco Cloud Field Engineer",
-   "req": "3748266",
-   "date": "2026-12-22",
+   "company": "Red Rocks Community College",
+   "role": "Network Administrator | req 493769 | source browser-task | date 2026-12-23 | url https://careers.pageuppeople.com/1234/cw/en-us/job/493769 | Tailored resume: Varun_Korlapati_RedRocksCC_NetworkAdministrator.pdf | unheld_skills_added: none | ats: PageUp | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted / Your application has been submitted. | 900",
+   "req": "493769",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Miller Jones",
-   "role": "Network Engineer | req 9170160 | source browser-task | date 2026-12-22 | url https://www.dice.com/job-detail/de07a2f9-0130-48e0-8930-da2ea7adc6dc | Tailored resume: MillerJones_NetworkEngineerCCNA_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note com / ats: Dice / confirmation: confirmation page Excellent Your application is on its way [title parenthetical removed: 'Network Engineer",
-   "req": "9170160",
-   "date": "2026-12-22",
+   "company": "Cloudflare",
+   "role": "Network Engineer | req 8502280 | source browser-task | date 2026-12-23 | url https://job-boards.greenhouse.io/cloudflare/jobs/8502280 | Tailored resume: Cloudflare_NetworkEngineer_sweep20261223_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying! Your application has been received and we will review it shortly. | 900",
+   "req": "8502280",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "AfterQuery",
-   "role": "Strategic Projects Lead - Cybersecurity | req 5d2505f8 | source browser-task | date 2026-12-22 | url https://jobs.ashbyhq.com/AfterQuery/5d2505f8-f5c5-464e-908d-0c5fbc9d05c2 | Tailored resume: AfterQuery_StrategicProjectsLeadCybersecurity_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note com / ats: Ashby / confirmation: Success Your application was successfully submitted [title parenthetical removed: 'Strategic Projects Lead - Cybersecurity",
-   "req": "5d2505f8",
-   "date": "2026-12-22",
+   "company": "San Diego County Regional Airport Authority",
+   "role": "Network Engineer | req 4505479973 | source browser-task | date 2026-12-23 | url https://www.linkedin.com/jobs/view/4505479973/ | Tailored resume: SanDiegoAirport_NetworkEngineer_sweep20261223_0900.pdf | unheld_skills_added: none | ats: LinkedIn EasyApply | first_response_at: | outcome_stage: no reply | note Confirmation: Application status: Application submitted",
+   "req": "4505479973",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Cologix",
-   "role": "Data Center Technician | req fce771dd | source browser-task | date 2026-12-22 | url https://jobs.lever.co/cologix/fce771dd-d3f3-4a6f-a634-7a27f8ace75a | Tailored resume: Cologix_DataCenterTechnician_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Lever | first_response_at: | outcome_stage: no reply | note co / ats: Lever / confirmation: Application submitted [title parenthetical removed: 'Data Center Technician",
-   "req": "fce771dd",
-   "date": "2026-12-22",
+   "company": "PVT Networks",
+   "role": "Network Engineer | req b77f68ec43cbe757 | source browser-task | date 2026-12-23 | url https://www.indeed.com/jobs?q=Junior+Network+Engineer&l=United+States&vjk=b77f68ec43cbe757 | Tailored resume: PVTNetworks_NetworkEngineer_b77f68ec_phase0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note Thank you for applying. | 900",
+   "req": "b77f68ec43cbe757",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Technology Innovation Partners",
-   "role": "System Administrator | req 4504464290 | source browser-task | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504464290 | Tailored resume: Technology_Innovation_Partners_System_Administrator_4504464290_sweep20261222_0900.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note com[phone] / ats: LinkedIn / confirmation: Your application was sent Application submitted [title parenthetical removed: 'System Administrator",
-   "req": "4504464290",
-   "date": "2026-12-22",
+   "company": "Axxess Networks",
+   "role": "Junior VoIP Network Engineer | req 421f281f24f962d0 | source browser-task | date 2026-12-23 | url https://www.indeed.com/jobs?q=Junior+Network+Engineer&l=United+States&vjk=421f281f24f962d0 | Tailored resume: AxxessNetworks_JuniorVoIPNetworkEngineer_421f281f_phase0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been submitted! Thank you for applying. | 900",
+   "req": "421f281f24f962d0",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Cite Technology Solutions",
-   "role": "IT Support and Systems Specialist | req 4505195896 | source browser-task | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505195896 | Tailored resume: Cite_Technology_Solutions_IT_Support_Systems_Specialist_4505195896_sweep20261222_0900.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note com[phone] / ats: LinkedIn / confirmation: Application status Application submitted [title parenthetical removed: 'IT Support and Systems Specialist",
-   "req": "4505195896",
-   "date": "2026-12-22",
+   "company": "Northwest Open Access Network",
+   "role": "Field Engineer I | req bb7ecb07983e643a | source browser-task | date 2026-12-23 | url https://www.indeed.com/jobs?q=Junior+Network+Engineer&l=United+States&vjk=bb7ecb07983e643a | Tailored resume: NorthwestOpenAccessNetwork_FieldEngineerI_bb7ecb07_phase0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been submitted! Thank you for applying. | 900",
+   "req": "bb7ecb07983e643a",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "IPC Systems",
-   "role": "Onsite Support Technician | req 4505197917 | source browser-task | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505197917 | Tailored resume: IPC_Systems_Onsite_Support_Technician_4505197917_sweep20261222_0900.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note com[phone] / ats: LinkedIn / confirmation: Your application was sent Application submitted [title parenthetical removed: 'Onsite Support Technician",
-   "req": "4505197917",
-   "date": "2026-12-22",
+   "company": "New Hope Community",
+   "role": "Junior Network Administrator | req a02bb0df84b8f671 | source browser-task | date 2026-12-23 | url https://www.indeed.com/jobs?q=Junior+Network+Engineer&l=United+States&vjk=a02bb0df84b8f671 | Tailored resume: NewHopeCommunity_JuniorNetworkAdministrator_a02bb0df_phase0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been submitted! Thank you for applying. | 900",
+   "req": "a02bb0df84b8f671",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Doyensec",
-   "role": "Application Security Engineer | req X4YV93 | source browser-task | date 2026-12-22 | url https://www.careers-page.com/doyensec-llc/job/X4YV93 | Tailored resume: Doyensec_Application_Security_Engineer_sweep20261222_0900.pdf | unheld_skills_added: none | ats: CareersPage | first_response_at: | outcome_stage: no reply | note com / ats: CareersPage / confirmation: Thank you for your application Your application was successfully submitted [title parenthetical removed: 'Application Security Engineer",
-   "req": "X4YV93",
-   "date": "2026-12-22",
+   "company": "Secured Cyber Services",
+   "role": "Network Engineer | req f8475c6f4ab60a44 | source browser-task | date 2026-12-23 | url https://www.indeed.com/jobs?q=Junior+Network+Engineer&l=United+States&vjk=f8475c6f4ab60a44 | Tailored resume: SecuredCyberServices_NetworkEngineer_f8475c6f_phase0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been submitted! Thank you for applying. | 900",
+   "req": "f8475c6f4ab60a44",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Florida Association of Court Clerks",
-   "role": "Systems and Network Engineer | req 9201614563818_3 | source browser-task | date 2026-12-22 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=40fd50b3-f31a-4b7b-8d33-2d6fc682e071 | Tailored resume: FloridaCourtClerks_SystemsNetworkEngineer_sweep20261222_0900.pdf | unheld_skills_added: none | ats: ADP | first_response_at: | outcome_stage: no reply | note html?cid=40fd50b3-f31a-4b7b-8d33-2d6fc682e071 / ats: ADP / confirmation: Thank You We have received your application confirmation page [title parenthetical removed: 'Systems and Network Engineer",
-   "req": "9201614563818_3",
-   "date": "2026-12-22",
+   "company": "Boise State University",
+   "role": "Network Engineer 1 | req 500052 | source browser-task | date 2026-12-23 | url https://jobs.boisestate.edu/jobs/network-engineer-1-boise-idaho-united-states | Tailored resume: BoiseState_NetworkEngineer1_sweep20261223_0900.pdf | unheld_skills_added: none | ats: PageUp | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted / Your application has been submitted. | 900",
+   "req": "500052",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Contineum Therapeutics",
-   "role": "IT Systems Administrator | req 4504827910 | source browser-task | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504827910 | Tailored resume: Contineum_Therapeutics_IT_Systems_Administrator_4504827910_sweep20261222_0900.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note com[phone] / ats: LinkedIn / confirmation: Your application was sent Application submitted [title parenthetical removed: 'IT Systems Administrator",
-   "req": "4504827910",
-   "date": "2026-12-22",
+   "company": "Dexian LLC",
+   "role": "Network Engineer II | req 42d18ce0-d617-4eca-a912-056661f9aff9 | source browser-task | date 2026-12-23 | url https://www.dice.com/job-detail/42d18ce0-d617-4eca-a912-056661f9aff9 | Tailored resume: Dexian_NetworkEngineerII_42d18ce0_phase0900.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: Excellent! Your application is on its way! Thank you for applying. | 900",
+   "req": "42d18ce0-d617-4eca-a912-056661f9aff9",
+   "date": "2026-12-23",
    "email_confirmed": false
   },
   {
-   "company": "Magnific",
-   "role": "RevOps Systems Administrator | req 8578569 | source browser-task | date 2026-12-22 | url https://jobs.magnific.com/jobs/8578569-revops-systems-administrator | Tailored resume: Magnific_RevOps_Systems_Administrator_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Magnific | first_response_at: | outcome_stage: no reply | note com / ats: Magnific / confirmation: application received Thanks for applying [title parenthetical removed: 'RevOps Systems Administrator",
-   "req": "8578569",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Arizona Priority Care",
-   "role": "Tech Support Specialist II | req 4504092117 | source browser-task | date 2026-12-22 | url https://azprioritycare.com/job/tech-support-specialist-ii/ | Tailored resume: Arizona_Priority_Care_Tech_Support_Specialist_II_4504092117_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Email | first_response_at: | outcome_stage: no reply | note com / ats: Email / confirmation: application submitted Message sent confirmation page [title parenthetical removed: 'Tech Support Specialist II",
-   "req": "4504092117",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "State of Ohio",
-   "role": "Information Technologist 1 | req 20022417 | source browser-task | date 2026-12-22 | url https://stateofohio.csod.com/ux/ats/careersite/1/home/requisition/3243?c=stateofohio | Tailored resume: State_of_Ohio_Information_Technologist_1_20022417_4504095428_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Cornerstone | first_response_at: | outcome_stage: no reply | note com?c=stateofohio / ats: Cornerstone / confirmation: Thank You successfully applied confirmation page application submitted [title parenthetical removed: 'Information Technologist 1",
-   "req": "20022417",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "EOS IT Solutions",
-   "role": "Network Operations Technician Tier 1 | req 8913023002 | source browser-task | date 2026-12-22 | url https://eosits.com/about/careers/?gh_jid=8913023002 | Tailored resume: EOS_IT_Solutions_Network_Operations_Technician_Tier_1_4504454446_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note com?gh_jid=[phone] / ats: Greenhouse / confirmation: Thank you for applying application submitted [title parenthetical removed: 'Network Operations Technician Tier 1",
-   "req": "8913023002",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Mercer Advisors",
-   "role": "Service Desk Analyst | req 5501675008 | source browser-task | date 2026-12-22 | url https://job-boards.greenhouse.io/merceradvisors/jobs/5501675008 | Tailored resume: MercerAdvisors_ServiceDeskAnalyst_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note io[phone] / ats: Greenhouse / confirmation: Thank you for applying application submitted [title parenthetical removed: 'Service Desk Analyst",
-   "req": "5501675008",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Factory",
-   "role": "IT Engineer | req 6af9d125 | source browser-task | date 2026-12-22 | url https://jobs.ashbyhq.com/factory/6af9d125-d9cd-4539-b75e-1090813d2e99/application | Tailored resume: Factory_ITEngineer_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note com / ats: Ashby / confirmation: Success Your application was successfully submitted [title parenthetical removed: 'IT Engineer",
-   "req": "6af9d125",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Lyra Technology Group",
-   "role": "MSP Onsite Support Engineer | req 5492090008 | source browser-task | date 2026-12-22 | url https://job-boards.greenhouse.io/lyratechgroup/jobs/5492090008 | Tailored resume: LyraTechnologyGroup_MSPOnsiteSupportEngineerL2_sweep20261222_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note io[phone] / ats: Greenhouse / confirmation: Thank you for your application application submitted [title parenthetical removed: 'MSP Onsite Support Engineer",
-   "req": "5492090008",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Spectrum Healthcare Partners",
-   "role": "Infrastructure Administrator I | req 4505136685 | source browser-task | date 2026-12-22 | url https://spectrummanagementservicescompany.applytojob.com/apply/hu0UWqabhk/Infrastructure-Adminstrator-I?source=LILI | Tailored resume: Spectrum_Healthcare_Partners_Infrastructure_Adminstrator_I_4505136685_sweep20261222_0900.pdf | unheld_skills_added: none | ats: JazzHR | first_response_at: | outcome_stage: no reply | note com?source=LILI / ats: JazzHR / confirmation: Your application has been received [title parenthetical removed: 'Infrastructure Administrator I",
-   "req": "4505136685",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Southwestern Community College",
-   "role": "PC and Network Support Technician | req 213990 | source browser-task | date 2026-12-22 | url https://southwesterncc.exacthire.com/apply?section=1&jobs=[213990 | Tailored resume: SouthwesternCC_PCNetworkSupportTechnician_sweep20261222_0900.pdf | unheld_skills_added: none | ats: ExactHire | first_response_at: | outcome_stage: no reply | note com?section=1&jobs=[213990]&count=1&thankYou=1 / ats: ExactHire / confirmation: Application Complete Thank you for applying [title parenthetical removed: 'PC and Network Support Technician",
-   "req": "213990",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Janus Henderson",
-   "role": "IT Service Desk Specialist | req 1454325800 | source browser-task | date 2026-12-22 | url https://jobs.janushenderson.com/job/Denver-IT-Service-Desk-Specialist-CO-80206/1454325800/ | Tailored resume: JanusHenderson_ITServiceDeskSpecialist_sweep20261222_0900.pdf | unheld_skills_added: none | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note com[zip]/[phone]/ / ats: SuccessFactors / confirmation: Successfully Applied Your application has been sent Thank you [title parenthetical removed: 'IT Service Desk Specialist",
-   "req": "1454325800",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "University of Michigan",
-   "role": "Desktop Support Specialist Associate | req 287128 | source browser-task | date 2026-12-22 | url https://careers.umich.edu/job_detail/287128/desktop-support-specialist-associate | Tailored resume: VarunKorlapati_UMich287128.pdf | unheld_skills_added: none | ats: PeopleSoft | first_response_at: | outcome_stage: no reply | note edu / ats: PeopleSoft / confirmation: You have successfully submitted your job application [title parenthetical removed: 'Desktop Support Specialist Associate",
-   "req": "287128",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Giga",
-   "role": "Security Engineer | req b5a48fee-24dd-4123-a216-da63a196e6e1 | job_id 1c746abe62643783 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.ashbyhq.com/gigaml/b5a48fee-24dd-4123-a216-da63a196e6e1 | Tailored resume: Giga_Security_Engineer_b5a48fee_sweep20261222_1200.pdf | unheld_skills_added: Application security, API security, Vulnerability scanning, Dependency auditing, Secrets management, Detection automation, Prompt injection, Audit logging, RBAC, Permissions models, Django, FastAPI, TypeScript, Node.js, AWS, Kubernetes | variant: security-led | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: Success submitted | sweep20261222_1200",
-   "req": "b5a48fee-24dd-4123-a216-da63a196e6e1",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Formlabs",
-   "role": "Cybersecurity Engineer | req 8509041 | job_id 924bbc17737b3887 | source feed_a_applynxt | date 2026-12-22 | url https://careers.formlabs.com/job/8509041/apply?gh_jid=8509041 | Tailored resume: Formlabs_Cybersecurity_Engineer_8509041_sweep20261222_1200.pdf | unheld_skills_added: EDR, Email and SaaS security, SIEM, Detection writing, Threat hunting, Cloud security posture, AWS, Google Cloud, SSO, MFA, Privileged access, Access reviews, Vulnerability management, Third-party risk, SOC 2, ISO [zip], Customer security questionnaires, PowerShell | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: confirmation received",
-   "req": "8509041",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Vercel",
-   "role": "GRC Analyst | req 6102654004 | job_id 1a4d5dd89a20bd0c | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/vercel/jobs/6102654004 | Tailored resume: Vercel_GRC_Analyst_6102654004_sweep20261222_1200.pdf | unheld_skills_added: SOC 2, ISO [zip], PCI DSS, HIPAA, Internal controls, Audit lifecycle, Compliance training, Controls maturity, AI vendor risk assessment, Third-party risk, Treatment plans, Remediation tracking, Evidence automation, Customer security questionnaires, SDLC security controls, AI-assisted tooling | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
-   "req": "6102654004",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "1Password",
-   "role": "Security Engineer, Threat Intelligence | req 7b906b85-554c-4fbd-9d53-371e21aa882e | job_id 2a6d8b2751c1af73 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e | Tailored resume: 1Password_Security_Engineer_Threat_Intelligence_7b906b85_sweep20261222_1200.pdf | unheld_skills_added: Threat intelligence, Attacker TTPs, MITRE ATT&CK, IOC analysis, Threat briefs, Threat hunting, Detection engineering, SIEM, SOAR, Threat intelligence platforms, APIs, SQL | variant: security-led | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
-   "req": "7b906b85-554c-4fbd-9d53-371e21aa882e",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Reltio",
-   "role": "GRC Analyst | req 6232695004 | job_id 11e8b7f517b8aa98 | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/reltio/jobs/6232695004 | Tailored resume: Reltio_GRC_Analyst_6232695004_sweep20261222_1200.pdf | unheld_skills_added: SOC 1, SOC 2, ISO [zip], HITRUST CSF, GDPR, Privacy frameworks, Vendor risk lifecycle, Security questionnaires, Customer AI questionnaires, Trust centers, AI governance, AI risk assessments, Jira, Confluence | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
-   "req": "6232695004",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "PlanSource",
-   "role": "GRC Analyst | req 4532444009 | job_id fae0d26cd16411dc | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/plansource/jobs/4532444009 | Tailored resume: PlanSource_GRC_Analyst_4532444009_sweep20261222_1200.pdf | unheld_skills_added: NIST CSF, ISO [zip], SOC 2, HIPAA, CCPA, Internal controls, Audit lifecycle, Compliance training, Vendor risk assessment, SOC report review, Risk register, Business impact analysis, Third-party risk, Security awareness training, Phishing simulations, AWS | variant: security-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
-   "req": "4532444009",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "EOS IT Solutions",
-   "role": "Network Engineer Tier 2 | req 8969924002 | job_id 3f0412e3aa0212d9 | source feed_a_applynxt | date 2026-12-22 | url https://eosits.com/about/careers?gh_jid=8969924002 | Tailored resume: EOS_IT_Solutions_Network_Engineer_Tier_2_8969924002_sweep20261222_1200.pdf | unheld_skills_added: Data center deployment, POP deployment, Office infrastructure deployment, Equipment handling, Rack and stack, Lifecycle management, Site surveys, Cutover support | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
-   "req": "8969924002",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Mindray North America",
-   "role": "Network Support Engineer I | req 4737942 | job_id e1e7cab02d962d59 | source feed_a_applynxt | date 2026-12-22 | url https://recruiting.paylocity.com/recruiting/jobs/details/4737942/mindray-north-america/se0328-network-support-engineer-i | Tailored resume: Mindray_Network_Support_Engineer_I_4737942_sweep20261222_1200.pdf | unheld_skills_added: Aruba switching, Multicast, Field customer support, Case management, Medical device networking, Spanning Tree Protocol | variant: ops-led | ats: Paylocity | first_response_at: | outcome_stage: no reply | note confirmation: submitted",
-   "req": "4737942",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Logically",
-   "role": "Security Implementation Technician | req 258 | job_id 4ef174a7163138b1 | source feed_a_applynxt | date 2026-12-22 | url https://mylogically.bamboohr.com/careers/258 | Tailored resume: Logically_Security_Implementation_Technician_258_sweep20261222_1200.pdf | unheld_skills_added: Firewall configurations, Endpoint security, SentinelOne, Huntress, SIEM integration, Linux log collectors, Security standards, SIEM | variant: security-led | ats: BambooHR | first_response_at: | outcome_stage: no reply | note confirmation: submitted successfully",
-   "req": "258",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "NET2ASPIRE",
-   "role": "Datacenter Technician - Entry Level | req fe193cf5-c44f-42fc-8b54-8e9026e556a2 | job_id 00a267fa4ed46285 | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/fe193cf5-c44f-42fc-8b54-8e9026e556a2 | Tailored resume: NET2ASPIRE_Datacenter_Technician_sweep20261222_1500.pdf | unheld_skills_added: Server hardware, Rack installation, Component replacement, Preventive maintenance, Hardware inventory, Storage systems, RAM replacement, CPU replacement, Hard drive replacement, Power supply replacement, Patch panels, Cooling systems | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice confirmation \"Hooray! Your application is on its way!\"; tailored resume replaced profile resume; $28 W2 | sweep20261222_1500",
-   "req": "fe193cf5-c44f-42fc-8b54-8e9026e556a2",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Repli Gen AI",
-   "role": "Low Voltage Network Field Technician | req a1e034fa-06eb-440c-aa4d-57d3c7ae92fd | job_id 56226f34f39bcf4e | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/a1e034fa-06eb-440c-aa4d-57d3c7ae92fd | Tailored resume: Repli_Gen_AI_Low_Voltage_Network_Field_Technician_sweep20261222_1500.pdf | unheld_skills_added: Low voltage systems, Genetec Security Center, IP video cameras, Valcom IP public address, DMP systems, Cat6e cabling, Fiber patching, Site surveys, Aruba wireless controllers, Cisco VoIP, CUCM, Bill of materials, UPS installation, Asset workbooks | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice confirmation; tailored resume uploaded; no W2 field on form / no contrary claim; $40 W2-option | sweep20261222_1500",
-   "req": "a1e034fa-06eb-440c-aa4d-57d3c7ae92fd",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "TEKsystems",
-   "role": "Systems Administrator | req 386584b6-4d30-48e2-af62-47e40c195163 | job_id a61e6d3c065e156c | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/386584b6-4d30-48e2-af62-47e40c195163 | Tailored resume: TEKsystems_Systems_Administrator_sweep20261222_1500.pdf | unheld_skills_added: Windows Server, Active Directory, Group Policy, Ubuntu, Debian Linux, VMware vSphere, Proxmox VE, Backup administration, Patch management, PowerShell, Bash, Okta administration | variant: ops-led | ats: Appcast | first_response_at: | outcome_stage: no reply | note confirmation: Appcast \"Thank you for submitting!\"; $50 W2 | sweep20261222_1500",
-   "req": "386584b6-4d30-48e2-af62-47e40c195163",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Ceribell",
-   "role": "Solutions Engineer | req 6268748004 | job_id d7c6d769b9070dc6 | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/ceribell/jobs/6268748004 | Tailored resume: Ceribell_SolutionsEngineer_sweep20261222_1500.pdf | unheld_skills_added: Pre-sales support, Post-sales support, Customer advocacy, Workflow integration, EMR orders integration, Proof-of-Concept, Vendor intake, Hospital implementation, HIPAA, FDA, SOC2, HITRUST, FedRAMP, Regulatory frameworks | variant: ops-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: Greenhouse Thank you for applying | sweep20261222_1500",
-   "req": "6268748004",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "ICP Group",
-   "role": "Cloud Infrastructure Systems Engineer | req Gd0l6Zcayy | job_id 259213a3cfdf2537 | source feed_a_applynxt | date 2026-12-22 | url https://icpgroup.applytojob.com/apply/gd0l6zcayy/cloud-infrastructure-systems-engineer | Tailored resume: ICPGroup_CloudInfrastructureSystemsEngineer_sweep20261222_1500.pdf | unheld_skills_added: Cloud infrastructure, Cloud-based solutions, Application servers, DevOps, Configuration management, Test-driven development, Release management, Risk applications, Service strategy, Vendor support, In-person support, Cross-functional influence | variant: cloud-led | ats: JazzHR | first_response_at: | outcome_stage: no reply | note confirmation: application received; captcha cleared 1st attempt | sweep20261222_1500",
-   "req": "Gd0l6Zcayy",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "nCino",
-   "role": "Cloud Operations Engineer | req 4560541009 | job_id 73bada8783eaba2a | source feed_a_applynxt | date 2026-12-22 | url https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009 | Tailored resume: nCino_Cloud_Operations_Engineer_sweep20261222_1500.pdf | unheld_skills_added: AWS EC2, AWS RDS, AWS Lambda, AWS CloudFormation, Amazon Route 53, AWS IAM Policies, Amazon S3, AWS CDK, AWS GuardDuty, AWS Security Hub, AWS KMS, AWS WAF, Bash, Disaster recovery procedures | variant: cloud-led | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation: Greenhouse received | sweep20261222_1500",
-   "req": "4560541009",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "McLeod Health",
-   "role": "Cybersecurity Engineer I | req [zip] | job_id 314d6a7d73b9d7ca | source feed_a_applynxt | date 2026-12-22 | url https://erym.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/29311 | Tailored resume: McLeodHealth_CybersecurityEngineerI_sweep20261222_1500.pdf | unheld_skills_added: Threat monitoring, Security tools, Security platforms, Enterprise security practices, Healthcare information security, Patient data protection, Healthcare compliance, Security event triage, Vulnerability awareness, Configuration hardening | variant: security-led | ats: Oracle | first_response_at: | outcome_stage: no reply | note confirmation: Oracle Under Consideration 12 | sweep20261222_1500",
-   "req": "29311",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Manatt's",
-   "role": "Cybersecurity Analyst | req 1022640 | job_id 0c7a814a3a0345e0 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.ourcareerpages.com/job/1022640 | Tailored resume: Manatts_Cybersecurity_Analyst_sweep20261222_1500.pdf | unheld_skills_added: SIEM systems, EDR, Vulnerability scanning, Endpoint protection, Email security, Antivirus software, Windows operating systems, Patch management, NIST Cybersecurity Framework, AI governance, Security awareness training, Simulated phishing exercises | variant: security-led | ats: OurCareerPages | first_response_at: | outcome_stage: no reply | note confirmation: submitted successfully; DL placeholder accepted; ref Gopi Y | sweep20261222_1500",
-   "req": "1022640",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Optimum",
-   "role": "Security Operations Engineer | req [zip] | job_id 4a75ba5d072b3597 | source feed_a_applynxt | date 2026-12-22 | url https://optimumcareers.com/job/bethpage-security-operations-engineer-ny-11714/1454443300 | Tailored resume: Optimum_Security_Operations_Engineer_sweep20261222_1500.pdf | unheld_skills_added: WAF operations, DDoS protection, SASE, PKI, HSM, Certificate lifecycle management, Security log pipelines, SIEM platforms, PCI audit evidence, SOX control testing, Disaster recovery planning, PowerShell, Bash | variant: security-led | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation: Applied Dec 22 2026, My Applications verified; URL id [phone] | sweep20261222_1500",
-   "req": "12830",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "CFM",
-   "role": "Production Support Analyst | req 1382083255 | job_id a4feaf62d109a3c0 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.cfm.com/job/new-york-production-support-analyst-ny-10001/1382083255 | Tailored resume: CFM_ProductionSupportAnalyst_sweep20261222_1500.pdf | unheld_skills_added: Night batch monitoring, Job scheduling, Data deliveries, Job reruns, Referential Data support, IT Risk support, IT Analytics support, ITIL practices, Problem management, Event management, Known-error base, Shell scripting, SQL data checks, Financial markets | variant: ops-led | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation: application sent; req also cited 1530 in roster | sweep20261222_1500",
-   "req": "1382083255",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Sligo Software Solutions",
-   "role": "Windows Systems Administrator Level II | req 864483bb-17f8-4a94-b332-0c90019f5941 | job_id 1a1859e16c3b36b5 | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/864483bb-17f8-4a94-b332-0c90019f5941 | Tailored resume: Sligo_Windows_Systems_Administrator_Level_II_sweep20261222_1700.pdf | unheld_skills_added: Windows Server, Active Directory, Windows Admin Center, Hyper-V, VMware vSphere, MECM, CIS Benchmarks, Microsoft Security Baselines, BitLocker encryption, Vulnerability remediation, PowerShell, Disaster recovery testing | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Huzzah! Your application is on its way!\" | sweep20261222_1700",
-   "req": "864483bb-17f8-4a94-b332-0c90019f5941",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Siri Infosolutions",
-   "role": "Network Engineer L2 | req cb1be208-4b5d-4090-8c66-842730819e9b | job_id 0ecd6c5568ad455e | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/cb1be208-4b5d-4090-8c66-842730819e9b | Tailored resume: Siri_Network_Engineer_L2_sweep20261222_1700.pdf | unheld_skills_added: Junos OS, Juniper SRX firewalls, Juniper EX switching, Juniper routing, Juniper JTAC escalation, VMware VeloCloud SD-WAN, VeloCloud edge provisioning, Overlay troubleshooting, Problem management, ITIL v4 practices, QoS, Network diagrams | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Hooray! Your application is on its way!\" | sweep20261222_1700",
-   "req": "cb1be208-4b5d-4090-8c66-842730819e9b",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "VYSoft Solutions",
-   "role": "Network Security Engineer | req 0f82e70f-bc10-4bcc-9c13-6606e1b519f3 | job_id 1d30642668a23ef7 | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/0f82e70f-bc10-4bcc-9c13-6606e1b519f3 | Tailored resume: VYSoft_Network_Security_Engineer_sweep20261222_1700.pdf | unheld_skills_added: Palo Alto, Check Point, Cisco Firepower, NGFW administration, SSL VPN, IDS, Zero Trust, SASE, Zscaler, Security log analysis, F5 load balancer, Cloud network security, Vulnerability remediation | variant: security-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Hooray!\" | sweep20261222_1700",
-   "req": "0f82e70f-bc10-4bcc-9c13-6606e1b519f3",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Alltech Consulting",
-   "role": "Network Engineer II | req 4445c2d2-585e-4e9f-ad97-72d1dd74774d | job_id 3f75f482be1f9db4 | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/4445c2d2-585e-4e9f-ad97-72d1dd74774d | Tailored resume: Alltech_Network_Engineer_II_sweep20261222_1700.pdf | unheld_skills_added: F5 LTM, VMware NSX Avi, Load balancing, Application delivery, Virtual services, Pool management, Health monitors, Traffic management policies, Application performance, Service availability | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Hooray! You applied to this job!\" | sweep20261222_1700",
-   "req": "4445c2d2-585e-4e9f-ad97-72d1dd74774d",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "TEKsystems",
-   "role": "NOC Analyst | req d4c13f1f-ad2e-40eb-80d3-9cb96bf7b4c2 | job_id 1fcd4d[phone] | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/d4c13f1f-ad2e-40eb-80d3-9cb96bf7b4c2 | Tailored resume: TEKsystems_NOC_Analyst_sweep20261222_1700.pdf | unheld_skills_added: Data center operations, Equipment maintenance, Hardware installation, Continuous improvement, Server administration, Storage management, Storage systems, Server maintenance, Software updates, Security patching, Environmental monitoring, Power systems monitoring | variant: ops-led | ats: Appcast | first_response_at: | outcome_stage: no reply | note confirmation: Appcast \"Thank you for submitting!\"; pay submitted $22 | sweep20261222_1700",
-   "req": "d4c13f1f-ad2e-40eb-80d3-9cb96bf7b4c2",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Javen Technologies",
-   "role": "IT Infrastructure Analyst Support | req e10a4d50-8d87-4ca1-a012-01cdb1bfe68a | job_id de9492925bcebebb | source feed_j_w2 | date 2026-12-22 | url https://www.dice.com/job-detail/e10a4d50-8d87-4ca1-a012-01cdb1bfe68a | Tailored resume: Javen_IT_Infrastructure_Analyst_Desktop_Support_sweep20261222_1700.pdf | unheld_skills_added: Desktop support, Windows PCs, Workstation support, PC deployment, PC migration, PC patching, PC replacement, Site infrastructure support, Printer configuration, HP printers, Zebra printers, Manufacturing printers, Telecom support | variant: ops-led | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice \"Awesome! Your application is on its way!\" | sweep20261222_1700",
-   "req": "e10a4d50-8d87-4ca1-a012-01cdb1bfe68a",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Beth Israel Lahey Health",
-   "role": "Network Engineer | req JR109228 | job_id 8d067644c05a8494 | source feed_a_applynxt | date 2026-12-22 | url https://jobs.bilh.org/jobs/network-engineer-charlestown-ma-jr109228/ | Tailored resume: Beth_Israel_Lahey_Health_Network_Engineer_JR109228_sweep20261222_1700.pdf | unheld_skills_added: Brocade equipment, Metropolitan Ethernet, Multi-homed ISP environment, EIGRP, sFlow, WCCP, DWDM familiarity, Cat 5E and Cat 6 cabling, Patch panels, Fiber optics, Microsoft Visio diagrams, CiscoWorks, Brocade Network Advisor, Intermapper | variant: ops-led | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation: Workday \"Application Submitted / Congratulations! You've successfully submitted your application!\"; fresh Workday account correct email; siblings JR109204 same JD do not apply | sweep20261222_1700",
-   "req": "JR109228",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Voltspan",
-   "role": "Data Center Deployment Engineer GPU Clusters | req 4504490862 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504490862/ | Tailored resume: Voltspan_Data_Center_Deployment_Engineer_GPU_Clusters_linkedin20261222.pdf | unheld_skills_added: GPU cluster deployment, Data center deployment | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application submitted / now\"; email [email] only dropdown option; form prefilled 6yr DC deployment | linkedin20261222",
-   "req": "4504490862",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Venteon",
-   "role": "IT Network Engineer | req 4504110322 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504110322/ | Tailored resume: Venteon_IT_Network_Engineer_linkedin20261222.pdf | unheld_skills_added: Network engineering | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"You applied on company site 12 / Submitted resume\"; sponsorship now-or-future Yes | linkedin20261222",
-   "req": "4504110322",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Ledgent Technology",
-   "role": "NOC Systems Engineer | req 4504475290 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504475290/ | Tailored resume: Ledgent_NOC_Systems_Engineer_linkedin20261222.pdf | unheld_skills_added: NOC operations | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"You applied on company site 12 / Submitted resume\"; 2nd Shift; no screening questions | linkedin20261222",
-   "req": "4504475290",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Winter Services",
-   "role": "System Administrator I | req 4503531558 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4503531558/ | Tailored resume: Winter_Services_System_Administrator_I_linkedin20261222.pdf | unheld_skills_added: Windows administration, Active Directory | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application status / Application submitted / now\"; salary $80,000; Milwaukee on-site relocate Yes | linkedin20261222",
-   "req": "4503531558",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "First Rate Inc",
-   "role": "System Administrator I | req 4745073 | source linkedin_general_apply | date 2026-12-22 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745073?source=LinkedIn | Tailored resume: FirstRateInc_SystemAdministratorI_linkedin20261222.pdf | unheld_skills_added: System administration | ats: Paylocity | first_response_at: | outcome_stage: no reply | note confirmation: Paylocity \"Your application has been received! Thank you for applying.\"; Arlington TX; guest form no account offered | linkedin20261222",
-   "req": "4745073",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Planned Parenthood of Illinois",
-   "role": "IT Support Specialist | req dee9d5ac-19a8-45c3-aae5-10ed6c2f3106 | source linkedin_general_apply | date 2026-12-22 | url https://jobs.lever.co/ppil/dee9d5ac-19a8-45c3-aae5-10ed6c2f3106 | Tailored resume: PlannedParenthoodofIllinois_ITSupportSpecialist_linkedin20261222.pdf | unheld_skills_added: IT support, Windows 11 support | ats: Lever | first_response_at: | outcome_stage: no reply | note confirmation: Lever \"Application submitted!\"; Chicago hybrid; hCaptcha cleared one attempt | linkedin20261222",
-   "req": "dee9d5ac-19a8-45c3-aae5-10ed6c2f3106",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Turner Construction",
-   "role": "IS Services and Support Engineer | req 719 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504067570/ | Tailored resume: TurnerConstruction_ISServicesSupportEngineer_linkedin20261222.pdf | unheld_skills_added: IS services support | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation: submitted per browser report Dec 22 LinkedIn pass; account created; req 719 | linkedin20261222",
-   "req": "719",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "23XI Racing",
-   "role": "Trackside IT Technician | req 1132 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505459680/ | Tailored resume: 23XIRacing_TracksideITTechnician_linkedin20261222.pdf | unheld_skills_added: Trackside IT support, Motorola radios, IP intercom | ats: ADP | first_response_at: | outcome_stage: no reply | note confirmation: submitted per browser report Dec 22 LinkedIn pass; ADP req 1132; salary $80,000 | linkedin20261222",
-   "req": "1132",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Piper Companies",
-   "role": "Data Center Technician | req 4504497967 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504497967/ | Tailored resume: PiperCompanies_DataCenterTechnician_Atlanta_linkedin20261222.pdf | unheld_skills_added: Data center deployment | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application submitted",
-   "req": "4504497967",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "ByteDance",
-   "role": "Network Engineer Optical Transport | req 4504424888 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504424888/ | Tailored resume: ByteDance_NetworkEngineerOpticalTransport_Seattle_linkedin20261222.pdf | unheld_skills_added: Optical transport networking | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application submitted",
-   "req": "4504424888",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "ByteDance",
-   "role": "Network Engineer Optical Transport | req 4504430604 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504430604/ | Tailored resume: ByteDance_NetworkEngineerOpticalTransport_SanJose_linkedin20261222.pdf | unheld_skills_added: Optical transport networking | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Application submitted",
-   "req": "4504430604",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "RAZOR",
-   "role": "Junior Systems Engineer DevOps | req 4504471868 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504471868/ | Tailored resume: RAZOR_JuniorSystemsEngineerDevOps_linkedin20261222.pdf | unheld_skills_added: DevOps, systems engineering | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Applied now / Application submitted now\"; 7yr US history No, US bachelor-or-higher Yes, US citizen No; linkedin20261222 | linkedin20261222",
-   "req": "4504471868",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Universal Orlando",
-   "role": "Engineer I Information Systems | req 670560 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505478647/ | Tailored resume: UniversalOrlando_EngineerI_linkedin20261222.pdf | unheld_skills_added: Information systems engineering | ats: PageUp | first_response_at: | outcome_stage: no reply | note confirmation: PageUp \"Application Submitted\"; Application ID 3332747; Orlando FL; linkedin20261222 | linkedin20261222",
-   "req": "670560",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Boyd Gaming",
-   "role": "IT Field Engineer II | req 4505416493 | source linkedin_easy_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505416493/ | Tailored resume: BoydGaming_ITFieldEngineerII_linkedin20261222.pdf | unheld_skills_added: IT field support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation: LinkedIn \"Your application was sent to Boyd Gaming! Application submitted",
-   "req": "4505416493",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "NYSIF",
-   "role": "IT Specialist 2 | req 231165 | source linkedin_general_apply | date 2026-12-22 | url https://statejobsny.com/public/vacancyDetailsView.cfm?id=231165 | Tailored resume: NYSIF_ITSpecialist2_linkedin20261222.pdf | unheld_skills_added: IT specialist | ats: StateJobsNY email | first_response_at: | outcome_stage: no reply | note confirmation: Gmail \"Message sent\" verified in Sent Dec 22 6:44 PM ET to [email], Vacancy ID 231165; Albany NY; no-sponsorship posting applied anyway; linkedin20261222 | linkedin20261222",
-   "req": "231165",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "JFK International Air Terminal",
-   "role": "IT Desktop Support Analyst | req 4504089584 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504089584/ | Tailored resume: JFKInternationalAirTerminal_ITDesktopSupportAnalyst_linkedin20261222.pdf | unheld_skills_added: Desktop support | ats: JazzHR | first_response_at: | outcome_stage: no reply | note confirmation: JazzHR \"Your application has been received\"; Jamaica NY; linkedin20261222 | linkedin20261222",
-   "req": "4504089584",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "ESET North America",
-   "role": "Security Monitoring Analyst | req 4504604639 | source LinkedIn Easy Apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504604639/ | Tailored resume: ESET_SecurityMonitoringAnalyst_linkedin20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note San Diego remote; Application submitted now confirmation | linkedin20261222",
-   "req": "4504604639",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "MidFirst Bank",
-   "role": "Server Administrator | req SERVE005604 | source LinkedIn / UltiPro official | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505470531/ | Tailored resume: MidFirstBank_ServerAdministrator_linkedin20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: UltiPro | first_response_at: | outcome_stage: no reply | note Application ID cb19fa8a-c63e-4cc7-b43f-8d5b68f05b84 confirmed | linkedin20261222",
-   "req": "SERVE005604",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Milestone Advisors",
-   "role": "Level 2 IT Engineer | req 4504414387 | source LinkedIn Easy Apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504414387/ | Tailored resume: Milestone_Level2ITEngineer_linkedin20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Application submitted now confirmation | linkedin20261222",
-   "req": "4504414387",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Depot Connect International",
-   "role": "IT Field Services & Helpdesk Technician | req 4505422595 | source LinkedIn | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505422595/ | Tailored resume: DepotConnect_ITFieldTechnician_linkedin20261222.pdf | unheld_skills_added: none | ats: ClearCompany | first_response_at: | outcome_stage: no reply | note Confirmed Thank you for applying; ADP WOTC opt-out completed | linkedin20261222",
-   "req": "4505422595",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "IntelliTask LLC",
-   "role": "Senior Network Engineer | req 573da0ec-3d38-4aab-81ee-2ef69f661fa1 | job_id f393b10e9325d5bd | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/573da0ec-3d38-4aab-81ee-2ef69f661fa1 | Tailored resume: IntelliTask_SrNetworkEngineer_573da0ec_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
-   "req": "573da0ec-3d38-4aab-81ee-2ef69f661fa1",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "iPeople Infosystems LLC",
-   "role": "SASE Network Security Engineer | req 838f45a8-5e5a-4a6d-9f05-26db43dce9a3 | job_id 1c1e225cb55f0163 | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/838f45a8-5e5a-4a6d-9f05-26db43dce9a3 | Tailored resume: iPeople_SASENetworkSecurityEngineer_838f45a8_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
-   "req": "838f45a8-5e5a-4a6d-9f05-26db43dce9a3",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "TEKsystems c Allegis Group",
-   "role": "Infrastructure Delivery Technician | req 9c8f8122-b710-400d-9fff-da2bead9754a | job_id 6fa7539a9f3cccdc | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/9c8f8122-b710-400d-9fff-da2bead9754a | Tailored resume: TEKsystems_InfrastructureDeliveryTechnician_9c8f8122_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
-   "req": "9c8f8122-b710-400d-9fff-da2bead9754a",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "TEKsystems c Allegis Group",
-   "role": "System Engineer | req 66b8b11c-b0ab-419d-b3e8-166f04dace28 | job_id 585f9c59b09fef8f | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/66b8b11c-b0ab-419d-b3e8-166f04dace28 | Tailored resume: TEKsystems_SystemEngineer_66b8b11c_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
-   "req": "66b8b11c-b0ab-419d-b3e8-166f04dace28",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "ResolveTech Solutions Inc.",
-   "role": "Tricentis Platform Engineer | req b23b0b79-8396-4b8a-b130-6b4c6e7af534 | job_id 8dd801089d00ad21 | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/b23b0b79-8396-4b8a-b130-6b4c6e7af534 | Tailored resume: ResolveTech_TricentisPlatformEngineer_b23b0b79_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
-   "req": "b23b0b79-8396-4b8a-b130-6b4c6e7af534",
-   "date": "2026-12-22",
-   "email_confirmed": false
-  },
-  {
-   "company": "Della Infotech",
-   "role": "PowerShell / Infrastructure Developer | req 31207c77-51c8-40cb-b7bc-4365daad7505 | job_id 53160e6437838acb | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/31207c77-51c8-40cb-b7bc-4365daad7505 | Tailored resume: DellaInfotech_PowerShellInfrastructureDeveloper_31207c77_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
-   "req": "31207c77-51c8-40cb-b7bc-4365daad7505",
-   "date": "2026-12-22",
+   "company": "Community First Credit Union",
+   "role": "Network Specialist | req NETWO002669 | source browser-task | date 2026-12-23 | url https://recruiting2.ultipro.com/com1080comcu/JobBoard/3838f9c4-a309-44e7-9d2e-39e566e4665f/OpportunityApply?opportunityId=29ba6c0c-4433-4b05-8b2d-af93cff7174f | Tailored resume: CommunityFirstCreditUnion_NetworkSpecialist_NETWO002669_phase0900.pdf | unheld_skills_added: none | ats: Ultipro | first_response_at: | outcome_stage: no reply | note Thank you for applying. | 900",
+   "req": "NETWO002669",
+   "date": "2026-12-23",
    "email_confirmed": false
   }
  ],
@@ -1508,15 +1078,6 @@
  },
  "queue": {
   "human_gate": [
-   {
-    "role": "City of Charlotte — Network Technician",
-    "req": "JR105087",
-    "parked": "2026-12-19",
-    "deadline": "2026-12-22",
-    "deadline_passed": false,
-    "blocker": "vault_email_typo",
-    "link": ""
-   },
    {
     "role": "Thomson Reuters — Security Operations Analyst",
     "req": "JREQ204391 (Workday)",
@@ -6133,6 +5694,15 @@
     "deadline_passed": true,
     "blocker": "JobAps new-user registration blocked on Last 4 Digits of SSN: saved vault login (UserID \"vkorlapati\") rejected \"No Match Found\"; Forgot Password lookup also \"No Match\"…",
     "link": "https://www.jobapscloud.com/CT/newregpages/IDPass.asp?ImportResume="
+   },
+   {
+    "role": "City of Charlotte — Network Technician",
+    "req": "JR105087",
+    "parked": "2026-12-19",
+    "deadline": "2026-12-22",
+    "deadline_passed": true,
+    "blocker": "vault_email_typo",
+    "link": ""
    }
   ],
   "pipeline_owned": [
@@ -6162,6 +5732,96 @@
     "deadline_passed": false,
     "blocker": "Workday site down — employer apply link redirected to community.workday.com (\"Workday is currently unavailable. We are experiencing a service interruption.\"), confirmed…",
     "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
+   },
+   {
+    "role": "Athens Services — IT Help Desk - Support Specialist",
+    "req": "JR106388",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): vault_typo_gmil \\",
+    "link": "https://athensservices.wd1.myworkdayjobs.com/en-us/athens_services/job/irwindale-office-complex/it-help-desk---support-specialist_jr106388"
+   },
+   {
+    "role": "MITER Brands — CCNA Network Administrator II",
+    "req": "R-103924",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): upload_not_registering \\",
+    "link": "https://careers.miterbrands.com/us/en/job/r-103924/ccna-network-administrator-ii"
+   },
+   {
+    "role": "Cascadia Health — Cybersecurity Analyst I",
+    "req": "JR102516",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): vault_typo_hold \\",
+    "link": "https://cascadia.wd12.myworkdayjobs.com/cascadiahealth/job/us---or---portland/cybersecurity-analyst-i_jr102516"
+   },
+   {
+    "role": "Goldman Sachs — IAM Engineering SWE Associate",
+    "req": "191617",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): approval_stalled_in_flight_reconcile_required \\",
+    "link": "https://hdpc.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_3002/job/191617"
+   },
+   {
+    "role": "Dacotah Bank — Information Security Administrator",
+    "req": "INFOR002890",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): reset_email_never_arrived \\",
+    "link": "https://recruiting2.ultipro.com/dac1000dbim/jobboard/6fe2f833-a173-4bb7-8022-53420308c7e6/opportunitydetail?opportunityid=d68fdb2e-af24-40d2-83b1-13eadd5547df"
+   },
+   {
+    "role": "TTI — Security Engineer II - Embedded Software & IoT",
+    "req": "R80850-1",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): vault_typo_gmil \\",
+    "link": "https://tti.wd1.myworkdayjobs.com/tti_pe/job/anderson-sc/security-engineer-ii---embedded-software---iot_r80850-1"
+   },
+   {
+    "role": "Frost — Engineer II - Network",
+    "req": "R262545",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): vault_typo_gmil \\",
+    "link": "https://frostbank.wd5.myworkdayjobs.com/external/job/san-antonio-tx---one-frost/engineer-ii---network_r262545"
+   },
+   {
+    "role": "First Fidelity Bank — IT Analyst",
+    "req": "558618",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): account_creation_failed \\",
+    "link": "https://paycomonline.net/v4/ats/web.php/portal/0692dcc060c0493f76b5dd65d801c732/jobs/558618"
+   },
+   {
+    "role": "University of Wisconsin — Madison — Cybersecurity Monitoring Analyst",
+    "req": "JR10017223",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): University of Wisconsin-Madison — Cybersecurity Monitoring Analyst \\",
+    "link": "https://jobs.wisc.edu/jobs/cybersecurity-monitoring-analyst-madison-wisconsin-united-states"
+   },
+   {
+    "role": "Federal Reserve Bank of Boston — Identity and Access Management (IAM) Technical Engineer",
+    "req": "R-0000034250",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-23): Federal Reserve Bank of Boston — Identity and Access Management (IAM) Technical Engineer \\",
+    "link": "https://rb.wd5.myworkdayjobs.com/frs/job/West-Creek-VA/Identity-and-Access-Management-"
    },
    {
     "role": "Amazon — Network Development Engineer, Network Capacity",
@@ -10700,6 +10360,24 @@
     "deadline_passed": false,
     "blocker": "PageUp requires THREE professional references (only Gopi Y + Viswani K authorized; Shashank never a reference) + mandatory cover letter. Draft saved, Application ID…",
     "link": ""
+   },
+   {
+    "role": "Sonoma State University — Network Engineer, Analyst III",
+    "req": "564426",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "none — verified ready 2026-12-22, tailored resume on disk, queued priority 4 for 2026-12-23 09:00 sweep dispatch; prep",
+    "link": "https://employment.sonoma.edu/en-us/job/564426/network-engineer-network-and-communications-analyst-iii-san-francisco-bay-region-network"
+   },
+   {
+    "role": "Red Rocks Community College — Network Administrator",
+    "req": "493769",
+    "parked": "2026-12-22",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "none — verified ready 2026-12-22, tailored resume on disk, queued priority 3 for 2026-12-23 09:00 sweep dispatch; prep",
+    "link": "https://careers.pageuppeople.com/1234/cw/en-us/job/493769"
    },
    {
     "role": "PayIt — Associate Cloud Engineer",
