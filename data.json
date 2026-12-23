@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-22 20:21 ET",
+ "generated_at_et": "2026-12-22 20:32 ET",
  "summary": {
-  "total_submitted_ledger": 2131,
-  "today_submitted": 68,
+  "total_submitted_ledger": 2137,
+  "today_submitted": 74,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
@@ -661,7 +661,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 68
+   "count": 74
   }
  ],
  "today": [
@@ -1138,6 +1138,48 @@
    "company": "Depot Connect International",
    "role": "IT Field Services & Helpdesk Technician | req 4505422595 | source LinkedIn | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505422595/ | Tailored resume: DepotConnect_ITFieldTechnician_linkedin20261222.pdf | unheld_skills_added: none | ats: ClearCompany | first_response_at: | outcome_stage: no reply | note Confirmed Thank you for applying; ADP WOTC opt-out completed | linkedin20261222",
    "req": "4505422595",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "IntelliTask LLC",
+   "role": "Senior Network Engineer | req 573da0ec-3d38-4aab-81ee-2ef69f661fa1 | job_id f393b10e9325d5bd | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/573da0ec-3d38-4aab-81ee-2ef69f661fa1 | Tailored resume: IntelliTask_SrNetworkEngineer_573da0ec_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
+   "req": "573da0ec-3d38-4aab-81ee-2ef69f661fa1",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "iPeople Infosystems LLC",
+   "role": "SASE Network Security Engineer | req 838f45a8-5e5a-4a6d-9f05-26db43dce9a3 | job_id 1c1e225cb55f0163 | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/838f45a8-5e5a-4a6d-9f05-26db43dce9a3 | Tailored resume: iPeople_SASENetworkSecurityEngineer_838f45a8_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
+   "req": "838f45a8-5e5a-4a6d-9f05-26db43dce9a3",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems c Allegis Group",
+   "role": "Infrastructure Delivery Technician | req 9c8f8122-b710-400d-9fff-da2bead9754a | job_id 6fa7539a9f3cccdc | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/9c8f8122-b710-400d-9fff-da2bead9754a | Tailored resume: TEKsystems_InfrastructureDeliveryTechnician_9c8f8122_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
+   "req": "9c8f8122-b710-400d-9fff-da2bead9754a",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems c Allegis Group",
+   "role": "System Engineer | req 66b8b11c-b0ab-419d-b3e8-166f04dace28 | job_id 585f9c59b09fef8f | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/66b8b11c-b0ab-419d-b3e8-166f04dace28 | Tailored resume: TEKsystems_SystemEngineer_66b8b11c_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
+   "req": "66b8b11c-b0ab-419d-b3e8-166f04dace28",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "ResolveTech Solutions Inc.",
+   "role": "Tricentis Platform Engineer | req b23b0b79-8396-4b8a-b130-6b4c6e7af534 | job_id 8dd801089d00ad21 | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/b23b0b79-8396-4b8a-b130-6b4c6e7af534 | Tailored resume: ResolveTech_TricentisPlatformEngineer_b23b0b79_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
+   "req": "b23b0b79-8396-4b8a-b130-6b4c6e7af534",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Della Infotech",
+   "role": "PowerShell / Infrastructure Developer | req 31207c77-51c8-40cb-b7bc-4365daad7505 | job_id 53160e6437838acb | source feed_w2staffing | date 2026-12-22 | url https://www.dice.com/job-detail/31207c77-51c8-40cb-b7bc-4365daad7505 | Tailored resume: DellaInfotech_PowerShellInfrastructureDeveloper_31207c77_feedj20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation: Dice success page",
+   "req": "31207c77-51c8-40cb-b7bc-4365daad7505",
    "date": "2026-12-22",
    "email_confirmed": false
   }
