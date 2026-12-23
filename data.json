@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-22 20:09 ET",
+ "generated_at_et": "2026-12-22 20:21 ET",
  "summary": {
-  "total_submitted_ledger": 2130,
-  "today_submitted": 67,
+  "total_submitted_ledger": 2131,
+  "today_submitted": 68,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
@@ -661,7 +661,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 67
+   "count": 68
   }
  ],
  "today": [
@@ -1131,6 +1131,13 @@
    "company": "Milestone Advisors",
    "role": "Level 2 IT Engineer | req 4504414387 | source LinkedIn Easy Apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504414387/ | Tailored resume: Milestone_Level2ITEngineer_linkedin20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Application submitted now confirmation | linkedin20261222",
    "req": "4504414387",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Depot Connect International",
+   "role": "IT Field Services & Helpdesk Technician | req 4505422595 | source LinkedIn | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505422595/ | Tailored resume: DepotConnect_ITFieldTechnician_linkedin20261222.pdf | unheld_skills_added: none | ats: ClearCompany | first_response_at: | outcome_stage: no reply | note Confirmed Thank you for applying; ADP WOTC opt-out completed | linkedin20261222",
+   "req": "4505422595",
    "date": "2026-12-22",
    "email_confirmed": false
   }

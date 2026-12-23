@@ -43,6 +43,49 @@ def sanitize(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def _resume_filename(span):
+    # (2026-12-08 R&D intraday S201): a stashed "Tailored resume:" span
+    # restores as the FILENAME only — the absolute /home/hatch/... path
+    # must never reach data.json. Before: sanitize_today restored the
+    # full path verbatim, so the published data.json carried 10 absolute
+    # local paths (16:30 sweep: publish aborted; data.json's own notes
+    # promise no resume file paths). The filename is the display value;
+    # the directory is pipeline-internal.
+    m = re.match(r"(Tailored resume:\s*)(.+)$", span)
+    if not m:
+        return span
+    return m.group(1) + os.path.basename(m.group(2).strip())
+
+
+def sanitize_today(text):
+    # Today-row redaction (2026-12-06 incident): the role field carries the
+    # full pipe-delimited v3 ledger body, which can embed a real phone
+    # number in a note — the OU Security Analyst note ("Gopi phone
+    # corrected to +1 706 207 2992") reached data.json unmasked because
+    # this path was email-only. Stash the exempt spans first (URLs, req /
+    # job_id IDs, 13+ digit runs, LinkedIn IDs, Tailored-resume filenames),
+    # run the full sanitize, then restore them — so req IDs and resume
+    # filenames stay intact while a real phone in free text is masked.
+    # Tailored-resume spans restore as basename only (S201, see above).
+    spans = []
+
+    def stash(m):
+        spans.append(m.group(0))
+        return "\x00%d\x00" % (len(spans) - 1)
+
+    text = URL_RE.sub(stash, text)
+    text = re.sub(r"\b(?:req|job_id)\s+\d{10,12}\b", stash, text, flags=re.I)
+    text = re.sub(r"\d{13,}", stash, text)
+    text = re.sub(r"LinkedIn\s+\d{10}\b", stash, text)
+    text = re.sub(r"Tailored resume:\s*(?:~|/home/[\w.-]+|/Users/[\w.-]+)/[\w./-]*"
+                  r"|Tailored resume:\s*workspace/[\w./-]+", stash, text)
+    text = sanitize(text)
+    for i, s in enumerate(spans):
+        restored = _resume_filename(s) if s.startswith("Tailored resume:") else s
+        text = text.replace("\x00%d\x00" % i, restored)
+    return text
+
+
 def first_url(row):
     for u in URL_RE.findall(row):
         if "agent.meta.ai" in u or "credential" in u:
@@ -227,12 +270,10 @@ def main():
         ats = mats.group(1).strip() if mats else ""
         apply_type = "Easy Apply" if "easy-apply" in ats else ("General Apply" if ats else "—")
         li_rows.append({
-            # Email redaction (2026-12-01 R&D): STAGED bodies are ledger
-            # text too, so any email-shaped string is neutralised here,
-            # same as the today rows below. The ledger keeps the verbatim
-            # text; only the published output is redacted.
-            "company": EMAIL_RE.sub("[email]", company),
-            "role": EMAIL_RE.sub("[email]", role),
+            # Email + phone redaction (2026-12-01 R&D email; 2026-12-06 phone
+            # via sanitize_today — same v3-body risk as the today rows).
+            "company": sanitize_today(company),
+            "role": sanitize_today(role),
             "job_id": mjob.group(1) if mjob else "",
             "apply_type": apply_type,
             "date": parse_date(body),
@@ -258,10 +299,14 @@ def main():
             # email-shaped string with the neutral [email] token so no real
             # address ever reaches data.json; the ledger keeps the verbatim
             # note. Deliberately email-only: req IDs and the "Tailored
-            # resume:" path stay intact — the sanitiser exempts those
-            # classes, and the dashboard shows the resume path.
-            row["company"] = EMAIL_RE.sub("[email]", row["company"])
-            row["role"] = EMAIL_RE.sub("[email]", row["role"])
+            # resume:" filename stay intact — the sanitiser exempts those
+            # classes, and the dashboard shows the resume filename only
+            # (S201 — absolute paths are stripped in sanitize_today).
+            # Phone redaction added 2026-12-06 (sanitize_today): the same
+            # v3 body can embed a real phone in a note (OU Security Analyst
+            # note carried Gopi's number into data.json unmasked).
+            row["company"] = sanitize_today(row["company"])
+            row["role"] = sanitize_today(row["role"])
             row["email_confirmed"] = s["company"] in email_yes_today or s["email_confirmed"]
             today_rows.append(row)
 
