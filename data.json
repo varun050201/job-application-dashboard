@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-23 12:54 ET",
+ "generated_at_et": "2026-12-23 15:26 ET",
  "summary": {
-  "total_submitted_ledger": 2164,
-  "today_submitted": 27,
+  "total_submitted_ledger": 2169,
+  "today_submitted": 32,
   "backfill_count": 176,
-  "human_gate": 523,
+  "human_gate": 529,
   "watch_reset": 0,
   "pipeline_owned": 248,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 222,
-  "registry_rows": 1258
+  "registry_rows": 1264
  },
  "daily": [
   {
@@ -665,13 +665,13 @@
   },
   {
    "date": "2026-12-23",
-   "count": 27
+   "count": 32
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2164,
+  "total_submitted": 2169,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -894,8 +894,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 312,
-    "today_submitted": 27,
+    "submitted": 317,
+    "today_submitted": 32,
     "staged": 19
    },
    {
@@ -1096,6 +1096,41 @@
    "req": "JR-05969",
    "date": "2026-12-23",
    "email_confirmed": false
+  },
+  {
+   "company": "Russell Tobin",
+   "role": "Network Engineer II | req 26-[zip] | source browser-task | date 2026-12-23 | url n | Tailored resume: RussellTobin_NetworkEngineerII_sweep20261223_1500.pdf | unheld_skills_added: macOS support, Conference room technology, Video conferencing support, Active Directory, Endpoint management, Device deployment, Vulnerability remediation, Asset inventory | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation Huzzah application on its way, success URL dice job-applications New York NY W2 USD 60-65.51 sweep-1500 batch1 | 1500",
+   "req": "26-78901",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "SoftCorp International",
+   "role": "Infrastructure Engineer | req 9171911 | source browser-task | date 2026-12-23 | url n | Tailored resume: SoftCorp_InfrastructureEngineer_sweep20261223_1500.pdf | unheld_skills_added: Application support, Event management, Problem management, Capacity checks, Service desk operations, Infrastructure change monitoring, Application monitoring | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation Huzzah application on its way. Dice d7cb535a-b382-4baa-b2b6-3c9fed0c4279 Pos9171911. Moline IL W2 USD 20-25 sweep-1500 batch1 | 1500",
+   "req": "9171911",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Boston Technology Corp",
+   "role": "Network Engineer | req 9171758 | source browser-task | date 2026-12-23 | url n | Tailored resume: BostonTechnologyCorp_NetworkEngineer_sweep20261223_1500.pdf | unheld_skills_added: Network discovery, Palo Alto, Aruba, Extreme, Juniper-to-Cisco migration | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation Excellent application on its way. Dice 9eb772c3-400c-4162-b797-8b1a81f37964 Pos9171758. Bar Harbor ME W2 6mo sweep-1500 batch1 | 1500",
+   "req": "9171758",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kforce",
+   "role": "Network Engineer | req ITNRC2196940 | source browser-task | date 2026-12-23 | url n | Tailored resume: Kforce_NetworkEngineer_sweep20261223_1500.pdf | unheld_skills_added: Network design, Check Point, CloudGuard, Palo Alto, Cisco ACI, AWS cloud networking, Load balancing, Capacity planning | ats: Kforce | first_response_at: | outcome_stage: no reply | note Confirmation Thank You for Applying jobid=1144~NRC~2196940T1~99. Tampa W2 USD 50-60 sweep-1500 batch1 | 1500",
+   "req": "ITNRC2196940",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "LUV Car Wash",
+   "role": "IT Systems Administrator Manager | req PI289148227 | source browser-task | date 2026-12-23 | url https://recruiting.paylocity.com/Recruiting/Jobs/Success/4751869 | Tailored resume: LUVCarWash_ITSystemsAdministratorManager_sweep20261223_1500.pdf | unheld_skills_added: POS configuration, CRM systems, Pricing configuration, Promotions configuration, Gift card systems, Membership systems, Outsourced IT provider management, Merchant processor support, Chargeback support, PCI compliance, Payment token transfers | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been received, Paylocity 4751869. Gilbert AZ FT, start 01, salary Negotiable; sweep-1500 batch2 | 1500",
+   "req": "PI289148227",
+   "date": "2026-12-23",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
@@ -1227,6 +1262,15 @@
     "deadline_passed": false,
     "blocker": "captcha_cloudflare",
     "link": "https://www.governmentjobs.com/careers/tabc/jobs/5583828/network-specialist-ii-iii"
+   },
+   {
+    "role": "Jefferson Community College — Programmer Systems Specialist",
+    "req": "n/a",
+    "parked": "2026-12-23",
+    "deadline": "2027-01-07",
+    "deadline_passed": false,
+    "blocker": "bot_wall — InterviewExchange Cloudflare WAF; deadline Jan 7 2027; sweep-1500 batch2 \\\\",
+    "link": ""
    },
    {
     "role": "Town of Gilbert — Systems Engineer I",
@@ -1380,6 +1424,51 @@
     "deadline_passed": false,
     "blocker": "code-entry-unavailable — Identity code sent but protected entry unavailable, no code entered, one attempt no re-request; sponsorship not available noted no kill;…",
     "link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350403"
+   },
+   {
+    "role": "JPMorgan Chase — Technology Support II AWS",
+    "req": "210805206",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_hcaptcha_failed — Oracle hCaptcha 1 attempt failed ORA_IRC_CAPTCHA_FAIL; sweep-1500 batch1 \\\\",
+    "link": ""
+   },
+   {
+    "role": "Capital One — Principal Associate Cyber Security Insider Threat Analyst",
+    "req": "R1006816",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil — AP92 vault typo gmil.com Workday; sweep-1500 batch2 \\\\",
+    "link": ""
+   },
+   {
+    "role": "IPG — Network Administrator I",
+    "req": "811",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "dayforce_account_locked — Dayforce job 7835; sweep-1500 batch2 \\\\",
+    "link": ""
+   },
+   {
+    "role": "Hershey — Sr Security Engineer",
+    "req": "131517",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code_not_arrived — SuccessFactors code not arrived; sweep-1500 batch2 \\\\",
+    "link": ""
+   },
+   {
+    "role": "Koch Office Group Johnson Locknet — Systems Administrator I",
+    "req": "4504612651",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_paycom_second — Paycom second captcha; sweep-1500 batch2 \\\\",
+    "link": ""
    },
    {
     "role": "Cirrascale — Data Center Technician II",
