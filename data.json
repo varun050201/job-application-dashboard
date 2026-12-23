@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-23 15:26 ET",
+ "generated_at_et": "2026-12-23 17:33 ET",
  "summary": {
-  "total_submitted_ledger": 2169,
-  "today_submitted": 32,
+  "total_submitted_ledger": 2174,
+  "today_submitted": 37,
   "backfill_count": 176,
-  "human_gate": 529,
+  "human_gate": 531,
   "watch_reset": 0,
   "pipeline_owned": 248,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 222,
-  "registry_rows": 1264
+  "registry_rows": 1266
  },
  "daily": [
   {
@@ -665,13 +665,13 @@
   },
   {
    "date": "2026-12-23",
-   "count": 32
+   "count": 37
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2169,
+  "total_submitted": 2174,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -691,8 +691,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 188,
-    "today_submitted": 0,
+    "submitted": 190,
+    "today_submitted": 2,
     "staged": 56
    },
    {
@@ -894,8 +894,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 317,
-    "today_submitted": 32,
+    "submitted": 320,
+    "today_submitted": 35,
     "staged": 19
    },
    {
@@ -1131,6 +1131,41 @@
    "req": "PI289148227",
    "date": "2026-12-23",
    "email_confirmed": false
+  },
+  {
+   "company": "Illuminate USA",
+   "role": "Systems Engineer | req 4482216494 | source LinkedIn Easy Apply | date 2026-12-23 | url https://www.linkedin.com/jobs/view/4482216494/ | Tailored resume: IlluminateUSA_SystemsEngineer_sweep20261223_1700.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn modal Application submitted - Your application was sent to Illuminate USA | sweep-1700",
+   "req": "4482216494",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Raphael & Associates",
+   "role": "System Administrator | req 4488627038 | source LinkedIn Easy Apply | date 2026-12-23 | url https://www.linkedin.com/jobs/view/4488627038/ | Tailored resume: RaphaelAssociates_SystemAdministrator_sweep20261223_1700.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: LinkedIn Application status Application submitted now | sweep-1700",
+   "req": "4488627038",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Carvana",
+   "role": "Associate Systems Administrator | req 8510270 | source Carvana Careers | date 2026-12-23 | url https://www.carvana.com/careers/apply?gh_jid=8510270 | Tailored resume: Carvana_AssociateSystemsAdministrator_sweep20261223_1700.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying - Thanks for your interest in joining the Carvana team, application received | sweep-1700",
+   "req": "8510270",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "CIPCO",
+   "role": "IT Analyst Network and OT Systems | req 1019326 | source CIPCO careers direct | date 2026-12-23 | url https://jobs.ourcareerpages.com/job/1019326 | Tailored resume: CIPCO_ITAnalystNetworkOT_sweep20261223_1700.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you Varun Korlapati application submitted successfully confirmation email sent | sweep-1700",
+   "req": "1019326",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Coca-Cola Consolidated",
+   "role": "IT Engineer II | req 270666 | source CONA SuccessFactors | date 2026-12-23 | url https://conaservices.jobs2web.com/consolidated/job/Charlotte-IT-Engineer-II-Linux-Infrastructure-and-AI-Operations-NC-28211/1444386100/ | Tailored resume: CocaColaConsolidated_ITEngineerII_sweep20261223_1700.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Confirmation: You have successfully applied for this position application submitted | sweep-1700",
+   "req": "270666",
+   "date": "2026-12-23",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
@@ -1280,6 +1315,15 @@
     "deadline_passed": false,
     "blocker": "captcha_turnstile_failed — GovernmentJobs Turnstile failed 1 attempt; closes Jan 8 2027 11:59 PM Arizona; sweep-1200 \\",
     "link": ""
+   },
+   {
+    "role": "Pacific States Marine Fisheries Commission — Network & Computer System Coordinator",
+    "req": "5001244112100",
+    "parked": "2026-12-23",
+    "deadline": "2027-01-09",
+    "deadline_passed": false,
+    "blocker": "adp_server_error — Apply navigates to recruiting.adp.com server error page, 3 attempts across browsers, resume not uploaded; closes Jan 9 2027; sweep-1700 \\",
+    "link": "https://myjobs.adp.com/pacificstatesmarinecareers/cx/job-details?reqId=5001244112100"
    },
    {
     "role": "Invicta Software — Desktop Support Specialist",
@@ -1469,6 +1513,15 @@
     "deadline_passed": false,
     "blocker": "captcha_paycom_second — Paycom second captcha; sweep-1500 batch2 \\\\",
     "link": ""
+   },
+   {
+    "role": "Parsons — Jr Cloud Operations Engineer",
+    "req": "R189795",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil — saved login fills [email] typo, stopped immediately no retry no card; sweep-1700 \\",
+    "link": "https://parsons.wd5.myworkdayjobs.com/en-US/Search/job/US---CO-Colorado-Springs/Jr-Cloud-Operations-Engineer_R189795"
    },
    {
     "role": "Cirrascale — Data Center Technician II",
