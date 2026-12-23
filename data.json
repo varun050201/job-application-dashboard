@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-23 11:35 ET",
+ "generated_at_et": "2026-12-23 12:54 ET",
  "summary": {
-  "total_submitted_ledger": 2149,
-  "today_submitted": 12,
+  "total_submitted_ledger": 2164,
+  "today_submitted": 27,
   "backfill_count": 176,
-  "human_gate": 514,
+  "human_gate": 523,
   "watch_reset": 0,
   "pipeline_owned": 248,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
-  "closed": 221,
-  "registry_rows": 1248
+  "closed": 222,
+  "registry_rows": 1258
  },
  "daily": [
   {
@@ -665,13 +665,13 @@
   },
   {
    "date": "2026-12-23",
-   "count": 12
+   "count": 27
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2149,
+  "total_submitted": 2164,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -894,8 +894,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 297,
-    "today_submitted": 12,
+    "submitted": 312,
+    "today_submitted": 27,
     "staged": 19
    },
    {
@@ -989,6 +989,111 @@
    "company": "Community First Credit Union",
    "role": "Network Specialist | req NETWO002669 | source browser-task | date 2026-12-23 | url https://recruiting2.ultipro.com/com1080comcu/JobBoard/3838f9c4-a309-44e7-9d2e-39e566e4665f/OpportunityApply?opportunityId=29ba6c0c-4433-4b05-8b2d-af93cff7174f | Tailored resume: CommunityFirstCreditUnion_NetworkSpecialist_NETWO002669_phase0900.pdf | unheld_skills_added: none | ats: Ultipro | first_response_at: | outcome_stage: no reply | note Thank you for applying. | 900",
    "req": "NETWO002669",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cogent Communications",
+   "role": "NOC Engineer | req 4505453210 | source browser-task | date 2026-12-23 | url https://www.linkedin.com/jobs/view/4505453210/ | Tailored resume: Cogent_NOCEngineer_4503413161_sweep2000.pdf | unheld_skills_added: none | ats: LinkedIn EasyApply | first_response_at: | outcome_stage: no reply | note Confirmation: Your application was sent to Cogent Communications! Application status: Application submitted - now. Overland Park KS full-time on-site; sponsorship ban incl OPT in JD, no citizenship, no >4yr minimum; parked repost retry sweep-1200 | 1200",
+   "req": "4505453210",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Lumos",
+   "role": "IT Associate Engineer - Infrastructure Network | req 5507383008 | source openingsfirst | date 2026-12-23 | url https://job-boards.greenhouse.io/lumosfiber/jobs/5507383008 | Tailored resume: Varun_Korlapati_Lumos_ITAssociateEngineerInfrastructureNetwork.pdf | unheld_skills_added: Aruba, ACI | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying to Lumos. High Point NC. Source OpeningsFirst free listing resolved to official Greenhouse. | openingsfirst",
+   "req": "5507383008",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Nextnova Solar",
+   "role": "Systems Administrator | req 4504690716 | source browser-task | date 2026-12-23 | url https://www.linkedin.com/jobs/view/4504690716/ | Tailored resume: NextnovaSolar_SystemsAdministrator_sweep20261223_1200.pdf | unheld_skills_added: Windows Server, Active Directory, Group Policy, VMware, Ubiquiti networking, CrowdStrike EDR, MES support, SAP ERP support, PLC connectivity, Intune | ats: LinkedIn EasyApply | first_response_at: | outcome_stage: no reply | note Confirmation Application status Application submitted - now. Yukon OK FT $55-65k caveat sweep-1200 | 1200",
+   "req": "4504690716",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Salient",
+   "role": "Cloud Infrastructure Engineer | req f88db9d8 | source browser-task | date 2026-12-23 | url https://jobs.ashbyhq.com/salient/f88db9d8-cadb-453d-9ee4-76576c379eb0 | Tailored resume: Salient_CloudInfrastructureEngineer_sweep20261223_1200.pdf | unheld_skills_added: AWS, GCP, Render, Capacity management, Autoscaling, Terraform, Reusable modules, Cost attribution, FinOps, SOC 2 support | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation Success Your application was successfully submitted. SF onsite $200-300k sweep-1200 | 1200",
+   "req": "f88db9d8",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Denver Broncos",
+   "role": "IT Infrastructure Engineer | req 5518804008 | source browser-task | date 2026-12-23 | url https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5518804008 | Tailored resume: DenverBroncos_ITInfrastructureEngineer_sweep20261223_1200.pdf | unheld_skills_added: macOS support, Endpoint imaging, Asset lifecycle records, VoIP support, Structured cabling, Cable testing, UPS support, Intune | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying Your application has been received. Englewood CO $95-125k cover letter uploaded sweep-1200 | 1200",
+   "req": "5518804008",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Starbucks",
+   "role": "systems analyst II Connect | req 481082499491 | source browser-task | date 2026-12-23 | url https://apply.starbucks.com/careers/job/481082499491 | Tailored resume: Starbucks_SystemsAnalystIIConnect_sweep20261223_1200.pdf | unheld_skills_added: Oracle Simphony, POS configuration, POS management, Master data, Transactional data, User stories, LEAN process design, User-centric design, SQL, Oracle databases, Postman, User acceptance testing | ats: Eightfold | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for submitting your application to Starbucks Coffee Company. Seattle $97.1-161.8k sweep-1200 | 1200",
+   "req": "481082499491",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Rajant Corporation",
+   "role": "Distributed Computing Edge AI and Networking Engineers | req 4505459120 | source browser-task | date 2026-12-23 | url https://www.linkedin.com/jobs/view/4505459120/ | Tailored resume: Rajant_DistributedComputingEdgeAIAndNetworkingEngineers_sweep20261223_1200.pdf | unheld_skills_added: Wireless mesh networking, Edge computing, Distributed computing, Mesh routing, Docker, Kubernetes, Container orchestration, Containerized workloads, Edge AI | ats: LinkedIn EasyApply | first_response_at: | outcome_stage: no reply | note Confirmation Application status Application submitted - now. Malvern PA FT sweep-1200 | 1200",
+   "req": "4505459120",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "TecPro Inc",
+   "role": "Security and Network Systems Technician | req 165 | source browser-task | date 2026-12-23 | url https://www.koniagew.com/careers/tecpro-careers/?gnk=job&gni=8a78839fa2397dff01a29aaef0610dd3&lang=en | Tailored resume: TecPro_SecurityNetworkSystemsTechnician_sweep20261223_1200.pdf | unheld_skills_added: CCTV systems, Access control systems, Intrusion systems, Fire alarm systems, IP cameras, Low-voltage systems, Structured cabling, Vendor coordination | ats: Paycor | first_response_at: | outcome_stage: no reply | note Confirmation Your information has been uploaded successfully Thank you for applying. Wasilla AK FT sweep-1200 | 1200",
+   "req": "165",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kelvion",
+   "role": "IT Site Support Engineer | req KjGLhhCTsfmyI6Ayh3ri4w | source browser-task | date 2026-12-23 | url https://www.ziprecruiter.com/jobs-search/2?search=network+engineer&location=United+States&days=1&lk=KjGLhhCTsfmyI6Ayh3ri4w | Tailored resume: Kelvion_ITSiteSupportEngineer_sweep20261223_1200.pdf | unheld_skills_added: Windows OS support, Active Directory, Desktop support, Asset inventory, Vendor coordination | ats: ZipRecruiter 1-Click | first_response_at: | outcome_stage: no reply | note Confirmation Your application was submitted Applied. Catoosa OK FT caveat 1-Click offered no resume step submitted default profile resume not tailored sweep-1200 | 1200",
+   "req": "KjGLhhCTsfmyI6Ayh3ri4w",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "CCG",
+   "role": "DWDM Field and Provisioning Engineer | req C79V42kGyg0jAnLDluHR2w | source browser-task | date 2026-12-23 | url https://www.ziprecruiter.com/jobs-search/2?search=network+engineer&location=United+States&days=1&lk=C79V42kGyg0jAnLDluHR2w | Tailored resume: CCG_DWDMFieldProvisioningEngineer_sweep20261223_1200.pdf | unheld_skills_added: DWDM systems, Ciena platforms, Nokia platforms, Infinera platforms, Cisco optical, OSNR measurement, OTDR testing, Fiber characterization | ats: ZipRecruiter 1-Click | first_response_at: | outcome_stage: no reply | note Confirmation Your application was submitted Applied. Ball Ground GA FT tailored resume sweep-1200 | 1200",
+   "req": "C79V42kGyg0jAnLDluHR2w",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "ADMA Biologics",
+   "role": "Network Administrator | req 1217 | source browser-task | date 2026-12-23 | url https://careers.admabiologics.com/job/Network-Administrator/1217-en_US | Tailored resume: ADMABiologics_NetworkAdministrator_sweep20261223_1200.pdf | unheld_skills_added: network documentation, server maintenance, service-desk support, Active Directory, desktop support, Palo Alto firewalls, patch management | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation Successfully Applied Your application has been sent Thank you. Boca Raton sweep-1200 | 1200",
+   "req": "1217",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "TriCore Reference Laboratories",
+   "role": "Systems Administrator I | req 9e4ee4ec-d7e3-2593-855a-6dd0b2edc8f6 | source browser-task | date 2026-12-23 | url https://tricore.clearcompany.com/careers/jobs/9e4ee4ec-d7e3-2593-855a-6dd0b2edc8f6/apply | Tailored resume: TriCore_SystemsAdministratorI_sweep20261223_1200.pdf | unheld_skills_added: Windows Server, Active Directory, Group Policy, VMware, Backup administration, Patch management, LIS support, HIPAA compliance | ats: ClearCompany | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying Systems Administrator I Woodward 2006. Albuquerque sweep-1200 | 1200",
+   "req": "9e4ee4ec-d7e3-2593-855a-6dd0b2edc8f6",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Martins Famous Pastry Shoppe",
+   "role": "Systems Engineer | req 6634 | source browser-task | date 2026-12-23 | url https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=MARTFAMO&cws=37&rid=6634 | Tailored resume: MartinsFamousPastryShoppe_SystemsEngineer_sweep20261223_1200.pdf | unheld_skills_added: Windows Server, Active Directory, VMware, Hyper-V, Backup administration, Disaster recovery, ERP systems support, Manufacturing operations | ats: Taleo | first_response_at: | outcome_stage: no reply | note Confirmation Application Complete Thank You for Your Submission. Chambersburg PA FT sweep-1200 | 1200",
+   "req": "6634",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Banco Sabadell",
+   "role": "Network Engineer | req 1729 | source browser-task | date 2026-12-23 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a611cd8-4628-463a-89a0-995f0208084d&jobId=606997 | Tailored resume: BancoSabadell_NetworkEngineer_sweep20261223_1200.pdf | unheld_skills_added: Integrated network solutions, Cost comparisons, Vendor comparisons, Moderately complex projects, Technical support coordination, Bank network infrastructure, Compliance documentation, Audit documentation, Training documentation | ats: ADP WorkforceNow | first_response_at: | outcome_stage: no reply | note Confirmation Thank You We have received your application. Miami Lakes FL sweep-1200 | 1200",
+   "req": "1729",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "ESET",
+   "role": "Security Monitoring Analyst | req JR-[zip] | source browser-task | date 2026-12-23 | url https://eset.wd3.myworkdayjobs.com/eset_external/job/San-Diego/Security-Monitoring-Analyst_JR-05969 | Tailored resume: ESET_SecurityMonitoringAnalyst_sweep20261223_1200.pdf | unheld_skills_added: Threat hunting, Detection rule tuning, Log analysis, Incident handling, Security research, ESET XDR products, Threat hunting hypotheses, PowerShell, DQL, Lucene | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation Congratulations you have successfully applied Job_Application_ID=93c0de7836a490015755f2e9153c0000. San Diego sweep-1200, no account needed so AP92 vault typo not used | 1200",
+   "req": "JR-05969",
    "date": "2026-12-23",
    "email_confirmed": false
   }
@@ -1124,6 +1229,15 @@
     "link": "https://www.governmentjobs.com/careers/tabc/jobs/5583828/network-specialist-ii-iii"
    },
    {
+    "role": "Town of Gilbert — Systems Engineer I",
+    "req": "27-0145",
+    "parked": "2026-12-23",
+    "deadline": "2027-01-08",
+    "deadline_passed": false,
+    "blocker": "captcha_turnstile_failed — GovernmentJobs Turnstile failed 1 attempt; closes Jan 8 2027 11:59 PM Arizona; sweep-1200 \\",
+    "link": ""
+   },
+   {
     "role": "Invicta Software — Desktop Support Specialist",
     "req": "n/a (Himalayas)",
     "parked": "2026-11-21",
@@ -1185,6 +1299,87 @@
     "deadline_passed": false,
     "blocker": "waiting for login entry — saved Secure Vault login for myworkdayjobs.com fills the typo'd email \"[email]\", rejected \"You may have entered the wrong email address or…",
     "link": ""
+   },
+   {
+    "role": "Nexstar Media Group — IT Support Specialist",
+    "req": "REQ-44043",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil — AP92 vault fills [email] typo; Indianapolis; Varun re-save vault login; sweep-1200 \\",
+    "link": ""
+   },
+   {
+    "role": "Morgan Stanley — Site Reliability Engineer Caching Platforms VP",
+    "req": "JR047574",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil — AP92 vault typo; Eightfold 549801797735; sweep-1200 \\",
+    "link": "https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/Site-Reliability-Engineer---Caching-Platforms--Vice-President---Alpharetta--GA--hybrid-_PT-JR047574-1/apply"
+   },
+   {
+    "role": "Eversource — IT Associate Business Solutions Analyst Level 2",
+    "req": "R-031804",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil — AP92 vault typo; sponsorship ban noted no kill; sweep-1200 \\",
+    "link": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/IT-Associate-Business-Solutions-Analyst--Level-2--Hybrid-_R-031804"
+   },
+   {
+    "role": "Xcel Energy — INOC Technician II",
+    "req": "JR118281",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "vault_typo_gmil — AP92 vault typo not submitted; Denver; sweep-1200 \\",
+    "link": "https://xcelenergy.wd1.myworkdayjobs.com/External/job/Denver-CO-80205/INOC-Technician-II-TEC316_JR118281/apply"
+   },
+   {
+    "role": "Vultr — Customer Reliability Engineer",
+    "req": "32789093",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "company_application_limit — 2 applications days limit reached; retry after reset; sweep-1200 \\",
+    "link": "https://jobs.ashbyhq.com/vultr/32789093-2cfc-4a66-a657-3e28bb21c9d3"
+   },
+   {
+    "role": "KYOCERA Document Solutions — Systems Engineer",
+    "req": "3731",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ats_system_down — iCIMS system down official alert; retry when restored; sweep-1200 \\",
+    "link": "https://careers-kyocera.icims.com/jobs/3731/systems-engineer/job"
+   },
+   {
+    "role": "Chervon North America — Systems Administrator",
+    "req": "233781",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "posting_unavailable — Paycom board unavailable link Naperville; sweep-1200 \\",
+    "link": "https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=3B8F2F47A5AABAD1E3E6D2BE1C6E1A3F"
+   },
+   {
+    "role": "Amazon — Network Development Engineer II AWS Direct Connect",
+    "req": "10522419",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "idprism_code_varun_types — IdPrism code wall Seattle; Varun types code himself; sweep-1200 \\",
+    "link": "https://atoz.amazon/en-us/jobs/job/10522419"
+   },
+   {
+    "role": "Oracle — Systems Engineer 1",
+    "req": "350403",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code-entry-unavailable — Identity code sent but protected entry unavailable, no code entered, one attempt no re-request; sponsorship not available noted no kill;…",
+    "link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350403"
    },
    {
     "role": "Cirrascale — Data Center Technician II",
@@ -1851,15 +2046,6 @@
     "deadline_passed": false,
     "blocker": "no_saved_login",
     "link": "https://www.linkedin.com/jobs/view/it-engineer-1-at-case-western-reserve-university-4501115334"
-   },
-   {
-    "role": "Cogent Communications — NOC Engineer",
-    "req": "4504393127",
-    "parked": "2026-12-19",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "linkedin_rate_limit",
-    "link": "https://www.linkedin.com/jobs/view/4504393127"
    },
    {
     "role": "Guthrie (The Guthrie Clinic) — Technical Operations Coord",
@@ -10396,6 +10582,15 @@
     "deadline_passed": false,
     "blocker": "own-words essays: form has own-words attestation + HS maths essays",
     "link": "https://job-boards.greenhouse.io/canonical/jobs/3748266"
+   },
+   {
+    "role": "Cogent Communications — NOC Engineer",
+    "req": "4504393127",
+    "parked": "2026-12-19",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "linkedin_rate_limit",
+    "link": "https://www.linkedin.com/jobs/view/4504393127"
    },
    {
     "role": "Thor Computing — Network and Systems Engineer",
