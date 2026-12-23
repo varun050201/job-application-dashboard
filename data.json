@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-22 18:47 ET",
+ "generated_at_et": "2026-12-22 20:09 ET",
  "summary": {
-  "total_submitted_ledger": 2127,
-  "today_submitted": 64,
+  "total_submitted_ledger": 2130,
+  "today_submitted": 67,
   "backfill_count": 176,
   "human_gate": 514,
   "watch_reset": 0,
@@ -661,7 +661,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 64
+   "count": 67
   }
  ],
  "today": [
@@ -1110,6 +1110,27 @@
    "company": "JFK International Air Terminal",
    "role": "IT Desktop Support Analyst | req 4504089584 | source linkedin_general_apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504089584/ | Tailored resume: JFKInternationalAirTerminal_ITDesktopSupportAnalyst_linkedin20261222.pdf | unheld_skills_added: Desktop support | ats: JazzHR | first_response_at: | outcome_stage: no reply | note confirmation: JazzHR \"Your application has been received\"; Jamaica NY; linkedin20261222 | linkedin20261222",
    "req": "4504089584",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "ESET North America",
+   "role": "Security Monitoring Analyst | req 4504604639 | source LinkedIn Easy Apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504604639/ | Tailored resume: ESET_SecurityMonitoringAnalyst_linkedin20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note San Diego remote; Application submitted now confirmation | linkedin20261222",
+   "req": "4504604639",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "MidFirst Bank",
+   "role": "Server Administrator | req SERVE005604 | source LinkedIn / UltiPro official | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4505470531/ | Tailored resume: MidFirstBank_ServerAdministrator_linkedin20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: UltiPro | first_response_at: | outcome_stage: no reply | note Application ID cb19fa8a-c63e-4cc7-b43f-8d5b68f05b84 confirmed | linkedin20261222",
+   "req": "SERVE005604",
+   "date": "2026-12-22",
+   "email_confirmed": false
+  },
+  {
+   "company": "Milestone Advisors",
+   "role": "Level 2 IT Engineer | req 4504414387 | source LinkedIn Easy Apply | date 2026-12-22 | url https://www.linkedin.com/jobs/view/4504414387/ | Tailored resume: Milestone_Level2ITEngineer_linkedin20261222.pdf | unheld_skills_added: JD skills in Skills section only | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Application submitted now confirmation | linkedin20261222",
+   "req": "4504414387",
    "date": "2026-12-22",
    "email_confirmed": false
   }
