@@ -49,6 +49,10 @@
 
   <div class="cards" id="cards"></div>
 
+  <h2>Source breakdown (exact, ledger-tagged)</h2>
+  <p class="note" id="sourcenote"></p>
+  <table id="sourcetable"><thead><tr><th>Source</th><th>Submitted (all-time)</th><th>Submitted today</th><th>Staged (cumulative ledger lines)</th></tr></thead><tbody></tbody></table>
+
   <h2>Daily apply rate</h2>
   <p class="note">Submissions per day, from ledger-verified records. Today is green.</p>
   <div class="bars" id="bars"></div>
@@ -92,6 +96,17 @@ fetch('data.json').then(r => r.json()).then(d => {
   ];
   document.getElementById('cards').innerHTML = cards.map(c =>
     '<div class="card ' + c[2] + '"><b>' + c[1] + '</b><span>' + c[0] + '</span></div>').join('');
+
+  const sb = d.source_breakdown;
+  if (sb && sb.rows) {
+    document.getElementById('sourcenote').textContent =
+      sb.basis + ' ' + sb.precedence +
+      ' Rows sum to ' + sb.total_submitted + ' submitted / ' +
+      sb.total_staged_lines + ' staged lines. Zero = no tagged ledger records yet.';
+    document.querySelector('#sourcetable tbody').innerHTML = sb.rows.map(r =>
+      '<tr><td>' + r.label + '</td><td>' + r.submitted + '</td><td>' +
+      r.today_submitted + '</td><td>' + r.staged + '</td></tr>').join('');
+  }
 
   const max = Math.max(1, ...d.daily.map(x => x.count));
   const today = new Date().toLocaleDateString('en-CA', {timeZone: 'America/New_York'});

@@ -152,6 +152,138 @@ def classify(status):
     return "other"
 
 
+# ---- exact per-source breakdown (2026-12-22, Section 2) ----
+# Partition, not mention-counting: every strict SUBMITTED record and every
+# ledger STAGED line lands in exactly ONE row, so rows sum to the ledger
+# totals. Precedence: (1) explicit `source <token>` / feed_* tag in the
+# record, (2) staffing-firm company field when no lane tag exists,
+# (3) Other (non-lane source tag), (4) Unattributed (no source tag).
+# Platform mentions (e.g. "via Workday") never attribute a record, and a
+# Dice URL under source feed_j_w2 counts as Feed J, not Dice. Zero is an
+# honest count for a lane with no tagged ledger records yet.
+SOURCE_DEFS = [
+    ("applynxt", "ApplyNxt (Feed A)"), ("freehire", "freehire (Feed B)"),
+    ("linkedin", "LinkedIn (Feed C)"), ("ats", "ATS-direct (Feed D)"),
+    ("workday", "Workday (Feed E)"), ("eightfold", "Eightfold (Feed F)"),
+    ("himalayas", "Himalayas (Feed G)"),
+    ("datacenterjobhub", "DataCenterJobHub (Feed H)"),
+    ("remoteok", "RemoteOK"), ("feed_j", "Feed J (W2)"),
+    ("dice", "Dice"), ("jobclaw", "JobClaw"),
+    ("indeed", "Indeed"), ("ziprecruiter", "ZipRecruiter"),
+    ("monster", "Monster"), ("careerbuilder", "CareerBuilder"),
+    ("glassdoor", "Glassdoor"), ("simplyhired", "SimplyHired"),
+    ("builtin", "Built In"), ("wellfound", "Wellfound"),
+    ("yc", "YC (Y Combinator)"), ("governmentjobs", "GovernmentJobs"),
+    ("teksystems", "TEKsystems"), ("insight_global", "Insight Global"),
+    ("kforce", "Kforce"), ("randstad", "Randstad"),
+    ("manpower", "Manpower"), ("robert_half", "Robert Half"),
+    ("experis", "Experis (parked)"), ("feed_k", "Feed K"),
+    ("feed_l", "Feed L"),
+    ("other_tagged", "Other (non-lane source tag)"),
+    ("unattributed", "Unattributed (no source tag in ledger)"),
+]
+_FEED_MAP = {"a": "applynxt", "b": "freehire", "c": "linkedin", "d": "ats",
+             "e": "workday", "f": "eightfold", "g": "himalayas",
+             "h": "datacenterjobhub", "i": "remoteok", "j": "feed_j",
+             "k": "feed_k", "l": "feed_l"}
+_TOKEN_ALIASES = [
+    ("applynxt", ("applynxt", "anxt")), ("freehire", ("freehire",)),
+    ("linkedin", ("linkedin",)), ("ats", ("ats",)),
+    ("workday", ("workday",)), ("eightfold", ("eightfold",)),
+    ("himalayas", ("himalayas",)),
+    ("datacenterjobhub", ("datacenterjobhub", "dcjobhub")),
+    ("remoteok", ("remoteok", "remote_ok")),
+    ("feed_j", ("feed_j", "w2staffing", "wstaffing")),
+    ("dice", ("dice",)), ("jobclaw", ("jobclaw",)),
+    ("indeed", ("indeed",)), ("ziprecruiter", ("ziprecruiter",)),
+    ("monster", ("monster",)), ("careerbuilder", ("careerbuilder",)),
+    ("glassdoor", ("glassdoor",)), ("simplyhired", ("simplyhired",)),
+    ("builtin", ("builtin", "built_in", "built-in")),
+    ("wellfound", ("wellfound",)),
+    ("yc", ("ycombinator", "yc_jobs", "workatastartup")),
+    ("governmentjobs", ("governmentjobs", "neogov")),
+    ("teksystems", ("teksystems", "tek_systems")),
+    ("insight_global", ("insight_global", "insightglobal")),
+    ("kforce", ("kforce",)), ("randstad", ("randstad",)),
+    ("manpower", ("manpower",)),
+    ("robert_half", ("robert_half", "roberthalf")),
+    ("experis", ("experis",)),
+    ("feed_k", ("feed_k",)), ("feed_l", ("feed_l",)),
+]
+_STAFFING_COMPANY = [
+    ("teksystems", r"\bTEKsystems\b"), ("insight_global", r"\bInsight Global\b"),
+    ("kforce", r"\bKforce\b"), ("randstad", r"\bRandstad\b"),
+    ("manpower", r"\bManpower(?:Group)?\b"),
+    ("robert_half", r"\bRobert Half\b"), ("experis", r"\bExperis\b"),
+]
+
+
+def classify_source(body, company=""):
+    m = re.search(r"\bsource[:= ]+([A-Za-z0-9_.\-/]+)", body or "", re.I)
+    if m:
+        tok = m.group(1).lower().strip(".,")
+        fm = re.match(r"feed_([a-l])(?:_|$)", tok)
+        if fm:
+            return _FEED_MAP[fm.group(1)]
+        for key, aliases in _TOKEN_ALIASES:
+            if any(a in tok for a in aliases):
+                return key
+        if tok not in ("unknown", "none", "posted", "dedupe"):
+            return "other_tagged"
+    for key, pat in _STAFFING_COMPANY:
+        if re.search(pat, company or "", re.I):
+            return key
+    return "unattributed"
+
+
+def source_breakdown(subs, staged_rows, today):
+    sub_c = Counter(classify_source(s["_body"], s["company"]) for s in subs)
+    today_c = Counter(classify_source(s["_body"], s["company"])
+                      for s in subs if s["date"] == today)
+    staged_c = Counter(classify_source(b, c) for b, c in staged_rows)
+    rows = [{"key": k, "label": label, "submitted": sub_c.get(k, 0),
+             "today_submitted": today_c.get(k, 0),
+             "staged": staged_c.get(k, 0)} for k, label in SOURCE_DEFS]
+    assert sum(r["submitted"] for r in rows) == len(subs)
+    assert sum(r["staged"] for r in rows) == len(staged_rows)
+    return {
+        "basis": "Ledger only: strict SUBMITTED records + STAGED lines, "
+                 "each partitioned into exactly one source row.",
+        "precedence": "Explicit source/feed tag first; staffing-firm "
+                      "company field only when no lane tag exists; "
+                      "platform mentions never attribute.",
+        "total_submitted": len(subs), "total_staged_lines": len(staged_rows),
+        "rows": rows,
+    }
+
+
+def _selftest():
+    cases = [
+        ("x | source feed_a_applynxt | date 2026-12-01", "Acme", "applynxt"),
+        ("x | source feed_j_w2 | url https://www.dice.com/job-detail/1",
+         "Kforce", "feed_j"),
+        ("x | source indeed | date 2026-12-01", "Acme", "indeed"),
+        ("x | source feed_k_new | date 2026-12-01", "Acme", "feed_k"),
+        ("x | source feed_l_new | date 2026-12-01", "Acme", "feed_l"),
+        ("x via Workday portal, no tag", "Acme", "unattributed"),
+        ("x, no tag", "Randstad USA", "randstad"),
+        ("x | source browser-task", "Acme", "other_tagged"),
+        ("x | source experis", "Acme", "experis"),
+    ]
+    for body, company, want in cases:
+        got = classify_source(body, company)
+        assert got == want, (body, company, got, want)
+    subs = [{"_body": b, "company": c, "date": "2026-12-22"}
+            for b, c, _ in cases]
+    bd = source_breakdown(subs, [("y | source monster", "Acme")],
+                          "2026-12-22")
+    assert bd["total_submitted"] == len(cases)
+    assert len(bd["rows"]) == len(SOURCE_DEFS) == 33
+    print("SELFTEST generate source_breakdown: %d/%d PASS"
+          % (len(cases) + 2, len(cases) + 2))
+    return 0
+
+
 def main():
     # ---- ledger: submissions ----
     with open(LEDGER, encoding="utf-8", errors="replace") as f:
@@ -221,6 +353,7 @@ def main():
             "date": date,
             "email_confirmed": email_conf,
             "lineno": lineno,
+            "_body": body,
         }
         subs.append(rec)
         sub_by_lineno[lineno] = rec
@@ -281,6 +414,16 @@ def main():
     li_batch = max((r["date"] for r in li_rows if r["date"]), default="")
     li_staged = [r for r in li_rows if r["date"] == li_batch] if li_batch else []
 
+    # All ledger STAGED lines (cumulative) for the source breakdown.
+    staged_all = []
+    for line in ledger_lines:
+        s = line.strip()
+        if s.startswith("- "):
+            s = s[2:].strip()
+        if s.startswith("STAGED:"):
+            body = s[len("STAGED:"):].strip()
+            staged_all.append((body, body.split("—")[0].strip()))
+
     daily = Counter(s["date"] for s in subs if s["date"])
     daily_list = [{"date": d, "count": daily[d]} for d in sorted(daily)]
 
@@ -291,7 +434,7 @@ def main():
     today_rows = []
     for s in subs:
         if s["date"] == today:
-            row = {k: v for k, v in s.items() if k != "lineno"}
+            row = {k: v for k, v in s.items() if k not in ("lineno", "_body")}
             # Email redaction (2026-12-01 R&D): the role field carries the
             # full pipe-delimited ledger body, which can embed a real email
             # address verbatim (12:00 sweep: the Adapture note, "Email on
@@ -377,6 +520,7 @@ def main():
         queue[k] = qsort(queue[k])
 
     notes = [
+        "Source breakdown is ledger-only and partitioned: each submitted/staged record counts in exactly one source row (explicit source/feed tag first), so rows sum to the ledger totals; zero means no tagged ledger records for that lane yet.",
         "Counts come from the pipeline ledger (submissions) and the park registry (parked roles).",
         "Ledger submission counts are the verified floor: some run reports claimed more on certain days than ever got ledger lines.",
         "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
@@ -410,6 +554,7 @@ def main():
             "registry_rows": sum(buckets.values()),
         },
         "daily": daily_list,
+        "source_breakdown": source_breakdown(subs, staged_all, today),
         "today": today_rows,
         "linkedin": {
             "batch_date": li_batch,
@@ -426,4 +571,7 @@ def main():
 
 
 if __name__ == "__main__":
+    import sys
+    if "--selftest" in sys.argv:
+        sys.exit(_selftest())
     main()
