@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-24 10:10 ET",
+ "generated_at_et": "2026-12-24 12:30 ET",
  "summary": {
-  "total_submitted_ledger": 2198,
-  "today_submitted": 18,
+  "total_submitted_ledger": 2201,
+  "today_submitted": 21,
   "backfill_count": 176,
   "human_gate": 535,
   "watch_reset": 0,
@@ -669,20 +669,20 @@
   },
   {
    "date": "2026-12-24",
-   "count": 18
+   "count": 21
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2198,
+  "total_submitted": 2201,
   "total_staged_lines": 1343,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
-    "submitted": 218,
-    "today_submitted": 2,
+    "submitted": 219,
+    "today_submitted": 3,
     "staged": 88
    },
    {
@@ -716,8 +716,8 @@
    {
     "key": "eightfold",
     "label": "Eightfold (Feed F)",
-    "submitted": 4,
-    "today_submitted": 0,
+    "submitted": 5,
+    "today_submitted": 1,
     "staged": 5
    },
    {
@@ -898,8 +898,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 329,
-    "today_submitted": 3,
+    "submitted": 330,
+    "today_submitted": 4,
     "staged": 19
    },
    {
@@ -1035,6 +1035,27 @@
    "company": "GuidePoint Security",
    "role": "IT Support Specialist | req 6306059004 | source feed_g_himalayas | date 2026-12-24 | url https://job-boards.greenhouse.io/guidepointsecurity/jobs/6306059004 | Tailored resume: Varun_Korlapati_GuidePointSecurity_ITSupportSpecialist_20261224.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note pdf / ats: Greenhouse / date 2026-12-24 / confirmation: \"Thank you for applying. | sweep20261224_0900",
    "req": "6306059004",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Starbucks",
+   "role": "systems analyst sr - ST-US Roasteries | req 481082627898 | source feed_f_eightfold | date 2026-12-24 | url https://apply.starbucks.com/careers/job/481082627898 | Tailored resume: Starbucks_SystemsAnalystSr_e66eed72_sweep20261224_1200.pdf | unheld_skills_added: Microsoft Windows, physical servers, virtual servers, end-user devices, patching coordination, application support, retail technology, point-of-sale systems, work orders, systems design | ats: Eightfold | first_response_at: | outcome_stage: no reply | note confirmation Thank you for submitting your application to Starbucks Coffee Company | sweep20261224_1200",
+   "req": "481082627898",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "City and County of San Francisco",
+   "role": "IT Operations Support Administrator II 1092 | req RTF0169694-01134568 | source needslive_queue | date 2026-12-24 | url https://jobs.smartrecruiters.com/cityandcountyofsanfrancisco1/3743990017617186-it-operations-support-administrator-ii-1092-department-of-technology | Tailored resume: Varun_Korlapati_CityAndCountyOfSanFrancisco_ITOperationsSupportAdministratorII_20261224.pdf | unheld_skills_added: Service Desk support, Server monitoring, Application monitoring, Availability reporting, Performance reporting, Wi-Fi monitoring, VoIP systems, Service management systems, Disaster recovery infrastructure, Active Directory, Public safety systems, Municipal broadband | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note confirmation Application submitted successfully plus supplemental questionnaire submitted | sweep20261224_1200",
+   "req": "RTF0169694-01134568",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Lincoln Electric",
+   "role": "On-Site Support Analyst II | req [zip] | source feed_a_applynxt | date 2026-12-24 | url https://jobs.lincolnelectric.com/job/Michigan-City-On-Site-Support%2C-Analyst-II-IN-46360/1432006833/ | Tailored resume: Varun_Korlapati_LincolnElectric_OnSiteSupportAnalystII_20261224.pdf | unheld_skills_added: Windows desktop support, hardware troubleshooting, peripheral support, printer support, desktop imaging, software installation, workstation setup, asset inventory, preventive maintenance | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation Your application has been sent Thank you Successfully Applied [zip] | sweep20261224_1200",
+   "req": "29923",
    "date": "2026-12-24",
    "email_confirmed": false
   }
