@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-23 17:33 ET",
+ "generated_at_et": "2026-12-23 20:30 ET",
  "summary": {
-  "total_submitted_ledger": 2174,
-  "today_submitted": 37,
+  "total_submitted_ledger": 2180,
+  "today_submitted": 43,
   "backfill_count": 176,
-  "human_gate": 531,
+  "human_gate": 532,
   "watch_reset": 0,
   "pipeline_owned": 248,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 222,
-  "registry_rows": 1266
+  "registry_rows": 1267
  },
  "daily": [
   {
@@ -665,13 +665,13 @@
   },
   {
    "date": "2026-12-23",
-   "count": 37
+   "count": 43
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2174,
+  "total_submitted": 2180,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -894,8 +894,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 320,
-    "today_submitted": 35,
+    "submitted": 326,
+    "today_submitted": 41,
     "staged": 19
    },
    {
@@ -1164,6 +1164,48 @@
    "company": "Coca-Cola Consolidated",
    "role": "IT Engineer II | req 270666 | source CONA SuccessFactors | date 2026-12-23 | url https://conaservices.jobs2web.com/consolidated/job/Charlotte-IT-Engineer-II-Linux-Infrastructure-and-AI-Operations-NC-28211/1444386100/ | Tailored resume: CocaColaConsolidated_ITEngineerII_sweep20261223_1700.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note Confirmation: You have successfully applied for this position application submitted | sweep-1700",
    "req": "270666",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Defined Software Development",
+   "role": "Systems Administrator | req 9170748 | job_id b004be01ef0d5144 | source browser-task | date 2026-12-23 | url https://www.dice.com/job-detail/37e10b8e-d2fc-4e10-bb32-ab813517a565 | Tailored resume: DefinedSoftwareDevelopment_SystemsAdministrator_sweep20261223_2000.pdf | unheld_skills_added: server maintenance, patch management, Active Directory, PowerShell, configuration backups, network documentation | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation Awesome application on its way. Tallahassee. Dice sweep-2000 batch1 | 2000",
+   "req": "9170748",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Aneka Talent Solutions",
+   "role": "Principal AWS Cloud Architect Engineer | req 9171746 | job_id 975d[phone]e4 | source browser-task | date 2026-12-23 | url https://www.dice.com/job-detail/df962f47-9c80-4c80-bd35-440e24a12d83 | Tailored resume: AnekaTalent_PrincipalAWSCloudArchitect_sweep20261223_2000.pdf | unheld_skills_added: Enterprise AWS infrastructure, AWS VPC management, Multi-account AWS environments, IAM, Amazon EKS, Kubernetes, Terraform, AWS CLI, Infrastructure as Code, Infrastructure recovery, Infrastructure remediation, Hardening, Cybersecurity incident recovery, Re-architecture | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation Awesome application on its way. Remote. Dice sweep-2000 batch1 | 2000",
+   "req": "9171746",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Maintec Technologies Inc",
+   "role": "Senior IBM Mainframe Hardware & Infrastructure Engineer | req 2026-2782 | job_id 1fda036acbc9a4e2 | source browser-task | date 2026-12-23 | url https://www.dice.com/job-detail/fa799f03-0f4b-4234-b0d6-59aab7f9758c | Tailored resume: Maintec_SeniorIBMMainframeEngineer_sweep20261223_2000.pdf | unheld_skills_added: IBM Mainframe, IBM z16, IBM z17, Mainframe hardware engineering, HMC, IODF, HCD, HCM, IO subsystem, FICON, FICON SAN, FICON directors, Brocade, Brocade SANNAV, Microsoft Visio | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation Fantastic application on its way. Remote. Dice sweep-2000 batch1 | 2000",
+   "req": "2026-2782",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Motion Recruitment Partners",
+   "role": "Network Engineer | req 897064 | job_id b6deb37f43a2bbd9 | source browser-task | date 2026-12-23 | url https://freehire.me/api/v1/go/network-engineer-motion-recruitment-partners-llc-wmmq3tzh?src=web | Tailored resume: MotionRecruitmentPartners_NetworkEngineer_sweep20261223_2000.pdf | unheld_skills_added: Passive monitoring, Active monitoring, Network restructuring, Obsolescence refresh, Server network connectivity, Manufacturing sites, Access control systems, Surveillance systems, Network voice infrastructure, Videoconferencing, Print services, Hardware moves and adds | ats: Dice | first_response_at: | outcome_stage: no reply | note Submitted Dice W2, Pensacola FL; confirmation detail pending browser final. sweep-2000 batch1 | 2000",
+   "req": "897064",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "NetVision Resources",
+   "role": "Mainframe Network Engineer | req 2026-9473/[zip] | job_id 5dc8ea125e19b0f6 | source browser-task | date 2026-12-23 | url https://freehire.me/api/v1/go/mainframe-network-engineer-ibm-z-os-communications-netvision-resources-inc-ambojk6i?src=web | Tailored resume: NetVisionResources_MainframeNetworkEngineer_sweep20261223_2000.pdf | unheld_skills_added: IBM z Communications Server, VTAM, APPN, HPR, Enterprise Extender, Terminal emulation, PCOM, Mainframe OSA, IBM z Systems, z trace facilities, Omegamon, NetView | ats: Dice | first_response_at: | outcome_stage: no reply | note Submitted Dice FT, Woodlawn MD. sweep-2000 batch1 | 2000",
+   "req": "2026-9473",
+   "date": "2026-12-23",
+   "email_confirmed": false
+  },
+  {
+   "company": "Illinois Secretary of State",
+   "role": "Information Systems Specialist I | req T0cj5rZvK2 | job_id 49688e3d2cde54ed | source browser-task | date 2026-12-23 | url https://ilsos.applytojob.com/apply/t0cj5rzvk2/information-systems-specialist-i | Tailored resume: IllinoisSOS_InformationSystemsSpecialistI_sweep20261223_2000.pdf | unheld_skills_added: C#, SQL, SQL queries, database components, software configuration, application development, proprietary platform tools, defect correction, testing plans, quality assurance, code review, validation procedures, requirements gathering, business process analysis, coding standards | note Springfield IL FT; confirmation: 'Your application has been received'; sweep-2000",
+   "req": "T0cj5rZvK2",
    "date": "2026-12-23",
    "email_confirmed": false
   }
@@ -1522,6 +1564,15 @@
     "deadline_passed": false,
     "blocker": "vault_typo_gmil — saved login fills [email] typo, stopped immediately no retry no card; sweep-1700 \\",
     "link": "https://parsons.wd5.myworkdayjobs.com/en-US/Search/job/US---CO-Colorado-Springs/Jr-Cloud-Operations-Engineer_R189795"
+   },
+   {
+    "role": "VBeyond Corporation — Network Engineer (Meraki L2)",
+    "req": "4505961368",
+    "parked": "2026-12-23",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "linkedin_account_degraded_no_official_alternative — LinkedIn account shows 'varun undefined' degraded; vbeyond.com USA openings Meraki 0 jobs, no official alternative;…",
+    "link": "https://www.linkedin.com/jobs/view/4505961368"
    },
    {
     "role": "Cirrascale — Data Center Technician II",
