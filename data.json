@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-24 12:30 ET",
+ "generated_at_et": "2026-12-24 15:37 ET",
  "summary": {
-  "total_submitted_ledger": 2201,
-  "today_submitted": 21,
+  "total_submitted_ledger": 2234,
+  "today_submitted": 54,
   "backfill_count": 176,
   "human_gate": 535,
   "watch_reset": 0,
@@ -669,13 +669,13 @@
   },
   {
    "date": "2026-12-24",
-   "count": 21
+   "count": 54
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2201,
+  "total_submitted": 2234,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -688,15 +688,15 @@
    {
     "key": "freehire",
     "label": "freehire (Feed B)",
-    "submitted": 34,
-    "today_submitted": 1,
+    "submitted": 35,
+    "today_submitted": 2,
     "staged": 12
    },
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 192,
-    "today_submitted": 2,
+    "submitted": 194,
+    "today_submitted": 4,
     "staged": 56
    },
    {
@@ -744,8 +744,8 @@
    {
     "key": "feed_j",
     "label": "Feed J (W2)",
-    "submitted": 70,
-    "today_submitted": 0,
+    "submitted": 71,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -765,8 +765,8 @@
    {
     "key": "indeed",
     "label": "Indeed",
-    "submitted": 3,
-    "today_submitted": 1,
+    "submitted": 4,
+    "today_submitted": 2,
     "staged": 0
    },
    {
@@ -898,8 +898,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 330,
-    "today_submitted": 4,
+    "submitted": 358,
+    "today_submitted": 32,
     "staged": 19
    },
    {
@@ -1056,6 +1056,237 @@
    "company": "Lincoln Electric",
    "role": "On-Site Support Analyst II | req [zip] | source feed_a_applynxt | date 2026-12-24 | url https://jobs.lincolnelectric.com/job/Michigan-City-On-Site-Support%2C-Analyst-II-IN-46360/1432006833/ | Tailored resume: Varun_Korlapati_LincolnElectric_OnSiteSupportAnalystII_20261224.pdf | unheld_skills_added: Windows desktop support, hardware troubleshooting, peripheral support, printer support, desktop imaging, software installation, workstation setup, asset inventory, preventive maintenance | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note confirmation Your application has been sent Thank you Successfully Applied [zip] | sweep20261224_1200",
    "req": "29923",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Trace3",
+   "role": "Help Desk Technician II | req 8509266 | source dec30-sweep | date 2026-12-24 | url https://job-boards.greenhouse.io/trace3/jobs/8509266 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying | dec30",
+   "req": "8509266",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Two Six Technologies",
+   "role": "Jr Network Administrator | req 6291828004 | source dec30-sweep | date 2026-12-24 | url https://job-boards.greenhouse.io/twosixtechnologies/jobs/6291828004 | Tailored resume: Varun_Korlapati_TwoSix_JrNetworkAdministrator.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation received | dec30",
+   "req": "6291828004",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Xsolla",
+   "role": "IT Support Specialist | req 884fb237 | source dec30-sweep | date 2026-12-24 | url https://jobs.lever.co/xsolla/884fb237-d223-41d6-8edb-06c060016f69 | Tailored resume: Varun_Korlapati_Xsolla_ITSupportSpecialist.pdf | unheld_skills_added: none | ats: Lever | first_response_at: | outcome_stage: no reply | note Application submitted | dec30",
+   "req": "884fb237",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Flagship Pioneering",
+   "role": "Field Technician | req 8993931002 | source dec30 | date 2026-12-24 | url https://job-boards.greenhouse.io/flagshippioneeringinc/jobs/8993931002 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation received | dec30",
+   "req": "8993931002",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Xyant Technology",
+   "role": "Field Network Technician | req 744000168624769 | source dec30 | date 2026-12-24 | url https://jobs.smartrecruiters.com/XyantTechnologyInc/744000168624769-field-network-technician | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note confirmation received | dec30",
+   "req": "744000168624769",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "BGIS",
+   "role": "Jr Data Center Technician | req 234948 | source dec30 | date 2026-12-24 | url https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Oracle | first_response_at: | outcome_stage: no reply | note Under Consideration | dec30",
+   "req": "234948",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "First Due",
+   "role": "Service Provider Network Specialist - ITM | req 4559183009 | source dec30 | date 2026-12-24 | url https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4559183009 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation | dec30",
+   "req": "4559183009",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "University of Tennessee",
+   "role": "Network Administrator OIT UTK | req [zip] | source dec30 | date 2026-12-24 | url https://fa-ewlq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11114 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Oracle | first_response_at: | outcome_stage: no reply | note Under Consideration | dec30",
+   "req": "11114",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Intertape Polymer Group",
+   "role": "Network Administrator I | req 811 | source dec30 | date 2026-12-24 | url https://jobs.dayforcehcm.com/en-US/ipg/candidateportal/jobs/7835 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Dayforce | first_response_at: | outcome_stage: no reply | note confirmation 2Pkd9fhv | dec30",
+   "req": "811",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Elmer Chocolate",
+   "role": "IT Network Technician Level TWO | req 4311946 | source dec30 | date 2026-12-24 | url https://elmerchocolate.applicantpro.com/apply/thanks.php?orig_job_app=4311946-148134933 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: ApplicantPro | first_response_at: | outcome_stage: no reply | note complete | dec30",
+   "req": "4311946",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "GCI",
+   "role": "Cloud Network Engineer II | req 21003818 | source dec30 | date 2026-12-24 | url https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003818 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Oracle | first_response_at: | outcome_stage: no reply | note received | dec30",
+   "req": "21003818",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Aureon",
+   "role": "Fiber Network Technician | req fe86d8ee | source dec30 | date 2026-12-24 | url https://recruiting2.ultipro.com/aur1004aurn/JobBoard/5581066a-62fb-4681-9f46-2482deb01adc/OpportunityDetail?opportunityId=fe86d8ee-fef0-46ee-b1a7-48e944596212 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: UltiPro | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "fe86d8ee",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "MTC",
+   "role": "Network Administrator | req [zip] | source dec30 | date 2026-12-24 | url https://example.com/mtc74714 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Oracle | first_response_at: | outcome_stage: no reply | note Under Consideration | dec30",
+   "req": "74714",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Delaware Park",
+   "role": "Network Analyst | req WZUonilTv9 | source dec30 | date 2026-12-24 | url https://delawareparkcasinoracing.applytojob.com/apply/WZUonilTv9/Network-Analyst-Network-Engineer | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: JazzHR | first_response_at: | outcome_stage: no reply | note received | dec30",
+   "req": "WZUonilTv9",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "United Cooperative Services",
+   "role": "NOC Network Analyst | req rXgJ0VYaIl | source dec30 | date 2026-12-24 | url https://unitedcooperativeservices.applytojob.com/apply/confirm/rXgJ0VYaIl | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: JazzHR | first_response_at: | outcome_stage: no reply | note received | dec30",
+   "req": "rXgJ0VYaIl",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "NASG",
+   "role": "Network Administrator | req 1504 | source dec30 | date 2026-12-24 | url https://jobs.dayforcehcm.com/en-US/nasg/candidateportal/jobs/8893 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Dayforce | first_response_at: | outcome_stage: no reply | note dgro9OX3 | dec30",
+   "req": "1504",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mercer Landmark",
+   "role": "Junior Network Administrator | req 9203203240876_47 | source dec30 | date 2026-12-24 | url https://example.com/mercer | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: ADP | first_response_at: | outcome_stage: no reply | note received | dec30",
+   "req": "9203203240876_47",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Shades of Light",
+   "role": "IT Support Network Administrator | req 1565 | source dec30 | date 2026-12-24 | url https://example.com/shades1565 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: ADP | first_response_at: | outcome_stage: no reply | note submitted no conf | dec30",
+   "req": "1565",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Alpharus Health",
+   "role": "Network Administrator | req [zip] | source dec30 | date 2026-12-24 | url https://careers.alpharushealth.org/job/Chicago-Network-Administrator-IL-60607/1446878800/ | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note sent | dec30",
+   "req": "34535",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Priefert",
+   "role": "Network Technician Tier II | req 05f9644d | source dec30 | date 2026-12-24 | url https://recruiting2.ultipro.com/pri1032pmf/JobBoard/09a99a7a-136b-473e-8b94-3c1b8058f1b4/OpportunityApply | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: UltiPro | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "05f9644d",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Aristocrat",
+   "role": "Network Engineer II | req R0023353 | source dec30 | date 2026-12-24 | url https://example.com/aristocratR0023353 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Workday | first_response_at: | outcome_stage: no reply | note received | dec30",
+   "req": "R0023353",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "AmeriLux",
+   "role": "Network Administrator | req F02D71A00C | source dec30 | date 2026-12-24 | url https://apply.workable.com/amerilux-international/j/F02D71A00C/apply/ | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Workable | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "F02D71A00C",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "TherapyNotes",
+   "role": "Cloud Systems Engineer | req e280d07e6d | source dec30 | date 2026-12-24 | url https://apply.workable.com/therapynotes/j/e280d07e6d/apply | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Workable | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "e280d07e6d",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Apex Systems",
+   "role": "Network Engineer | req 3063453 | source feed_j_w2staffing | date 2026-12-24 | url https://www.apexsystems.com/job/3063453_usa/network-engineer | Tailored resume: ApexSystems_NetworkEngineer_d72372a8_sweep1500.pdf | unheld_skills_added: AWS networking, AWS VPCs, AWS subnets, AWS route tables, AWS security groups, hybrid cloud infrastructure, cloud infrastructure connectivity, SaltStack | ats: Apex | first_response_at: | outcome_stage: no reply | note Confirmation Application Submitted Job 3063453 Varun Korlapati [email] Direct Hire Orlando primarily remote 102-120k sweep1500 | sweep1500",
+   "req": "3063453",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Compass Group",
+   "role": "Field Systems Engineer | req 1599382 | source dec30 | date 2026-12-24 | url https://jobs.compassgroupcareers.com/united_states/job/chicago-field-systems-engineer-remote-il-remote/1460681900 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note sent | dec30",
+   "req": "1599382",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Walmart",
+   "role": "Senior Network Engineer | req R-2700546 | source feed_b_freehire | date 2026-12-24 | url https://careers.walmart.com/us/en/jobs/R-2700546 | Tailored resume: Walmart_SeniorNetworkEngineer_4b612bb3_sweep1500.pdf | unheld_skills_added: Wi-Fi 6E, Wi-Fi 7, tri-band Wi-Fi testing, WPA3, RSSI measurement, mesh systems, Azure DevOps, regression testing, certification testing, IPv6 | ats: Walmart Careers | first_response_at: | outcome_stage: no reply | note Confirmation Application Submitted applicationGroupId b566a2c1-c1e0-406b-821b-365f80db1ef8 Dallas 80-155k sweep1500 | sweep1500",
+   "req": "R-2700546",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Bell and Williams Associates",
+   "role": "Desktop Support Technician | req 409f439628a879bf | source lane_m_indeed | date 2026-12-24 | url https://www.indeed.com/viewjob?jk=409f439628a879bf | Tailored resume: BellWilliamsAssociates_DesktopSupportTechnician_409f4396_sweep1500.pdf | unheld_skills_added: Desktop support, Computer troubleshooting, Printer support, Windows Server administration, Workstation configuration, Peripheral support, Hardware troubleshooting, Software troubleshooting, End-user support, User account administration, Password resets, Asset inventory, Ticket queue management | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted email [email] Windham NH 25-35hr sweep1500 | sweep1500",
+   "req": "409f439628a879bf",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Pratt Regional",
+   "role": "Network Administrator | req 4698842 | source dec30 | date 2026-12-24 | url https://recruiting.paylocity.com/Recruiting/Jobs/Success/4698842 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Paylocity | first_response_at: | outcome_stage: no reply | note received | dec30",
+   "req": "4698842",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Electrolux",
+   "role": "Network Engineer-2 | req JR82552 | source dec30 | date 2026-12-24 | url https://career.electroluxgroup.com | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "JR82552",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Lewis Brisbois",
+   "role": "Network Engineer Platform | req [zip] | source dec30-email | date 2026-12-24 | url https://lewisbrisbois.com/careers/current-openings | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Email | first_response_at: | outcome_stage: no reply | note sent recruiting | dec30",
+   "req": "20615",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Fleet Response",
+   "role": "Help Desk Support Engineer I | req 1479 | source feed_c_linkedin | date 2026-12-24 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ff78e572-689f-472c-acb2-0fd1eca399c5&jobId=567438 | Tailored resume: FleetResponse_HelpDeskSupportEngineerI_1479_sweep1500.pdf | unheld_skills_added: Windows Server administration, Active Directory, Group Policy, Help desk support, Desktop support, Workstation configuration, User account administration, Password resets, Endpoint troubleshooting, Hardware troubleshooting, Software troubleshooting, Printer support, Ticket queue management | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation Thank You We have received your application Hudson OH 40-50k sweep1500 | sweep1500",
+   "req": "1479",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Nevada Regional",
+   "role": "Network Administrator | req 1601 | source dec30 | date 2026-12-24 | url https://nrmchealth.applicantstack.com/x/detail/a20jtcwxoddz | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: ApplicantStack | first_response_at: | outcome_stage: no reply | note received | dec30",
+   "req": "1601",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Hawaiian Telcom",
+   "role": "Network Engineer I | req 5001245046106 | source feed_c_linkedin | date 2026-12-24 | url https://myjobs.adp.com/hawaiiantelcomcareers/cx/job-details?reqId=5001245046106 | Tailored resume: HawaiianTelcom_NetworkEngineerI_e242a529_sweep1500.pdf | unheld_skills_added: EIGRP, Nokia routers, Juniper routers, optical carriers, DS3, T1, OC3, SONET, DSL, multicast, QoS techniques, dig, snoop, Microsoft Visio, capacity planning | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation Application Submitted req H016329 Honolulu 65-97.5k sweep1500 | sweep1500",
+   "req": "5001245046106",
    "date": "2026-12-24",
    "email_confirmed": false
   }
