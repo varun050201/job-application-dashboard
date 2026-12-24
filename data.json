@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-24 15:37 ET",
+ "generated_at_et": "2026-12-24 17:14 ET",
  "summary": {
-  "total_submitted_ledger": 2234,
-  "today_submitted": 54,
+  "total_submitted_ledger": 2274,
+  "today_submitted": 94,
   "backfill_count": 176,
   "human_gate": 535,
   "watch_reset": 0,
@@ -669,20 +669,20 @@
   },
   {
    "date": "2026-12-24",
-   "count": 54
+   "count": 94
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2234,
+  "total_submitted": 2274,
   "total_staged_lines": 1343,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
-    "submitted": 219,
-    "today_submitted": 3,
+    "submitted": 220,
+    "today_submitted": 4,
     "staged": 88
    },
    {
@@ -898,8 +898,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 358,
-    "today_submitted": 32,
+    "submitted": 397,
+    "today_submitted": 71,
     "staged": 19
    },
    {
@@ -1287,6 +1287,286 @@
    "company": "Hawaiian Telcom",
    "role": "Network Engineer I | req 5001245046106 | source feed_c_linkedin | date 2026-12-24 | url https://myjobs.adp.com/hawaiiantelcomcareers/cx/job-details?reqId=5001245046106 | Tailored resume: HawaiianTelcom_NetworkEngineerI_e242a529_sweep1500.pdf | unheld_skills_added: EIGRP, Nokia routers, Juniper routers, optical carriers, DS3, T1, OC3, SONET, DSL, multicast, QoS techniques, dig, snoop, Microsoft Visio, capacity planning | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation Application Submitted req H016329 Honolulu 65-97.5k sweep1500 | sweep1500",
    "req": "5001245046106",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Center for Human Development",
+   "role": "Network Engineer | req dda79c3d | source dec30 | date 2026-12-24 | url https://recruiting.ultipro.com/cen1001chd/JobBoard/02e68109-f493-4358-89fa-9532304af1d7/OpportunityApply | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: UltiPro | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "dda79c3d",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Burke",
+   "role": "Network Engineer | req ea231013 | source dec30 | date 2026-12-24 | url https://burkeinc.rec.pro.ukg.net/bur1501brki/JobBoard/640efb56-50f9-466c-a5d7-8c89131b73d0/OpportunityApply | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: UKG | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "ea231013",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "MVECA",
+   "role": "Network Engineer | req email | source dec30 | date 2026-12-24 | url https://www.mveca.org/EmploymentOpportunities.aspx | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Email | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "email",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Greece CSD",
+   "role": "Network Technician | req 5942 | source dec30 | date 2026-12-24 | url https://www.applitrack.com/greece/onlineapp/ | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: AppliTrack | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "5942",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Casa Grande ESD",
+   "role": "Assistant Network Administrator | req 6013737 | source dec30 | date 2026-12-24 | url https://www.schoolspring.com/jobdetail?jobId=6013737 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: SchoolSpring | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "6013737",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Marco Technologies",
+   "role": "Network Technician | req 4574 | source dec30 | date 2026-12-24 | url https://myjobs.adp.com/marcocareers/cx/my-applications | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: ADP | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "4574",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Beacon Industries",
+   "role": "Network Engineer | req careers | source dec30 | date 2026-12-24 | url https://www.beacongp.com/careers | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Official | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "careers",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "CommandLink",
+   "role": "Network Engineer | req rippling | source dec30 | date 2026-12-24 | url https://ats.rippling.com/commandlink/jobs | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Rippling | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "rippling",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "NETSTREAM",
+   "role": "Network Engineer II | req indeed | source dec30 | date 2026-12-24 | url https://www.indeed.com/viewjob?jk=24842c20bf27852e | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "indeed",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Athens Micro",
+   "role": "IT Network Engineer | req fk0kzp | source dec30 | date 2026-12-24 | url https://athensmicro.hire.trakstar.com/jobs/fk0kzp | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Trakstar | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "fk0kzp",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Santa Ana USD",
+   "role": "Network Engineer | req 2305142 | source dec30 | date 2026-12-24 | url https://www.edjoin.org/Home/JobPosting/2305142 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: EDJOIN | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "2305142",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Gr8ttek",
+   "role": "Network Engineer | req cmHupMNHua | source dec30 | date 2026-12-24 | url https://redknightsolutions.applytojob.com/apply/cmHupMNHua | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: JazzHR | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "cmHupMNHua",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "MAFE Resources",
+   "role": "Cloud Network Engineer | req L97XV5V6 | source dec30 | date 2026-12-24 | url https://www.careers-page.com/mafe-resources/job/L97XV5V6/apply | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: CareersPage | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "L97XV5V6",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Pennymac",
+   "role": "Network Engineer | req [zip] | source dec30 | date 2026-12-24 | url https://careers.pennymac.com/jobs/38245 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Email | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "38245",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Mary Kay",
+   "role": "Cloud Network Engineer | req 260277 | source dec30 | date 2026-12-24 | url https://marykay.taleo.net/careersection/2/jobdetail.ftl?job=260277 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Taleo | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "260277",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ballys",
+   "role": "Specialist Network | req 79a7cfdb | source dec30 | date 2026-12-24 | url https://recruiting.ultipro.com/TWI1006TRWH/JobBoard/b9cc79c4-75a2-4800-8508-16504f7a2d90/OpportunityApply | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: UltiPro | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "79a7cfdb",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Design Hire",
+   "role": "Network Engineer | req 675193000014881386 | source dec30 | date 2026-12-24 | url https://designhire.zohorecruit.com/jobs/Careers/675193000014881386 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Zoho | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "675193000014881386",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "VB Spine",
+   "role": "Network Engineer | req c12d3a25 | source dec30 | date 2026-12-24 | url https://ats.rippling.com/vbspineco/jobs/c12d3a25-bbbc-442a-acc8-dbec31fdfefe/apply | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Rippling | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "c12d3a25",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Silverstar",
+   "role": "Network Engineer | req 340 | source dec30 | date 2026-12-24 | url https://silverstar.bamboohr.com/careers/340 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: BambooHR | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "340",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Rose International",
+   "role": "Network Administrator | req dice | source dec30 | date 2026-12-24 | url https://www.dice.com/job-applications/8a2ec5ef-b121-431c-84c0-8be747be97f7/wizard/success | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "dice",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Altitude Technology",
+   "role": "IT Administrator | req dice | source dec30 | date 2026-12-24 | url https://www.dice.com/job-detail/e8be79ed-b18f-47b5-8cc4-f411ff0db629 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "dice",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "San Francisco 49ers",
+   "role": "Network Engineer 1 | req 6906 | source dec30 | date 2026-12-24 | url https://career4.successfactors.com/career?company=49ers&career_job_req_id=6906 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "6906",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "ImageSys",
+   "role": "Network Administrator | req form | source dec30 | date 2026-12-24 | url https://www.imagesysit.com/about-us/employment/email/1-submit-your-resume | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Form | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "form",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "NetVision",
+   "role": "Systems Engineer | req 1cc59bd8 | source dec30 | date 2026-12-24 | url https://www.dice.com/job-detail/1cc59bd8-93c5-4c1d-bbba-cc6d559d7d51 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "1cc59bd8",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Meriplex",
+   "role": "Network Administrator | req e2b72387 | source dec30 | date 2026-12-24 | url https://recruiting2.ultipro.com/MER1034MPCM/JobBoard/01b8d04a-6592-470e-9a0f-c753e37f1953/OpportunityApply?opportunityId=e2b72387-4606-4a92-8b37-5a8fc2b0c404 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: UltiPro | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "e2b72387",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "LeadingIT",
+   "role": "Network Administrator | req 5F.C69 | source dec30 | date 2026-12-24 | url https://goleadingit.com/application-submitted/?position_uid=5F.C69 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Form | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "5F.C69",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Professional Employment Group",
+   "role": "Network Administrator | req 3429 | source dec30 | date 2026-12-24 | url https://careers.pegrecruiting.com/#/jobs/3429 | Tailored resume: Varun_Korlapati_Full_Resume.pdf | unheld_skills_added: none | ats: Form | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "3429",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Trimark Associates",
+   "role": "Field Technician 2 | req 233 | source dec30 | date 2026-12-24 | url https://trimarkassoc.bamboohr.com/careers/233 | Tailored resume: Trimark_FieldTechnician2_2026-12-24.pdf | unheld_skills_added: none | ats: BambooHR | first_response_at: | outcome_stage: no reply | note submitted | dec30",
+   "req": "233",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "NSUOK",
+   "role": "Network Administrator II | req X96509 | source dec30 | date 2026-12-24 | url https://nsuok.csod.com | Tailored resume: NSUOK_NetworkAdministratorII_X96509_2026-12-24.pdf | unheld_skills_added: none | ats: CSOD | first_response_at: | outcome_stage: no reply | note submitted profile pending | dec30",
+   "req": "X96509",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Element Technologies",
+   "role": "Network Specialist | req 4495183964 | source dec30 | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4495183964/ | Tailored resume: ElementTechnologies_NetworkSpecialist_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "4495183964",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Apex Systems",
+   "role": "Data Center Tech 1 | req 3061556 | source dec30 | date 2026-12-24 | url https://www.apexsystems.com/job/3061556_usa/data-center-tech-1 | Tailored resume: ApexSystems_DataCenterTech1_3061556_2026-12-24.pdf | unheld_skills_added: none | ats: Form | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "3061556",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "NSUOK",
+   "role": "Network Administrator I | req X96493 | source dec30 | date 2026-12-24 | url https://nsuok.csod.com/ux/ats/careersite/4/requisition/6011/application?c=nsuok | Tailored resume: NSUOK_NetworkAdministratorI_X96493_2026-12-24.pdf | unheld_skills_added: none | ats: CSOD | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "X96493",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "4 Consulting Inc",
+   "role": "Network and Computer Systems Administrators | req b092b810 | source dec30 | date 2026-12-24 | url https://www.dice.com/job-detail/b092b810-ac23-42f2-8cba-05d1941110b8 | Tailored resume: 4Consulting_NetworkSystemsAdministrator_2026-12-24.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "b092b810",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Compunnel Inc",
+   "role": "Tier 2 IT Help Desk Resource | req 32538069 | source dec30 | date 2026-12-24 | url https://www.dice.com/job-detail/32538069-ec04-46d2-87dc-6b39c593a6e7 | Tailored resume: Compunnel_Tier2ITHelpDesk_2026-12-24.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "32538069",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Headway Tek Inc",
+   "role": "Network DevOps Engineer | req b1bbb839 | source dec30 | date 2026-12-24 | url https://www.dice.com/job-detail/b1bbb839-6358-4be6-a2dd-9408fab12161 | Tailored resume: HeadwayTek_NetworkDevOpsEngineer_2026-12-24.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "b1bbb839",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "ChaTeck Incorporated",
+   "role": "Network Systems Security Engineer | req 8d8b3301 | source dec30 | date 2026-12-24 | url https://www.dice.com/job-detail/8d8b3301-aaed-4fca-8391-60472d835f25 | Tailored resume: ChaTeck_NetworkSystemsSecurityEngineer_2026-12-24.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "8d8b3301",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Quebec solutions inc",
+   "role": "Telecom Network OSS Engineer | req e5abf1c6 | source dec30 | date 2026-12-24 | url https://www.dice.com/job-detail/e5abf1c6-3c6c-42ee-8b3f-12a59230bb59 | Tailored resume: QuebecSolutions_TelecomNetworkOSS_2026-12-24.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "e5abf1c6",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "TrueCode Inc",
+   "role": "Data Center Technicians | req 278813e1 | source dec30 | date 2026-12-24 | url https://www.dice.com/job-detail/278813e1-dcdf-42f5-9fa2-2f36d787851a | Tailored resume: TrueCode_DataCenterTechnician_2026-12-24.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "278813e1",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Radiology Partners",
+   "role": "Network Engineer Onsite Austin | req [zip] | source feed_a_applynxt | date 2026-12-24 | url https://radpartners.avature.net/careers/JobDetail/Austin-TX-Texas-United-States-Network-Engineer-Onsite-in-Austin-TX/21080 | Tailored resume: RadiologyPartners_NetworkEngineer_21080_20261224.pdf | unheld_skills_added: EIGRP, ACI, VXLAN, EVPN, QoS, multicast, Palo Alto firewalls, next-generation firewalls, F5, Citrix, Aruba wireless, Extreme, AWS networking, Azure networking | ats: Avature | first_response_at: | outcome_stage: no reply | note confirmation Thank you for applying successfully applied Network Engineer Austin; sweep20261224_1700 | sweep20261224_1700",
+   "req": "21080",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Auriga Corporation",
+   "role": "Network Engineer HPE Aruba | req 32526196 | source dec30 | date 2026-12-24 | url https://www.aurigacorp.com/job-posting/network-engineer-hpe-aruba-wireless-and-network-infrastructure/ | Tailored resume: Auriga_NetworkEngineerAruba_2026-12-24.pdf | unheld_skills_added: Aruba, ClearPass | ats: Direct | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "32526196",
    "date": "2026-12-24",
    "email_confirmed": false
   }
