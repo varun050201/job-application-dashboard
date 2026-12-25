@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-24 17:14 ET",
+ "generated_at_et": "2026-12-24 20:47 ET",
  "summary": {
-  "total_submitted_ledger": 2274,
-  "today_submitted": 94,
+  "total_submitted_ledger": 2316,
+  "today_submitted": 136,
   "backfill_count": 176,
   "human_gate": 535,
   "watch_reset": 0,
@@ -669,20 +669,20 @@
   },
   {
    "date": "2026-12-24",
-   "count": 94
+   "count": 136
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2274,
+  "total_submitted": 2316,
   "total_staged_lines": 1343,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
-    "submitted": 220,
-    "today_submitted": 4,
+    "submitted": 221,
+    "today_submitted": 5,
     "staged": 88
    },
    {
@@ -695,8 +695,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 194,
-    "today_submitted": 4,
+    "submitted": 230,
+    "today_submitted": 40,
     "staged": 56
    },
    {
@@ -744,15 +744,15 @@
    {
     "key": "feed_j",
     "label": "Feed J (W2)",
-    "submitted": 71,
-    "today_submitted": 1,
+    "submitted": 74,
+    "today_submitted": 4,
     "staged": 0
    },
    {
     "key": "dice",
     "label": "Dice",
-    "submitted": 0,
-    "today_submitted": 0,
+    "submitted": 2,
+    "today_submitted": 2,
     "staged": 0
    },
    {
@@ -1567,6 +1567,300 @@
    "company": "Auriga Corporation",
    "role": "Network Engineer HPE Aruba | req 32526196 | source dec30 | date 2026-12-24 | url https://www.aurigacorp.com/job-posting/network-engineer-hpe-aruba-wireless-and-network-infrastructure/ | Tailored resume: Auriga_NetworkEngineerAruba_2026-12-24.pdf | unheld_skills_added: Aruba, ClearPass | ats: Direct | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
    "req": "32526196",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "DASHealth",
+   "role": "Network Administrator | req 4503903653 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4503903653/ | Tailored resume: DASHealth_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified LinkedIn, connection request where poster | dec30",
+   "req": "4503903653",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Greenstone",
+   "role": "Network Administrator | req 4500826791 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4500826791/ | Tailored resume: Greenstone_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified LinkedIn, connection request where poster | dec30",
+   "req": "4500826791",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kodeva",
+   "role": "JR Network Engineer | req 4505453138 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4505453138/ | Tailored resume: Kodeva_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified LinkedIn, connection request where poster | dec30",
+   "req": "4505453138",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Amoha",
+   "role": "Network Engineer | req 4504207904 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4504207904/ | Tailored resume: Amoha_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified LinkedIn, connection request where poster | dec30",
+   "req": "4504207904",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "HamiltonBarnes",
+   "role": "Network Engineer | req 4497992541 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4497992541/ | Tailored resume: HamiltonBarnes_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified LinkedIn, connection request where poster | dec30",
+   "req": "4497992541",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Seneca",
+   "role": "Junior Network Engineer | req 4501013788 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4501013788/ | Tailored resume: Seneca_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified LinkedIn, connection request where poster | dec30",
+   "req": "4501013788",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "MSR Technology Group",
+   "role": "Network Engineer Cisco Aruba | req 4502991367 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4502991367/ | Tailored resume: Varun_Korlapati_MsrTechnologyGroup_NetworkEngineerCiscoAruba.pdf | unheld_skills_added: Aruba, Infoblox | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified tailored | dec30",
+   "req": "4502991367",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "EMERGE",
+   "role": "Systems Engineer 1 | req 4486009066 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4486009066/ | Tailored resume: EMERGE_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4486009066",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "SynergyStaffing",
+   "role": "Network Engineer | req 4496472721 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4496472721/ | Tailored resume: SynergyStaffing_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4496472721",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "MavisTire",
+   "role": "NOC Technician | req 4496947973 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4496947973/ | Tailored resume: MavisTire_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4496947973",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Softheon",
+   "role": "Network Administrator | req 4503741730 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4503741730/ | Tailored resume: Softheon_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4503741730",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "AEG",
+   "role": "Network Administrator | req 4492958943 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4492958943/ | Tailored resume: AEG_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4492958943",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "ProActive",
+   "role": "IT Helpdesk Engineer | req 4496502769 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4496502769/ | Tailored resume: ProActive_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4496502769",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "FCCEnvironmental",
+   "role": "Jr Network Administrator | req 4472994084 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4472994084/ | Tailored resume: FCCEnvironmental_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4472994084",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Segra",
+   "role": "NOC Engineer I | req 4502545542 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4502545542/ | Tailored resume: Segra_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4502545542",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "TopProspect",
+   "role": "NOC Engineer | req 4492933770 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4492933770/ | Tailored resume: TopProspect_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round2 | dec30",
+   "req": "4492933770",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Teceze",
+   "role": "IT Support Engineer | req 4502149008 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4502149008/ | Tailored resume: Teceze_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4502149008",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "MercerMassTimber",
+   "role": "IT Help Desk | req 4489291503 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4489291503/ | Tailored resume: MercerMassTimber_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4489291503",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kaukauna",
+   "role": "IT Specialist | req 4502732885 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4502732885/ | Tailored resume: Kaukauna_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4502732885",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "TenFour",
+   "role": "IT Support Specialist | req 4501971847 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4501971847/ | Tailored resume: TenFour_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4501971847",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "HabitatEnergy",
+   "role": "IT Technician | req 4492505370 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4492505370/ | Tailored resume: HabitatEnergy_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4492505370",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Navan",
+   "role": "IT Support Engineer | req 4496760388 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4496760388/ | Tailored resume: Navan_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4496760388",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "CookGroup",
+   "role": "IT Support Infrastructure | req 4501270751 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4501270751/ | Tailored resume: CookGroup_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4501270751",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "MorrisTech",
+   "role": "Network Technician | req 4499609614 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4499609614/ | Tailored resume: MorrisTech_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4499609614",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "ProActiveNY",
+   "role": "IT Helpdesk Technician | req 4496519076 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4496519076/ | Tailored resume: ProActiveNY_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4496519076",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Simile",
+   "role": "IT Support Systems | req 4496958223 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4496958223/ | Tailored resume: Simile_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note submitted verified round3 | dec30",
+   "req": "4496958223",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "DASHealthNOC",
+   "role": "NOC Analyst | req 4503913107 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4503913107/ | Tailored resume: DASHealthNOC_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn round4 | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "4503913107",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "PJWGroup",
+   "role": "Network Systems Administrator | req 4504840040 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4504840040/ | Tailored resume: PJWGroup_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn round4 | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "4504840040",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "SpectrumHealthcare",
+   "role": "Infrastructure Administrator I | req 4505136685 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4505136685/ | Tailored resume: SpectrumHealthcare_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn round4 | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "4505136685",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "EkaRobotics",
+   "role": "IT Systems Engineer | req 4503902382 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4503902382/ | Tailored resume: EkaRobotics_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn round4 | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "4503902382",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Goodwill",
+   "role": "Infrastructure Engineer | req 4504888794 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4504888794/ | Tailored resume: Goodwill_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn round4 | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "4504888794",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "MorganCorp",
+   "role": "IT Infrastructure Administrator I | req 4504107588 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4504107588/ | Tailored resume: MorganCorp_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn round4 | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "4504107588",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "AddisonGroup",
+   "role": "Network Administrator | req 4504940866 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/4504940866/ | Tailored resume: AddisonGroup_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn round4 | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "4504940866",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "ReynoldsReynolds",
+   "role": "Junior Network Technician | req 3344 | source LinkedIn | date 2026-12-24 | url https://www.linkedin.com/jobs/view/3344/ | Tailored resume: ReynoldsReynolds_LinkedIn_2026-12-24.pdf | unheld_skills_added: none | ats: LinkedIn round4 | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
+   "req": "3344",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Randstad Digital",
+   "role": "Wired Network Engineer | req 7881c713-ad63-4968-84a8-469ad8754890 | source feed_j_w2staffing | date 2026-12-24 | url https://www.dice.com/job-detail/7881c713-ad63-4968-84a8-469ad8754890 | Tailored resume: RandstadDigital_WiredNetworkEngineer_7881c713_sweep2000.pdf | unheld_skills_added: Cisco Catalyst 9000, Cisco IOS XE, Access network architecture, Technical reference architectures, High-level designs, Technology lifecycle management, Production readiness certification, Remote ATM connectivity, Enterprise architecture strategy, Network topology design | ats: Dice USA | first_response_at: | outcome_stage: no reply | note Contract W2 Plano TX 60-70hr; Randstad job 1391292; confirmation email 2026-12-24 20:16 ET application sent msg 1a2aac4fd6d227f1",
+   "req": "7881c713-ad63-4968-84a8-469ad8754890",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ledgent Technology",
+   "role": "Help Desk Technician | req 4c063d2f-57bf-48e6-a35c-54a0c838bbcb | source feed_j_w2staffing | date 2026-12-24 | url https://www.dice.com/job-detail/4c063d2f-57bf-48e6-a35c-54a0c838bbcb | Tailored resume: LedgentTechnology_HelpDeskTechnician_4c063d2f_sweep2000.pdf | unheld_skills_added: Laptop imaging, KACE imaging, BIOS troubleshooting, Driver troubleshooting, Helpdesk phone support, Password resets, Account unlocks, Intune MDM enrollment, Asset tagging, Docking station inventory, Active Directory | ats: Dice Easy Apply | first_response_at: | outcome_stage: no reply | note Contract W2 Bloomington MN 20-23hr; confirmation Excellent Your application is on its way | sweep2000",
+   "req": "4c063d2f-57bf-48e6-a35c-54a0c838bbcb",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vinsari LLC",
+   "role": "MFG Digital Platform Engineer DevOps | req 5f2d70dc-a4eb-4a8e-9b7e-2f0f3970eba0 | source feed_j_w2staffing | date 2026-12-24 | url https://www.dice.com/job-detail/5f2d70dc-a4eb-4a8e-9b7e-2f0f3970eba0 | Tailored resume: VinsariLLC_MFGDigitalPlatformEngineerDevOps_5f2d70dc_sweep2000.pdf | unheld_skills_added: Infrastructure provisioning, BEACON intake, Provisioning backlog management, Windows Server, Database provisioning coordination, Capacity planning, Definition of Ready, Definition of Done, Server provisioning, Manufacturing IT, Hybrid cloud provisioning, Amazon EC2, Amazon VPC | ats: Dice Easy Apply | first_response_at: | outcome_stage: no reply | note Contract W2 Dallas TX hybrid; confirmation Excellent Your application is on its way; no C2C selected | sweep2000",
+   "req": "5f2d70dc-a4eb-4a8e-9b7e-2f0f3970eba0",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cargill",
+   "role": "Senior Network Engineer | req 339702 | source lane_s_dice | date 2026-12-24 | url https://careers.cargill.com/en/job/atlanta/senior-network-engineer/23251/104943408816 | Tailored resume: Cargill_SeniorNetworkEngineer_339702_sweep2000.pdf | unheld_skills_added: Cisco ACI, Cisco Catalyst Center, Cisco IOS XE, RSTP, MST, LACP, HSRP, VRRP, Multicast routing, Cisco ISE, VXLAN, IPAM | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation Successfully Applied to Senior Network Engineer 339702 Process completed Thank you; salary 110000 | sweep2000",
+   "req": "339702",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems",
+   "role": "Data Center Technician | req 69fc0322-89ce-45fe-941e-89c93779f9bf | source lane_s_dice | date 2026-12-24 | url https://www.dice.com/job-detail/69fc0322-89ce-45fe-941e-89c93779f9bf | Tailored resume: TEKsystems_DataCenterTechnician_69fc0322_sweep2000.pdf | unheld_skills_added: Server deployment, Rack and stack, Server commissioning, Hardware break, Motherboard replacement, CPU replacement, Memory replacement, PSU replacement, Asset management systems, Cable management, Equipment decommissioning, Server architecture | ats: Dice | first_response_at: | outcome_stage: no reply | note Contract W2 Madison NC 30-35hr desired 35; confirmation Thank you for submitting | sweep2000",
+   "req": "69fc0322-89ce-45fe-941e-89c93779f9bf",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "SugarAI",
+   "role": "IT Support Analyst | req a6aeda68-29fe-45fe-95bb-3a1eea9dec8d | source feed_c_linkedin | date 2026-12-24 | url https://jobs.ashbyhq.com/sugarai/a6aeda68-29fe-45fe-95bb-3a1eea9dec8d | Tailored resume: SugarAI_ITSupportAnalyst_a6aeda68_sweep2000.pdf | unheld_skills_added: Windows endpoint support, macOS support, Active Directory, Okta, Intune, Kandji, Windows Autopilot, Device imaging, Endpoint provisioning, Onboarding support, Ticketing SLA management, Security best practices | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation Success application successfully submitted; email 20:37 ET; pay [zip] relocate Denver | sweep2000",
+   "req": "a6aeda68-29fe-45fe-95bb-3a1eea9dec8d",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Community Youth Center SF",
+   "role": "IT Specialist | req 4504229575 | source feed_c_linkedin | date 2026-12-24 | url https://cycsf.applytojob.com/apply/s90nCHp3Fo/IT-Specialist | Tailored resume: CommunityYouthCenterSF_ITSpecialist_4504229575_sweep2000.pdf | unheld_skills_added: Computer support, Hardware maintenance, PC support, Mac support, Google Workspace, Microsoft Office, Hardware setup, Operating system setup, Application setup, Call documentation, Staff IT support, Electronic device maintenance | ats: JazzHR | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been received; pay 36hr relocate SF | sweep2000",
+   "req": "4504229575",
+   "date": "2026-12-24",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kiniksa Pharmaceuticals",
+   "role": "Cybersecurity Engineer | req 4568616009 | source feed_a_applynxt | date 2026-12-24 | url https://job-boards.greenhouse.io/kiniksapharmaceuticals/jobs/4568616009 | Tailored resume: KiniksaPharmaceuticals_CybersecurityEngineer_4568616009_sweep2000.pdf | unheld_skills_added: XDR engineering, SIEM engineering, Detection tuning, DLP, Data classification, Okta, Conditional access, Privileged access, CrowdStrike Falcon, Zscaler, SOAR, Threat hunting | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying application received; email 20:36 ET | sweep2000",
+   "req": "4568616009",
    "date": "2026-12-24",
    "email_confirmed": false
   }
