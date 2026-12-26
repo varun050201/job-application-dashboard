@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-26 09:51 ET",
+ "generated_at_et": "2026-12-26 12:38 ET",
  "summary": {
-  "total_submitted_ledger": 2412,
-  "today_submitted": 6,
+  "total_submitted_ledger": 2425,
+  "today_submitted": 19,
   "backfill_count": 181,
   "human_gate": 565,
   "watch_reset": 0,
-  "pipeline_owned": 250,
+  "pipeline_owned": 253,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
   "closed": 226,
-  "registry_rows": 1306
+  "registry_rows": 1309
  },
  "daily": [
   {
@@ -677,20 +677,20 @@
   },
   {
    "date": "2026-12-26",
-   "count": 6
+   "count": 19
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2412,
+  "total_submitted": 2425,
   "total_staged_lines": 1343,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
-    "submitted": 224,
-    "today_submitted": 0,
+    "submitted": 230,
+    "today_submitted": 6,
     "staged": 88
    },
    {
@@ -703,8 +703,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 272,
-    "today_submitted": 1,
+    "submitted": 275,
+    "today_submitted": 4,
     "staged": 56
    },
    {
@@ -780,15 +780,15 @@
    {
     "key": "ziprecruiter",
     "label": "ZipRecruiter",
-    "submitted": 0,
-    "today_submitted": 0,
+    "submitted": 3,
+    "today_submitted": 3,
     "staged": 0
    },
    {
     "key": "monster",
     "label": "Monster",
-    "submitted": 0,
-    "today_submitted": 0,
+    "submitted": 1,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -959,6 +959,97 @@
    "company": "Technology Services LLC",
    "role": "IT Support Technician Level 2 | req 00c760b69688e06c | source lane_m_indeed | date 2026-12-26 | url https://www.indeed.com/viewjob?jk=00c760b69688e06c | Tailored resume: Varun_Korlapati_TechnologyServicesLLC_ITSupportTechnicianLevel2_20261226_0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note pdf / ats: Indeed / note Confirmation Thank you for applying Your application has been submitted; sweep20261226_0900 reconcile BayCare park same jk | 900",
    "req": "00c760b69688e06c",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Michels Power, Inc.",
+   "role": "Operations Technology Specialist - GIS | req 5033983101 | source feed_a_applynxt | date 2026-12-26 | url https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5033983101 | Tailored resume: Michels_OperationsTechnologySpecialistGIS_5033983101_20261226_1200.pdf | unheld_skills_added: GIS dashboards, operations technology support, field technology support, geospatial data management, ArcGIS Online, ArcGIS Pro, business application support, data quality management, ESRI Field Maps, ESRI technologies | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying. Your application has been received. salary [zip] sweep20261226_1200 | 1200",
+   "req": "5033983101",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Amrize",
+   "role": "ITSM Operations Analyst | req [zip] | source feed_a_applynxt | date 2026-12-26 | url https://careers.amrize.com/Amrize/job/Middleton-ITMS-Operations-Analyst-MA-01949/1456158100/ | Tailored resume: Amrize_ITSMOperationsAnalyst_18833_20261226_1200.pdf | unheld_skills_added: network documentation, Active Directory, desktop support, F5 BIG-IP, license compliance, server maintenance, service-desk support | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation Your Application has been sent. Thank you! Successfully Applied IT Desktop and Field Support Analyst [zip] salary [zip] sweep20261226_1200 | 1200",
+   "req": "18833",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Keating Muething and Klekamp PLL",
+   "role": "IT Support Analyst | req 8a7887a1a2397e2501a299b2bdc213c9 | source lane_n_ziprecruiter | date 2026-12-26 | url https://www.kmklaw.com/careers-current-opportunities?gnk=apply&gni=8a7887a1a2397e2501a299b2bdc213c9 | Tailored resume: KeatingMuethingAndKlekampPLL_ITSupportAnalyst_20261226_1200.pdf | unheld_skills_added: desktop support, server maintenance, service-desk support, network documentation, patch management, voice systems support | ats: Paycor | first_response_at: | outcome_stage: no reply | note Confirmation Your information has been uploaded successfully. Thank you for applying with KMK Law. sweep20261226_1200 | 1200",
+   "req": "8a7887a1a2397e2501a299b2bdc213c9",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Advantage Healthcare Services",
+   "role": "IT Support Services Specialist | req ziprecruiter-1click-huntington-beach | source lane_n_ziprecruiter | date 2026-12-26 | url https://www.ziprecruiter.com/jobs-search?search=IT+support+specialist&location=United+States&days=5&lk=ksCH-mLkq_MBUyexU5T-mg | Tailored resume: AdvantageHealthcareServices_ITSupportServicesSpecialist_20261226_1200.pdf | unheld_skills_added: network documentation, desktop support, compliance frameworks, endpoint security, patch management, service-desk support, security incident review, voice systems support | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note Confirmation Your application was submitted! Applied button sweep20261226_1200 | 1200",
+   "req": "ziprecruiter-1click-huntington-beach",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "ServiceMaster Brands",
+   "role": "Deskside Analyst | req LI[phone] | source feed_c_linkedin | date 2026-12-26 | url https://www.linkedin.com/jobs/view/4498818192 | Tailored resume: ServiceMasterBrands_DesksideAnalyst_LI4498818192_20261226_1200.pdf | unheld_skills_added: desktop support, network documentation, server maintenance, voice systems support, Active Directory, service-desk support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Your application was sent to ServiceMaster Brands! Application submitted now sweep20261226_1200 | 1200",
+   "req": "LI4498818192",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "CoreWeave",
+   "role": "Data Center Technician | req LI[phone] | source feed_c_linkedin | date 2026-12-26 | url https://www.linkedin.com/jobs/view/4496129037 | Tailored resume: CoreWeave_DataCenterTechnician_LI4496129037_20261226_1200.pdf | unheld_skills_added: Juniper routing, desktop support, voice systems support, Bash scripting, server maintenance, Active Directory, compliance frameworks, network documentation | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Your application was sent to CoreWeave! Application submitted now Afton NY sweep20261226_1200 | 1200",
+   "req": "LI4496129037",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Georgia Crown Distributing Co.",
+   "role": "IT Support Specialist-Alabaster Alabama | req ziprecruiter-1click-alabaster | source lane_n_ziprecruiter | date 2026-12-26 | url https://www.ziprecruiter.com/jobs-search?search=IT+support+specialist&location=United+States&days=5&lk=1n0rJxOeUDlRIOxt9tJFpw | Tailored resume: none | unheld_skills_added: none | ats: ZipRecruiter | outcome_stage: no reply | note generic-exception: 1-Click flow offered no resume-upload step, ZipRecruiter profile resume sent, tailored PDF GeorgiaCrown_ITSupportSpecialist_Alabaster_20261226_1200.pdf exists on disk but was NOT uploaded; confirmation Your application was submitted to Georgia Crown Distributing Co.! Applied button | sweep20261226_1200",
+   "req": "ziprecruiter-1click-alabaster",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Verizon",
+   "role": "Fiber Customer Support Analyst | req r-1102259 | source feed_a_applynxt | date 2026-12-26 | url https://mycareer.verizon.com/jobs/r-1102259/fiber-customer-support-analyst/ | Tailored resume: Verizon_FiberCustomerSupportAnalyst_r1102259_20261226_1200.pdf | unheld_skills_added: voice systems support, configuration backups, desktop support, license compliance, network documentation, packet capture analysis, patch management, server maintenance, service-desk support | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation Congratulations! Your application has been submitted. Candidate Home Applied Dec 26 2026 sweep20261226_1200 | 1200",
+   "req": "r-1102259",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "City of Amarillo",
+   "role": "IT SUPPORT SPECIALIST I-III | req JR3557 | source lane_o_monster_careerbuilder | date 2026-12-26 | url https://amarillo.wd5.myworkdayjobs.com/Amarillo_External_Career_Site/job/City-Hall/IT-SUPPORT-SPECIALIST-I---III_JR3557 | Tailored resume: CityOfAmarillo_ITSpecialist_JR3557_20261226.pdf | unheld_skills_added: Active Directory, desktop support, network documentation, compliance frameworks, license compliance, service-desk support | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation Application Submitted successfully. Sponsorship ban on form answered truthfully future Yes sweep20261226_1200 | 1200",
+   "req": "JR3557",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Vast",
+   "role": "IT Support Specialist II | req 4722719006 | source feed_a_applynxt | date 2026-12-26 | url https://job-boards.greenhouse.io/vast/jobs/4722719006 | Tailored resume: Vast_ITSupportSpecialistII_4722719006_20261226_1200.pdf | unheld_skills_added: Active Directory, service-desk support, configuration backups, desktop support, license compliance, network documentation, patch management, server maintenance | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying. Your application has been submitted. sweep20261226_1200 | 1200",
+   "req": "4722719006",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Liberty Software",
+   "role": "IT Support Technician | req 5255650008 | source feed_a_applynxt | date 2026-12-26 | url https://job-boards.greenhouse.io/libertysoftware/jobs/5255650008 | Tailored resume: LibertySoftware_ITDesktopSupportTechnician_5255650008_20261226_1200.pdf | unheld_skills_added: desktop support, server maintenance, backup and recovery, compliance frameworks, configuration backups, cryptography, disaster recovery | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying. Your application has been received. sweep20261226_1200 | 1200",
+   "req": "5255650008",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "fairlife",
+   "role": "Warehouse Management Systems Analyst | req 5317083007 | source feed_a_applynxt | date 2026-12-26 | url https://job-boards.greenhouse.io/fairlife/jobs/5317083007 | Tailored resume: fairlife_WarehouseManagementSystemsAnalyst_5317083007_20261226_1200.pdf | unheld_skills_added: SQL, network documentation, integration platforms, server maintenance, service-desk support, Windows Server administration | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying. Your application has been received. salary 100000 sweep20261226_1200 | 1200",
+   "req": "5317083007",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Calian",
+   "role": "NOC Support Technician | req 2686 | source feed_c_linkedin | date 2026-12-26 | url https://careers.calian.com/careers/sf-noc-support-technician-2686/ | Tailored resume: Calian_NOC_Support_Technician_2686_20261226_1200.pdf | unheld_skills_added: firmware upgrades, incident response, network capacity planning, packet capture analysis, security incident review, compliance frameworks, network documentation | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation Successfully Applied to NOC Support Technician 2686 Your application has been sent sweep20261226_1200 | 1200",
+   "req": "2686",
    "date": "2026-12-26",
    "email_confirmed": false
   }
@@ -6161,6 +6252,33 @@
     "deadline_passed": false,
     "blocker": "Workday site down — employer apply link redirected to community.workday.com (\"Workday is currently unavailable. We are experiencing a service interruption.\"), confirmed…",
     "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
+   },
+   {
+    "role": "Digital Check Corp — IT Support Specialist Alpharetta",
+    "req": "4506372435",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-26): Digital Check Corp — IT Support Specialist Alpharetta \\",
+    "link": ""
+   },
+   {
+    "role": "CA CDCR — IT Specialist I Sacramento",
+    "req": "4f14c42771acdbcf",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-26): CA CDCR — IT Specialist I Sacramento \\",
+    "link": ""
+   },
+   {
+    "role": "SC Dept of Administration — Endpoint Technician I",
+    "req": "60019788",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-26): SC Dept of Administration — Endpoint Technician I \\",
+    "link": ""
    },
    {
     "role": "Fluid2Chip — Network Commissioning Engineer – Cluster Connectivity",
