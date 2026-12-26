@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-25 12:56 ET",
+ "generated_at_et": "2026-12-26 09:51 ET",
  "summary": {
-  "total_submitted_ledger": 2373,
-  "today_submitted": 57,
-  "backfill_count": 176,
-  "human_gate": 551,
+  "total_submitted_ledger": 2412,
+  "today_submitted": 6,
+  "backfill_count": 181,
+  "human_gate": 565,
   "watch_reset": 0,
   "pipeline_owned": 250,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 251,
-  "closed": 225,
-  "registry_rows": 1291
+  "closed": 226,
+  "registry_rows": 1306
  },
  "daily": [
   {
@@ -673,41 +673,45 @@
   },
   {
    "date": "2026-12-25",
-   "count": 57
+   "count": 90
+  },
+  {
+   "date": "2026-12-26",
+   "count": 6
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2373,
+  "total_submitted": 2412,
   "total_staged_lines": 1343,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
     "submitted": 224,
-    "today_submitted": 3,
+    "today_submitted": 0,
     "staged": 88
    },
    {
     "key": "freehire",
     "label": "freehire (Feed B)",
     "submitted": 36,
-    "today_submitted": 1,
+    "today_submitted": 0,
     "staged": 12
    },
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 254,
-    "today_submitted": 24,
+    "submitted": 272,
+    "today_submitted": 1,
     "staged": 56
    },
    {
     "key": "ats",
     "label": "ATS-direct (Feed D)",
     "submitted": 21,
-    "today_submitted": 3,
+    "today_submitted": 0,
     "staged": 10
    },
    {
@@ -755,8 +759,8 @@
    {
     "key": "dice",
     "label": "Dice",
-    "submitted": 3,
-    "today_submitted": 1,
+    "submitted": 14,
+    "today_submitted": 0,
     "staged": 0
    },
    {
@@ -769,8 +773,8 @@
    {
     "key": "indeed",
     "label": "Indeed",
-    "submitted": 14,
-    "today_submitted": 10,
+    "submitted": 20,
+    "today_submitted": 4,
     "staged": 0
    },
    {
@@ -902,8 +906,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 412,
-    "today_submitted": 15,
+    "submitted": 416,
+    "today_submitted": 1,
     "staged": 19
    },
    {
@@ -917,402 +921,45 @@
  },
  "today": [
   {
-   "company": "ANM",
-   "role": "Tier 2 Network Engineer | req 9201276411197_44 | source browser-task | date 2026-12-25 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US | Tailored resume: ANM_Tier2NetworkEngineer_sweep20261225_0900.pdf | unheld_skills_added: none | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted! | sweep20261225_0900",
-   "req": "9201276411197_44",
-   "date": "2026-12-25",
+   "company": "Milliken & Company",
+   "role": "IT Operations Specialist | req [zip] | source feed_c_linkedin | date 2026-12-26 | url https://careers.milliken.com/job/Blacksburg-IT-Operations-Specialist-SC-29702/1456173200/ | Tailored resume: Milliken_ITOperationsSpecialist_13499_20261226_0900.pdf | unheld_skills_added: none | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note pdf / ats: SuccessFactors / note Confirmation Your application has been sent. | 900",
+   "req": "13499",
+   "date": "2026-12-26",
    "email_confirmed": false
   },
   {
-   "company": "Altisource",
-   "role": "Desktop Support Specialist | req 4504222621 | source browser-task | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4504222621 | Tailored resume: Varun_Korlapati_Altisource_DesktopSupportSpecialist_4504222621_sweep20261225_0900.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted | sweep20261225_0900",
-   "req": "4504222621",
-   "date": "2026-12-25",
+   "company": "NRP Group",
+   "role": "IT Support Specialist | req R4261 | source dispatch_ready | date 2026-12-26 | url https://nrpgroup.wd1.myworkdayjobs.com/en-US/NRP/details/IT-Support-Specialist_R4261 | Tailored resume: Varun_Korlapati_NRP_ITSupportSpecialist_R4261_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Workday | first_response_at: | outcome_stage: no reply | note pdf / ats: Workday / note Confirmation Application Submitted Thank you for applying; sweep20261226_0900 | 900",
+   "req": "R4261",
+   "date": "2026-12-26",
    "email_confirmed": false
   },
   {
-   "company": "BCS365",
-   "role": "Help Desk Support Technician Tier II 3rd Shift | req 4500516126 | source browser-task | date 2026-12-25 | url https://bcs365.pinpointhq.com/postings/641681bd-bc03-402b-ba5f-90ec13ec30f4/applications/new | Tailored resume: Varun_Korlapati_BCS365_HelpDeskTierII3rdShift_4500516126_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Pinpoint | first_response_at: | outcome_stage: no reply | note Confirmation: Application received - \"Thanks. | sweep20261225_0900",
-   "req": "4500516126",
-   "date": "2026-12-25",
+   "company": "Isle of Capri Casino Hotel Boonville",
+   "role": "IT Support Specialist | req bf4562208c49ffaf | source lane_m_indeed | date 2026-12-26 | url https://www.indeed.com/viewjob?jk=bf4562208c49ffaf | Tailored resume: Varun_Korlapati_IsleOfCapri_ITSupport_20261226_0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note pdf / ats: Indeed / note Confirmation Thank you for applying Your application has been submitted; sweep20261226_0900 | 900",
+   "req": "bf4562208c49ffaf",
+   "date": "2026-12-26",
    "email_confirmed": false
   },
   {
-   "company": "Clera",
-   "role": "Senior Software Engineer Infrastructure | req 58aa1334-e392-40eb-811e-0528cac2134f | source browser-task | date 2026-12-25 | url https://jobs.ashbyhq.com/Clera/58aa1334-e392-40eb-811e-0528cac2134f | Tailored resume: Clera_SeniorSoftwareEngineerInfrastructure_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Success - Your application was successfully submitted. | sweep20261225_0900",
-   "req": "58aa1334-e392-40eb-811e-0528cac2134f",
-   "date": "2026-12-25",
+   "company": "Alliance for Nonprofit Resources",
+   "role": "IT Support Specialist | req d69cd612f05483ff | source lane_m_indeed | date 2026-12-26 | url https://www.indeed.com/viewjob?jk=d69cd612f05483ff | Tailored resume: Varun_Korlapati_Alliance_ITSupport_20261226_0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note pdf / ats: Indeed / note Confirmation Thank you for applying Your application has been submitted; sweep20261226_0900 | 900",
+   "req": "d69cd612f05483ff",
+   "date": "2026-12-26",
    "email_confirmed": false
   },
   {
-   "company": "Etched",
-   "role": "Infrastructure Engineer-Labs | req b4ad6323 | source browser-task | date 2026-12-25 | url https://jobs.ashbyhq.com/etched/b4ad6323-3d69-4881-a2db-e3967afbae65 | Tailored resume: Varun_Korlapati_Etched_InfrastructureEngineerLabs_b4ad6323_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Success - Your application was successfully submitted. | sweep20261225_0900",
-   "req": "b4ad6323",
-   "date": "2026-12-25",
+   "company": "Imagine Schools",
+   "role": "IT Support Specialist | req 639551d7e99b2e79 | source lane_m_indeed | date 2026-12-26 | url https://www.indeed.com/viewjob?jk=639551d7e99b2e79 | Tailored resume: Varun_Korlapati_ImagineSchools_ITSupport_20261226_0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note pdf / ats: Indeed / note Confirmation Thank you for applying Your application has been submitted; sweep20261226_0900 | 900",
+   "req": "639551d7e99b2e79",
+   "date": "2026-12-26",
    "email_confirmed": false
   },
   {
-   "company": "FNS Inc",
-   "role": "Infrastructure Security Engineer | req 4738579006 | source browser-task | date 2026-12-25 | url https://fnsusa.com/job-openings-2/?gh_jid=4738579006 | Tailored resume: Varun_Korlapati_FNS_InfrastructureSecurityEngineer_4738579006_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying. | sweep20261225_0900",
-   "req": "4738579006",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Harvard University",
-   "role": "IT Operations Engineer | req 004388SR | source browser-task | date 2026-12-25 | url https://careers.harvard.edu/job/it-operations-engineer-in-cambridge-ma-united-states-jid-2496 | Tailored resume: Varun_Korlapati_HarvardUniversity_ITOperationsEngineer_004388SR_CoverLetterResume_sweep20261225_0900.pdf | unheld_skills_added: none | ats: other | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted! Your application for IT Operations Engineer at Harvard University Central Administration has been submitted successfully. | sweep20261225_0900",
-   "req": "004388SR",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "MKS2 Technologies",
-   "role": "IT Help Desk Specialist | req 6304731004 | source browser-task | date 2026-12-25 | url https://www.mks2.com/job/6304731004/ | Tailored resume: MKS2Technologies_ITHelpDeskSpecialist_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying. | sweep20261225_0900",
-   "req": "6304731004",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Mavria",
-   "role": "Network Lead Engineer | req 63a3a08c-8937-49c8-ba84-871cb90d5083 | source browser-task | date 2026-12-25 | url https://jobs.ashbyhq.com/mavria/63a3a08c-8937-49c8-ba84-871cb90d5083 | Tailored resume: Mavria_NetworkLeadEngineer_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Success - Your application was successfully submitted. | sweep20261225_0900",
-   "req": "63a3a08c-8937-49c8-ba84-871cb90d5083",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "NoTraffic",
-   "role": "NOC Operator | req 24.150 | source browser-task | date 2026-12-25 | url https://www.notraffic.com/careers/co/operations/24.150/noc-operator/all/ | Tailored resume: Varun_Korlapati_NoTraffic_NOC_Operator_24.150_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Spark Hire | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted - \"Thank you ! Your application has been submitted. | sweep20261225_0900",
-   "req": "24.150",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Ovation Workplace Services",
-   "role": "Desktop Support Technician | req beacd7e60b22ce0f | source browser-task | date 2026-12-25 | url https://supportjobs.io/job/desktop-support-technician-1072355 | Tailored resume: Varun_Korlapati_Ovation_Desktop_Support_Technician_Minneapolis_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted - \"Your application has been submitted!\" email confirmation to work email. | sweep20261225_0900",
-   "req": "beacd7e60b22ce0f",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "State of South Carolina DNR",
-   "role": "Endpoint Technician I | req 5589830 | source browser-task | date 2026-12-25 | url https://www.schooljobs.com/jobs/5589830-0/endpoint-technician-i | Tailored resume: Varun_Korlapati_SC_DNR_Endpoint_Technician_I_5589830_sweep20261225_0900.pdf | unheld_skills_added: none | ats: NEOGOV | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted! Successfully submitted on 12 at 9:18 AM Eastern. | sweep20261225_0900",
-   "req": "5589830",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "SRS Acquiom",
-   "role": "IT Support Technician | req 5229391007 | source browser-task | date 2026-12-25 | url https://job-boards.greenhouse.io/srsacquiom/jobs/5229391007 | Tailored resume: Varun_Korlapati_SRSAcquiom_ITSupportTechnician_5229391007_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying | sweep20261225_0900",
-   "req": "5229391007",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Universal Data Inc",
-   "role": "Escalation Engineer | req c2c87efbc484bdfa | source browser-task | date 2026-12-25 | url https://www.thejobsmap.com/job/f3acbfc8-1462-470c-a6b9-97a474d720d2 | Tailored resume: Varun_Korlapati_UniversalData_Escalation_Engineer_sweep20261225_0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted - \"Your application has been submitted!\" email confirmation to work email. | sweep20261225_0900",
-   "req": "c2c87efbc484bdfa",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Pantheon",
-   "role": "SD-WAN Network Engineer | req ab006e97 | source Dice | date 2026-12-25 | url https://www.dice.com/job-detail/ab006e97-96c9-4e44-8ebd-64b2264a3d4a | Tailored resume: Pantheon_SDWAN_2026-12-25.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "ab006e97",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "IMC Financial Markets",
-   "role": "Backbone Network Engineer | req 5072893101 | source official | date 2026-12-25 | url https://www.imc.com/us/careers/jobs/5072893101/apply | Tailored resume: IMC_Backbone_2026-12-25.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "5072893101",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "JindalPipe",
-   "role": "Network Engineer | req 4504473788 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4504473788/ | Tailored resume: JindalPipe_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4504473788",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "VBeyond",
-   "role": "Network Engineer | req 4505961368 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4505961368/ | Tailored resume: VBeyond_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4505961368",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Softheon2",
-   "role": "Network Administrator | req 4503747330 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4503747330/ | Tailored resume: Softheon2_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4503747330",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "DentistrySupport",
-   "role": "IT Support Engineer | req 4505250419 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4505250419/ | Tailored resume: DentistrySupport_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4505250419",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Mastech",
-   "role": "NOC Engineer | req 4503837766 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4503837766/ | Tailored resume: Mastech_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4503837766",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Hopscotch",
-   "role": "Systems Administrator I | req 6180769004 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/6180769004/ | Tailored resume: Hopscotch_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "6180769004",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "CapaxRM",
-   "role": "IT System Administrator | req 4498618980 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4498618980/ | Tailored resume: CapaxRM_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4498618980",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Embrava",
-   "role": "Technical Support Engineer | req 4502888722 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4502888722/ | Tailored resume: Embrava_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4502888722",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "WD40",
-   "role": "IT Systems Administrator | req 4501270741 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4501270741/ | Tailored resume: WD40_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4501270741",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "AMSStaffing",
-   "role": "IT Support Specialist | req 4500367023 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4500367023/ | Tailored resume: AMSStaffing_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted verified | dec30",
-   "req": "4500367023",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "SearchServices",
-   "role": "Cybersecurity Network Engineer | req 4491647198 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4491647198/ | Tailored resume: SearchServices_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "4491647198",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Goldstone",
-   "role": "Cloud Network Engineer | req 4486878862 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4486878862/ | Tailored resume: Goldstone_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "4486878862",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "OakTree",
-   "role": "Network Technician | req 4500069314 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4500069314/ | Tailored resume: OakTree_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "4500069314",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "RightClick",
-   "role": "Associate Systems Administrator | req 4502556615 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4502556615/ | Tailored resume: RightClick_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "4502556615",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "PublicStorage",
-   "role": "Network Administrator | req 4500329864 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4500329864/ | Tailored resume: PublicStorage_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "4500329864",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "AlexanderTech",
-   "role": "Network Engineer | req 4491325904 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4491325904/ | Tailored resume: AlexanderTech_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "4491325904",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "BrothersTech",
-   "role": "Network Engineer | req 4503819564 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4503819564/ | Tailored resume: BrothersTech_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "4503819564",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "JDFinishLine",
-   "role": "IS Operations Associate | req 4500164185 | source LinkedIn | date 2026-12-25 | url https://www.linkedin.com/jobs/view/4500164185/ | Tailored resume: JDFinishLine_2026-12-25.pdf | unheld_skills_added: none | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "4500164185",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "NorthfieldSavings",
-   "role": "IT Network Engineer | req northfield | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: NorthfieldSavings_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "northfield",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "EliteExecutive",
-   "role": "Network Engineer | req elite | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: EliteExecutive_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "elite",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "KrausLatham",
-   "role": "911 Network Engineer | req kraus-latham | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: KrausLatham_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "kraus-latham",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "KrausGainesville",
-   "role": "911 Network Engineer | req kraus-gainesville | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: KrausGainesville_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "kraus-gainesville",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "PearsonKelly",
-   "role": "Systems Network Administrator | req pearsonkelly | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: PearsonKelly_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "pearsonkelly",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "CenturyConstruction",
-   "role": "IT Systems Network Administrator | req century | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: CenturyConstruction_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "century",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "SmithLoveless",
-   "role": "Network Administrator I | req smithloveless | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: SmithLoveless_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "smithloveless",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "RemedyStaffing",
-   "role": "Network Engineer I | req remedy | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: RemedyStaffing_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "remedy",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "KrausKissimmee",
-   "role": "911 Network Engineer | req kraus-kissimmee | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: KrausKissimmee_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "kraus-kissimmee",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "SeminoleHardRock",
-   "role": "Network Engineer II | req seminole | source Indeed | date 2026-12-25 | url https://www.indeed.com/ | Tailored resume: SeminoleHardRock_2026-12-25.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note submitted | dec30",
-   "req": "seminole",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Silver Star Communications",
-   "role": "Network Engineer | req 340 | source feed_c_linkedin | date 2026-12-25 | url n | Tailored resume: silver_star_communications_sweep20261225_1200.pdf | unheld_skills_added: none | ats: BambooHR | first_response_at: | outcome_stage: no reply | note confirmation submitted successfully via BambooHR; sweep-1200 | sweep-1200",
-   "req": "340",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Georgia Crown Distributing",
-   "role": "IT Support | req georgia-crown-zip | source feed_c_linkedin | date 2026-12-25 | url n | Tailored resume: georgia_crown_distributing_sweep20261225_1200.pdf | unheld_skills_added: none | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note confirmation submitted via ZipRecruiter 1-Click; sweep-1200 | sweep-1200",
-   "req": "georgia-crown-zip",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "YANMAR America",
-   "role": "IT Help Desk | req 4738326 | source feed_c_linkedin | date 2026-12-25 | url n | Tailored resume: yanmar_america_sweep20261225_1200.pdf | unheld_skills_added: none | ats: Paylocity | first_response_at: | outcome_stage: no reply | note confirmation received via Paylocity; sweep-1200 | sweep-1200",
-   "req": "4738326",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Oklahoma Central Credit Union",
-   "role": "Computer Support I | req 4749135 | source feed_c_linkedin | date 2026-12-25 | url n | Tailored resume: oklahoma_central_credit_union_sweep20261225_1200.pdf | unheld_skills_added: none | ats: Paylocity | first_response_at: | outcome_stage: no reply | note submitted via Paylocity; sweep-1200 | sweep-1200",
-   "req": "4749135",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "IDS Blast",
-   "role": "IT Support | req ids-blast-zip | source feed_c_linkedin | date 2026-12-25 | url n | Tailored resume: ids_blast_sweep20261225_1200.pdf | unheld_skills_added: none | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note ZipRecruiter Applied state; sweep-1200 | sweep-1200",
-   "req": "ids-blast-zip",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Leisure World of Maryland",
-   "role": "IT Support I | req leisure-world-zip | source feed_c_linkedin | date 2026-12-25 | url n | Tailored resume: leisure_world_of_maryland_sweep20261225_1200.pdf | unheld_skills_added: none | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note confirmation submitted via ZipRecruiter; NOTE profile resume used on portal not tailored, tailored PDF uploaded to Drive; sweep-1200 | sweep-1200",
-   "req": "leisure-world-zip",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "ExtraHop",
-   "role": "Support Engineer I | req 6215921004 | source feed_b_freehire | date 2026-12-25 | url n | Tailored resume: Varun_Korlapati_Extrahop_SupportEngineerI.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation received via Greenhouse; sweep-1200 | sweep-1200",
-   "req": "6215921004",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Dav-Lear Systems",
-   "role": "IT Support | req 3313962 | source feed_d_ats | date 2026-12-25 | url n | Tailored resume: Varun_Korlapati_Dav-Lear_Resume_sweep20261225_1200.pdf | unheld_skills_added: none | ats: CareerPlug | first_response_at: | outcome_stage: no reply | note application 166407163 via CareerPlug; sweep-1200 | sweep-1200",
-   "req": "3313962",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Via Transportation",
-   "role": "IT Support | req 6229099002 | source feed_d_ats | date 2026-12-25 | url n | Tailored resume: Varun_Korlapati_Via_Resume_sweep20261225_1200.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note submitted via Greenhouse; sweep-1200 | sweep-1200",
-   "req": "6229099002",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "KCTCS Hopkinsville",
-   "role": "IT Support I | req 497114 | source feed_d_ats | date 2026-12-25 | url n | Tailored resume: Varun_Korlapati_Kentucky_Resume_sweep20261225_1200.pdf | unheld_skills_added: none | ats: PageUp | first_response_at: | outcome_stage: no reply | note application 244845 via PageUp; sweep-1200 | sweep-1200",
-   "req": "497114",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Pansophic Learning",
-   "role": "Technical Support Engineer | req 8223316003 | source feed_a_applynxt | date 2026-12-25 | url n | Tailored resume: Varun_Korlapati_PansophicLearning_TechnicalSupportEngineer_sweep20261225_1200.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note submitted via Greenhouse; sweep-1200 | sweep-1200",
-   "req": "8223316003",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Wind Creek Hospitality",
-   "role": "IT Tech I | req wind-creek-talemetry | source feed_a_applynxt | date 2026-12-25 | url n | Tailored resume: Varun_Korlapati_WindCreekHospitality_ItTechI_sweep20261225_1200.pdf | unheld_skills_added: none | ats: Talemetry | first_response_at: | outcome_stage: no reply | note green-check confirmation via Talemetry; sweep-1200 | sweep-1200",
-   "req": "wind-creek-talemetry",
-   "date": "2026-12-25",
-   "email_confirmed": false
-  },
-  {
-   "company": "Cosm",
-   "role": "IT Service Technician | req 6342 | source feed_a_applynxt | date 2026-12-25 | url n | Tailored resume: Varun_Korlapati_Cosm_ItServiceTechnician_sweep20261225_1200.pdf | unheld_skills_added: none | ats: Dayforce | first_response_at: | outcome_stage: no reply | note confirmation QM8Dfpj1 via Dayforce; sweep-1200 | sweep-1200",
-   "req": "6342",
-   "date": "2026-12-25",
+   "company": "Technology Services LLC",
+   "role": "IT Support Technician Level 2 | req 00c760b69688e06c | source lane_m_indeed | date 2026-12-26 | url https://www.indeed.com/viewjob?jk=00c760b69688e06c | Tailored resume: Varun_Korlapati_TechnologyServicesLLC_ITSupportTechnicianLevel2_20261226_0900.pdf | unheld_skills_added: none | ats: Indeed | first_response_at: | outcome_stage: no reply | note pdf / ats: Indeed / note Confirmation Thank you for applying Your application has been submitted; sweep20261226_0900 reconcile BayCare park same jk | 900",
+   "req": "00c760b69688e06c",
+   "date": "2026-12-26",
    "email_confirmed": false
   }
  ],
@@ -1528,6 +1175,78 @@
     "link": ""
    },
    {
+    "role": "Nebius — Field Network Engineer",
+    "req": "5072917101",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "cloudflare_verify_human_1_attempt_form_complete",
+    "link": "https://careers.nebius.com/job?gh_jid=5072917101"
+   },
+   {
+    "role": "DatologyAI — Software Engineer Data Infrastructure",
+    "req": "7a64144a",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "required_essay_ai_disqualification",
+    "link": "https://jobs.ashbyhq.com/datologyai/7a64144a-c612-4af8-bdf8-cdfff03240cc"
+   },
+   {
+    "role": "Akerman LLP — IT Technician",
+    "req": "ITTEC004003",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ultipro_vault_rejected",
+    "link": "https://recruiting.ultipro.com/ake1000asepa/jobboard/b855fc7e-c6e0-90cc-b829-ddbebeb6f274/opportunitydetail?opportunityid=ff01e16c-d87b-4321-bc76-ef646267d345"
+   },
+   {
+    "role": "Qualcomm — Technical Support Engineer Associate",
+    "req": "446721831795",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login_code_exclusion",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721831795"
+   },
+   {
+    "role": "Microsoft — Azure Cloud Infrastructure Engineer",
+    "req": "1970393556983222",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_microsoft_account_login",
+    "link": "https://microsoft.eightfold.ai/careers/job/1970393556983222"
+   },
+   {
+    "role": "Microsoft — Digital Solution Engineer Cloud AI",
+    "req": "1970393557047462",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_microsoft_account_login",
+    "link": "https://microsoft.eightfold.ai/careers/job/1970393557047462"
+   },
+   {
+    "role": "Qcells — Jr Systems Engineer",
+    "req": "18548579",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "cloudflare_verify_human_1_attempt",
+    "link": "https://careers.qcells.com/jobs/18548579-jr-systems-engineer"
+   },
+   {
+    "role": "Troon — Security Analyst",
+    "req": "SECUR038031",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ultipro_vault_rejected",
+    "link": "https://recruiting2.ultipro.com/TRO1001TROO/JobBoard/2b13054b-60bb-410d-9136-e52c1c7d9720/OpportunityDetail?opportunityId=03b339f4-2260-49d2-9edf-f469ae58a572"
+   },
+   {
     "role": "Qcells — Jr Network Administrator",
     "req": "18548580",
     "parked": "2026-12-25",
@@ -1562,15 +1281,6 @@
     "deadline_passed": false,
     "blocker": "password_reset_link_protected_unusable_in_this_run \\",
     "link": "https://recruiting.ultipro.com/sgf1000sgfs/JobBoard/f17ad3bf-408a-4157-8fb3-305b2cca9616/OpportunityDetail?opportunityId=0a5195a0-3a18-4711-b5e1-f92613eda023"
-   },
-   {
-    "role": "NRP Group — IT Support Specialist",
-    "req": "R4261",
-    "parked": "2026-12-25",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "needs_password_capture_myworkdayjobs_vault_rejected \\",
-    "link": "https://nrpgroup.wd1.myworkdayjobs.com/en-US/NRP/details/IT-Support-Specialist_R4261"
    },
    {
     "role": "Advocate Health — IT Service Desk Analyst I",
@@ -1670,6 +1380,69 @@
     "deadline_passed": false,
     "blocker": "verify_location_mismatch \\",
     "link": ""
+   },
+   {
+    "role": "CommonSpirit — Medical Device Network Engineer I",
+    "req": "2026-499880",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "bot_wall_blocked \\",
+    "link": ""
+   },
+   {
+    "role": "MetLife — Network Engineer",
+    "req": "21444",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login \\",
+    "link": ""
+   },
+   {
+    "role": "Morgan Lewis — Tech Support",
+    "req": "LI4485523127",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_official \\",
+    "link": ""
+   },
+   {
+    "role": "JFCS — Tier I",
+    "req": "LI4506369457",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_official \\",
+    "link": ""
+   },
+   {
+    "role": "Jadin — IT role",
+    "req": "ADP9206022671739_77",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_clearance \\",
+    "link": ""
+   },
+   {
+    "role": "Dematic — Principal",
+    "req": "ext11142368",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_years_open \\",
+    "link": ""
+   },
+   {
+    "role": "Sage — Technical Support Analyst",
+    "req": "VN43566",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "authentication_code_protected_entry_unavailable \\",
+    "link": "https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN43566"
    },
    {
     "role": "St. Mary's College of Maryland — Network Administrator",
@@ -11045,6 +10818,15 @@
     "link": ""
    },
    {
+    "role": "NRP Group — IT Support Specialist",
+    "req": "R4261",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_password_capture_myworkdayjobs_vault_rejected \\",
+    "link": "https://nrpgroup.wd1.myworkdayjobs.com/en-US/NRP/details/IT-Support-Specialist_R4261"
+   },
+   {
     "role": "VBeyond Corporation — Network Engineer (Meraki L2)",
     "req": "4505961368",
     "parked": "2026-12-23",
@@ -13045,6 +12827,6 @@
   "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-12-10 — Easy Apply and general Apply under the same gates. 11 roles staged from the latest batch, applies start one at a time.",
-  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 176 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
+  "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 181 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
  ]
 }
