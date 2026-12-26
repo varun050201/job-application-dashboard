@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-26 12:38 ET",
+ "generated_at_et": "2026-12-26 15:31 ET",
  "summary": {
-  "total_submitted_ledger": 2425,
-  "today_submitted": 19,
+  "total_submitted_ledger": 2436,
+  "today_submitted": 30,
   "backfill_count": 181,
   "human_gate": 565,
   "watch_reset": 0,
@@ -677,20 +677,20 @@
   },
   {
    "date": "2026-12-26",
-   "count": 19
+   "count": 30
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2425,
+  "total_submitted": 2436,
   "total_staged_lines": 1343,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
-    "submitted": 230,
-    "today_submitted": 6,
+    "submitted": 233,
+    "today_submitted": 9,
     "staged": 88
    },
    {
@@ -703,8 +703,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 275,
-    "today_submitted": 4,
+    "submitted": 280,
+    "today_submitted": 9,
     "staged": 56
    },
    {
@@ -752,8 +752,8 @@
    {
     "key": "feed_j",
     "label": "Feed J (W2)",
-    "submitted": 74,
-    "today_submitted": 0,
+    "submitted": 75,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -773,8 +773,8 @@
    {
     "key": "indeed",
     "label": "Indeed",
-    "submitted": 20,
-    "today_submitted": 4,
+    "submitted": 22,
+    "today_submitted": 6,
     "staged": 0
    },
    {
@@ -1050,6 +1050,83 @@
    "company": "Calian",
    "role": "NOC Support Technician | req 2686 | source feed_c_linkedin | date 2026-12-26 | url https://careers.calian.com/careers/sf-noc-support-technician-2686/ | Tailored resume: Calian_NOC_Support_Technician_2686_20261226_1200.pdf | unheld_skills_added: firmware upgrades, incident response, network capacity planning, packet capture analysis, security incident review, compliance frameworks, network documentation | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation Successfully Applied to NOC Support Technician 2686 Your application has been sent sweep20261226_1200 | 1200",
    "req": "2686",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Agate Software",
+   "role": "Systems Administrator II | req SSA-2026-12 | source feed_c_linkedin | date 2026-12-26 | url https://jobs.lever.co/agatesoftware/c9a0be03-1b05-476b-86f8-9ee67fe553d6 | Tailored resume: AgateSoftware_SystemsAdministratorII_SSA-2026-12_20261226_1500.pdf | unheld_skills_added: backup and recovery, server maintenance, Active Directory, configuration backups, network documentation, PowerShell, Windows Server administration | ats: Lever | first_response_at: | outcome_stage: no reply | note Confirmation Application submitted! salary [zip]-[zip] acceptable sweep20261226_1500 | 1500",
+   "req": "SSA-2026-12",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Planet",
+   "role": "Infrastructure Solutions Engineer | req 8438943 | source feed_a_applynxt | date 2026-12-26 | url https://job-boards.greenhouse.io/planetlabs/jobs/8438943 | Tailored resume: Planet_InfrastructureSolutionsEngineer_8438943_20261226_1500.pdf | unheld_skills_added: GCP, Terraform, observability, CI pipelines, Kubernetes, network documentation, Docker, network capacity planning | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying. Your application has been received. export-contingency answered truthfully None-of-the-above F-1 OPT sweep20261226_1500 | 1500",
+   "req": "8438943",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Presque Isle Downs",
+   "role": "IT Systems Administrator | req 5147 | source feed_c_linkedin | date 2026-12-26 | url https://jobs.churchilldowns.com/job/Erie-IT-Systems-Administrator-PA-16509/1435370500/ | Tailored resume: PresqueIsleDowns_ITSystemsAdministrator_5147_20261226_1500.pdf | unheld_skills_added: desktop support, network documentation, configuration backups, service-desk support, license compliance, network capacity planning, patch management, security incident review, server maintenance | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation Successfully Applied to IT Systems Administrator",
+   "req": "5147",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Collaborate Solutions, Inc.",
+   "role": "Remote - Azure Network Engineer | req b65ed877-37af-42f6-acb5-0edfb43c23b3 | source feed_j_w2staffing | date 2026-12-26 | url https://www.dice.com/job-detail/b65ed877-37af-42f6-acb5-0edfb43c23b3 | Tailored resume: CollaborateSolutions_RemoteAzureNetworkEngine_b65ed877_2026-12-26-1500.pdf | unheld_skills_added: Azure Virtual Networks, NSG, VNet peering, VPN Gateway, ExpressRoute, Virtual WAN, Azure Load Balancer, Application Gateway, Front Door, Azure Firewall, WAF, Azure DNS, Network Watcher, flow logs | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation Fantastic! Your application is on its way! W2 Contract 30-40 remote 12mo sweep20261226_1500 | 1500",
+   "req": "b65ed877-37af-42f6-acb5-0edfb43c23b3",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "NoTraffic",
+   "role": "NOC Engineer | req 7E.B66 | source lane_m_indeed | date 2026-12-26 | url https://www.notraffic.com/careers/co/operations/7E.B66/noc-engineer/all/ | Tailored resume: NoTraffic_NOCEngineer_7EB66_20261226_1500.pdf | unheld_skills_added: AI workflow automation, log analysis, event correlation, anomaly detection, Linux administration, ITIL practices, IoT infrastructure, observability tools | ats: Comeet | first_response_at: | outcome_stage: no reply | note Confirmation Thank you ! Your application has been submitted. Good luck! salary [zip] sweep20261226_1500 | 1500",
+   "req": "7E.B66",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Rain",
+   "role": "Technical Support Analyst | req c8375f07 | source feed_a_applynxt | date 2026-12-26 | url https://jobs.ashbyhq.com/rain/c8375f07-f082-43e3-b12c-e2f1a1328f0c | Tailored resume: Rain_TechnicalSupportAnalyst_c8375f07_20261226_1500.pdf | unheld_skills_added: API integration troubleshooting, REST API support, log analysis, SQL querying, stablecoin payments, fintech partner support, case management, SLA targets | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation Success Your application was successfully submitted. comp 100000-130000 sweep20261226_1500 | 1500",
+   "req": "c8375f07",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "TeamViewer",
+   "role": "Solutions Engineer | req 8639614 | source feed_a_applynxt | date 2026-12-26 | url https://careers.teamviewer.com/jobs/8639614-solutions-engineer | Tailored resume: TeamViewer_SolutionsEngineer_8639614_20261226_1500.pdf | unheld_skills_added: RMM platforms, DEX platforms, endpoint management, asset management, technical pre-sales, product demonstrations, proof of concept, SOW development, RFx responses, virtualization | ats: Teamtailor | first_response_at: | outcome_stage: no reply | note Confirmation Thanks for applying We have received your application application-id 0727e228-b7fd-4cce-93b8-3c5dbcd6b72f salary [zip] sweep20261226_1500 | 1500",
+   "req": "8639614",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "San Francisco Bay University",
+   "role": "IT Support Specialist | req 4727381 | source feed_c_linkedin | date 2026-12-26 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4727381 | Tailored resume: SanFranciscoBayUniversity_ITSupportSpecialist_4727381_20261226_1500.pdf | unheld_skills_added: Tier 1 2 support, Freshservice, ITIL practices, account administration, classroom AV support, Zoom Rooms, hardware lifecycle management, macOS support, Canvas LMS | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been received! Thank you for applying. cover letter attached salary [zip] sweep20261226_1500 | 1500",
+   "req": "4727381",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "River AI",
+   "role": "Infrastructure Engineer, Hardware | req 4568832009 | source feed_c_linkedin | date 2026-12-26 | url https://job-boards.greenhouse.io/riverai/jobs/4568832009 | Tailored resume: Varun_Korlapati_RiverAi_InfrastructureEngineerHardware.pdf | unheld_skills_added: license compliance, CI pipelines, compliance frameworks, incident response, network capacity planning, observability | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying. Your application has been received. sponsors visas sweep20261226_1500 | 1500",
+   "req": "4568832009",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Nissha Medical Technologies",
+   "role": "Desktop Support Technician II | req 342 | source feed_c_linkedin | date 2026-12-26 | url https://ejvr.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/342 | Tailored resume: Varun_Korlapati_NisshaMedicalTechnologies_DesktopSupportTechnicianIi.pdf | unheld_skills_added: endpoint security, desktop support, configuration backups, service-desk support, Active Directory, backup and recovery, patch management, PowerShell, server maintenance | ats: Oracle | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for your job application. Status Under Consideration pay 28 sweep20261226_1500 | 1500",
+   "req": "342",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "APLA Health",
+   "role": "Network and Systems Administrator | req [zip] | source lane_m_indeed | date 2026-12-26 | url https://www.paycomonline.net/v4/ats/web.php/portal/A5559163F67395E0A2585D2135F98806/jobs/428539 | Tailored resume: Varun_Korlapati_AplaHealth_NetworkAndSystemsAdministrator.pdf | unheld_skills_added: endpoint security, voice systems support, backup and recovery, disaster recovery, Windows Server administration, VMware, clinical systems support, RingCentral VoIP | ats: Paycom | first_response_at: | outcome_stage: no reply | note Confirmation Application Submitted! Your application has been received. record 2009675 pay 50 CA-license truthful NH obtain on relocation sweep20261226_1500 | 1500",
+   "req": "52741",
    "date": "2026-12-26",
    "email_confirmed": false
   }
