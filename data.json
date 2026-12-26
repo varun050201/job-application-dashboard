@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-26 15:31 ET",
+ "generated_at_et": "2026-12-26 17:30 ET",
  "summary": {
-  "total_submitted_ledger": 2436,
-  "today_submitted": 30,
+  "total_submitted_ledger": 2445,
+  "today_submitted": 39,
   "backfill_count": 181,
-  "human_gate": 565,
+  "human_gate": 566,
   "watch_reset": 0,
   "pipeline_owned": 253,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 251,
   "closed": 226,
-  "registry_rows": 1309
+  "registry_rows": 1310
  },
  "daily": [
   {
@@ -677,13 +677,13 @@
   },
   {
    "date": "2026-12-26",
-   "count": 30
+   "count": 39
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2436,
+  "total_submitted": 2445,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -703,8 +703,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 280,
-    "today_submitted": 9,
+    "submitted": 283,
+    "today_submitted": 12,
     "staged": 56
    },
    {
@@ -780,8 +780,8 @@
    {
     "key": "ziprecruiter",
     "label": "ZipRecruiter",
-    "submitted": 3,
-    "today_submitted": 3,
+    "submitted": 5,
+    "today_submitted": 5,
     "staged": 0
    },
    {
@@ -815,8 +815,8 @@
    {
     "key": "builtin",
     "label": "Built In",
-    "submitted": 0,
-    "today_submitted": 0,
+    "submitted": 4,
+    "today_submitted": 4,
     "staged": 0
    },
    {
@@ -1129,6 +1129,69 @@
    "req": "52741",
    "date": "2026-12-26",
    "email_confirmed": false
+  },
+  {
+   "company": "Transfr",
+   "role": "IT Support Specialist | req 3683ac01-d194-4027-b9f9-ea358fdc81a1 | source lane_p_builtin_wellfound_yc | date 2026-12-26 | url https://jobs.ashbyhq.com/Transfr/3683ac01-d194-4027-b9f9-ea358fdc81a1 | Tailored resume: Transfr_ITSupportSpecialist_sweep1700_20261226.pdf | unheld_skills_added: endpoint security, backup and recovery, vulnerability management, Active Directory, authentication and authorization, compliance frameworks, configuration backups, data security, email security, network documentation, patch management, security awareness training, server maintenance, Windows Server administration | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation Success! Your application is in sweep20261226_1700 | 1700",
+   "req": "3683ac01-d194-4027-b9f9-ea358fdc81a1",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Beam",
+   "role": "Network Engineer | req [zip] | source lane_p_builtin_wellfound_yc | date 2026-12-26 | url https://www.workatastartup.com/jobs/98388 | Tailored resume: none | unheld_skills_added: none | ats: Work at a Startup | first_response_at: | outcome_stage: no reply | note profile-exception: platform offered no resume-upload step, profile resume sent, tailored PDF Beam_NetworkEngineer_sweep1700_20261226.pdf exists on disk but was NOT uploaded to portal",
+   "req": "98388",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Foxconn Industrial Internet",
+   "role": "System Engineer | req ziprecruiter-1click-houston | source lane_n_ziprecruiter | date 2026-12-26 | url https://www.ziprecruiter.com | Tailored resume: none | unheld_skills_added: none | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note profile-exception: 1-Click flow offered no resume-upload step, ZipRecruiter profile resume sent, tailored PDF Foxconn_SystemNetworkEngineer_sweep1700_20261226.pdf exists on disk but was NOT uploaded to portal",
+   "req": "ziprecruiter-1click-houston",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Epistle",
+   "role": "Remote IT Technician | req LI[phone] | source feed_c_linkedin | date 2026-12-26 | url https://www.linkedin.com/jobs/view/4504714382 | Tailored resume: Epistle_RemoteITTechnician_sweep1700_20261226.pdf | unheld_skills_added: network documentation, service-desk support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Your application was sent to Epistle! tailored uploaded sweep20261226_1700 | 1700",
+   "req": "LI4504714382",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Gulf Distributing Holdings",
+   "role": "IT Specialist | req ziprecruiter-1click-tanner | source lane_n_ziprecruiter | date 2026-12-26 | url https://www.ziprecruiter.com | Tailored resume: none | unheld_skills_added: none | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note profile-exception: 1-Click flow offered no resume-upload step, ZipRecruiter profile resume sent, tailored PDF GulfDistributingHoldings_ITSpecialist_sweep1700_20261226.pdf exists on disk but was NOT uploaded to portal",
+   "req": "ziprecruiter-1click-tanner",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Tenable",
+   "role": "IT Support Engineer | req 5480632008 | source feed_c_linkedin | date 2026-12-26 | url https://job-boards.greenhouse.io/tenableinc/jobs/5480632008 | Tailored resume: Tenable_ITSupportEngineer_sweep1700_20261226.pdf | unheld_skills_added: macOS support, JAMF, BigFix, endpoint patching, patch compliance, vulnerability remediation, secure decommissioning, data destruction, Apple Business Manager, Okta, Nessus, AWS Workspaces, executive support | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Greenhouse application received, tailored attached sweep20261226_1700 | 1700",
+   "req": "5480632008",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Southern Hobby Distribution",
+   "role": "Network Engineer II | req e58c[phone]b6 | source lane_p_builtin_wellfound_yc | date 2026-12-26 | url https://www.indeed.com/viewjob?jk=e58c2429321751b6 | Tailored resume: SouthernHobbyDistribution_NetworkEngineerII_sweep1700_20261226.pdf | unheld_skills_added: AWS, Juniper routing, Palo Alto firewalls, incident response, Intrusion Detection Systems, packet capture analysis | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted! tailored uploaded via Indeed",
+   "req": "e58c2429321751b6",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "FBT Gibbons",
+   "role": "IT Support Specialist | req 1796 | source feed_c_linkedin | date 2026-12-26 | url https://workforcenow.adp.com | Tailored resume: FBTGibbons_ITSupportSpecialist_sweep1700_20261226.pdf | unheld_skills_added: desk-side support, printer setup, telephone setup, peripheral setup, loaner pool tracking, equipment checkout, AV setup, conference room support, presentation support, office applications support, user training, asset records | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation Thank You! We have received your application. ADP jobId970939 tailored uploaded sweep20261226_1700 | 1700",
+   "req": "1796",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Managed Solution LLC",
+   "role": "Technical Support Specialist L1 | req 3588072 | source lane_p_builtin_wellfound_yc | date 2026-12-26 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/3588072 | Tailored resume: ManagedSolution_TechnicalSupportSpecialistL1_sweep1700_20261226.pdf | unheld_skills_added: network documentation, desktop support, Active Directory, configuration backups, packet capture analysis, patch management | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been received! Success tailored uploaded first FT remote $24-30 MSP years 0 entered sweep20261226_1700 | 1700",
+   "req": "3588072",
+   "date": "2026-12-26",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
@@ -1413,6 +1476,15 @@
     "deadline_passed": false,
     "blocker": "ultipro_vault_rejected",
     "link": "https://recruiting2.ultipro.com/TRO1001TROO/JobBoard/2b13054b-60bb-410d-9136-e52c1c7d9720/OpportunityDetail?opportunityId=03b339f4-2260-49d2-9edf-f469ae58a572"
+   },
+   {
+    "role": "Fora — IT Support Specialist",
+    "req": "builtinnyc13813863",
+    "parked": "2026-12-26",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login",
+    "link": "https://www.builtin.com"
    },
    {
     "role": "Qcells — Jr Network Administrator",
