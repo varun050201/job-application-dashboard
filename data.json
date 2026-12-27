@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-26 17:30 ET",
+ "generated_at_et": "2026-12-26 20:18 ET",
  "summary": {
-  "total_submitted_ledger": 2445,
-  "today_submitted": 39,
+  "total_submitted_ledger": 2447,
+  "today_submitted": 41,
   "backfill_count": 181,
   "human_gate": 566,
   "watch_reset": 0,
@@ -677,13 +677,13 @@
   },
   {
    "date": "2026-12-26",
-   "count": 39
+   "count": 41
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2445,
+  "total_submitted": 2447,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -703,8 +703,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 283,
-    "today_submitted": 12,
+    "submitted": 284,
+    "today_submitted": 13,
     "staged": 56
    },
    {
@@ -752,8 +752,8 @@
    {
     "key": "feed_j",
     "label": "Feed J (W2)",
-    "submitted": 75,
-    "today_submitted": 1,
+    "submitted": 76,
+    "today_submitted": 2,
     "staged": 0
    },
    {
@@ -1190,6 +1190,20 @@
    "company": "Managed Solution LLC",
    "role": "Technical Support Specialist L1 | req 3588072 | source lane_p_builtin_wellfound_yc | date 2026-12-26 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/3588072 | Tailored resume: ManagedSolution_TechnicalSupportSpecialistL1_sweep1700_20261226.pdf | unheld_skills_added: network documentation, desktop support, Active Directory, configuration backups, packet capture analysis, patch management | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been received! Success tailored uploaded first FT remote $24-30 MSP years 0 entered sweep20261226_1700 | 1700",
    "req": "3588072",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kforce Technology Staffing",
+   "role": "Senior Network Engineer | req ITNRC2196972 | source feed_j_w2staffing_dice | date 2026-12-26 | url https://www.dice.com/job-detail/7b21834f-57b9-4572-a6f8-f3aad47f7f43 | Tailored resume: Varun_Korlapati_KforceTechnologyStaffing_SeniorNetworkEngineer.pdf | unheld_skills_added: Azure, GCP, 802.1X, AWS, PowerShell, network documentation, Terraform, voice systems support | ats: Kforce | first_response_at: | outcome_stage: no reply | note Confirmation Thank You for Applying jobid=1144~NRC~2196972T1~99 tailored uploaded first Successful Upload Contract W2 Tampa $55-70 sweep20261226_2000 | 2000",
+   "req": "ITNRC2196972",
+   "date": "2026-12-26",
+   "email_confirmed": false
+  },
+  {
+   "company": "Husco",
+   "role": "Network Engineer | req 2795 | source feed_c_linkedin | date 2026-12-26 | url https://workforcenow.adp.com | Tailored resume: Husco_NetworkEngineer_sweep2000_20261226.pdf | unheld_skills_added: configuration backups, Fortinet SD-WAN, network capacity planning, Azure, network documentation, 802.11 wireless, backup and recovery, firmware upgrades, security incident review, wireless site surveys, WPA2 | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation Thanks for applying Varun We have received your application ADP jobId9201144305257_1 Req2795 tailored uploaded sweep20261226_2000 | 2000",
+   "req": "2795",
    "date": "2026-12-26",
    "email_confirmed": false
   }
