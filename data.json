@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2026-12-27 17:51 ET",
+ "generated_at_et": "2026-12-27 20:26 ET",
  "summary": {
-  "total_submitted_ledger": 2471,
-  "today_submitted": 24,
+  "total_submitted_ledger": 2476,
+  "today_submitted": 29,
   "backfill_count": 181,
   "human_gate": 571,
   "watch_reset": 0,
@@ -681,13 +681,13 @@
   },
   {
    "date": "2026-12-27",
-   "count": 24
+   "count": 29
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2471,
+  "total_submitted": 2476,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -707,8 +707,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 294,
-    "today_submitted": 10,
+    "submitted": 298,
+    "today_submitted": 14,
     "staged": 56
    },
    {
@@ -763,8 +763,8 @@
    {
     "key": "dice",
     "label": "Dice",
-    "submitted": 14,
-    "today_submitted": 0,
+    "submitted": 15,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -1089,6 +1089,41 @@
    "company": "180 Seminole Hard Rock Support Services",
    "role": "Financial Systems Administrator III | req 4505435155 | source lane_n_ziprecruiter | date 2026-12-27 | url https://www.linkedin.com/jobs/view/financial-systems-administrator-iii-at-seminole-hard-rock-support-services-4505435155 | Tailored resume: SeminoleHardRock_FinancialSystemsAdministratorIII_sweep20261227_1700.pdf | unheld_skills_added: Workday Financials, Workday configuration, Workday reporting, Workday security roles, ERP administration, General Ledger, Accounts Payable, Accounts Receivable, Procurement processes, Payroll integrations, UAT, regression testing, data integrations | ats: ZipRecruiter 1-Click | first_response_at: | outcome_stage: no reply | note Confirmation Your application was submitted! Davie FL sponsorship future-not-now recorded | sweep20261227_1700",
    "req": "4505435155",
+   "date": "2026-12-27",
+   "email_confirmed": false
+  },
+  {
+   "company": "CyberCoders",
+   "role": "GPU Network Engineer | req 4453473273 | source feed_c_linkedin | date 2026-12-27 | url https://www.linkedin.com/jobs/view/gpu-network-engineer-at-cybercoders-4453473273 | Tailored resume: CyberCoders_GPU_Network_Engineer_4453473273_sweep20261227_2000.pdf | unheld_skills_added: GPU cluster networking, HPC networking, Data center fabric, InfiniBand, RoCE, RDMA, Spine-leaf architecture, CLOS architecture | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Application submitted - now; Sunnyvale hybrid; LinkedIn email locked account email, resume carries work email | sweep20261227_2000",
+   "req": "4453473273",
+   "date": "2026-12-27",
+   "email_confirmed": false
+  },
+  {
+   "company": "eNGINE",
+   "role": "Senior Network Engineer | req 4506663757 | source feed_c_linkedin | date 2026-12-27 | url https://www.linkedin.com/jobs/view/4506663757/ | Tailored resume: eNGINE_Senior_Network_Engineer_4506663757_sweep20261227_2000.pdf | unheld_skills_added: Cisco IOS-XE, Cisco NX-OS, Cisco DNA Center, Cisco Stealthwatch, IS-IS, Cisco ACI, SD-Access, Infoblox DDI, QoS, Voice over IP | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Application submitted - now; Pittsburgh hybrid; JD No C2C; sponsorship future Yes | sweep20261227_2000",
+   "req": "4506663757",
+   "date": "2026-12-27",
+   "email_confirmed": false
+  },
+  {
+   "company": "eNGINE",
+   "role": "Information Technology Analyst | req 4504517465 | source feed_c_linkedin | date 2026-12-27 | url https://www.linkedin.com/jobs/view/information-technology-analyst-at-engine-4504517465 | Tailored resume: eNGINE_Information_Technology_Analyst_4504517465_sweep20261227_2000.pdf | unheld_skills_added: IT asset management, Software asset management, Hardware asset lifecycle, Software entitlements, Entitlement tracking, License harvesting, Software renewals, Vendor license audits, Internal software audits, Ivanti suite, Flexera | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Your application was sent to eNGINE Application submitted - now; Asset Management 3yr Ivanti 2yr | sweep20261227_2000",
+   "req": "4504517465",
+   "date": "2026-12-27",
+   "email_confirmed": false
+  },
+  {
+   "company": "Akamai Technologies",
+   "role": "Network Administrator | req 4606 | source feed_c_linkedin | date 2026-12-27 | url https://jobs.akamai.com/en/sites/CX_1/job/4606/apply/section/1 | Tailored resume: Akamai_Technologies_Network_Administrator_4504894418_sweep20261222_0900.pdf | unheld_skills_added: Juniper networking, Aruba networking, F5 load balancing, Pulse Secure, Dot1x, Port Channeling, 802.11 wireless, End-to-end data flows, Traffic pattern analysis, SOP development, Tool development, Weekend on-call | ats: Oracle CX | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for your job application Network Administrator 4606 Applied 12 Under Consideration Gmail confirmation 20:23 ET LinkedIn 4504894418 | sweep20261227_2000",
+   "req": "4606",
+   "date": "2026-12-27",
+   "email_confirmed": false
+  },
+  {
+   "company": "StaffRight Associates",
+   "role": "HPC and Cloud Infrastructure Engineer | req SRA-SYSENG-PIT-122726 | source lane_s_dice | date 2026-12-27 | url https://www.dice.com/job-detail/57e66761-d2d9-4b07-afbb-1a43084e995e | Tailored resume: StaffRight_SystemsEngineerHPCCloudInfrastructure_sweep20261227_2000.pdf | unheld_skills_added: HPC systems engineering, Linux clusters, GPU clusters, Large-installation systems administration, Systems software, High-performance data-parallel computing, Distributed systems, Kubernetes, Public cloud administration, Identity management, Data retention, Petabyte-scale storage, RDMA fabrics | ats: Dice Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Excellent Your application is on its way Applied Jobs; Pittsburgh hybrid FT any level; original Dice ID dead repost same family | sweep20261227_2000",
+   "req": "SRA-SYSENG-PIT-122726",
    "date": "2026-12-27",
    "email_confirmed": false
   }
