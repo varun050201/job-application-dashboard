@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-28 18:54 ET",
+ "generated_at_et": "2026-12-28 18:56 ET",
  "summary": {
   "total_submitted_ledger": 2526,
   "today_submitted": 50,
@@ -1586,7 +1586,7 @@
     "parked": "2026-12-28",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "IN_FLIGHT in_flight_reconcile_required applier running 18:45 ET, tailored MartinBros_SupportAnalyst_4b74b277_sweep20261228_1700.pdf, url https:?id=[phone]",
+    "blocker": "PARKED captcha_parse_hang: resume uploaded, 1 captcha cleared, parsing hung, reload reset, new captcha required stopped per 1-max, tailored…",
     "link": "https://www.martinbros.com/career/position?id=1074056076"
    },
    {
