@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-28 16:11 ET",
+ "generated_at_et": "2026-12-28 18:54 ET",
  "summary": {
-  "total_submitted_ledger": 2520,
-  "today_submitted": 44,
+  "total_submitted_ledger": 2526,
+  "today_submitted": 50,
   "backfill_count": 181,
-  "human_gate": 577,
+  "human_gate": 583,
   "watch_reset": 0,
   "pipeline_owned": 261,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 253,
   "closed": 227,
-  "registry_rows": 1332
+  "registry_rows": 1338
  },
  "daily": [
   {
@@ -685,13 +685,13 @@
   },
   {
    "date": "2026-12-28",
-   "count": 44
+   "count": 50
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2520,
+  "total_submitted": 2526,
   "total_staged_lines": 1343,
   "rows": [
    {
@@ -704,15 +704,15 @@
    {
     "key": "freehire",
     "label": "freehire (Feed B)",
-    "submitted": 36,
-    "today_submitted": 0,
+    "submitted": 37,
+    "today_submitted": 1,
     "staged": 12
    },
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 303,
-    "today_submitted": 5,
+    "submitted": 307,
+    "today_submitted": 9,
     "staged": 56
    },
    {
@@ -823,8 +823,8 @@
    {
     "key": "builtin",
     "label": "Built In",
-    "submitted": 4,
-    "today_submitted": 0,
+    "submitted": 5,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -1235,6 +1235,48 @@
    "req": "4533",
    "date": "2026-12-28",
    "email_confirmed": false
+  },
+  {
+   "company": "Morrison Foerster",
+   "role": "Support Center Analyst | req 4505818171 | job_id 2db44d08c3671e24 | source feed_c_linkedin | date 2026-12-28 | url https://www.linkedin.com/jobs/view/4505818171 | Tailored resume: Varun_Korlapati_MorrisonFoerster_SupportCenterAnalyst_sweep20261228_1700.pdf | unheld_skills_added: network documentation, Active Directory, Azure, backup and recovery, configuration backups, license compliance, PowerShell | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation Application submitted LinkedIn EasyApply sweep20261228_1700",
+   "req": "4505818171",
+   "date": "2026-12-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Million Dollar Baby Co",
+   "role": "IT Support Specialist | req 4483105363 | job_id e72ecda72a62b423 | source feed_c_linkedin | date 2026-12-28 | url https://www.linkedin.com/jobs/view/4483105363 | Tailored resume: Varun_Korlapati_MillionDollarBabyCo_ITSupportSpecialist_sweep20261228_1700.pdf | unheld_skills_added: desktop support, voice systems support, Active Directory, configuration backups, license compliance, network documentation, patch management, server maintenance, service-desk support, HPE Aruba wireless | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation Application submitted EasyApply official Greenhouse [phone] sweep20261228_1700",
+   "req": "4483105363",
+   "date": "2026-12-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Craftbridge Digital",
+   "role": "Systems Administrator | req 4505588573 | job_id 10fd58a52a20f04c | source feed_c_linkedin | date 2026-12-28 | url https://www.linkedin.com/jobs/view/4505588573 | Tailored resume: Varun_Korlapati_CraftbridgeDigital_SystemsAdministrator_sweep20261228_1700.pdf | unheld_skills_added: server maintenance, AWS, Azure, backup and recovery, Bash scripting, configuration backups, PowerShell, service-desk support, Windows Server administration | ats: TalentGlade | first_response_at: | outcome_stage: no reply | note confirmation Your application has been sent TalentGlade sweep20261228_1700",
+   "req": "4505588573",
+   "date": "2026-12-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "The Shaw Group",
+   "role": "Desktop Support Analyst I | req 9208169642684_1 | job_id 950fc3e8d9554295 | source feed_c_linkedin | date 2026-12-28 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=bc72eaf4-9e42-4364-827d-7d891ec1d092&jobId=9208169642684_1&lang=en_US | Tailored resume: Varun_Korlapati_ShawGroup_DesktopSupportAnalystI_sweep20261228_1700.pdf | unheld_skills_added: desktop support, endpoint security, compliance frameworks, license compliance, Active Directory, network documentation, server maintenance | ats: ADP | first_response_at: | outcome_stage: no reply | note confirmation Submitted Applied 12 ADP Req2006 LinkedIn 4505813413 sweep20261228_1700",
+   "req": "9208169642684_1",
+   "date": "2026-12-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "Nextera Robotics",
+   "role": "Wireless Network Engineer | req DG-2076 | job_id daeebfbaddd699c5 | source lane_p_built_in_wellfound_yc | date 2026-12-28 | url https://didge.ai/careers | Tailored resume: Varun_Korlapati_NexteraRobotics_WirelessNetworkEngineer_sweep20261228_1700.pdf | unheld_skills_added: Sub-GHz mesh networks, RF propagation modeling, Link budgets, Wireless site surveys, Antenna placement, PHY behavior, Spectrum analysis, Mesh routing, Network security monitoring, C++ test automation | ats: didge.ai | first_response_at: | outcome_stage: no reply | note confirmation Thank you! didge.ai sweep20261228_1700",
+   "req": "DG-2076",
+   "date": "2026-12-28",
+   "email_confirmed": false
+  },
+  {
+   "company": "BizTech Fusion",
+   "role": "Network Engineer, Assessment | req a4dec52f | job_id 265d239a34336a95 | source feed_b_freehire | date 2026-12-28 | url https://www.dice.com/job-detail/a4dec52f-1f47-4c8b-b1ab-440b8e0b8e4d | Tailored resume: Varun_Korlapati_BizTechFusion_NetworkEngineer_sweep20261228_1700.pdf | unheld_skills_added: Ubiquiti UniFi, UniFi Dream Machine, UniFi Security Gateway, UniFi Cloud Gateway, UniFi Controller, Ubiquiti EdgeRouter, EdgeSwitch, UniFi switches, UniFi access points, Microsoft Server, Virtualization environments | ats: Dice | first_response_at: | outcome_stage: no reply | note confirmation Huzzah application on its way Dice Contract W2 Position 148-[zip] sweep20261228_1700",
+   "req": "a4dec52f",
+   "date": "2026-12-28",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
@@ -1492,6 +1534,60 @@
     "deadline_passed": false,
     "blocker": "PARKED avature_password_rules same as 199009, resume Koch_Senior_Infrastructure_Delivery_Engineer_196381_20261226_1200.pdf",
     "link": ""
+   },
+   {
+    "role": "University Support Services — Information Technology Specialist",
+    "req": "JR-00089",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "PARKED Workday cooldown til 2026-12-29 06:07 UTC, tailored Varun_Korlapati_UniversitySupportServices_ITSpecialist_sweep20261228_1700.pdf, url https:[phone]",
+    "link": "https://www.linkedin.com/jobs/view/4505812371"
+   },
+   {
+    "role": "Washington University in St. Louis — Operations System Specialist I",
+    "req": "JR99406",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "PARKED Workday cooldown, tailored Varun_Korlapati_WashU_OperationsSystemSpecialistI_sweep20261228_1700.pdf, url https:",
+    "link": "https://wustl.wd1.myworkdayjobs.com/en-US/external/job/Washington-University-Medical-Campus/Operations---System-Specialist-I--Hybrid----Radiology_JR99406"
+   },
+   {
+    "role": "Comcast — Network Automation Engineer",
+    "req": "R443702",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "PARKED Workday cooldown, tailored Varun_Korlapati_Comcast_NetworkAutomationEngineer_sweep20261228_1700.pdf, url https:",
+    "link": "https://comcast.wd115.myworkdayjobs.com/en-US/Comcast_Careers/job/NJ---Mount-Laurel-1800-Bishops-Gate/Network---Automation-Engineer_R443702-1"
+   },
+   {
+    "role": "Space Coast Credit Union — Cybersecurity Engineer I",
+    "req": "CYBER004030",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "PARKED Ultipro reset_email_never_arrived, tailored SpaceCoastCreditUnion_CybersecurityEngineerI_ad319c93_sweep20261228_1700.pdf, url…",
+    "link": "https://recruiting.ultipro.com/SPA1006SPCCU/JobBoard/a1ad5f09-7f9c-420c-9e77-4ace84ced6e0/OpportunityDetail?opportunityId=398bf0cd-8524-4727-aaff-a11473de4403"
+   },
+   {
+    "role": "Pivotal Solutions — Senior Network Administrator",
+    "req": "707373000001271141",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "PARKED captcha 1-attempt fail form filled unsubmitted, tailored PivotalSolutions_SeniorNetworkAdministrator_1708634b_phase1700.pdf, url https:?source=CareerSite",
+    "link": "https://pivotal-solutions.zohorecruit.com/jobs/Careers/707373000001271141/Senior-Network-Administrator?source=CareerSite"
+   },
+   {
+    "role": "Martin Bros — Support Analyst",
+    "req": "1074056076",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "IN_FLIGHT in_flight_reconcile_required applier running 18:45 ET, tailored MartinBros_SupportAnalyst_4b74b277_sweep20261228_1700.pdf, url https:?id=[phone]",
+    "link": "https://www.martinbros.com/career/position?id=1074056076"
    },
    {
     "role": "Leidos — Telecommunications Specialist",
