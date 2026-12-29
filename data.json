@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-29 10:10 ET",
+ "generated_at_et": "2026-12-29 17:44 ET",
  "summary": {
-  "total_submitted_ledger": 2554,
-  "today_submitted": 19,
+  "total_submitted_ledger": 2592,
+  "today_submitted": 57,
   "backfill_count": 181,
   "human_gate": 591,
   "watch_reset": 0,
-  "pipeline_owned": 261,
+  "pipeline_owned": 280,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 253,
-  "closed": 227,
-  "registry_rows": 1346
+  "closed": 228,
+  "registry_rows": 1366
  },
  "daily": [
   {
@@ -689,34 +689,34 @@
   },
   {
    "date": "2026-12-29",
-   "count": 19
+   "count": 57
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2554,
+  "total_submitted": 2592,
   "total_staged_lines": 1343,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
-    "submitted": 236,
-    "today_submitted": 0,
+    "submitted": 251,
+    "today_submitted": 15,
     "staged": 88
    },
    {
     "key": "freehire",
     "label": "freehire (Feed B)",
-    "submitted": 38,
-    "today_submitted": 1,
+    "submitted": 40,
+    "today_submitted": 3,
     "staged": 12
    },
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 310,
-    "today_submitted": 3,
+    "submitted": 316,
+    "today_submitted": 9,
     "staged": 56
    },
    {
@@ -764,8 +764,8 @@
    {
     "key": "feed_j",
     "label": "Feed J (W2)",
-    "submitted": 86,
-    "today_submitted": 2,
+    "submitted": 89,
+    "today_submitted": 5,
     "staged": 0
    },
    {
@@ -785,8 +785,8 @@
    {
     "key": "indeed",
     "label": "Indeed",
-    "submitted": 48,
-    "today_submitted": 4,
+    "submitted": 49,
+    "today_submitted": 5,
     "staged": 0
    },
    {
@@ -827,8 +827,8 @@
    {
     "key": "builtin",
     "label": "Built In",
-    "submitted": 5,
-    "today_submitted": 0,
+    "submitted": 6,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -918,8 +918,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 436,
-    "today_submitted": 0,
+    "submitted": 446,
+    "today_submitted": 10,
     "staged": 19
    },
    {
@@ -1062,6 +1062,272 @@
    "company": "NTT Global Data Centers",
    "role": "Data Center Technician L2 | req JR102513 | source feed_h_datacenterjobhub | date 2026-12-29 | url https://nttglobaldatacenters.wd501.myworkdayjobs.com/External/job/Chicago-Illinois/XMLNAME-5172---Data-Center-Technician-L2_JR102513 | Tailored resume: Varun_Korlapati_NTTGlobal_DataCenterTechnicianL2_sweep20261229_0900.pdf | unheld_skills_added: Critical facilities operations, Chilled water systems, CRAC units, UPS systems, Critical power distribution, Fire life safety systems, Preventive and predictive maintenance, Building monitoring systems, Hands and eye requests, Tape rotation, Lockout, Arc flash protection, Data trending and analysis | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted",
    "req": "JR102513",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "188 Tejon",
+   "role": "Technology Service Technician | req ZipRecruiter-Tejon | source sweep20261229_1200 | date 2026-12-29 | url n | Tailored resume: Tejon_TechnologyServiceTechnician_sweep20261229_1200.pdf | unheld_skills_added: PC hardware repair, PC software support, Preventive maintenance, Desktop deployment, Peripheral support, Hardware diagnostics, Imaging support, Point-of-sale support, Onsite break-fix, Workstation installation | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via ZipRecruiter; staged 12:00, submitted 15:00 [unheld from build report Tejon_TechnologyServiceTechnician_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "ZipRecruiter-Tejon",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "AbbVie",
+   "role": "Associate Security Analyst II Incident Response | req 3743990016963396 | source feed_a_applynxt | date 2026-12-29 | url https://jobs.smartrecruiters.com/AbbVie/3743990016963396 | Tailored resume: AbbVie_AssociateSecurityAnalystIIIncidentResponse_sweep20261229_1500.pdf | unheld_skills_added: SIEM, SOAR, EDR, IPS and IDS, CSOC operations, CSIRT incident response, Threat intelligence, Windows OS artifacts, Detection tuning, Security event correlation | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Confirmation: submitted successfully [unheld from build report AbbVie_AssociateSecurityAnalystIIIncidentResponse_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "3743990016963396",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Adaption",
+   "role": "Infrastructure Engineer | req eb63a580-031e-42e1-b22c-9bb409e66e5b | source feed_a_applynxt | date 2026-12-29 | url https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b | Tailored resume: Adaption_InfrastructureEngineer_sweep20261229_1500.pdf | unheld_skills_added: Kubernetes cluster operations, GPU node pools, Ray and KubeRay, Kueue scheduling, Argo CD, GitHub Actions, Terraform modules, LLM serving with vLLM, GPU capacity scheduling, Cloud cost tracking | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: successfully submitted [unheld from build report Adaption_InfrastructureEngineer_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "eb63a580-031e-42e1-b22c-9bb409e66e5b",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Aiphone",
+   "role": "Systems Administrator I | req [zip] | source feed_a_applynxt | date 2026-12-29 | url https://www.paycomonline.net/v4/ats/web.php/portal/10AF2C2EA411DEB6796828928763B9DA/jobs/699575 | Tailored resume: Aiphone_SystemsAdministratorI_sweep20261229_1500.pdf | unheld_skills_added: Windows endpoint administration, macOS support, iOS and iPadOS support, MDM administration, Microsoft Intune, ISO [zip] controls, SOC 2 audit evidence, IT asset inventory, MFA administration, RBAC administration | ats: Paycom | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted, Thank You; Paycom job 699575; note [zip] sibling same role not duplicated [unheld from build report Aiphone_SystemsAdministratorI_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "66608",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Alibaba Cloud",
+   "role": "Site Reliability Engineer | req 100037340001 | source sweep20261229_1200 | date 2026-12-29 | url https://careers.alibabacloud.com/en/off-campus/position-detail?&positionId=100037340001 | Tailored resume: AlibabaCloud_SiteReliabilityEngineer_sweep20261229_1200.pdf | unheld_skills_added: Kubernetes, Prometheus, Grafana, Error budgets, Availability metrics, Release gates, DR drills, Capacity checks, Certificate updates, Operational readiness | ats: Alibaba Careers | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted successfully; staged 12:00, submitted 15:00 [unheld from build report AlibabaCloud_SiteReliabilityEngineer_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "100037340001",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Alibaba Cloud",
+   "role": "Cloud Network SRE Engineer | req 100055640001 | source sweep20261229_1200 | date 2026-12-29 | url https://careers.alibabacloud.com/en/off-campus/position-detail?&positionId=100055640001 | Tailored resume: AlibabaCloud_CloudNetworkSREEngineer_sweep20261229_1200.pdf | unheld_skills_added: AliCloud, Golang, Java, MySQL, Redis, Cloud network products, Cluster management, Automated deployment, SLA operations, System performance optimization | ats: Alibaba Careers | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted; staged 12:00, submitted 15:00 [unheld from build report AlibabaCloud_CloudNetworkSREEngineer_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "100055640001",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Anders",
+   "role": "Technology Infrastructure Engineer | req 5333936007 | source feed_c_linkedin | date 2026-12-29 | url https://job-boards.greenhouse.io/anderscpasadvisors/jobs/5333936007 | Tailored resume: Anders_TechnologyInfrastructureEngineer_sweep20261229_1500.pdf | unheld_skills_added: Active Directory administration, Windows Server, VMware ESXi, VMware vSphere, Hyper-V, Fortinet firewalls, SonicWall firewalls, UniFi switching and wireless, VoIP support, Desktop and peripheral support | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying [unheld from build report Anders_TechnologyInfrastructureEngineer_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "5333936007",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Antwerpen Automotive",
+   "role": "IT Network Administrator | req 2965409 | source feed_a_applynxt | date 2026-12-29 | url https://careers.hireology.com/antwerpenautomotive/2965409/description | Tailored resume: Antwerpen_ITNetworkAdministrator_sweep20261229_1500.pdf | unheld_skills_added: LAN administration, Intrusion detection systems, Network hardware installation, Network performance monitoring, Internet systems management, Staff IT training, Dealership network support, Network security tools, Hardware lifecycle support, Network documentation | ats: Hireology | first_response_at: | outcome_stage: no reply | note Confirmation: we have received your application [unheld from build report Antwerpen_ITNetworkAdministrator_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "2965409",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Aurora Cooperative",
+   "role": "Network Administrator | req 408850 | source sweep20261229_1200 | date 2026-12-29 | url https://www.paycomonline.net/v4/ats/web.php/portal/8AA4723458C6B1229A2EC56168DC56A5/jobs/408850 | Tailored resume: AuroraCooperative_NetworkAdministrator_sweep20261229_1200.pdf | unheld_skills_added: Meraki Dashboard administration, Meraki Auto VPN, Ubiquiti wireless, Ubiquiti point-to-point, Azure virtual networks, Network security groups, VPN gateways, Hybrid connectivity, Content filtering, Uplink failover | ats: Paycom | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted; staged 12:00, submitted 15:00 [unheld from build report AuroraCooperative_NetworkAdministrator_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "408850",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Brookdale Senior Living",
+   "role": "Senior Device Administrator | req a3609ce15995af5c | source lane_m_indeed | date 2026-12-29 | url https://www.indeed.com/viewjob?jk=a3609ce15995af5c | Tailored resume: Brookdale_SeniorDeviceAdministrator_sweep20261229_1500.pdf | unheld_skills_added: Device imaging, Patch management, Endpoint management, Application deployment, Update deployment, Device inventory management, PC hardware and software support, End User Services escalation, Hardware and software evaluation, Software rollout support | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been submitted [unheld from build report Brookdale_SeniorDeviceAdministrator_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "a3609ce15995af5c",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "CBIZ",
+   "role": "Field Service Technician | req ZipRecruiter-Mackinaw | source sweep20261229_1200 | date 2026-12-29 | url n | Tailored resume: CBIZ_FieldServiceTechnician_sweep20261229_1200.pdf | unheld_skills_added: Field service operations, Branch connectivity installation, IMAC tasks, Site infrastructure installation, Telephone system support, Printer support, Cabling installation, Backup connectivity, SLA compliance, Territory travel support | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via ZipRecruiter, Mackinaw; caveat pay USD 22.60-28, FT verified; staged 12:00, submitted 15:00 [unheld from build report CBIZ_FieldServiceTechnician_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "ZipRecruiter-Mackinaw",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Center for Vein Restoration",
+   "role": "System Analyst | req 387748 | source feed_a_applynxt | date 2026-12-29 | url https://www.paycomonline.net/v4/ats/web.php/portal/EE4F37463F66DE0B3ADE9AACB404227C/jobs/387748 | Tailored resume: CenterForVeinRestoration_SystemAnalyst_sweep20261229_1500.pdf | unheld_skills_added: Windows OS administration, Active Directory, MFA support, Desktop deployment, Printer support, Hardware inventory, Software licensing records, User access administration, Helpdesk support, Healthcare IT support | ats: Paycom | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted [unheld from build report CenterForVeinRestoration_SystemAnalyst_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "387748",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "City of Atlanta",
+   "role": "DWM Network Engineer I SCADA | req [zip] | source sweep20261229_1200 | date 2026-12-29 | url https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34674 | Tailored resume: CityOfAtlanta_DWMNetworkEngineerI_sweep20261229_1200.pdf | unheld_skills_added: SCADA network support, Telemetry networks, Remote station connectivity, Water utility networks, Wastewater facility networks, OT component support, Process control networks, Field device connectivity, ITIL practices, Municipal network operations | ats: Oracle | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for your job application / Application Received; staged 12:00, submitted 15:00 [unheld from build report CityOfAtlanta_DWMNetworkEngineerI_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "34674",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Esri",
+   "role": "Python DevOps Engineer II Security | req 2026-4933 | source feed_a_applynxt | date 2026-12-29 | url https://www.esri.com/careers/5328146007?gh_jid=5328146007 | Tailored resume: Esri_PythonDevOpsEngineerIISecurity_sweep20261229_1500.pdf | unheld_skills_added: Conda packaging, Jenkins pipelines, Docker containers, ArcGIS Enterprise, Vulnerability patching, PostgreSQL MySQL SQLite, CMake and Ninja, Code obfuscation, Release engineering, Kubernetes deployment | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Submit resume check shown [unheld from build report Esri_PythonDevOpsEngineerIISecurity_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "2026-4933",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "SPB Hospitality",
+   "role": "Lead Network Engineer | req 738238 | source sweep20261229_1200 | date 2026-12-29 | url https://recruit.hirebridge.com/v3/Jobs/JobDetails.aspx?cid=7873&jid=738238&bid=19 | Tailored resume: SPBHospitality_LeadNetworkEngineer_sweep20261229_1200.pdf | unheld_skills_added: Network modernization, Datadog, LogicMonitor, PRTG, ThousandEyes, NetBox, Nautobot, Cisco Catalyst Center, FortiManager, FortiAnalyzer | ats: Hirebridge | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted; staged 12:00 sweep, submitted 15:00 [unheld from build report SPBHospitality_LeadNetworkEngineer_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "738238",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "RWE Americas",
+   "role": "Network Engineer | req [zip] | source sweep20261229_1200 | date 2026-12-29 | url https://jobs.rwe.com/RWE/job/Austin-Network-Engineer-TX-78701/1463946833/ | Tailored resume: RWE_NetworkEngineer_sweep20261229_1200.pdf | unheld_skills_added: OT network security, SCADA network support, ICS network support, Palo Alto security policy, Threat prevention, Industrial network support, Utility site connectivity, Remote site support, Cybersecurity controls, Distributed infrastructure | ats: SAP SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for your application; staged 12:00, submitted 15:00 [unheld from build report RWE_NetworkEngineer_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "94115",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "JSI",
+   "role": "Network Engineer I | req ZipRecruiter-Lubbock | source sweep20261229_1200 | date 2026-12-29 | url n | Tailored resume: JSI_NetworkEngineerI_sweep20261229_1200.pdf | unheld_skills_added: Broadband IP networks, ISP network design, Telecom network support, IP broadband troubleshooting, Network resiliency, Client consulting support, Fiber broadband basics, MPLS basics, Carrier Ethernet basics, Broadband access networks | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note Confirmation: Your application was submitted; Phil email complete; Lubbock; staged 12:00, submitted 15:00 [unheld from build report JSI_NetworkEngineerI_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "ZipRecruiter-Lubbock",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Lindmark",
+   "role": "Network Administrator | req 4758345 | source sweep20261229_1200 | date 2026-12-29 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758345 | Tailored resume: Lindmark_NetworkAdministrator_sweep20261229_1200.pdf | unheld_skills_added: Multi-site network administration, Infrastructure security, Server administration, Backup administration, Endpoint support, Digital signage support, Vendor coordination, Asset inventory, Patch deployment, User account administration | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been received; staged 12:00, submitted 15:00 [unheld from build report Lindmark_NetworkAdministrator_sweep20261229_1200.md] | sweep20261229_1500",
+   "req": "4758345",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "TESYS Networks",
+   "role": "NOC Tier 2+ Network Engineer | req 4507051625 | source feed_c_linkedin | date 2026-12-29 | url https://www.linkedin.com/jobs/view/4507051625/ | Tailored resume: TESYSNetworks_NetworkSystemsEngineer_sweep20261229_1500.pdf | unheld_skills_added: Palo Alto Networks firewalls, Juniper switching, Aruba wireless, Arista switching, Silver Peak SD-WAN, Versa SD-WAN, VeloCloud SD-WAN, VoIP support, MSP multi-client monitoring, Client network documentation | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation: Application submitted; caveat Palo Alto years prefilled 8 left as-is [unheld from build report TESYSNetworks_NetworkSystemsEngineer_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "4507051625",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Loyal Source",
+   "role": "IT Engineer | req a1wpe00000gqb1pmah | source feed_c_linkedin | date 2026-12-29 | url https://www.loyalsource.com/job/a1wpe00000gqb1pmah-it-engineer-louisville-kentucky/ | Tailored resume: LoyalSource_ITEngineer_sweep20261229_1500.pdf | unheld_skills_added: ERP systems, Database management, Virtualization, CMMC, NIST 800-171, Manufacturing IT operations, Server administration, Workstation support, Cloud computing, IT policy development | ats: Loyal Source | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for your job application, Louisville; caveat EEO race pre-selected White missed, do not duplicate [unheld from build report LoyalSource_ITEngineer_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "a1wpe00000gqb1pmah",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "INSPYR Solutions",
+   "role": "Network Analyst | req 63060687-c982-4dfa-8497-f029e9176a24 | source feed_j_w2staffing | date 2026-12-29 | url https://www.dice.com/job-detail/63060687-c982-4dfa-8497-f029e9176a24 | Tailored resume: Varun_Korlapati_INSPYRSolutions_NetworkAnalyst_sweep20261229_1500.pdf | unheld_skills_added: LogicMonitor, Splunk, Moogsoft AIOps, Dynatrace, Zabbix, Enterprise system monitoring, Branch outage tracking, Change-window monitoring, System availability validation, Peripheral equipment maintenance, Essential personnel operations, Rotating 12-hour night shift, System integration support | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: Hooray, application on its way; W2 [unheld from tailor_2026-12-29-1500_scripted.md] | sweep20261229_1500",
+   "req": "63060687-c982-4dfa-8497-f029e9176a24",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "TEKsystems",
+   "role": "NOC Engineer | req c7253adf-0e41-4c98-b941-519bd04d090f | source feed_j_w2staffing | date 2026-12-29 | url https://www.dice.com/job-detail/c7253adf-0e41-4c98-b941-519bd04d090f | Tailored resume: Varun_Korlapati_TEKsystems_NOCEngineer_sweep20261229_1500.pdf | unheld_skills_added: Windows Server administration, Active Directory, Microsoft Exchange, VMware virtualization, Windows PowerShell, EMC NetWorker, Citrix support, RSA support, iManage document management, Mobile Device Management, Microsoft Azure, WINS, Microsoft SQL Server | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for submitting; W2 [unheld from tailor_2026-12-29-1500_scripted.md] | sweep20261229_1500",
+   "req": "c7253adf-0e41-4c98-b941-519bd04d090f",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "York Solutions",
+   "role": "Enterprise AI Systems Administrator Claude | req e1d3c859-e6c7-4435-8f93-1a140ec1da45 | source feed_j_w2staffing | date 2026-12-29 | url https://www.dice.com/job-detail/e1d3c859-e6c7-4435-8f93-1a140ec1da45 | Tailored resume: Varun_Korlapati_YorkSolutions_EnterpriseAISystemsAdministratorClaude_sweep20261229_1500.pdf | unheld_skills_added: Claude Enterprise platform, Model Context Protocol",
+   "req": "e1d3c859-e6c7-4435-8f93-1a140ec1da45",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Smartleaf",
+   "role": "Systems Administrator Generalist | req 9f48c940-97f3-4446-aae6-6f5ad3e4e25f | source feed_a_applynxt | date 2026-12-29 | url https://jobs.ashbyhq.com/smartleaf/9f48c940-97f3-4446-aae6-6f5ad3e4e25f | Tailored resume: Smartleaf_SystemsAdministratorGeneralist_sweep20261229_1500.pdf | unheld_skills_added: Debian Linux administration, Chef configuration management, PostgreSQL administration, Ruby scripting, Perl scripting, ZFS storage, Juniper networking, RequestTracker ticketing, Colo network operations, Debian packaging | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: successfully submitted [unheld from build report Smartleaf_SystemsAdministratorGeneralist_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "9f48c940-97f3-4446-aae6-6f5ad3e4e25f",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Litify",
+   "role": "Sr Security and Compliance Engineer | req 8430326 | source feed_a_applynxt | date 2026-12-29 | url https://job-boards.greenhouse.io/litify/jobs/8430326 | Tailored resume: Litify_SeniorSecurityComplianceEngineer_sweep20261229_1500.pdf | unheld_skills_added: AWS IAM VPC CloudTrail S3, CNAPP and CSPM tooling, Drata compliance automation, SOC 2 audit support, ISO [zip], Vendor risk management, Customer security questionnaires, Phishing simulations, Access reviews SSO MFA, Wiz and Prisma Cloud | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying [unheld from build report Litify_SeniorSecurityComplianceEngineer_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "8430326",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "TextNow",
+   "role": "Site Reliability Engineer | req 4221601009 | source feed_a_applynxt | date 2026-12-29 | url https://job-boards.greenhouse.io/textnowinc/jobs/4221601009 | Tailored resume: TextNow_SiteReliabilityEngineer_sweep20261229_1500.pdf | unheld_skills_added: AWS EKS, Kubernetes operations, Atlantis, Argo CD, Crossplane, Datadog, OpenSearch, PagerDuty, Packer, GitOps and SLO practice | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying [unheld from build report TextNow_SiteReliabilityEngineer_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "4221601009",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "San Francisco Campus for Jewish Living",
+   "role": "Systems Administrator | req 4571600009 | source feed_a_applynxt | date 2026-12-29 | url https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4571600009 | Tailored resume: SanFranciscoCampusForJewishLiving_SystemsAdministrator_sweep20261229_1500.pdf | unheld_skills_added: Windows Server administration, Active Directory, Group Policy, Endpoint imaging, VoIP administration, HIPAA compliance support, macOS support, iOS device management, Backup and recovery testing, PowerShell automation | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying; req 2290 also cited [unheld from build report SanFranciscoCampusForJewishLiving_SystemsAdministrator_sweep20261229_1500.md] | sweep20261229_1500",
+   "req": "4571600009",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Shiro Technologies",
+   "role": "Network Engineer L2 | req 0722149a-b3e3-4d9c-944a-5aa4a6d01f67 | source feed_b_freehire | date 2026-12-29 | url n | Tailored resume: ShiroTechnologies_NetworkEngineerL2_sweep20261229_1700.pdf | unheld_skills_added: GlobalProtect VPN, QoS policy, Palo Alto firewalls, PAN-OS, Portnox CLEAR, network access control, 802.1X authentication, F5 BIG-IP, load balancers, data center switching, high-availability clustering, Meraki MX appliances, Meraki MS switches, ITIL incident management, banking network operations | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via Dice sweep20261229_1700; tailored resume confirmed; unheld from build report ShiroTechnologies_NetworkEngineerL2_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "0722149a-b3e3-4d9c-944a-5aa4a6d01f67",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "AI ASAP LLC",
+   "role": "Network Engineer | req b69259dd-f4e8-4e46-805d-c7c5e9ccef7f | source feed_b_freehire | date 2026-12-29 | url n | Tailored resume: AIASAPLLC_NetworkEngineer_sweep20261229_1700.pdf | unheld_skills_added: Infoblox DDI, Infoblox Grid, DNS, IPAM, split-horizon DNS, F5 GTM, F5 LTM, F5 BIG-IP, GSLB, load balancers, AWS Route53, Akamai DNS, multi-cloud DNS, anycast DNS, DNSSEC | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via Dice sweep20261229_1700; tailored resume confirmed; unheld from build report AIASAPLLC_NetworkEngineer_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "b69259dd-f4e8-4e46-805d-c7c5e9ccef7f",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Pelico",
+   "role": "DevOps Engineer | req 1216eed7-3f95-4dba-afe5-b1e60f8269a2 | source feed_a_applynxt | date 2026-12-29 | url n | Tailored resume: Pelico_DevOpsEngineer_sweep20261229_1700.pdf | unheld_skills_added: cloud infrastructure, SRE practices, production environments, infrastructure security, reliability engineering, observability, release management | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via Ashby sweep20261229_1700; tailored resume confirmed; unheld from build report Pelico_DevOpsEngineer_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "1216eed7-3f95-4dba-afe5-b1e60f8269a2",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Abacus Insights",
+   "role": "DevOps Engineer Azure | req 8999106002 | source feed_a_applynxt | date 2026-12-29 | url n | Tailored resume: AbacusInsights_DevOpsEngineerAzure_sweep20261229_1700.pdf | unheld_skills_added: Azure networking, AKS, Azure storage, cloud identity, cloud security, HIPAA compliance, HITRUST, GitLab CI, Jenkins | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via Greenhouse sweep20261229_1700; tailored resume confirmed; unheld from build report AbacusInsights_DevOpsEngineerAzure_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "8999106002",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Salud Family Health",
+   "role": "IT Infrastructure Telehealth Administrator | req 4507059583 | source feed_c_linkedin | date 2026-12-29 | url n | Tailored resume: SaludFamilyHealth_ITInfrastructureTelehealthAdministrator_sweep20261229_1700.pdf | unheld_skills_added: Windows Server, Active Directory, Group Policy, DNS administration, DHCP administration, Tier 3 support, Server administration, User account support, Endpoint support, Switches, Routers, Firewalls, Wireless access points, VMware, Hyper-V, VDI, Telehealth platforms, Video conferencing support, Virtual desktop support | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via LinkedIn sweep20261229_1700; tailored resume confirmed; unheld from build report SaludFamilyHealth_ITInfrastructureTelehealthAdministrator_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "4507059583",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Behavior Network",
+   "role": "Information Technology Specialist | req 4506249669 | source feed_c_linkedin | date 2026-12-29 | url n | Tailored resume: BehaviorNetwork_InformationTechnologySpecialist_sweep20261229_1700.pdf | unheld_skills_added: Server administration, Windows support, Apple device support, Endpoint support, User account support, MDM, Mobile device management, Device provisioning, Software deployment support, Network administration, Wireless administration, IP allocations, AV monitoring, Audio-visual support, Video conferencing support | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via LinkedIn sweep20261229_1700; tailored resume confirmed; unheld from build report BehaviorNetwork_InformationTechnologySpecialist_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "4506249669",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Trystar",
+   "role": "Infrastructure Analyst | req 9201639834805_825 | source feed_c_linkedin | date 2026-12-29 | url n | Tailored resume: Trystar_InfrastructureAnalyst_sweep20261229_1700.pdf | unheld_skills_added: Endpoint imaging, Endpoint support, Desktop support, User account support, File services support, Cloud services support, Windows support, Device provisioning, Software deployment support, Infrastructure support, Asset inventory, Asset management, Inventory tracking, ITSM, ITIL, Incident management, Problem management, Change management | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via ADP sweep20261229_1700; tailored resume confirmed; unheld from build report Trystar_InfrastructureAnalyst_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "9201639834805_825",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Theorem",
+   "role": "Systems Engineer | req Le5BTc3 | source lane_p_built_in_wellfound_yc | date 2026-12-29 | url n | Tailored resume: Varun_Korlapati_Theorem_SystemsEngineer.pdf | unheld_skills_added: AWS, Azure, CI pipelines, Docker, GCP, GitHub Actions, Grafana, Kubernetes, REST APIs, Terraform | ats: Airtable | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via Airtable sweep20261229_1700; tailored resume confirmed; unheld from build report Varun_Korlapati_Theorem_SystemsEngineer.md | sweep20261229_1700",
+   "req": "Le5BTc3",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Prime Controls",
+   "role": "IT Systems Administrator | req HyOJ3sUo8s | source feed_a_applynxt | date 2026-12-29 | url n | Tailored resume: PrimeControls_ITSystemsAdministrator_sweep20261229_1700.pdf | unheld_skills_added: Windows Server, PowerShell, Active Directory, Group Policy, Exchange support, Teams support, SharePoint support, Nginx Proxy, Docker, Portainer, Kubernetes, Proxmox, VMware | ats: JazzHR | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via JazzHR sweep20261229_1700; tailored resume confirmed; unheld from build report PrimeControls_ITSystemsAdministrator_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "HyOJ3sUo8s",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "Architectural Fabrication",
+   "role": "IT Support Technician | req 4677985 | source feed_a_applynxt | date 2026-12-29 | url n | Tailored resume: ArchitecturalFabrication_ITSupportTechnician_sweep20261229_1700.pdf | unheld_skills_added: endpoint diagnostics, OS diagnostics, identity troubleshooting, automated administration, WPA Enterprise Wi-Fi, desktop support, user account support | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via Paylocity sweep20261229_1700; tailored resume confirmed; unheld from build report ArchitecturalFabrication_ITSupportTechnician_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "4677985",
+   "date": "2026-12-29",
+   "email_confirmed": false
+  },
+  {
+   "company": "First Community Credit Union",
+   "role": "Junior Security Analyst | req 8a7887b5a2a5fcbc01a2c3f457635244 | source feed_a_applynxt | date 2026-12-29 | url n | Tailored resume: FirstCommunityCreditUnion_JuniorSecurityAnalyst_sweep20261229_1700.pdf | unheld_skills_added: SIEM monitoring, EDR monitoring, Rapid7, CrowdStrike, Cisco Umbrella, vulnerability management, PowerShell, Active Directory, Group Policy | ats: Paycor | first_response_at: | outcome_stage: no reply | note Confirmation: submitted via Paycor sweep20261229_1700; tailored resume confirmed; unheld from build report FirstCommunityCreditUnion_JuniorSecurityAnalyst_sweep20261229_1700.md | sweep20261229_1700",
+   "req": "8a7887b5a2a5fcbc01a2c3f457635244",
    "date": "2026-12-29",
    "email_confirmed": false
   }
@@ -6500,6 +6766,177 @@
     "link": "https://alto.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---California/Senior-Security-Engineer---Fuze-Health_R201081"
    },
    {
+    "role": "NVIDIA — HPC Operations Engineer",
+    "req": "JR2014178",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday cooldown to 2026-12-30 14:57 UTC (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "APM Terminals — Applications Specialist",
+    "req": "R196104",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no saved login myworkdayjobs-impl.com / Workday cooldown (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "One10 — Junior DevOps Engineer",
+    "req": "n/a (Workday)",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday cooldown to 2026-12-30 14:57 UTC (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "UMMC — Systems Admin Associate",
+    "req": "R00050195",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Workday cooldown to 2026-12-30 14:57 UTC, resume not uploaded (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "Conductor — (YC role)",
+    "req": "n/a (YC)",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "YC profile-only, official role absent, nothing sent (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "Sieve — (YC role)",
+    "req": "n/a (YC)",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "YC profile-only, official role absent, nothing sent (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "CR England — Infrastructure Security Engineer",
+    "req": "914 (Dayforce)",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Dayforce password rejected, reset code unavailable, resume not uploaded (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "Commonwealth Credit Union — Network Engineer",
+    "req": "NETWO001958",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "UKG reset mail absent (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "CoreSite — Critical Operations Engineer II",
+    "req": "DE1",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare verify failed 1 attempt (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "SHI — Field Service Technician",
+    "req": "n/a",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Cloudflare failed (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "SMS InfoComm — Tech L1 Server Repair",
+    "req": "n/a (Paycom)",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "Paycom reset link unavailable (sweep20261229_1700)",
+    "link": ""
+   },
+   {
+    "role": "AAON — IT Support Technician",
+    "req": "JR104391-1",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): AAON — IT Support Technician \\",
+    "link": ""
+   },
+   {
+    "role": "University of Mississippi Medical Center — Network Engineer-Senior, Division of Information Systems",
+    "req": "R00056002",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): University of Mississippi Medical Center — Network Engineer-Senior, Division of Information Systems \\",
+    "link": "https://ummc.wd5.myworkdayjobs.com/umccareers/job/Jackson-MS/Network-Engineer-S"
+   },
+   {
+    "role": "DataVox — Network Engineer",
+    "req": "606736",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): DataVox — Network Engineer \\",
+    "link": ""
+   },
+   {
+    "role": "JPMorganChase — Cybersecurity Architect",
+    "req": "210817062",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): JPMorganChase — Cybersecurity Architect \\",
+    "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817062"
+   },
+   {
+    "role": "Randstad USA — Service Desk Analyst",
+    "req": "AB_5235507",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): Randstad USA — Service Desk Analyst \\",
+    "link": ""
+   },
+   {
+    "role": "Omterra — Site IT & Network Specialist",
+    "req": "309603",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): Omterra — Site IT & Network Specialist \\",
+    "link": ""
+   },
+   {
+    "role": "MetroHealth — Engineer I, Network",
+    "req": "4505018906",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): MetroHealth — Engineer I, Network \\",
+    "link": "https://www.linkedin.com/jobs/view/4505018906"
+   },
+   {
+    "role": "Liebherr — Desktop Support Specialist",
+    "req": "86217",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): Liebherr — Desktop Support Specialist \\",
+    "link": ""
+   },
+   {
     "role": "Generac — Systems Support Specialist II",
     "req": "JR17897",
     "parked": "2026-12-27",
@@ -11270,6 +11707,15 @@
     "deadline_passed": false,
     "blocker": "PageUp requires THREE professional references (only Gopi Y + Viswani K authorized; Shashank never a reference) + mandatory cover letter. Draft saved, Application ID…",
     "link": ""
+   },
+   {
+    "role": "North Valley Bank — IT Support Specialist",
+    "req": "4506858053",
+    "parked": "2026-12-28",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-29): North Valley Bank — IT Support Specialist \\",
+    "link": "https://www.linkedin.com/jobs/view/4506858053"
    },
    {
     "role": "Fora — IT Support Specialist",
