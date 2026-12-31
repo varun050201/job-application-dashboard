@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-30 21:34 ET",
+ "generated_at_et": "2026-12-31 11:20 ET",
  "summary": {
-  "total_submitted_ledger": 2665,
-  "today_submitted": 70,
+  "total_submitted_ledger": 2676,
+  "today_submitted": 11,
   "backfill_count": 182,
   "human_gate": 591,
   "watch_reset": 0,
-  "pipeline_owned": 303,
+  "pipeline_owned": 306,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 253,
   "closed": 228,
-  "registry_rows": 1389
+  "registry_rows": 1392
  },
  "daily": [
   {
@@ -694,19 +694,23 @@
   {
    "date": "2026-12-30",
    "count": 70
+  },
+  {
+   "date": "2026-12-31",
+   "count": 11
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2665,
+  "total_submitted": 2676,
   "total_staged_lines": 1346,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
     "submitted": 265,
-    "today_submitted": 14,
+    "today_submitted": 0,
     "staged": 88
    },
    {
@@ -719,15 +723,15 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 327,
-    "today_submitted": 11,
+    "submitted": 331,
+    "today_submitted": 4,
     "staged": 56
    },
    {
     "key": "ats",
     "label": "ATS-direct (Feed D)",
     "submitted": 22,
-    "today_submitted": 1,
+    "today_submitted": 0,
     "staged": 10
    },
    {
@@ -747,15 +751,15 @@
    {
     "key": "himalayas",
     "label": "Himalayas (Feed G)",
-    "submitted": 72,
-    "today_submitted": 0,
+    "submitted": 76,
+    "today_submitted": 4,
     "staged": 24
    },
    {
     "key": "datacenterjobhub",
     "label": "DataCenterJobHub (Feed H)",
     "submitted": 15,
-    "today_submitted": 1,
+    "today_submitted": 0,
     "staged": 3
    },
    {
@@ -769,7 +773,7 @@
     "key": "feed_j",
     "label": "Feed J (W2)",
     "submitted": 94,
-    "today_submitted": 5,
+    "today_submitted": 0,
     "staged": 0
    },
    {
@@ -790,21 +794,21 @@
     "key": "indeed",
     "label": "Indeed",
     "submitted": 61,
-    "today_submitted": 12,
+    "today_submitted": 0,
     "staged": 0
    },
    {
     "key": "ziprecruiter",
     "label": "ZipRecruiter",
     "submitted": 17,
-    "today_submitted": 4,
+    "today_submitted": 0,
     "staged": 0
    },
    {
     "key": "monster",
     "label": "Monster",
     "submitted": 2,
-    "today_submitted": 1,
+    "today_submitted": 0,
     "staged": 0
    },
    {
@@ -832,7 +836,7 @@
     "key": "builtin",
     "label": "Built In",
     "submitted": 7,
-    "today_submitted": 1,
+    "today_submitted": 0,
     "staged": 0
    },
    {
@@ -908,22 +912,22 @@
    {
     "key": "feed_k",
     "label": "Feed K",
-    "submitted": 0,
-    "today_submitted": 0,
+    "submitted": 1,
+    "today_submitted": 1,
     "staged": 0
    },
    {
     "key": "feed_l",
     "label": "Feed L",
-    "submitted": 10,
-    "today_submitted": 0,
+    "submitted": 12,
+    "today_submitted": 2,
     "staged": 0
    },
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
     "submitted": 467,
-    "today_submitted": 20,
+    "today_submitted": 0,
     "staged": 19
    },
    {
@@ -937,493 +941,80 @@
  },
  "today": [
   {
-   "company": "Corstar Communications LLC",
-   "role": "Systems & Network Engineer | req 9223e3cf198c6559 | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=9223e3cf198c6559 | Tailored resume: CorstarCommunicationsLLC_SystemsNetworkEngineer_sweep20261230_0900.pdf | unheld_skills_added: server maintenance, backup and recovery, compliance frameworks, endpoint security, voice systems support, vulnerability management, Active Directory, PowerShell, authentication and authorization, Bash scripting, configuration backups, cryptography, data security, disaster recovery, Docker, email security | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation email: Indeed said email confirmation will be sent to vkorlapati5@gmail.",
-   "req": "9223e3cf198c6559",
-   "date": "2026-12-30",
+   "company": "Thornova Solar",
+   "role": "Information Technology Engineer | req 4507540795 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4507540795/ | Tailored resume: Varun_Korlapati_ThornovaSolar_ITEngineer_sweep20261231_0900.pdf | unheld_skills_added: SAP system support, Factory IT support, Manufacturing IT operations, Production line IT support, Plant network support, Industrial workstation support, Factory application support, MES support, Shop-floor device support, End-user factory support, IT infrastructure support, Hardware deployment support, Factory systems troubleshooting | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: SAP system support, Factory IT support, Manufacturing IT operations, Production line IT support, Plant network support, Industrial workstation support, Factory application support, MES support, Shop-floor device support, End-user factory support, IT infrastructure support, Hardware deployment support, Factory systems troubleshooting / ats: LinkedIn Easy Apply / note Conf | sweep20261231_0900",
+   "req": "4507540795",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "Bizco Technologies",
-   "role": "Help Desk Support Analyst Tier 1 | req d432baae9a5b71f2 | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=d432baae9a5b71f2 | Tailored resume: BizcoTechnologies_HelpDeskSupportAnalystTier1_sweep20261230_0900.pdf | unheld_skills_added: service-desk support, voice systems support, Active Directory, configuration backups, desktop support, firmware upgrades, license compliance, network capacity planning, network documentation, patch management, PowerShell, security incident review, server maintenance | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation email: Indeed said email confirmation will be sent to vkorlapati5@gmail.",
-   "req": "d432baae9a5b71f2",
-   "date": "2026-12-30",
+   "company": "EOS IT Solutions",
+   "role": "Network Operations Service Lead | req 9002575002 | source feed_l_fastboards | date 2026-12-31 | url https://eosits.com/about/careers/?gh_jid=9002575002 | Tailored resume: Varun_Korlapati_EOSITSolutions_NetworkOperationsServiceLead_sweep20261231_0900.pdf | unheld_skills_added: Data center service leadership, Safety reporting, Project planning, Budget control, Resource allocation, Risk mitigation, Quality assurance, Rack installations, Fiber span repair, Optical repair, Customer success plans, KPI definition, SLA management, Cloud computing | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: Data center service leadership, Safety reporting, Project planning, Budget control, Resource allocation, Risk mitigation, Quality assurance, Rack installations, Fiber span repair, Optical repair, Customer success plans, KPI definition, SLA management, Cloud computing / ats: Greenhouse / note Confirmation Thank you for applying salary [zip] sweep20261231_0900 | sweep20261231_0900",
+   "req": "9002575002",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "InfoPathways",
-   "role": "Tier 2 Technician | req 6930f0c234da58b3 | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=6930f0c234da58b3 | Tailored resume: InfoPathways_Tier2Technician_sweep20261230_0900.pdf | unheld_skills_added: server maintenance, voice systems support, Active Directory, configuration backups, desktop support, firmware upgrades, license compliance, network capacity planning, network documentation, patch management, PowerShell, security incident review | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation email: Indeed said email confirmation will be sent to vkorlapati5@gmail.",
-   "req": "6930f0c234da58b3",
-   "date": "2026-12-30",
+   "company": "Network Connex",
+   "role": "Field Engineer II | req 56a10870 | source feed_l_fastboards | date 2026-12-31 | url https://jobs.lever.co/networkconnex/56a10870-34e5-4b0a-8612-f35074cdc4a5 | Tailored resume: Varun_Korlapati_NetworkConnex_FieldEngineerII_sweep20261231_0900.pdf | unheld_skills_added: Preconstruction handoff, Inside Outside plant scope, Workface readiness, Quantity takeoffs, Structured cabling, Fiber backbone, Data hall infrastructure, Duct bank, Procore, Bluebeam, Autodesk Construction Cloud, AutoCAD, RFI writing, Fluke LinkWare PC | ats: Lever | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: Preconstruction handoff, Inside Outside plant scope, Workface readiness, Quantity takeoffs, Structured cabling, Fiber backbone, Data hall infrastructure, Duct bank, Procore, Bluebeam, Autodesk Construction Cloud, AutoCAD, RFI writing, Fluke LinkWare PC / ats: Lever / note Confirmation Application submitted salary [zip] sweep20261231_0900 | sweep20261231_0900",
+   "req": "56a10870",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "Kinective",
-   "role": "Junior Software & Network Engineer | req 14989c4d56d8fac4 | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=14989c4d56d8fac4 | Tailored resume: Kinective_JuniorSoftwareNetworkEngineer_sweep20261230_0900.pdf | unheld_skills_added: Bash scripting, compliance frameworks, Docker, endpoint security, REST APIs, SQL, voice systems support, vulnerability management, Active Directory, authentication and authorization, backup and recovery, configuration backups, cryptography, data security, desktop support, disaster recovery | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation email: Indeed said email confirmation will be sent to vkorlapati5@gmail.",
-   "req": "14989c4d56d8fac4",
-   "date": "2026-12-30",
+   "company": "Brain Co",
+   "role": "Security Engineer, Detection and Response | req 962d81f4 | source feed_k_newchannels | date 2026-12-31 | url https://jobs.ashbyhq.com/brainco/962d81f4-ca91-4f9c-ae9b-21842d673672 | Tailored resume: Varun_Korlapati_BrainCo_SecurityEngineerDetectionResponse_sweep20261231_0900.pdf | unheld_skills_added: Detection engineering, High-signal detections, Security playbooks, Threat hunting, Digital forensics, Threat intelligence, EDR, SIEM, SOAR, Log management, Security telemetry, SaaS security, AI-assisted response, Kubernetes, Query languages | ats: Ashby | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: Detection engineering, High-signal detections, Security playbooks, Threat hunting, Digital forensics, Threat intelligence, EDR, SIEM, SOAR, Log management, Security telemetry, SaaS security, AI-assisted response, Kubernetes, Query languages / ats: Ashby / note Confirmation Success application successfully submitted sweep20261231_0900 | sweep20261231_0900",
+   "req": "962d81f4",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "Freeman Mathis & Gary, LLP",
-   "role": "IT Network & Security Engineer | req 4506264249 | source feed_c_linkedin | date 2026-12-30 | url https://www.linkedin.com/jobs/view/4506264249/ | Tailored resume: FreemanMathisGary_ITNetworkSecurityEngineer_sweep20261230_0900.pdf | unheld_skills_added: Firewall administration, Network security, Access controls, Network segmentation, Disaster recovery, Security baselines, Vulnerability awareness, Routers, Switches, Wireless controllers, WAP devices, Virtual servers, WAN sites, LAN infrastructure, Network hardware | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Your application was sent to Freeman Mathis & Gary, LLP! Application submitted now.",
-   "req": "4506264249",
-   "date": "2026-12-30",
+   "company": "Greater Good Health",
+   "role": "IT Operations Coordinator | req 8a78879e | source feed_g_himalayas | date 2026-12-31 | url https://greatergoodhealth.com/talent/join-our-team/job-openings/?gnk=job | Tailored resume: Varun_Korlapati_GreaterGoodHealth_ITOperationsCoordinator_sweep20261231_0900.pdf | unheld_skills_added: Operations coordination, Incident queue management, Status reporting, Stakeholder communication, Service level tracking, Meeting action tracking, Process documentation, IT support operations, Knowledge base upkeep, Onboarding support coordination, Equipment provisioning coordination, Asset inventory tracking, Circuit inventory tracking, NetFlow review, JIRA | ats: Paycor | first_response_at: | outcome_stage: no reply | note Thank you for applying. | sweep20261231_0900",
+   "req": "8a78879e",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "Hays Electrical Services",
-   "role": "IT Network Engineer | req I3kgiP9LTX | source feed_a_applynxt | date 2026-12-30 | url https://hayselectricalservices.applytojob.com/apply/I3kgiP9LTX/IT-Network-Engineer | Tailored resume: HaysElectricalServices_ITNetworkEngineer_sweep20261230_0900.pdf | unheld_skills_added: Fortinet FortiGate, Firewall administration, Network security, Access controls, Network segmentation, Site-to-site VPN, LAN design, WAN connectivity, Wireless networks, Multi-site environments, Branch buildouts, Network hardware installation, Rack installation, Topology diagrams, Configuration backups | ats: JazzHR | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Your application has been received.",
-   "req": "I3kgiP9LTX",
-   "date": "2026-12-30",
+   "company": "RRD",
+   "role": "IT Support Engineer | req 4507552500 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4507552500/ | Tailored resume: Varun_Korlapati_RRD_ITSupportEngineer_sweep20261231_0900.pdf | unheld_skills_added: Windows Mac endpoints, PC build and install, Endpoint maintenance, Desktop support, Microsoft Active Directory, SCCM, macOS, Google Workspace, Asset record inventory, Endpoint life-cycle, Asset audits, IT asset moves | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: Windows Mac endpoints, PC build and install, Endpoint maintenance, Desktop support, Microsoft Active Directory, SCCM, macOS, Google Workspace, Asset record inventory, Endpoint life-cycle, Asset audits, IT asset moves / ats: LinkedIn Easy Apply / note Confirmation Application submitted now salary [zip] sweep20261231_0900 | sweep20261231_0900",
+   "req": "4507552500",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "Ncontracts",
-   "role": "Cloud Engineer | req 997bcb77-7f37-4bfc-9c73-8fd1e726d6a8 | source feed_a_applynxt | date 2026-12-30 | url https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8 | Tailored resume: Ncontracts_CloudEngineer_sweep20261230_0900.pdf | unheld_skills_added: Microsoft Azure, Azure AI Foundry, Azure OpenAI, LiteLLM gateway, LLM deployments, Quota management, Rate limiting, API key rotation, Token usage tracking, Dynatrace, Azure Monitor, AWS CloudWatch, Capacity planning, Cost tracking, FinOps reporting | ats: Ashby | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Success",
-   "req": "997bcb77-7f37-4bfc-9c73-8fd1e726d6a8",
-   "date": "2026-12-30",
+   "company": "Excella",
+   "role": "IT Support Analyst | req 4767529005 | source feed_g_himalayas | date 2026-12-31 | url https://www.excella.com/careers/apply/4767529005 | Tailored resume: Varun_Korlapati_Excella_ITSupportAnalyst_sweep20261231_0900.pdf | unheld_skills_added: IT support analysis, Service desk support, End-user support, First-contact resolution, Knowledge base documentation, Service level adherence, Windows endpoint support, Laptop troubleshooting, Desktop troubleshooting, Printer peripheral support, Software installation support, Account access support, Password reset support, Hardware fault triage, JIRA | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: IT support analysis, Service desk support, End-user support, First-contact resolution, Knowledge base documentation, Service level adherence, Windows endpoint support, Laptop troubleshooting, Desktop troubleshooting, Printer peripheral support, Software installation support, Account access support, Password reset support, Hardware fault triage, JIRA / ats: Greenhouse / n | sweep20261231_0900",
+   "req": "4767529005",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "Panthalassa",
-   "role": "IT Endpoint Engineer | req 6215230004 | source feed_a_applynxt | date 2026-12-30 | url https://job-boards.greenhouse.io/panthalassa/jobs/6215230004 | Tailored resume: Panthalassa_ITEndpointEngineer_sweep20261230_0900.pdf | unheld_skills_added: MDM platforms, Microsoft Intune, JumpCloud, Device enrollment, Configuration profiles, Compliance policies, Application delivery, BYOD policies, Device lifecycle, Secure decommissioning, Windows Autopilot, Apple Business Manager, Automatic Device Enrollment, Zero touch provisioning, Endpoint security baselines | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Thanks for applying! We review each application personally.",
-   "req": "6215230004",
-   "date": "2026-12-30",
+   "company": "DAS Health",
+   "role": "Service Desk Technician II | req bYq46OPNkn | source feed_g_himalayas | date 2026-12-31 | url https://dashealth.applytojob.com/apply/bYq46OPNkn/Service-Desk-Technician-II | Tailored resume: Varun_Korlapati_DASHealth_ServiceDeskTechnicianII_sweep20261231_0900.pdf | unheld_skills_added: Service desk ticket ownership, Inbound user support, First-contact resolution, Knowledge base documentation, Service level adherence, Windows endpoint support, Laptop troubleshooting, Desktop troubleshooting, Printer support, Peripheral support, Software installation support, Account access support, Password reset support, DNS troubleshooting, JIRA | ats: JazzHR | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: Service desk ticket ownership, Inbound user support, First-contact resolution, Knowledge base documentation, Service level adherence, Windows endpoint support, Laptop troubleshooting, Desktop troubleshooting, Printer support, Peripheral support, Software installation support, Account access support, Password reset support, DNS troubleshooting, JIRA / ats: JazzHR / note C | sweep20261231_0900",
+   "req": "bYq46OPNkn",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "PDI Technologies",
-   "role": "Network Operations Analyst II | req 4499307020 | source feed_c_linkedin | date 2026-12-30 | url https://www.linkedin.com/jobs/view/4499307020/ | Tailored resume: PDITechnologies_NetworkOperationsAnalystII_sweep20261230_0900.pdf | unheld_skills_added: Enterprise network monitoring, Performance analysis, Availability monitoring, Outage investigation, Corrective actions, Preventive actions, Customer implementations, Infrastructure migrations, Operations transition, Continuous improvement, Fortinet, Palo Alto Networks, Cradlepoint, AWS networking, Cloud networking | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Your application was sent to PDI Technologies! Application submitted now.",
-   "req": "4499307020",
-   "date": "2026-12-30",
+   "company": "UT MD Anderson",
+   "role": "Associate Cybersecurity Analyst | req 184990 | source feed_g_himalayas | date 2026-12-31 | url https://mdanderson.referrals.selectminds.com/jobs/associate-cybersecurity-analyst-79424 | Tailored resume: Varun_Korlapati_UTMDAnderson_AssociateCybersecurityAnalyst_sweep20261231_0900.pdf | unheld_skills_added: Security alert triage, Incident response support, Threat indicator review, Vulnerability scan review, Security event correlation, Phishing report triage, Endpoint alert review, Access review support, Security documentation, Firewall rule review, ACL analysis, Log analysis, NetFlow review, JIRA, VPN concentrator monitoring | ats: Taleo | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: Security alert triage, Incident response support, Threat indicator review, Vulnerability scan review, Security event correlation, Phishing report triage, Endpoint alert review, Access review support, Security documentation, Firewall rule review, ACL analysis, Log analysis, NetFlow review, JIRA, VPN concentrator monitoring / ats: Taleo / note Confirmation Thank you for ap | sweep20261231_0900",
+   "req": "184990",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "Data Capital Inc",
-   "role": "Desktop Support Technician | req 0f7de10c-db37-421c-b361-97b3c7eb6e4d | source feed_j_w2staffing | date 2026-12-30 | url https://www.dice.com/job-detail/0f7de10c-db37-421c-b361-97b3c7eb6e4d | Tailored resume: Varun_Korlapati_DataCapitalInc_DesktopTechnicalSupportTechnician_sweep20261230_0900.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Excellent! Your application is on its way!",
-   "req": "0f7de10c-db37-421c-b361-97b3c7eb6e4d",
-   "date": "2026-12-30",
+   "company": "Sterilite",
+   "role": "Network Administrator | req 6025735 | source feed_c_linkedin | date 2026-12-31 | url https://secure4.entertimeonline.com/ta/6025735.careers | Tailored resume: Varun_Korlapati_Sterilite_NetworkAdministrator_sweep20261231_0900.pdf | unheld_skills_added: LAN administration, WAN administration, Network security administration, Firewall administration, Switch administration, Router administration, Wireless network administration, VPN administration, Network monitoring administration, DNS administration, DHCP administration, Network performance tuning, Manufacturing network support | ats: EnterTimeOnline | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: LAN administration, WAN administration, Network security administration, Firewall administration, Switch administration, Router administration, Wireless network administration, VPN administration, Network monitoring administration, DNS administration, DHCP administration, Network performance tuning, Manufacturing network support / ats: EnterTimeOnline / note Confirmation | sweep20261231_0900",
+   "req": "6025735",
+   "date": "2026-12-31",
    "email_confirmed": false
   },
   {
-   "company": "Cologix",
-   "role": "Data Center Technician - 3rd Shift | req 59a008af-dab4-4554-94f7-ae7a3209ff07 | source feed_h_datacenterjobhub | date 2026-12-30 | url https://jobs.lever.co/cologix/59a008af-dab4-4554-94f7-ae7a3209ff07 | Tailored resume: Varun_Korlapati_Cologix_DataCenterTechnician3rdShift_sweep20261230_0900.pdf | unheld_skills_added: none | ats: Lever | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Application submitted!",
-   "req": "59a008af-dab4-4554-94f7-ae7a3209ff07",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Telnyx",
-   "role": "Network Platform Engineer | req 8244967003 | source feed_d_ats | date 2026-12-30 | url https://job-boards.greenhouse.io/telnyx54/jobs/8244967003 | Tailored resume: Varun_Korlapati_Telnyx_NetworkPlatformEngineer_sweep20261230_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Thank you for your interest in joining Telnyx!",
-   "req": "8244967003",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "NJTECH INC.",
-   "role": "Platform Engineer | req b3872c94-6fad-4aa8-b1e6-e7cd8a30e5d5 | source feed_j_w2staffing | date 2026-12-30 | url https://www.dice.com/job-detail/b3872c94-6fad-4aa8-b1e6-e7cd8a30e5d5 | Tailored resume: Varun_Korlapati_NJTECH_PlatformEngineer_sweep20261230_0900.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Excellent! Your application is on its way!",
-   "req": "b3872c94-6fad-4aa8-b1e6-e7cd8a30e5d5",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Sibitalent Corp",
-   "role": "Technician Data Center | req b546099e-179c-4b1c-9f7d-842f08fa566d | source feed_j_w2staffing | date 2026-12-30 | url https://www.dice.com/job-detail/b546099e-179c-4b1c-9f7d-842f08fa566d | Tailored resume: Varun_Korlapati_SibitalentCorp_TechnicianDataCenter_sweep20261230_0900.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Huzzah! Your application is on its way!",
-   "req": "b546099e-179c-4b1c-9f7d-842f08fa566d",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "City of Philadelphia",
-   "role": "Network Infrastructure Technician | req 744000169250032 | source browser-task | date 2026-12-30 | url https://jobs.smartrecruiters.com/cityofphiladelphia/744000169250032-network-infrastructure-technician | Tailored resume: Varun_Korlapati_CityOfPhiladelphia_NetworkInfrastructureTechnician_sweep20261230_0900.pdf | unheld_skills_added: none | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Application submitted! Your application has been submitted successfully.",
-   "req": "744000169250032",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "US Signal",
-   "role": "Data Center Technician | req 4680301 | source browser-task | date 2026-12-30 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4680301 | Tailored resume: Varun_Korlapati_USSignal_DataCenterTechnician_sweep20261230_0900.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Your application has been received!",
-   "req": "4680301",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "State of Delaware",
-   "role": "Telecom Technician II | req 122826-J65605-[zip] | source browser-task | date 2026-12-30 | url https://www.jobapscloud.com/DE/sup/BulPreview.asp?R1=122826&R2=J65605&R3=21700 | Tailored resume: Varun_Korlapati_StateOfDelaware_TelecomNetworkTechnicianII_sweep20261230_0900.pdf | unheld_skills_added: none | ats: unknown | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Confirmation of Employment Application Submission submitted 12 | sweep20261230_0900",
-   "req": "122826-J65605-21700",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "ABC Legal Services",
-   "role": "DevOps Engineer | req 8046763003 | source browser-task | date 2026-12-30 | url https://job-boards.greenhouse.io/abclegalservices/jobs/8046763003 | Tailored resume: Varun_Korlapati_ABCLegalServices_DevOpsEngineer_sweep20261230_0900.pdf | unheld_skills_added: none | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Thank you for applying.",
-   "req": "8046763003",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Arctiq",
-   "role": "SOC Analyst | req 246 | source browser-task | date 2026-12-30 | url https://arctiq.bamboohr.com/careers/246 | Tailored resume: Varun_Korlapati_Arctiq_SOCAnalyst_sweep20261230_0900.pdf | unheld_skills_added: none | ats: BambooHR | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Thank You Your application was submitted successfully",
-   "req": "246",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "NTT Global Data Centers",
-   "role": "Data Center Technician L1 | req JR102552 | source browser-task | date 2026-12-30 | url https://nttglobaldatacenters.wd501.myworkdayjobs.com/External/job/Gainesville-Virginia/XMLNAME-5212---Data-Center-Technician-L1_JR102552 | Tailored resume: Varun_Korlapati_NTTGlobalDataCenters_DataCenterTechnicianL1_sweep20261230_0900.pdf | unheld_skills_added: none | ats: Workday | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Application Submitted Your application has successfully been submitted.",
-   "req": "JR102552",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Verizon",
-   "role": "Network Construction Engineer Specialist | req R-1104297 | source feed_a_applynxt | date 2026-12-30 | url https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Lynbrook-New-York/Network-Construction-Engineer-Specialist_R-1104297-1 | Tailored resume: Verizon_NetworkConstructionEngineerSpecialist_sweep20261230_0900.pdf | unheld_skills_added: Project scheduling, Budget tracking, Cost estimating, Quality inspections, Contractor management, Stakeholder communication, Workload prioritization, Status reporting, Close-out documentation, Daily time reporting, Construction plans, Municipal permitting, Outside plant construction, Fiber technology, Copper technology | ats: Workday | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: My Applications Applied December 30 2026 [unheld from build report Verizon_NetworkConstructionEngineerSpecialist_sweep20261230_0900.md] | sweep20261230_0900",
-   "req": "R-1104297",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "NTT Global Data Centers",
-   "role": "Data Center Technician L2 | req JR102534 | source browser-task | date 2026-12-30 | url https://nttglobaldatacenters.wd501.myworkdayjobs.com/External/job/Gainesville-Virginia/XMLNAME-5215---Data-Center-Technician-L2_JR102534 | Tailored resume: Varun_Korlapati_NTTGlobalDataCenters_DataCenterTechnicianL2_sweep20261230_0900.pdf | unheld_skills_added: none | ats: Workday | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Application Submitted Your application has successfully been submitted.",
-   "req": "JR102534",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "CSX",
-   "role": "Security Engineer I - SOC | req [zip] | source browser-task | date 2026-12-30 | url https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers/job/55108 | Tailored resume: CSX_SecurityEngineerISOC_sweep20261230_0900.pdf | unheld_skills_added: SIEM platforms, Microsoft Sentinel, EDR technologies, Microsoft Defender XDR, Defender for Endpoint, Security alert triage, Incident containment, Threat hunting, Threat intelligence, MITRE ATT&CK, Indicators of compromise, Detection tuning, Email security, Cloud security monitoring, Vulnerability management | ats: Oracle HCM | first_response_at: | outcome_stage: no reply | note pdf / Confirmation page: Thank you for your job application. [unheld from build report CSX_SecurityEngineerISOC_sweep20261230_0900.md] | sweep20261230_0900",
-   "req": "55108",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "BTOhio",
-   "role": "Cyber Security Engineer Tier 2 | req 646436 | source feed_a_applynxt | date 2026-12-30 | url https://btohio-careers.pinpointhq.com/en/postings/4d4a794f-2d2b-46ff-a515-2cf49082014d | Tailored resume: BTOhio_CyberSecurityEngineerTier2_sweep20261230_0900.pdf | unheld_skills_added: SIEM platforms, Endpoint protection, EDR solutions, Vulnerability scanners, Intrusion detection, Incident response, Email security, Identity access management, Security frameworks, Malware analysis support, Windows desktop support, Windows Server, Active Directory, IT Glue documentation, Helpdesk escalation | ats: Pinpoint | first_response_at: | outcome_stage: no reply | note Confirmation: Thanks. Your application was received successfully. sweep20261230_1200 carryover | sweep20261230_1200",
-   "req": "646436",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "AmeriQual Foods",
-   "role": "IT Systems and Application Analyst | req ba942f625624255e | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=ba942f625624255e | Tailored resume: AmeriQualFoods_ITSystemsandApplicationAnalyst_sweep20261230_0900.pdf | unheld_skills_added: backup and recovery, compliance frameworks, endpoint security, integration platforms, SAP ERP, server maintenance, SQL, voice systems support, vulnerability management, Active Directory, authentication and authorization, Bash scripting, configuration backups, cryptography, data security, disaster recovery | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been submitted! Tailored PDF confirmed sent, not profile. sweep20261230_1200 carryover | sweep20261230_1200",
-   "req": "ba942f625624255e",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Custom Computer Specialists",
-   "role": "Systems Analyst I | req 4544646009 | source lane_n_ziprecruiter | date 2026-12-30 | url https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4544646009 | Tailored resume: Varun_Korlapati_CustomComputerSpecialists_Systems_Analyst_I_sweep20261230_1200.pdf | unheld_skills_added: Tier 1 and Tier 2 support, Windows Desktop administration, Windows Server administration, Active Directory administration, Microsoft Exchange administration, Microsoft Deployment Toolkit, Windows ADK, Microsoft Intune, Windows Imaging and Configuration Designer, Windows Autopilot, Third-party application support, Desktop deployment, End-user technical support | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying to CCS! Your application has been received. sweep20261230_1200 | sweep20261230_1200",
-   "req": "4544646009",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Engineering Economics, Inc.",
-   "role": "IT Support Specialist - Lakewood, CO | req 4752118 | source lane_n_ziprecruiter | date 2026-12-30 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752118 | Tailored resume: Varun_Korlapati_EngineeringEconomics_IT_Support_Specialist_sweep20261230_1200.pdf | unheld_skills_added: Tier 1 and Tier 2 support, User onboarding and offboarding, Device preparation and deployment, IT asset records management, Vendor coordination, Cybersecurity documentation, Windows desktop support, Help desk ticketing, Hardware deployment, System imaging, Microsoft Intune, Windows Autopilot, PowerShell scripting | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been received! sweep20261230_1200 | sweep20261230_1200",
-   "req": "4752118",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Cognizant",
-   "role": "Application Security Engineer | req 00071701271 | source feed_a_applynxt | date 2026-12-30 | url https://cognizant-careers-lb.happydance.website/uki-en/jobs/00071701271/application-security-engineer/ | Tailored resume: Varun_Korlapati_Cognizant_Application_Security_Engineer_sweep20261230_1200.pdf | unheld_skills_added: Azure, SDLC, CI pipelines, cryptography, endpoint security, threat detection, vulnerability management, security engineering, authentication and authorization, Bash scripting, compliance frameworks, data security, disaster recovery, Docker, incident response, network documentation | ats: Taleo | first_response_at: | outcome_stage: no reply | note Confirmation: Application Received Dec 30 2026 job 00071701271 sweep20261230_1200 | sweep20261230_1200",
-   "req": "00071701271",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Ocean Downs Casino",
-   "role": "IT Technician | req 1461749600 | source feed_a_applynxt | date 2026-12-30 | url https://jobs.churchilldowns.com/job/Berlin-IT-Technician-MD-21811/1461749600/ | Tailored resume: Varun_Korlapati_Ocean_Downs_IT_Technician_sweep20261230_1200.pdf | unheld_skills_added: Computer operations support, Hardware support, Software support, End-user troubleshooting, On-site user support, MIS support, Backup operations, Backup troubleshooting, Telephone system support, Telephone hardware, Telephone cabling, Voice cabling checks, Data cabling checks, Patch panel work, Device installation checks | ats: SuccessFactors | first_response_at: | outcome_stage: no reply | note Confirmation: Your application has been sent. Thank you! sweep20261230_1200 | sweep20261230_1200",
-   "req": "1461749600",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "KMS Lighthouse",
-   "role": "Support Engineer | req 29.77C | source lane_n_ziprecruiter | date 2026-12-30 | url https://kmslh.com/careers/co/dallas-texas-united-states/29.77C/support-engineer/all/ | Tailored resume: Varun_Korlapati_KMS_Lighthouse_Support_Engineer_sweep20261230_1200.pdf | unheld_skills_added: Enterprise client support, Live client troubleshooting, SaaS product support, IaaS product support, PaaS product support, Ticket escalation workflows, DevOps collaboration, Development collaboration, ITSM processes, Client-facing communication, Azure cloud support, Linux log analysis, Linux commands, Jira, Shift handoffs | ats: Comeet | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for submitting your information. FT not explicit, direct benefits listed. sweep20261230_1200 | sweep20261230_1200",
-   "req": "29.77C",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Stenger & Stenger",
-   "role": "Security Engineer | req 9202125403515_5 | source feed_a_applynxt | date 2026-12-30 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=12227b8b-77fe-4843-a506-856cf6e9b32b&ccId=19000101_000001&jobId=9202125403515_5&lang=en_US | Tailored resume: Varun_Korlapati_StengerStenger_Security_Engineer_sweep20261230_1200.pdf | unheld_skills_added: vulnerability management, cryptography, endpoint security, threat detection, AWS, Azure, compliance frameworks, GCP, incident response, security engineering, Active Directory, authentication and authorization, backup and recovery, configuration backups, data security, disaster recovery | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted! sweep20261230_1200 | sweep20261230_1200",
-   "req": "9202125403515_5",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Boost Mobile",
-   "role": "Network Engineer II | req 2026-101283 | source feed_c_linkedin | date 2026-12-30 | url https://www.linkedin.com/jobs/view/4497485626/ | Tailored resume: BoostMobile_NetworkEngineerII_sweep20261230_0900.pdf | unheld_skills_added: ISIS, Segment Routing, EVPN, VRF-based services, Service provider networks, Backbone networks, High-capacity Ethernet, Dark fiber, Optical networking, Transport networks, Cisco network hardware, AI-driven telemetry, Network automation tools, Telemetry analysis, Network design | ats: EchoStar DirectApply | first_response_at: | outcome_stage: no reply | note Confirmation: Thank You! Your application has been submitted! Distinct req 2026-101283 sweep20261230_1200 carryover | sweep20261230_1200",
-   "req": "2026-101283",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Brunswick Corporation",
-   "role": "IT Site Services Support Specialist | req JR-052327 | source feed_c_linkedin | date 2026-12-30 | url https://brunswick.wd1.myworkdayjobs.com/search/job/Menomonee-Falls-WI/IT-Site-Services-Support-Specialist_JR-052327 | Tailored resume: Varun_Korlapati_BrunswickCorporation_IT_Site_Services_Support_Specialist_sweep20261230_1200.pdf | unheld_skills_added: Windows operating system support, Android device support, Apple device support, Configuration Manager, Active Directory administration, Microsoft Intune, Endpoint Manager, Modern Workplace support, Hardware diagnosis and repair, Software installation and configuration, Computer system configuration, Site services support, End-user technical support | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted sweep20261230_1200 | sweep20261230_1200",
-   "req": "JR-052327",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "BlackRock",
-   "role": "Cloud Network Engineer, Enterprise Infrastructure - Cloud Services - Vice President | req R267326 | source lane_o_monster | date 2026-12-30 | url https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Atlanta-GA/Cloud-Network-Engineer--Enterprise-Infrastructure---Cloud-Services---Vice-President_R267326 | Tailored resume: Varun_Korlapati_BlackRock_Cloud_Network_Engineer_VP_sweep20261230_1200.pdf | unheld_skills_added: Azure networking, Azure cloud connectivity, On-prem-to-cloud connectivity, Hybrid cloud networking, Cloud connectivity design, Cloud connectivity implementation, Cloud-native applications, Enterprise cloud services, Azure provisioning, Azure deployment, Cloud network security, Cloud security design, Infrastructure as Code, GitOps, Terraform | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation: Application Submitted sweep20261230_1200 | sweep20261230_1200",
-   "req": "R267326",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Trace3",
-   "role": "NOC Engineer II | req 8522290 | source lane_m_indeed | date 2026-12-30 | url https://job-boards.greenhouse.io/trace3/jobs/8522290?gh_jid=8522290 | Tailored resume: Varun_Korlapati_Trace3_NOC_Engineer_II_sweep20261230_1500.pdf | unheld_skills_added: Active Directory, Group Policy, Windows Server, VMware, Hyper-V, KVM, Veeam, Commvault, patch management, vulnerability remediation, file shares, print services, PowerShell | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation Thank you for applying application received sweep20261230_1500 | sweep20261230_1500",
-   "req": "8522290",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "DENPRO Inc",
-   "role": "Systems Engineer | req 726175dafcdfa6fa | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=726175dafcdfa6fa | Tailored resume: Varun_Korlapati_DENPRO_Systems_Engineer_sweep20261230_1500.pdf | unheld_skills_added: Windows domain administration, Hyper-V, VMware ESXi, Active Directory, Group Policy, Windows Server, DHCP server, site-to-site VPN design, client VPN, network architecture, hypervisor maintenance, domain controller, Windows infrastructure | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261230_1500 | sweep20261230_1500",
-   "req": "726175dafcdfa6fa",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "VM Services Inc",
-   "role": "IT Support Specialist | req 4506543934 | source feed_c_linkedin | date 2026-12-30 | url https://www.linkedin.com/jobs/view/4506543934 | Tailored resume: Varun_Korlapati_VMServices_IT_Support_Specialist_sweep20261230_1500.pdf | unheld_skills_added: Active Directory, user provisioning, password resets, access permissions, Windows desktop, PC hardware, printers, Mitel VoIP, Windows Server 2019, CAT5e, malware removal, IT inventory, NAS | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Your application was sent to VM Services Inc sweep20261230_1500 | sweep20261230_1500",
-   "req": "4506543934",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Accord Asset Partners",
-   "role": "IT Support and Systems Administrator | req 4506542632 | source feed_c_linkedin | date 2026-12-30 | url https://www.linkedin.com/jobs/view/4506542632 | Tailored resume: Varun_Korlapati_AccordAssetPartners_IT_Support_and_Systems_Administrator_sweep20261230_1500.pdf | unheld_skills_added: front-line support, password resets, MFA, onboarding offboarding, Windows 11, iPhone iPad, Apple Business Manager, Intune, NinjaOne RMM ticketing, Reftab, Defender for Endpoint, RingCentral | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Your application was sent to Accord Asset Partners sweep20261230_1500 | sweep20261230_1500",
-   "req": "4506542632",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "DivIHN Integration Inc",
-   "role": "IT Support Technician - Manufacturing | req 087d7808-9580-4450-9a8f-edfdf8de6413 | source feed_j_w2staffing | date 2026-12-30 | url https://www.dice.com/job-detail/087d7808-9580-4450-9a8f-edfdf8de6413 | Tailored resume: Varun_Korlapati_DivIHN_IT_Support_Technician_Manufacturing_sweep20261230_1500.pdf | unheld_skills_added: Manufacturing systems support, IMS project support, IMS infrastructure support, Structured data cabling, Computer room management, Printer hardware support, Server hardware support, SLA case resolution, IT service delivery, Engineering systems support, Infrastructure inventory management, Daily operations support, Shared service model compliance | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation application successfully submitted W2 sweep20261230_1500 | sweep20261230_1500",
-   "req": "087d7808-9580-4450-9a8f-edfdf8de6413",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "RightTalents",
-   "role": "Desktop Support Technician | req b60b3281-4da7-4b1a-85b5-dc3aa8ac5f22 | source feed_j_w2staffing | date 2026-12-30 | url https://www.dice.com/job-detail/b60b3281-4da7-4b1a-85b5-dc3aa8ac5f22 | Tailored resume: Varun_Korlapati_RightTalents_Desktop_Support_Technician_sweep20261230_1500.pdf | unheld_skills_added: Windows 11 support, Microsoft Project, Microsoft Visio, Bomgar remote support, Desktop hardware support, Laptop hardware support, Printer support, Smartphone configuration, Tablet and iPad configuration, Windows Server support, Tier II desktop support, Service Desk ticketing, Wireless equipment support | ats: Dice | first_response_at: | outcome_stage: no reply | note Confirmation application on its way W2 sweep20261230_1500 | sweep20261230_1500",
-   "req": "b60b3281-4da7-4b1a-85b5-dc3aa8ac5f22",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Techwave Technologies",
-   "role": "Network Engineer | req 4505396297 | source feed_c_linkedin | date 2026-12-30 | url https://www.linkedin.com/jobs/view/4505396297 | Tailored resume: Varun_Korlapati_TechwaveTechnologies_NetworkEngineer_sweep20261230_1500.pdf | unheld_skills_added: Cisco router support, Cisco switch support, Cisco firewall support, LAN WAN VPN, TCP IP, DNS DHCP, network monitoring, network security, network documentation, remote network operations | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation application sent to Techwave sweep20261230_1500 | sweep20261230_1500",
-   "req": "4505396297",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Minutehouse",
-   "role": "Systems Administrator | req f68a1c241de745eb851950d27143a4b6 | source feed_c_linkedin | date 2026-12-30 | url https://minutehouse.talentglade.com/apply/f68a1c241de745eb851950d27143a4b6 | Tailored resume: Varun_Korlapati_Minutehouse_SystemsAdministrator_sweep20261230_1500.pdf | unheld_skills_added: Windows Server, Active Directory, virtualization, systems administration, network administration, backup administration, security administration, user support, server troubleshooting, Group Policy, patch management, infrastructure documentation | ats: TalentGlade | first_response_at: | outcome_stage: no reply | note Confirmation APPLICATION SENT sweep20261230_1500 pay [zip] | sweep20261230_1500",
-   "req": "f68a1c241de745eb851950d27143a4b6",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Air Hygiene International",
-   "role": "IT Support Specialist | req a2172d9e47e30cb3 | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=a2172d9e47e30cb3 | Tailored resume: Varun_Korlapati_AirHygieneInternational_ITSupportSpecialist_sweep20261230_1500.pdf | unheld_skills_added: IT support, hardware troubleshooting, software troubleshooting, network troubleshooting, VPN support, user account administration, access permissions, server support, cloud service support, MFA support, backup support, ticketing, end-user support | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261230_1500 | sweep20261230_1500",
-   "req": "a2172d9e47e30cb3",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Coastal Carolina Health Care",
-   "role": "End User Support Technician | req 1f2901c5fe4bcefe | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=1f2901c5fe4bcefe | Tailored resume: Varun_Korlapati_CoastalCarolinaHealthCare_EndUserSupportTechnician_sweep20261230_1500.pdf | unheld_skills_added: end-user support, desktop support, workstation support, hardware troubleshooting, software troubleshooting, networking basics, account support, ticketing, healthcare IT, peripheral support, application support, remote support, onsite support | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261230_1500 | sweep20261230_1500",
-   "req": "1f2901c5fe4bcefe",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Washington United Terminals",
-   "role": "IT Network Technician | req f82ca90c7e2ed1ae | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=f82ca90c7e2ed1ae | Tailored resume: Varun_Korlapati_WashingtonUnitedTerminals_ITNetworkTechnician_sweep20261230_1500.pdf | unheld_skills_added: IT network technician, Windows, DNS, SAN storage, Active Directory, VPN, LAN WAN, switch support, router support, terminal IT, infrastructure troubleshooting | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261230_1500 | sweep20261230_1500",
-   "req": "f82ca90c7e2ed1ae",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "HealthSource Integrated Solutions",
-   "role": "IT Service Technician I | req febb40a3275c643b | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=febb40a3275c643b | Tailored resume: Varun_Korlapati_HealthSourceIntegratedSolutions_ITServiceTechnicianI_sweep20261230_1500.pdf | unheld_skills_added: IT service technician, help desk, Windows Server, Windows desktop, network infrastructure, switch support, server support, managed services, technical documentation, systems monitoring, client site support, workstation troubleshooting, service ticket documentation | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261230_1500 | sweep20261230_1500",
-   "req": "febb40a3275c643b",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "expoIT LLC",
-   "role": "IT Provisioning and Asset Management Specialist | req 23610cb9cf8d08d6 | source lane_m_indeed | date 2026-12-30 | url https://www.indeed.com/viewjob?jk=23610cb9cf8d08d6 | Tailored resume: Varun_Korlapati_expoITLLC_ITProvisioningAssetManagementSpecialist_sweep20261230_1500.pdf | unheld_skills_added: IT provisioning, asset management, asset inventory, asset lifecycle, device provisioning, device imaging, shipping receiving, Windows setup, macOS setup, ticketing, asset documentation, hardware deployment, inventory tracking | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261230_1500 | sweep20261230_1500",
-   "req": "23610cb9cf8d08d6",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Mithril",
-   "role": "Site Reliability Engineer - SRE | req 5117694007 | source lane_n_ziprecruiter | date 2026-12-30 | url https://job-boards.greenhouse.io/mithril/jobs/5117694007 | Tailored resume: Varun_Korlapati_Mithril_SiteReliabilityEngineerSRE_sweep20261230_1700.pdf | unheld_skills_added: Kubernetes administration, Cloud VPC networking, Cloud load balancing, Go programming, Container orchestration, Site reliability engineering, Production engineering, Cloud infrastructure operations, Service availability engineering, DNS load balancing, Load balancer troubleshooting, Infrastructure reliability, Cloud network troubleshooting | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: Thank you for applying. Your application has been received. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "5117694007",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Censys",
-   "role": "Sr Networking Systems Engineer-Scanning | req 8999230002 | source lane_p_builtin | date 2026-12-30 | url https://job-boards.greenhouse.io/censys/jobs/8999230002 | Tailored resume: Varun_Korlapati_Censys_Sr_Networking_Systems_Engineer_Scanning_sweep20261230_1700.pdf | unheld_skills_added: Internet asset discovery, Asset-to-organization attribution, Data models, Customer-facing APIs, Internal APIs, Persistent data stores, Caches, Third-party API integration, Automated tests, CI infrastructure, TLS certificates, Attack surface management, Entity resolution | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: application received. Sponsorship future Yes, citizenship India answered truthfully. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "8999230002",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Cortina Solutions",
-   "role": "Simulation Support Technician | req 391 | source sweep20261230_1700_carryover | date 2026-12-30 | url https://cortina.bamboohr.com/careers/391 | Tailored resume: Varun_Korlapati_CortinaSolutions_Simulation_Support_Technician_sweep20261230_1700.pdf | unheld_skills_added: Flight training devices, Equipment calibration, Hardware repairs, Parts replacement, Windows workstation support, Peripheral troubleshooting, Software patch installation, Device availability tracking, Configuration support, VR equipment, Head-mounted displays, Fault isolation, Rollback documentation | ats: BambooHR | first_response_at: | outcome_stage: no reply | note Confirmation: submitted successfully. Submitted pay [zip]. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "391",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Fieldguide",
-   "role": "IT Engineer | req b314e505-5e51-45ba-ba81-ef526b606c83 | source sweep20261230_1700_carryover | date 2026-12-30 | url https://jobs.ashbyhq.com/fieldguide/b314e505-5e51-45ba-ba81-ef526b606c83 | Tailored resume: Varun_Korlapati_Fieldguide_ItEngineer.pdf | unheld_skills_added: service-desk support, Active Directory, desktop support, network documentation, 802.11 wireless, configuration backups, firmware upgrades, license compliance, packet capture analysis, patch management, server maintenance, voice systems support, wireless site surveys, WPA2, network capacity planning | ats: Ashby | first_response_at: | outcome_stage: no reply | note Confirmation: Success, thank you. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "b314e505-5e51-45ba-ba81-ef526b606c83",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Global Finishing Solutions",
-   "role": "Systems Administrator | req 523401 | source sweep20261230_1700_carryover | date 2026-12-30 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=59fca267-6469-44e2-baa7-9b240075615b&jobId=523401&lang=en_US | Tailored resume: Varun_Korlapati_GlobalFinishingSolutions_Systems_Administrator_sweep20261230_1700.pdf | unheld_skills_added: Server management, Microsoft technologies, Virtualization, Cloud-based environments, Endpoint security, Voice communication systems, Patch management, Workstation updates, IT process improvement, Vendor collaboration, System performance monitoring, Scripting automation, Server configuration | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation: application received. Submitted salary [zip]. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "523401",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Paylocity",
-   "role": "Associate Security Engineer, Response Automation | req [zip] | source feed_a_applynxt | date 2026-12-30 | url https://2000recruiting.paylocity.com/recruiting/jobs/Details/49715 | Tailored resume: Varun_Korlapati_Paylocity_Associate_Security_Engineer_Response_Automation_sweep20261230_1700.pdf | unheld_skills_added: CrowdStrike Falcon Fusion SOAR, SIEM alert triage, SOAR playbook automation, Security incident response, Threat detection workflows, Endpoint detection and response, Security event correlation, Incident containment workflows, Detection rule tuning, Security automation scripting, Phishing investigation, Vulnerability triage, Security operations metrics | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: application received. Submitted salary [zip]. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "49715",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "AbbVie",
-   "role": "Systems Engineer, Technology - AI & Business Systems | req 3743990016822276 | source feed_a_applynxt | date 2026-12-30 | url https://jobs.smartrecruiters.com/AbbVie/3743990016822276 | Tailored resume: Varun_Korlapati_AbbVie_Systems_Engineer_Technology_AI_Business_Systems_sweep20261230_1700.pdf | unheld_skills_added: Generative AI solutions, Large language models, Retrieval-augmented generation, Prompt engineering, AI copilots, Agentic AI workflows, Machine learning fundamentals, Responsible AI governance, AI prototyping, Business systems analysis, Enterprise integration APIs, Containers for AI services, Agile SDLC delivery | ats: SmartRecruiters | first_response_at: | outcome_stage: no reply | note Confirmation: submitted successfully. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "3743990016822276",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Nsight",
-   "role": "Infrastructure Engineer | req 378 | source sweep20261230_1700_carryover | date 2026-12-30 | url https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1742 | Tailored resume: Varun_Korlapati_Nsight_InfrastructureEngineer.pdf | unheld_skills_added: server maintenance, license compliance, network documentation, service-desk support, configuration backups, Terraform, wireless site surveys, Active Directory, desktop support, Grafana, Kubernetes, network capacity planning, Zabbix | ats: Dayforce | first_response_at: | outcome_stage: no reply | note Confirmation ZhUowRAi. Submitted rate [zip]. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "378",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "State of Utah DTS",
-   "role": "Cloud Engineer | req 3566 | source sweep20261230_1700_carryover | date 2026-12-30 | url https://utdgohcm.csod.com/ux/ats/careersite/4/home/requisition/3566?c=utdgohcm | Tailored resume: Varun_Korlapati_StateOfUtahDts_CloudEngineer.pdf | unheld_skills_added: Azure, GCP, vulnerability management, AWS, Docker, Kubernetes, security engineering, Active Directory, CI pipelines, compliance frameworks, cryptography, incident response, server maintenance, SIEM, Terraform, Windows Server administration | ats: Cornerstone | first_response_at: | outcome_stage: no reply | note Confirmation: successfully submitted. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "3566",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Tenstreet",
-   "role": "Infrastructure Engineer | req 7504965 | source feed_c_linkedin | date 2026-12-30 | url https://job-boards.greenhouse.io/tenstreet/jobs/7504965 | Tailored resume: Varun_Korlapati_Tenstreet_InfrastructureEngineer.pdf | unheld_skills_added: server maintenance, backup and recovery, Docker, AWS, Azure, CI pipelines, compliance frameworks, configuration backups, disaster recovery, F5 BIG-IP, GCP, Grafana, Kubernetes, network documentation, observability, patch management | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: application received. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "7504965",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "FORTE",
-   "role": "IT Systems Engineer | req 4558857009 | source feed_c_linkedin | date 2026-12-30 | url https://job-boards.greenhouse.io/forte-us/jobs/4558857009 | Tailored resume: Varun_Korlapati_Forte_ItSystemsEngineer.pdf | unheld_skills_added: backup and recovery, server maintenance, configuration backups, desktop support, WPA2, AWS, Azure, network documentation, vulnerability management, 802.11 wireless, Active Directory, CI pipelines, compliance frameworks, disaster recovery, Docker, firmware upgrades | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation: application received. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "4558857009",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Sage",
-   "role": "Cloud Operations Engineer - Production Operations | req VN42359 | source feed_a_applynxt | date 2026-12-30 | url https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN42359&portal=English | Tailored resume: Varun_Korlapati_Sage_Cloud_Operations_Engineer_Production_Operations_sweep20261230_1700.pdf | unheld_skills_added: AWS production operations, Kubernetes infrastructure, Containerised workloads, Terragrunt, GitOps deployment, ArgoCD, SaaS platform operations, Cloud observability, AI-enabled onboarding services, Data migration automation, Bash scripting, PowerShell scripting, Azure cloud operations | ats: Salesforce | first_response_at: | outcome_stage: no reply | note Confirmation: portal status New. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "VN42359",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Tillman FiberCo",
-   "role": "Data Scientist - Network Analytics & Optimization | req 4710578 | source feed_a_applynxt | date 2026-12-30 | url https://www.paylocity.com/company/careers/all-listings.job.4710578/ | Tailored resume: Varun_Korlapati_TillmanFiberCo_Data_Scientist_Network_Analytics_Optimization_sweep20261230_1700.pdf | unheld_skills_added: Predictive modeling, Machine learning models, Statistical analysis, QGIS geospatial analysis, PostgreSQL and SQL, Data pipelines and ingestion, Data warehousing, AWS data services, Mixed-integer programming, Network optimization modeling, PostGIS geospatial databases, Data visualization dashboards, Churn and subscriber analytics | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: application received. Submitted salary [zip], references Gopi Y and Viswani K, placeholder address used. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
-   "req": "4710578",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Altium Packaging",
-   "role": "ERP Business Systems Analyst II | req R21456 | source feed_a_applynxt | date 2026-12-30 | url https://ccc.wd5.myworkdayjobs.com/ccc_External/job/Atlanta-GA/ERP-Business-Systems-Analyst-II_R21456 | Tailored resume: Varun_Korlapati_AltiumPackaging_ERPBusinessSystemsAnalystII_sweep20261230_2000.pdf | unheld_skills_added: Oracle Fusion ERP, JD Edwards",
-   "req": "R21456",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "American Electric Power",
-   "role": "Functional System Analyst Senior | req R21920 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Functional-System-Analyst-Senior_R21920 | Tailored resume: Varun_Korlapati_AmericanElectricPower_FunctionalSystemAnalystSenior_sweep20261230_2000.pdf | unheld_skills_added: Functional requirements definition, Business process definition, User acceptance testing, Application testing plans, MACSS application support, CIS configuration, Utility billing processes, Tariffs and billing requirements, Microsoft Excel, Generative AI tools, AI-powered documentation, Data analysis and reporting, Application administration, Customer Services processes | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000; caveat: 5yr related exp selected, desired $110k | sweep20261230_2000",
-   "req": "R21920",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "BDO USA",
-   "role": "Senior SOC Analyst | req [zip] | source sweep20261230_2000_carryover | date 2026-12-30 | url https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOExperiencedCareers/job/14261/ | Tailored resume: Varun_Korlapati_BDOUSA_SeniorSOCAnalyst_sweep20261230_2000.pdf | unheld_skills_added: Microsoft Sentinel, SIEM platform, EDR solutions, Intrusion detection systems, Intrusion prevention systems, Host-based security systems, Azure security, Threat response, Security event triage, Incident playbooks, Windows event analysis, Network forensics, Host forensics, Audit log management | ats: Oracle | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000; salary $80k | sweep20261230_2000",
-   "req": "14261",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Bitsight",
-   "role": "Senior DevOps Engineer | req JR101446 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://bitsight.wd1.myworkdayjobs.com/Bitsight/job/Raleigh-NC/Senior-DevOps-Engineer_JR101446-1 | Tailored resume: Varun_Korlapati_Bitsight_Senior_DevOps_Engineer_sweep20261230_2000.pdf | unheld_skills_added: Docker, Kubernetes, AWS, Google Cloud, Azure, Jenkins, GitLab, Chef, Prometheus, Grafana, Datadog, Sumo Logic, ELK stack | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000; salary $110k | sweep20261230_2000",
-   "req": "JR101446",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "First Hawaiian Bank",
-   "role": "Network Analyst I | req 645 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://ibfhqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/645 | Tailored resume: Varun_Korlapati_FirstHawaiianBank_NetworkAnalystI-II_sweep20261230_2000.pdf | unheld_skills_added: Palo Alto firewalls, VMware virtualization, Virtualization solutions, Network segment design, Infrastructure roadmap support, Third-party connections, Security tools administration, Systems administration, Data management, Network hardware evaluation, Telecommunications troubleshooting, Enterprise data network design, Project management concepts, Information security management | ats: Oracle | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
-   "req": "645",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Minutehouse",
-   "role": "Infrastructure Administrator | req e181f1efff0b4c09b724998c1b26dcbc | source feed_c_linkedin | date 2026-12-30 | url https://minutehouse.talentglade.com/apply/e181f1efff0b4c09b724998c1b26dcbc | Tailored resume: Varun_Korlapati_Minutehouse_InfrastructureAdministrator_sweep20261230_2000.pdf | unheld_skills_added: Docker containers, Bash scripting, Windows Server patching, Linux server patching, Backup restore testing, User account administration, Access permissions management, Onboarding account setup, Cloud platform support, Service deployment environments, Infrastructure support tickets, Container tools, Server configuration | ats: TalentGlade | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
-   "req": "e181f1efff0b4c09b724998c1b26dcbc",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Tri-City Group",
-   "role": "Senior IT Systems Engineer | req 369 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://tricitygroup.bamboohr.com/careers/369 | Tailored resume: Varun_Korlapati_TriCityGroup_SeniorITSystemsEngineer_sweep20261230_2000.pdf | unheld_skills_added: Windows Server administration, VMware, Hyper-V, Active Directory, Fortinet firewalls, SonicWall firewalls, System migrations, Backup best practices, Disaster recovery, Cybersecurity best practices, Cloud solutions, Desktop Tier 2 support, Server Tier 2 support, Client environment documentation | ats: BambooHR | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
-   "req": "369",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "University of Mississippi Medical Center",
-   "role": "Systems Admin Associate | req R00050195 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://ummc.wd5.myworkdayjobs.com/umccareers/job/Jackson-MS---Main-Campus/Systems-Admin-Associate---Server--Storage-and-Backup---Division-of-Information-Systems_R00050195-1 | Tailored resume: Varun_Korlapati_UMMC_Systems_Admin_Associate_sweep20261230_2000.pdf | unheld_skills_added: Server administration, Storage administration, Backup operations, Recovery operations, Workstation administration, Operating system patching, System tuning, Software licensing, Windows Server, Cloud services, Server reboot procedures, Hardware upgrades, Performance tuning | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
-   "req": "R00050195",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Unqork",
-   "role": "Security Risk and Compliance Analyst | req 8986763002 | source feed_a_applynxt | date 2026-12-30 | url https://www.unqork.com/career-details/?gh_jid=8986763002 | Tailored resume: Varun_Korlapati_Unqork_SecurityRiskAndComplianceAnalyst_sweep20261230_2000.pdf | unheld_skills_added: SOC 2 Type 2, ISO [zip], Trust Portal, FedRAMP, GDPR, CCPA, Vanta, Drata, CAIQ, SIG Core, Vendor risk management, Risk register, Business impact analysis | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
-   "req": "8986763002",
-   "date": "2026-12-30",
-   "email_confirmed": false
-  },
-  {
-   "company": "Zelis",
-   "role": "Systems Engineer Operations Engineer | req JR112107 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://zelis.wd115.myworkdayjobs.com/ZelisCareers/job/Remote/Systems-Engineer-Infrastructure-Operations-Engineer_JR112107 | Tailored resume: Varun_Korlapati_Zelis_Systems_Engineer_Infrastructure_Operations_Engineer_sweep20261230_2000.pdf | unheld_skills_added: Virtualization, AWS, Azure, Google Cloud Platform, Prometheus, Grafana, ELK stack, Docker, Kubernetes, Jenkins, GitLab CI, Storage systems, AI tools | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000; exp 3-6yr selected | sweep20261230_2000",
-   "req": "JR112107",
-   "date": "2026-12-30",
+   "company": "Chuze Fitness",
+   "role": "IT Support Technician | req 4507566342 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4507566342/ | Tailored resume: Varun_Korlapati_ChuzeFitness_ITSupportTechnician_sweep20261231_0900.pdf | unheld_skills_added: Gym IT support, Point-of-sale support, Desktop support, Hardware troubleshooting, Software troubleshooting, Network connectivity support, Wi-Fi support, User account support, Ticketing system support, Peripheral troubleshooting, Remote site support, Workstation deployment, End-user technical support | ats: UKG | first_response_at: | outcome_stage: no reply | note pdf / unheld_skills_added: Gym IT support, Point-of-sale support, Desktop support, Hardware troubleshooting, Software troubleshooting, Network connectivity support, Wi-Fi support, User account support, Ticketing system support, Peripheral troubleshooting, Remote site support, Workstation deployment, End-user technical support / ats: UKG / note Confirmation: Thank you for applying. | sweep20261231_0900",
+   "req": "4507566342",
+   "date": "2026-12-31",
    "email_confirmed": false
   }
  ],
@@ -1512,15 +1103,6 @@
  },
  "queue": {
   "human_gate": [
-   {
-    "role": "Project Management Institute — Infrastructure Engineer III",
-    "req": "785 (Dayforce job 3064)",
-    "parked": "2026-12-02",
-    "deadline": "2026-12-30",
-    "deadline_passed": false,
-    "blocker": "Dayforce password-reset verification code is a human gate: saved password rejected; Forgot Password used ~12:33 PM; reset page says a code was sent, but the Verification…",
-    "link": "https://dfid.dayforcehcm.com/globalidentity/account/forgotpassword"
-   },
    {
     "role": "Midlands Technical College (State of South Carolina) — Network Technician I",
     "req": "196577",
@@ -3903,7 +3485,7 @@
     "parked": "2026-12-08",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "Amazon IdPrism email verification: one code sent 15:07:09 ET from [email]-auth.amazon.dev, expires in 3 minutes (EXPIRED ~15:10:09 ET, confirmed from the Gmail message);…",
+    "blocker": "Amazon IdPrism email verification: one code sent 15:07:09 ET from [email], expires in 3 minutes (EXPIRED ~15:10:09 ET, confirmed from the Gmail message); protected code…",
     "link": ""
    },
    {
@@ -3939,7 +3521,7 @@
     "parked": "2026-12-08",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "Amazon IdPrism email verification: code sent 16:03:32 ET from [email]-auth.amazon.dev, 3-min expiry. Login service returned NotFound for the protected code reference…",
+    "blocker": "Amazon IdPrism email verification: code sent 16:03:32 ET from [email], 3-min expiry. Login service returned NotFound for the protected code reference (nothing entered by…",
     "link": ""
    },
    {
@@ -6830,18 +6412,18 @@
     "deadline_passed": true,
     "blocker": "no_saved_login",
     "link": "https://www.linkedin.com/jobs/view/information-technology-associate-at-california-state-treasurer-s-office-4502773692"
+   },
+   {
+    "role": "Project Management Institute — Infrastructure Engineer III",
+    "req": "785 (Dayforce job 3064)",
+    "parked": "2026-12-02",
+    "deadline": "2026-12-30",
+    "deadline_passed": true,
+    "blocker": "Dayforce password-reset verification code is a human gate: saved password rejected; Forgot Password used ~12:33 PM; reset page says a code was sent, but the Verification…",
+    "link": "https://dfid.dayforcehcm.com/globalidentity/account/forgotpassword"
    }
   ],
   "pipeline_owned": [
-   {
-    "role": "Trimble — Embedded Systems Security Engineer",
-    "req": "R58605 (trimblecareers.trimble.com)",
-    "parked": "2026-12-06",
-    "deadline": "2026-12-30",
-    "deadline_passed": false,
-    "blocker": "reset_email_never_arrived — saved vault login rejected (\"wrong email or password or account might be locked\"); credential service initially filled \"[email]\" (known vault…",
-    "link": "https://trimblecareers.trimble.com/embedded-systems-security-engineer/job/R58605"
-   },
    {
     "role": "Louisiana Office of Technology Services — IT Statewide Engineer 1-3",
     "req": "229420",
@@ -6985,6 +6567,33 @@
     "deadline_passed": false,
     "blocker": "dl_number_required_not_on_file; tailored PDF ; apply https:[phone]",
     "link": "https://www.linkedin.com/jobs/view/4506565368"
+   },
+   {
+    "role": "CalRecycle — Information Technology Specialist I",
+    "req": "JC-540841",
+    "parked": "2026-12-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-31): CalRecycle — Information Technology Specialist I \\",
+    "link": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540841"
+   },
+   {
+    "role": "UC San Diego — User Security & Access Analyst - Hybrid",
+    "req": "140760",
+    "parked": "2026-12-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-31): UC San Diego — User Security & Access Analyst - Hybrid \\",
+    "link": "https://employment.ucsd.edu/user-security-access-analyst-hybrid-140760/job/551FC08D31CEE460B038B63318010E19"
+   },
+   {
+    "role": "HelloFresh — IT Support Engineer, Newark",
+    "req": "8355676",
+    "parked": "2026-12-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-31): HelloFresh — IT Support Engineer, Newark \\",
+    "link": "https://careers.hellofresh.com/global/en/job/8355676"
    },
    {
     "role": "NVIDIA — HPC Operations Engineer",
@@ -9559,6 +9168,15 @@
     "deadline_passed": true,
     "blocker": "UKG login rejected; reset requested ~3:45 PM ET, no reset email arrived. Closes Dec 5, 2026 - time-sensitive. Manual: Varun creates the account himself or taps a later…",
     "link": "https://SAGCHIP.rec.pro.ukg.net/sag1008scit/JobBoard/3125842b-c887-4ea3-97b4-d99a01a92a53/OpportunityDetail?opportunityId=4d7fcf04-450f-41a1-97e2-051b029cb1ce"
+   },
+   {
+    "role": "Trimble — Embedded Systems Security Engineer",
+    "req": "R58605 (trimblecareers.trimble.com)",
+    "parked": "2026-12-06",
+    "deadline": "2026-12-30",
+    "deadline_passed": true,
+    "blocker": "reset_email_never_arrived — saved vault login rejected (\"wrong email or password or account might be locked\"); credential service initially filled \"[email]\" (known vault…",
+    "link": "https://trimblecareers.trimble.com/embedded-systems-security-engineer/job/R58605"
    }
   ],
   "quota": [
@@ -12169,7 +11787,7 @@
     "parked": "2026-12-10",
     "deadline": "",
     "deadline_passed": false,
-    "blocker": "Application FULLY filled on the Greenhouse form, NOT submitted — email-verification code gate: Greenhouse emailed an 8-char security code 10:51 AM ET Dec 10…",
+    "blocker": "Application FULLY filled on the Greenhouse form, NOT submitted — email-verification code gate: Greenhouse emailed an 8-char security code 10:51 AM ET Dec 10 ([email],…",
     "link": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910"
    },
    {
