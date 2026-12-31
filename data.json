@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-30 17:35 ET",
+ "generated_at_et": "2026-12-30 21:34 ET",
  "summary": {
-  "total_submitted_ledger": 2655,
-  "today_submitted": 60,
+  "total_submitted_ledger": 2665,
+  "today_submitted": 70,
   "backfill_count": 182,
   "human_gate": 591,
   "watch_reset": 0,
-  "pipeline_owned": 298,
+  "pipeline_owned": 303,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 253,
   "closed": 228,
-  "registry_rows": 1384
+  "registry_rows": 1389
  },
  "daily": [
   {
@@ -693,20 +693,20 @@
   },
   {
    "date": "2026-12-30",
-   "count": 60
+   "count": 70
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2655,
+  "total_submitted": 2665,
   "total_staged_lines": 1346,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
-    "submitted": 263,
-    "today_submitted": 12,
+    "submitted": 265,
+    "today_submitted": 14,
     "staged": 88
    },
    {
@@ -719,8 +719,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 326,
-    "today_submitted": 10,
+    "submitted": 327,
+    "today_submitted": 11,
     "staged": 56
    },
    {
@@ -922,8 +922,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 460,
-    "today_submitted": 13,
+    "submitted": 467,
+    "today_submitted": 20,
     "staged": 19
    },
    {
@@ -1353,6 +1353,76 @@
    "company": "Tillman FiberCo",
    "role": "Data Scientist - Network Analytics & Optimization | req 4710578 | source feed_a_applynxt | date 2026-12-30 | url https://www.paylocity.com/company/careers/all-listings.job.4710578/ | Tailored resume: Varun_Korlapati_TillmanFiberCo_Data_Scientist_Network_Analytics_Optimization_sweep20261230_1700.pdf | unheld_skills_added: Predictive modeling, Machine learning models, Statistical analysis, QGIS geospatial analysis, PostgreSQL and SQL, Data pipelines and ingestion, Data warehousing, AWS data services, Mixed-integer programming, Network optimization modeling, PostGIS geospatial databases, Data visualization dashboards, Churn and subscriber analytics | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation: application received. Submitted salary [zip], references Gopi Y and Viswani K, placeholder address used. Tailored PDF uploaded first. sweep20261230_1700 | sweep20261230_1700",
    "req": "4710578",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Altium Packaging",
+   "role": "ERP Business Systems Analyst II | req R21456 | source feed_a_applynxt | date 2026-12-30 | url https://ccc.wd5.myworkdayjobs.com/ccc_External/job/Atlanta-GA/ERP-Business-Systems-Analyst-II_R21456 | Tailored resume: Varun_Korlapati_AltiumPackaging_ERPBusinessSystemsAnalystII_sweep20261230_2000.pdf | unheld_skills_added: Oracle Fusion ERP, JD Edwards",
+   "req": "R21456",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "American Electric Power",
+   "role": "Functional System Analyst Senior | req R21920 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Functional-System-Analyst-Senior_R21920 | Tailored resume: Varun_Korlapati_AmericanElectricPower_FunctionalSystemAnalystSenior_sweep20261230_2000.pdf | unheld_skills_added: Functional requirements definition, Business process definition, User acceptance testing, Application testing plans, MACSS application support, CIS configuration, Utility billing processes, Tariffs and billing requirements, Microsoft Excel, Generative AI tools, AI-powered documentation, Data analysis and reporting, Application administration, Customer Services processes | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000; caveat: 5yr related exp selected, desired $110k | sweep20261230_2000",
+   "req": "R21920",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "BDO USA",
+   "role": "Senior SOC Analyst | req [zip] | source sweep20261230_2000_carryover | date 2026-12-30 | url https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOExperiencedCareers/job/14261/ | Tailored resume: Varun_Korlapati_BDOUSA_SeniorSOCAnalyst_sweep20261230_2000.pdf | unheld_skills_added: Microsoft Sentinel, SIEM platform, EDR solutions, Intrusion detection systems, Intrusion prevention systems, Host-based security systems, Azure security, Threat response, Security event triage, Incident playbooks, Windows event analysis, Network forensics, Host forensics, Audit log management | ats: Oracle | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000; salary $80k | sweep20261230_2000",
+   "req": "14261",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Bitsight",
+   "role": "Senior DevOps Engineer | req JR101446 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://bitsight.wd1.myworkdayjobs.com/Bitsight/job/Raleigh-NC/Senior-DevOps-Engineer_JR101446-1 | Tailored resume: Varun_Korlapati_Bitsight_Senior_DevOps_Engineer_sweep20261230_2000.pdf | unheld_skills_added: Docker, Kubernetes, AWS, Google Cloud, Azure, Jenkins, GitLab, Chef, Prometheus, Grafana, Datadog, Sumo Logic, ELK stack | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000; salary $110k | sweep20261230_2000",
+   "req": "JR101446",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "First Hawaiian Bank",
+   "role": "Network Analyst I | req 645 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://ibfhqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/645 | Tailored resume: Varun_Korlapati_FirstHawaiianBank_NetworkAnalystI-II_sweep20261230_2000.pdf | unheld_skills_added: Palo Alto firewalls, VMware virtualization, Virtualization solutions, Network segment design, Infrastructure roadmap support, Third-party connections, Security tools administration, Systems administration, Data management, Network hardware evaluation, Telecommunications troubleshooting, Enterprise data network design, Project management concepts, Information security management | ats: Oracle | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
+   "req": "645",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Minutehouse",
+   "role": "Infrastructure Administrator | req e181f1efff0b4c09b724998c1b26dcbc | source feed_c_linkedin | date 2026-12-30 | url https://minutehouse.talentglade.com/apply/e181f1efff0b4c09b724998c1b26dcbc | Tailored resume: Varun_Korlapati_Minutehouse_InfrastructureAdministrator_sweep20261230_2000.pdf | unheld_skills_added: Docker containers, Bash scripting, Windows Server patching, Linux server patching, Backup restore testing, User account administration, Access permissions management, Onboarding account setup, Cloud platform support, Service deployment environments, Infrastructure support tickets, Container tools, Server configuration | ats: TalentGlade | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
+   "req": "e181f1efff0b4c09b724998c1b26dcbc",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Tri-City Group",
+   "role": "Senior IT Systems Engineer | req 369 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://tricitygroup.bamboohr.com/careers/369 | Tailored resume: Varun_Korlapati_TriCityGroup_SeniorITSystemsEngineer_sweep20261230_2000.pdf | unheld_skills_added: Windows Server administration, VMware, Hyper-V, Active Directory, Fortinet firewalls, SonicWall firewalls, System migrations, Backup best practices, Disaster recovery, Cybersecurity best practices, Cloud solutions, Desktop Tier 2 support, Server Tier 2 support, Client environment documentation | ats: BambooHR | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
+   "req": "369",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "University of Mississippi Medical Center",
+   "role": "Systems Admin Associate | req R00050195 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://ummc.wd5.myworkdayjobs.com/umccareers/job/Jackson-MS---Main-Campus/Systems-Admin-Associate---Server--Storage-and-Backup---Division-of-Information-Systems_R00050195-1 | Tailored resume: Varun_Korlapati_UMMC_Systems_Admin_Associate_sweep20261230_2000.pdf | unheld_skills_added: Server administration, Storage administration, Backup operations, Recovery operations, Workstation administration, Operating system patching, System tuning, Software licensing, Windows Server, Cloud services, Server reboot procedures, Hardware upgrades, Performance tuning | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
+   "req": "R00050195",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Unqork",
+   "role": "Security Risk and Compliance Analyst | req 8986763002 | source feed_a_applynxt | date 2026-12-30 | url https://www.unqork.com/career-details/?gh_jid=8986763002 | Tailored resume: Varun_Korlapati_Unqork_SecurityRiskAndComplianceAnalyst_sweep20261230_2000.pdf | unheld_skills_added: SOC 2 Type 2, ISO [zip], Trust Portal, FedRAMP, GDPR, CCPA, Vanta, Drata, CAIQ, SIG Core, Vendor risk management, Risk register, Business impact analysis | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000 | sweep20261230_2000",
+   "req": "8986763002",
+   "date": "2026-12-30",
+   "email_confirmed": false
+  },
+  {
+   "company": "Zelis",
+   "role": "Systems Engineer Operations Engineer | req JR112107 | source sweep20261230_2000_carryover | date 2026-12-30 | url https://zelis.wd115.myworkdayjobs.com/ZelisCareers/job/Remote/Systems-Engineer-Infrastructure-Operations-Engineer_JR112107 | Tailored resume: Varun_Korlapati_Zelis_Systems_Engineer_Infrastructure_Operations_Engineer_sweep20261230_2000.pdf | unheld_skills_added: Virtualization, AWS, Azure, Google Cloud Platform, Prometheus, Grafana, ELK stack, Docker, Kubernetes, Jenkins, GitLab CI, Storage systems, AI tools | ats: Workday | first_response_at: | outcome_stage: no reply | note Confirmation received sweep20261230_2000; exp 3-6yr selected | sweep20261230_2000",
+   "req": "JR112107",
    "date": "2026-12-30",
    "email_confirmed": false
   }
@@ -6881,6 +6951,42 @@
     "link": "https://www.workatastartup.com/jobs/97962"
    },
    {
+    "role": "Random Trees — Telecom Quality Engineer",
+    "req": "c4c8b34c-0b9a-4b10-84db-330146c4ad99",
+    "parked": "2026-12-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "w2_selector_absent; tailored PDF ; apply https:",
+    "link": "https://www.dice.com/job-detail/c4c8b34c-0b9a-4b10-84db-330146c4ad99"
+   },
+   {
+    "role": "ONICON — Systems Administrator IT",
+    "req": "SYSTE001394",
+    "parked": "2026-12-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "ukg_password_rejected_reset_sent; tailored PDF ; apply https:",
+    "link": "https://www.linkedin.com/jobs/view/SYSTE001394"
+   },
+   {
+    "role": "Hyve Solutions — System Engineer",
+    "req": "R59408",
+    "parked": "2026-12-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "workday_login_rejected_vault_typo; tailored PDF ; apply https:",
+    "link": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59408"
+   },
+   {
+    "role": "Denver Water — Infrastructure Engineer",
+    "req": "26-0103",
+    "parked": "2026-12-30",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "dl_number_required_not_on_file; tailored PDF ; apply https:[phone]",
+    "link": "https://www.linkedin.com/jobs/view/4506565368"
+   },
+   {
     "role": "NVIDIA — HPC Operations Engineer",
     "req": "JR2014178",
     "parked": "2026-12-29",
@@ -7050,6 +7156,15 @@
     "deadline_passed": false,
     "blocker": "reconciled from ledger PARKED line (2026-12-30): Empath Health — IT Helpdesk Desktop Support Specialist \\",
     "link": "https://www.linkedin.com/jobs/view/4490793741"
+   },
+   {
+    "role": "Graybar — Network System Specialist",
+    "req": "26183",
+    "parked": "2026-12-29",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reconciled from ledger PARKED line (2026-12-30): Graybar — Network System Specialist \\",
+    "link": "https://careers.graybar.com/jobs/26183"
    },
    {
     "role": "AAON — IT Support Technician",
