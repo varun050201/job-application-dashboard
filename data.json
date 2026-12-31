@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-31 11:20 ET",
+ "generated_at_et": "2026-12-31 12:40 ET",
  "summary": {
-  "total_submitted_ledger": 2676,
-  "today_submitted": 11,
+  "total_submitted_ledger": 2682,
+  "today_submitted": 17,
   "backfill_count": 182,
-  "human_gate": 591,
+  "human_gate": 613,
   "watch_reset": 0,
   "pipeline_owned": 306,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 253,
   "closed": 228,
-  "registry_rows": 1392
+  "registry_rows": 1414
  },
  "daily": [
   {
@@ -697,13 +697,13 @@
   },
   {
    "date": "2026-12-31",
-   "count": 11
+   "count": 17
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2676,
+  "total_submitted": 2682,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -723,8 +723,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 331,
-    "today_submitted": 4,
+    "submitted": 337,
+    "today_submitted": 10,
     "staged": 56
    },
    {
@@ -1016,6 +1016,48 @@
    "req": "4507566342",
    "date": "2026-12-31",
    "email_confirmed": false
+  },
+  {
+   "company": "Surge Professional",
+   "role": "Network Engineer | req 4485736279 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4485736279/ | Tailored resume: Varun_Korlapati_SurgeProfessional_NetworkEngineer_sweep20261231_1200.pdf | unheld_skills_added: Corporate network engineering, Branch office connectivity, Staffing operations support, Network administration, LAN engineering, Switch configuration, Router configuration, Wireless network support, VPN administration, Network capacity support, Office network support, Secure connectivity support, Multi-site network support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation LinkedIn Easy Apply submitted sweep20261231_1200 | sweep20261231_1200",
+   "req": "4485736279",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ezee Fiber",
+   "role": "Engineer, Network Security | req 4507810234 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4507810234/ | Tailored resume: Varun_Korlapati_EzeeFiber_EngineerNetworkSecurity_sweep20261231_1200.pdf | unheld_skills_added: Network security engineering, Firewall policy administration, Intrusion detection support, Intrusion prevention support, Security incident triage, Vulnerability remediation support, Access control lists, Network segmentation security, Threat monitoring, Security event analysis, Fiber network security, ISP network operations, Security change review | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation LinkedIn Easy Apply submitted, repost of closed [phone], sweep20261231_1200 | sweep20261231_1200",
+   "req": "4507810234",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Enterprise Bank & Trust",
+   "role": "System Support Specialist I | req REQ-5608 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4500447348/ | Tailored resume: Varun_Korlapati_EnterpriseBankTrust_SystemSupportSpecialistI_sweep20261231_1200.pdf | unheld_skills_added: Banking system support, Customer technical support, Desktop support, Application support, User account support, Windows workstation support, Branch systems support, Ticketing system support, Hardware troubleshooting, Software troubleshooting, Peripheral support, Remote user support, Onsite technical support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation LinkedIn Easy Apply [phone] submitted, salary expectation [zip], sweep20261231_1200 | sweep20261231_1200",
+   "req": "REQ-5608",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "BizLink Technology Inc.",
+   "role": "IT Technical Support | req 4723828 | source feed_c_linkedin | date 2026-12-31 | url https://recruiting.paylocity.com/recruiting/Jobs/Details/4723828 | Tailored resume: Varun_Korlapati_BizLink_ITTechnicalSupport_sweep20261231_1200.pdf | unheld_skills_added: Onsite IT point of contact, Hardware support, Software support, Application support, Desktop support, Laptop support, Printer support, Phone support, Chat support, Web support, E-mail support, Hardware distribution, Application administration, License records, Hardware warranties | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation application received Paylocity sweep20261231_1200 | sweep20261231_1200",
+   "req": "4723828",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Singer Equipment Company",
+   "role": "IT Service Desk Analyst | req 471 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4498328315/ | Tailored resume: Varun_Korlapati_SingerEquipment_ITServiceDeskAnalyst_sweep20261231_1200.pdf | unheld_skills_added: Desktop support, Incident intake, Phone support, E-mail support, Service level targets, Microsoft Office applications, Laptop support, Desktop hardware, Printer support, Application support, Workstation setup, Active Directory, Password resets, Inventory records, Asset tracking | ats: Dayforce | first_response_at: | outcome_stage: no reply | note Confirmation Dayforce bQTHyLV4 sweep20261231_1200 | sweep20261231_1200",
+   "req": "471",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "ICHS",
+   "role": "IT Support Specialist | req 1586 | source feed_c_linkedin | date 2026-12-31 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f9f16fc4-23e6-4f82-91f5-062e4fb5ef4f&ccId=19000101_000001&jobId=9202085460308_95&lang=en_US | Tailored resume: Varun_Korlapati_ICHS_ITSpecialistDesktopSupport_sweep20261231_1200.pdf | unheld_skills_added: Desktop support, End-user support, Hands-on user support, First-contact resolution, Knowledge base documentation, Windows endpoint support, Laptop troubleshooting, Desktop troubleshooting, Printer support, Peripheral support, Software installation support, Hardware fault triage, Device imaging support, Workstation setup, JIRA | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation Thank You received ADP req 1586 sweep20261231_1200 | sweep20261231_1200",
+   "req": "1586",
+   "date": "2026-12-31",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
@@ -1209,6 +1251,204 @@
     "deadline": "2027-15-01",
     "deadline_passed": false,
     "blocker": "waiting for login entry — saved Secure Vault login for myworkdayjobs.com fills the typo'd email \"[email]\", rejected \"You may have entered the wrong email address or…",
+    "link": ""
+   },
+   {
+    "role": "Community Options, Inc. — Help Desk Analyst",
+    "req": "18563484",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_cloudflare_cooldown",
+    "link": "https://careers.comop.org/jobs/18563484-help-desk-analyst"
+   },
+   {
+    "role": "Community Options, Inc. — Help Desk Analyst",
+    "req": "18563041",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "captcha_cloudflare_cooldown",
+    "link": "https://careers.comop.org/jobs/18563041-help-desk-analyst"
+   },
+   {
+    "role": "GEODIS — IT Analyst II",
+    "req": "ITANA054173",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "reset_email_never_arrived",
+    "link": "https://workatgeodis.com/it-analyst-ii-business/job/87B0906511F4AD480C948CA3039646BB"
+   },
+   {
+    "role": "Acrisure — Network Engineer",
+    "req": "JR114666",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "upload_not_attached_at_review",
+    "link": "https://careers.acrisure.com/us/en/job/JR114666/Network-Engineer"
+   },
+   {
+    "role": "Missouri S&T — Network Engineer-Entry",
+    "req": "00061761",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "waiting_login_entry",
+    "link": "https://www.linkedin.com/jobs/view/4467401146/"
+   },
+   {
+    "role": "Ashurst Perkins Coie — Service Desk Technician",
+    "req": "4503280221",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "workday_cooldown",
+    "link": "https://www.linkedin.com/jobs/view/4503280221/"
+   },
+   {
+    "role": "Alexander Technology Group — Network Engineer",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Alexander Technology Group — IT Systems Support",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Aux Partners — IT Technician",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Mavlra Corp — IT Technician",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "New Mexico DOH — IT Network Administrator",
+    "req": "58567",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Testek — Assistant System Administrator",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "MV Transportation — Service Desk Analyst",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Board of Water and Light (Lansing BWL) — Data Analyst I, Strategic Planning",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "JB Harris Transport LLC — Junior Business & Data Analyst",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "University of Miami — Database Analyst 1",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Meritelm — IT Help Desk Technician",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify_zip_card_url",
+    "link": ""
+   },
+   {
+    "role": "InflowCX — Systems Engineer",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify_official_posting",
+    "link": ""
+   },
+   {
+    "role": "oneservice — Field Service Tech",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify_zip_card_url",
+    "link": ""
+   },
+   {
+    "role": "Form10 — IT Project Traveling Tech",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify_zip_card_url",
+    "link": ""
+   },
+   {
+    "role": "Business Integra — Network Administrator",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify_w2_and_jd",
+    "link": ""
+   },
+   {
+    "role": "Widenet (WideNet Consulting) — IT Support L2",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify_w2_and_jd",
     "link": ""
    },
    {
