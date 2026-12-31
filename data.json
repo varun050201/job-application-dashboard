@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-31 12:40 ET",
+ "generated_at_et": "2026-12-31 16:34 ET",
  "summary": {
-  "total_submitted_ledger": 2682,
-  "today_submitted": 17,
+  "total_submitted_ledger": 2696,
+  "today_submitted": 31,
   "backfill_count": 182,
-  "human_gate": 613,
+  "human_gate": 627,
   "watch_reset": 0,
   "pipeline_owned": 306,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 253,
   "closed": 228,
-  "registry_rows": 1414
+  "registry_rows": 1428
  },
  "daily": [
   {
@@ -697,13 +697,13 @@
   },
   {
    "date": "2026-12-31",
-   "count": 17
+   "count": 31
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2682,
+  "total_submitted": 2696,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -723,8 +723,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 337,
-    "today_submitted": 10,
+    "submitted": 338,
+    "today_submitted": 11,
     "staged": 56
    },
    {
@@ -772,8 +772,8 @@
    {
     "key": "feed_j",
     "label": "Feed J (W2)",
-    "submitted": 94,
-    "today_submitted": 0,
+    "submitted": 101,
+    "today_submitted": 7,
     "staged": 0
    },
    {
@@ -793,8 +793,8 @@
    {
     "key": "indeed",
     "label": "Indeed",
-    "submitted": 61,
-    "today_submitted": 0,
+    "submitted": 67,
+    "today_submitted": 6,
     "staged": 0
    },
    {
@@ -1056,6 +1056,104 @@
    "company": "ICHS",
    "role": "IT Support Specialist | req 1586 | source feed_c_linkedin | date 2026-12-31 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f9f16fc4-23e6-4f82-91f5-062e4fb5ef4f&ccId=19000101_000001&jobId=9202085460308_95&lang=en_US | Tailored resume: Varun_Korlapati_ICHS_ITSpecialistDesktopSupport_sweep20261231_1200.pdf | unheld_skills_added: Desktop support, End-user support, Hands-on user support, First-contact resolution, Knowledge base documentation, Windows endpoint support, Laptop troubleshooting, Desktop troubleshooting, Printer support, Peripheral support, Software installation support, Hardware fault triage, Device imaging support, Workstation setup, JIRA | ats: ADP | first_response_at: | outcome_stage: no reply | note Confirmation Thank You received ADP req 1586 sweep20261231_1200 | sweep20261231_1200",
    "req": "1586",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ovation Networks",
+   "role": "Guest Support Specialist | req 8b5e40826493fbd2 | source lane_m_indeed | date 2026-12-31 | url https://www.indeed.com/viewjob?jk=8b5e40826493fbd2 | Tailored resume: Varun_Korlapati_OvationNetworks_GuestSupportSpecialist_sweep20261231_1500.pdf | unheld_skills_added: guest Wi-Fi support, hotel staff support, inbound call support, outbound call support, game console connectivity, property alert monitoring, hospitality networks, property network alerts, weekend coverage, rotating holiday coverage, customer communication, case documentation, follow-up communication, priority triage, escalation handoffs | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261231_1500 tailored PDF confirmed pre-click | sweep20261231_1500",
+   "req": "8b5e40826493fbd2",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Stretch Forming Corporation",
+   "role": "Technical Support Admin | req 26a187d57c55a7ca | source lane_m_indeed | date 2026-12-31 | url https://www.indeed.com/viewjob?jk=26a187d57c55a7ca | Tailored resume: Varun_Korlapati_StretchForming_TechnicalSupportNetworkAdmin_sweep20261231_1500.pdf | unheld_skills_added: Windows Server, Active Directory, Microsoft Exchange, Hyper-V, SQL Server, Group Policy, desktop support, printer support, endpoint security, backup administration, NIST SP 800-171, CMMC, JobBOSS ERP, uniPoint QMS, patch management | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261231_1500 tailored PDF confirmed pre-click | sweep20261231_1500",
+   "req": "26a187d57c55a7ca",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "LBMC Technology Solutions",
+   "role": "Help Desk Admin | req [phone]ead62f | source lane_m_indeed | date 2026-12-31 | url https://www.indeed.com/viewjob?jk=8964129040ead62f | Tailored resume: Varun_Korlapati_LBMCTechnologySolutions_HelpDeskSystemsAdmin_sweep20261231_1500.pdf | unheld_skills_added: Active Directory, Windows Server, Windows deployment, user provisioning, group policy, account lockouts, password resets, server administration, patch management, endpoint management, cloud migration support, mailbox migration, SharePoint, AWS, Azure, client engagement management | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted salary [zip] sweep20261231_1500 tailored PDF pre-click | sweep20261231_1500",
+   "req": "8964129040ead62f",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Central IT",
+   "role": "IT Support Technician II | req a5bd070bddf6c363 | source lane_m_indeed | date 2026-12-31 | url https://www.indeed.com/viewjob?jk=a5bd070bddf6c363 | Tailored resume: Varun_Korlapati_CentralIT_ITSupportTechnicianII_sweep20261231_1500.pdf | unheld_skills_added: Desktop support, Laptop support, macOS support, Microsoft Office applications, Printer support, Mobile device support, Active Directory, Group Policy",
+   "req": "a5bd070bddf6c363",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Horst Group",
+   "role": "IT Support Specialist | req b[phone]c5ae4 | source lane_m_indeed | date 2026-12-31 | url https://www.indeed.com/viewjob?jk=b0393529563c5ae4 | Tailored resume: Varun_Korlapati_HorstGroup_ITSupportSpecialist_sweep20261231_1500.pdf | unheld_skills_added: Desktop support, Laptop support, Printer support, Phone systems support, Conference-room technology, Workstation imaging, Workstation deployment, OS maintenance, Software deployment, Patch management, Asset inventory, IT procurement support, Asset lifecycle management, Microsoft Office applications, Active Directory | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted sweep20261231_1500 tailored PDF pre-click | sweep20261231_1500",
+   "req": "b0393529563c5ae4",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "RAIZ Federal Credit Union",
+   "role": "Desktop Support Specialist I | req 2d1713ac99035a8c | source lane_m_indeed | date 2026-12-31 | url https://www.indeed.com/viewjob?jk=2d1713ac99035a8c | Tailored resume: Varun_Korlapati_RAIZFederalCreditUnion_DesktopSupportSpecialist_sweep20261231_1500.pdf | unheld_skills_added: Desktop support, Desktop configuration, Desktop deployment, Printer support, Phone support, Workstation setup, Device security standards, Inventory management, Core system support, Deskside support, Microsoft Office applications, User account support, Password resets, Active Directory, Patch management | ats: Indeed | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been submitted salary [zip] sweep20261231_1500 tailored PDF pre-click | sweep20261231_1500",
+   "req": "2d1713ac99035a8c",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Della Infotech",
+   "role": "Senior HPC Systems Administrator | req 5331bc9f-e825-4a23-ae94-05c65c8f265c | source feed_j_w2_dice | date 2026-12-31 | url https://www.dice.com/job-detail/5331bc9f-e825-4a23-ae94-05c65c8f265c | Tailored resume: Varun_Korlapati_DellaInfotech_SeniorHPCSystemsAdministrator_sweep20261231_1500.pdf | unheld_skills_added: HPC cluster administration, VDI administration, AMI image creation, EFPortal, AWS RES, CycleCloud, AWS ParallelCluster, Slurm scheduler, LSF scheduler, PBS scheduler, Werewolf provisioning, FSx for Lustre, Parallel file systems, HPC user onboarding, AWS Managed AD | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 55hr confirmation application on its way sweep20261231_1500 tailored pre-click no clearance claimed | sweep20261231_1500",
+   "req": "5331bc9f-e825-4a23-ae94-05c65c8f265c",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Dexian LLC",
+   "role": "Desktop Support Technician II US | req f47f876c-77c4-4b93-9f76-914c11f69225 | source feed_j_w2_dice | date 2026-12-31 | url https://www.dice.com/job-detail/f47f876c-77c4-4b93-9f76-914c11f69225 | Tailored resume: Varun_Korlapati_Dexian_DesktopSupportTechnicianII_sweep20261231_1500.pdf | unheld_skills_added: PC hardware support, PC software support, Desktop imaging, Device deployment, IMAC services, Workstation setup, Peripheral support, Mobile device support, Printer support, Windows desktop support, Software installation, Account rights, Security groups, User account support, Password resets | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 23-24hr confirmation application on its way sweep20261231_1500 | sweep20261231_1500",
+   "req": "f47f876c-77c4-4b93-9f76-914c11f69225",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Robert Half",
+   "role": "IT Support Technician | req 02bbcb2b-aa4a-4140-ac10-4dbebc0f1c21 | source feed_j_w2_dice | date 2026-12-31 | url https://www.dice.com/job-detail/02bbcb2b-aa4a-4140-ac10-4dbebc0f1c21 | Tailored resume: Varun_Korlapati_RobertHalf_ITSupportTechnician_sweep20261231_1500.pdf | unheld_skills_added: First-line support, Second-line support, End-user support, Desktop support, Help desk support, Windows workstation support, Workstation preparation, Device rollouts, Desktop imaging, Workstation setup, Peripheral support, Printer support, Software installation, Active Directory, Access provisioning | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 confirmation application on its way sweep20261231_1500 | sweep20261231_1500",
+   "req": "02bbcb2b-aa4a-4140-ac10-4dbebc0f1c21",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Robert Half",
+   "role": "Data Center Technician | req 18fc23d0-2a10-4daf-9638-41a83f5ef90a | source feed_j_w2_dice | date 2026-12-31 | url https://www.dice.com/job-detail/18fc23d0-2a10-4daf-9638-41a83f5ef90a | Tailored resume: Varun_Korlapati_RobertHalf_DataCenterTechnician_sweep20261231_1500.pdf | unheld_skills_added: Server installation, Rack and stack, Server decommissioning, Storage hardware support, Crash cart operation, KVM support, Serial console access, Vendor escorting, Structured cabling, Single-mode fiber, Multimode fiber, Fiber troubleshooting, Rack power distribution, PDU support, BMS monitoring | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 35-40hr confirmation application on its way sweep20261231_1500 | sweep20261231_1500",
+   "req": "18fc23d0-2a10-4daf-9638-41a83f5ef90a",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Cynet Systems",
+   "role": "Desktop Support Technician | req b23f8658-f7be-45f3-94e3-b10414126aef | source feed_j_w2_dice | date 2026-12-31 | url https://www.dice.com/job-detail/b23f8658-f7be-45f3-94e3-b10414126aef | Tailored resume: Varun_Korlapati_CynetSystems_DesktopSupportTechnician_sweep20261231_1500.pdf | unheld_skills_added: Desktop support, Laptop support, Printer support, Mobile device support, Android support, Apple iOS support, Google Suite, PST file support, Calendaring support, Inventory management, Analog phone configuration, Digital phone configuration, Antivirus support, Technical documentation, IT training support | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 25-30hr confirmation application on its way sweep20261231_1500 | sweep20261231_1500",
+   "req": "b23f8658-f7be-45f3-94e3-b10414126aef",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ledgent Technology",
+   "role": "IT Service Desk Technician | req 2523b397-c17e-4569-b6e0-9098d7832336 | source feed_j_w2_dice | date 2026-12-31 | url https://www.dice.com/job-detail/2523b397-c17e-4569-b6e0-9098d7832336 | Tailored resume: Varun_Korlapati_LedgentTechnology_ITServiceDeskTechnician_sweep20261231_1500.pdf | unheld_skills_added: Service desk support, Samanage ticketing, First-line resolution, Queue call handling, Voicemail queue support, Telephone support, Mobile device support, Network printer support, IBM i accounts, Client Access, Windows printing, Knowledge-base articles, SLA adherence, Antivirus support, Windows 10 support | ats: Dice | first_response_at: | outcome_stage: no reply | note Dice W2 22-26hr confirmation application on its way sweep20261231_1500 | sweep20261231_1500",
+   "req": "2523b397-c17e-4569-b6e0-9098d7832336",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Capgemini",
+   "role": "Network Engineer | req 4505754715 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4505754715/ | Tailored resume: Varun_Korlapati_Capgemini_NetworkEngineerSLC_sweep20261231_1500.pdf | unheld_skills_added: EIGRP, RIP, Multicast, HSRP, QoS, WAN CE, Load balancers, Proxies, VSS, Splunk, HPNA, Forward Networks, Netdisco, Aruba Mobility Master, EMC SMARTS | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Application submitted now sweep20261231_1500 tailored SLC PDF pre-click live JD no years clearance | sweep20261231_1500",
+   "req": "4505754715",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Trigyn Technologies",
+   "role": "Service Desk Technician | req ea743fde-fe96-480c-be5d-2ec4af19b1a0 | source feed_j_w2_dice | date 2026-12-31 | url https://www.dice.com/job-detail/ea743fde-fe96-480c-be5d-2ec4af19b1a0 | Tailored resume: Varun_Korlapati_Trigyn_ServiceDeskTechnician_sweep20261231_1500.pdf | unheld_skills_added: Phone support, Chat support, Email support, In-person support, VIP support, Customer service, Ticket queue management, First-contact resolution, PC hardware support, Laptop configuration, Desktop configuration, Printer support, Peripheral support, Software installation, Workstation setup | ats: Dice form | first_response_at: | outcome_stage: no reply | note Confirmation Thank you application submitted Position J1126-0004 W2 only sweep20261231_1500 | sweep20261231_1500",
+   "req": "ea743fde-fe96-480c-be5d-2ec4af19b1a0",
    "date": "2026-12-31",
    "email_confirmed": false
   }
@@ -1449,6 +1547,132 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "needs_live_browser_verify_w2_and_jd",
+    "link": ""
+   },
+   {
+    "role": "Kinross Gold — IT Technician",
+    "req": "49584",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "NEEDS-PASSWORD-CAPTURE 15-char rule (jobs.kinross.com)",
+    "link": "https://jobs.kinross.com/job/IT-Technician/49584-en_US"
+   },
+   {
+    "role": "Ferguson — Information Security Analyst - Network",
+    "req": "1c8b2e2795235d56",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.indeed.com/viewjob?jk=1c8b2e2795235d56"
+   },
+   {
+    "role": "OK Foods (Bachoco USA) — Central Offices - Network Administrator",
+    "req": "f2fa4fee8de0259e",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.indeed.com/viewjob?jk=f2fa4fee8de0259e"
+   },
+   {
+    "role": "Amazon — Network Deployment Technician",
+    "req": "c7615d85cb01d539",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.indeed.com/viewjob?jk=c7615d85cb01d539"
+   },
+   {
+    "role": "Eugene Water & Electric Board (EWEB) — IT Support Specialist",
+    "req": "5e8ad6b3b32df775",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.indeed.com/viewjob?jk=5e8ad6b3b32df775"
+   },
+   {
+    "role": "Empath Health — Web Systems Administrator",
+    "req": "ed879c9e5e999849",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.indeed.com/viewjob?jk=ed879c9e5e999849"
+   },
+   {
+    "role": "IT GOAT — Technical Account Manager",
+    "req": "4507809539",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4507809539/"
+   },
+   {
+    "role": "SilverPillar — Project Engineer",
+    "req": "4507804436",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4507804436/"
+   },
+   {
+    "role": "BlueGrace Logistics — Systems Administrator",
+    "req": "4507518585",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4507518585/"
+   },
+   {
+    "role": "HSM — IT Support Specialist I",
+    "req": "4507371626",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4507371626/"
+   },
+   {
+    "role": "Empire & Co — IT Support Specialist",
+    "req": "4507818885",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4507818885/"
+   },
+   {
+    "role": "Flow Management Devices — IT Systems Administrator",
+    "req": "4492101570",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4492101570/"
+   },
+   {
+    "role": "IT Voice — Tier 2 Technician",
+    "req": "4474670599",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4474670599/"
+   },
+   {
+    "role": "Beth Israel Lahey Health — Network Engineer",
+    "req": "JR109806",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "park-reuse Workday cooldown to 2027-01-01",
     "link": ""
    },
    {
