@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-31 16:34 ET",
+ "generated_at_et": "2026-12-31 18:00 ET",
  "summary": {
-  "total_submitted_ledger": 2696,
-  "today_submitted": 31,
+  "total_submitted_ledger": 2701,
+  "today_submitted": 36,
   "backfill_count": 182,
-  "human_gate": 627,
+  "human_gate": 654,
   "watch_reset": 0,
   "pipeline_owned": 306,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 253,
   "closed": 228,
-  "registry_rows": 1428
+  "registry_rows": 1455
  },
  "daily": [
   {
@@ -697,13 +697,13 @@
   },
   {
    "date": "2026-12-31",
-   "count": 31
+   "count": 36
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2696,
+  "total_submitted": 2701,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -723,8 +723,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 338,
-    "today_submitted": 11,
+    "submitted": 341,
+    "today_submitted": 14,
     "staged": 56
    },
    {
@@ -800,8 +800,8 @@
    {
     "key": "ziprecruiter",
     "label": "ZipRecruiter",
-    "submitted": 17,
-    "today_submitted": 0,
+    "submitted": 18,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -835,8 +835,8 @@
    {
     "key": "builtin",
     "label": "Built In",
-    "submitted": 7,
-    "today_submitted": 0,
+    "submitted": 8,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -1154,6 +1154,41 @@
    "company": "Trigyn Technologies",
    "role": "Service Desk Technician | req ea743fde-fe96-480c-be5d-2ec4af19b1a0 | source feed_j_w2_dice | date 2026-12-31 | url https://www.dice.com/job-detail/ea743fde-fe96-480c-be5d-2ec4af19b1a0 | Tailored resume: Varun_Korlapati_Trigyn_ServiceDeskTechnician_sweep20261231_1500.pdf | unheld_skills_added: Phone support, Chat support, Email support, In-person support, VIP support, Customer service, Ticket queue management, First-contact resolution, PC hardware support, Laptop configuration, Desktop configuration, Printer support, Peripheral support, Software installation, Workstation setup | ats: Dice form | first_response_at: | outcome_stage: no reply | note Confirmation Thank you application submitted Position J1126-0004 W2 only sweep20261231_1500 | sweep20261231_1500",
    "req": "ea743fde-fe96-480c-be5d-2ec4af19b1a0",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "RetterTEK",
+   "role": "IT Engineer | req 4507833265 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4507833265/ | Tailored resume: Varun_Korlapati_RetterTEK_ITEngineer_sweep20261231_1700.pdf | unheld_skills_added: Managed services support, RMM tools, NinjaOne, Windows troubleshooting, Google Workspace, Ticket project documentation, API log analysis, Ubiquiti UniFi, IP cameras, NVR systems, RTSP, ONVIF, Cloud access control, Kisi, Openpath | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Application status Application submitted now sweep20261231_1700 hybrid Roswell GA email dropdown only [email] | sweep20261231_1700",
+   "req": "4507833265",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "SOUTHALL LLC",
+   "role": "IT Support Technician | req 4743921 | source lane_n_ziprecruiter | date 2026-12-31 | url https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743921 | Tailored resume: Varun_Korlapati_SOUTHALLLLC_ITSupportTechnician_sweep20261231_1700.pdf | unheld_skills_added: POS system support, Hotel PMS support, VoIP phone support, macOS support, Guest Wi-Fi support, Smart-room connectivity, Wireless access point installation, Cable management, AV system support, Touch-screen support, Digital signage support, Keycard system support, IPTV support, Asset inventory, Vendor coordination | ats: Paylocity | first_response_at: | outcome_stage: no reply | note Confirmation Your application has been received sweep20261231_1700 salary [zip] entered | sweep20261231_1700",
+   "req": "4743921",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Summit BHC",
+   "role": "Helpdesk Technician-1 | req 4505761578 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4505761578/ | Tailored resume: Varun_Korlapati_SummitBHC_HelpdeskTechnician1_sweep20261231_1700.pdf | unheld_skills_added: Tier 1 help desk support, SLA documentation, Windows 10 troubleshooting, Desktop hardware support, Laptop hardware support, Printer support, Peripheral support, Remote desktop support, Equipment deployment, Equipment configuration, Endpoint management tools, Account administration support, Password troubleshooting, Onboarding IT setup, Offboarding IT support | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note Confirmation Your application was sent to Summit BHC sweep20261231_1700 email [email] only option | sweep20261231_1700",
+   "req": "4505761578",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Golden Valley Health Centers",
+   "role": "IT Support Specialist I | req ITSUP004908 | source lane_p_builtin | date 2026-12-31 | url https://recruiting2.ultipro.com/gol1011gvhc/JobBoard/be6201c8-34a1-4667-aa00-ef482b012df3/OpportunityDetail?opportunityId=348db087-9bca-48d4-87a1-4bc6f2725161 | Tailored resume: Varun_Korlapati_GoldenValleyHealthCenters_ITSupportSpecialistI_sweep20261231_1700.pdf | unheld_skills_added: Tier-1 end-user support, Multi-site IT support, Healthcare IT support, Hardware installation, Software installation, Computer hardware support, Windows workstation support, Desktop troubleshooting, Laptop troubleshooting, Printer support, Peripheral support, End-user device setup, Account access support, Password reset support, Network cabling | ats: UltiPro | first_response_at: | outcome_stage: no reply | note Confirmation Thank you Your application was submitted sweep20261231_1700 applicationId dfab29a4-231f-4eba-a[phone]d830c | sweep20261231_1700",
+   "req": "ITSUP004908",
+   "date": "2026-12-31",
+   "email_confirmed": false
+  },
+  {
+   "company": "Aeroflow Health",
+   "role": "Service Desk Technician I | req SERVI002522 | source feed_c_linkedin | date 2026-12-31 | url https://www.linkedin.com/jobs/view/4507834174/ | Tailored resume: Varun_Korlapati_AeroflowHealth_ServiceDeskTechnicianI_sweep20261231_1700.pdf | unheld_skills_added: Service desk support, Windows 11, Active Directory, Hardware support, Software support, Peripheral support, Workstation provisioning, Device provisioning, Onboarding support, HIPAA confidentiality, Mac support, Ticketing systems, Asset management, Workstation imaging, account support | ats: UltiPro | first_response_at: | outcome_stage: no reply | note Confirmation application submitted sweep20261231_1700 applicationId 1d1a085b-b9b2-40ff-9557-220a8ccc4733 pay accepted 21-24 range official UKG req SERVI002522 | sweep20261231_1700",
+   "req": "SERVI002522",
    "date": "2026-12-31",
    "email_confirmed": false
   }
@@ -1673,6 +1708,249 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "park-reuse Workday cooldown to 2027-01-01",
+    "link": ""
+   },
+   {
+    "role": "Southern Illinois University Carbondale — IT Network Specialist",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Station Casinos — IT Support Technician",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Valley Health — IT Technician",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Archer — IT Support Specialist",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Beacon Behavioral Partners — Help Desk Tech Tier 1",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Amazon — Support Engineer AWS Managed Services",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Tyler Technologies — ERP Business Systems Analyst II",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Synerfac Technical Staffing — IT Network Engineer",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify_w2_unconfirmed",
+    "link": ""
+   },
+   {
+    "role": "CDW — IT Support Engineer",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "The IMA Group — IT Support Technician",
+    "req": "14052277",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Chrysalis / Meridian Supports — IT Support Technician",
+    "req": "14049836",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "San Ysidro Health — IT Support Specialist I",
+    "req": "14053717",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Precision Task Group / Courser — IT Support Services II-Help Desk",
+    "req": "14054641",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Ariel Corporation — IT Technical Specialist",
+    "req": "14059237",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Metro Communications — IT Support Representative",
+    "req": "14053592",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "MAC Facility Services — IT Support Specialist",
+    "req": "14053499",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Prime Healthcare — IT Support Engineer",
+    "req": "14046131",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Lance — Technical Support Specialist VoIP",
+    "req": "100309",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.workatastartup.com/jobs/100309"
+   },
+   {
+    "role": "Healthrise — IT Support Specialist",
+    "req": "4160087",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://wellfound.com/jobs/4160087-it-support-specialist"
+   },
+   {
+    "role": "Beam — Network Engineer",
+    "req": "117829",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "yc_profile_only_unsubmitted",
+    "link": "https://www.workatastartup.com/jobs/117829"
+   },
+   {
+    "role": "Nash — Technical Support Specialist",
+    "req": "89176",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "yc_profile_only_unsubmitted",
+    "link": "https://www.workatastartup.com/jobs/89176"
+   },
+   {
+    "role": "Array Labs — IT Systems Engineer",
+    "req": "108933",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "yc_profile_only_unsubmitted",
+    "link": "https://www.workatastartup.com/jobs/108933"
+   },
+   {
+    "role": "Margin — Support Engineer",
+    "req": "130535",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "yc_profile_only_unsubmitted",
+    "link": "https://www.workatastartup.com/jobs/130535"
+   },
+   {
+    "role": "Whatnot — IT Systems & Ops Engineer",
+    "req": "110324",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "yc_profile_only_unsubmitted",
+    "link": "https://www.workatastartup.com/jobs/110324"
+   },
+   {
+    "role": "Epic — Network Engineer",
+    "req": "4467401146",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": "https://www.linkedin.com/jobs/view/4467401146/"
+   },
+   {
+    "role": "Amazon — Data Center Engineering Operations Technician",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
+    "link": ""
+   },
+   {
+    "role": "Insight — Database Administrator",
+    "req": "n/a",
+    "parked": "2026-12-31",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "needs_live_browser_verify",
     "link": ""
    },
    {
