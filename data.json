@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2027-01-01 13:23 ET",
+ "generated_at_et": "2027-01-01 17:14 ET",
  "summary": {
-  "total_submitted_ledger": 2731,
-  "today_submitted": 20,
+  "total_submitted_ledger": 2740,
+  "today_submitted": 29,
   "backfill_count": 182,
-  "human_gate": 674,
+  "human_gate": 676,
   "watch_reset": 0,
   "pipeline_owned": 309,
   "quota": 6,
@@ -12,7 +12,7 @@
   "hold": 6,
   "resolved": 254,
   "closed": 228,
-  "registry_rows": 1479
+  "registry_rows": 1481
  },
  "daily": [
   {
@@ -701,20 +701,20 @@
   },
   {
    "date": "2027-01-01",
-   "count": 20
+   "count": 29
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2731,
+  "total_submitted": 2740,
   "total_staged_lines": 1346,
   "rows": [
    {
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
-    "submitted": 272,
-    "today_submitted": 7,
+    "submitted": 278,
+    "today_submitted": 13,
     "staged": 88
    },
    {
@@ -727,8 +727,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 351,
-    "today_submitted": 5,
+    "submitted": 353,
+    "today_submitted": 7,
     "staged": 56
    },
    {
@@ -797,8 +797,8 @@
    {
     "key": "indeed",
     "label": "Indeed",
-    "submitted": 67,
-    "today_submitted": 0,
+    "submitted": 68,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -1083,6 +1083,69 @@
    "req": "JR212502",
    "date": "2027-01-01",
    "email_confirmed": false
+  },
+  {
+   "company": "Briviant Inc",
+   "role": "Mac System Administrator, Irvine CA hybrid | req cd81f2c1c8819884 | source lane_m_indeed | date 2027-01-01 | url https://www.indeed.com/viewjob?jk=cd81f2c1c8819884 | Tailored resume: Varun_Korlapati_Briviant_MacSystemAdministrator_sweep20270101_1500.pdf | unheld_skills_added: macOS administration, Mac system administration, Mac MDM administration, Bash scripting, Remote Mac administration, Mac cloud hosting, Apple device management, macOS troubleshooting, Endpoint device enrollment, Software deployment to Macs, Mac user support, System imaging and provisioning, Apple hardware support | ats: Indeed | first_response_at: | outcome_stage: no reply | note confirmation Your application has been submitted! email to [email]; assigned listing expired, applied identical active listing vjk cd81f2c1c8819884",
+   "req": "cd81f2c1c8819884",
+   "date": "2027-01-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Kaiser Permanente",
+   "role": "IT Support & Operations Consultant III, Napa CA | req 1460833 | source feed_c_linkedin | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4506747230/ | Tailored resume: Varun_Korlapati_KaiserPermanente_ITSupportOperationsConsultantIII_sweep20270101_1500.pdf | unheld_skills_added: Data center operations, Physical equipment installation, Equipment decommissioning, Raised-floor support, Hands-and-eyes support, Power distribution monitoring, Data center continuity, BERT testing, Rack and stack support, Asset tracking, Equipment receipt tracking, Install tracking, Decommission tracking, Large-scale computing support, Evening shift operations | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note confirmation Application submitted",
+   "req": "1460833",
+   "date": "2027-01-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Alibaba Cloud",
+   "role": "Office Network Operations and Maintenance Engineer, Sunnyvale CA | req 100037420001 | source feed_a_applynxt | date 2027-01-01 | url https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=100037420001 | Tailored resume: Varun_Korlapati_AlibabaCloud_OfficeNetworkOperationsMaintenanceEngineer_100037420001_sweep20270101_1500.pdf | unheld_skills_added: Office network planning, Network architecture design, System commissioning, Office relocation support, Capacity expansion, Cabling planning, Network policy optimization, VXLAN, Network visualization, Go programming, Disaster-recovery drills, Operations standardization, Routine inspections, Network access admission, Security policy management | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Application submitted successfully; comp 120000; sponsorship now No future Yes sweep20270101_1500",
+   "req": "100037420001",
+   "date": "2027-01-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Verizon",
+   "role": "Technician- Business, Wall Township NJ | req R-1104493 | source feed_a_applynxt | date 2027-01-01 | url https://verizon.wd12.myworkdayjobs.com/ | Tailored resume: Varun_Korlapati_Verizon_TechnicianBusinessGovernment_R1104493_sweep20270101_1500.pdf | unheld_skills_added: Telecom equipment installation, Transmission equipment, Service turn-up coordination, Equipment commissioning, Technical facility support, Customer premises support, Equipment testing, Preventive maintenance, Carrier circuit testing, Loop-test coordination, Circuit ID tracking, Last-known-good tracking, Fault isolation, Circuit troubleshooting, Field documentation | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Candidate Home Applied Jan 1 2027; sponsorship now No future Yes; exact detail URL unindexed, host+req anchor sweep20270101_1500",
+   "req": "R-1104493",
+   "date": "2027-01-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Sappi",
+   "role": "SAP Administrator",
+   "req": "1463121733",
+   "date": "2027-01-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "State of Vermont",
+   "role": "IT Network Administrator I, Montpelier VT | req [zip] | source feed_a_applynxt | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4505793907/ | Tailored resume: Varun_Korlapati_StateOfVermont_ITNetworkAdministratorI_req56409_sweep20270101_1500.pdf | unheld_skills_added: State government network support, Network administration, LAN administration, Switch administration, Router administration, Network monitoring tools, Field network support, In-state site travel, End-user network support, Network device installation, Cabling and connectivity checks, Ticket queue management, Public sector IT support | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Successfully Applied / application sent sweep20270101_1500",
+   "req": "56409",
+   "date": "2027-01-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "State of Vermont",
+   "role": "IT Network Administrator II, Montpelier VT | req [zip] | source feed_a_applynxt | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4506007368/ | Tailored resume: Varun_Korlapati_StateOfVermont_ITNetworkAdministratorII_req56410_sweep20270101_1500.pdf | unheld_skills_added: Senior network administration, Enterprise network administration, Advanced LAN support, Network design support, Routing protocol administration, Network performance analysis, Capacity and reliability support, Change implementation lead, Vendor and carrier coordination, Network security administration, Infrastructure project support, Mentoring junior technicians, Public sector network operations | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Successfully Applied; FLAG profile education shows Kalinga University Bachelor",
+   "req": "56410",
+   "date": "2027-01-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "Costco Wholesale",
+   "role": "DevOps Engineer - Costco Travel, Issaquah WA | req rid10224 | source feed_a_applynxt | date 2027-01-01 | url https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=51&rid=10224 | Tailored resume: Varun_Korlapati_Costco_DevOpsEngineerCostcoTravel_rid10224_sweep20270101_1500.pdf | unheld_skills_added: Jenkins, Travis CI, Puppet, Chef, Azure cloud infrastructure, Microsoft Server OS, PCI compliance, SOX compliance, Release management, Staging environments, Merge conflict resolution, Data refresh, Backup management, Shell scripting, E-commerce support | ats: Taleo | first_response_at: | outcome_stage: no reply | note confirmation Application Complete; tailored cover letter Varun_Korlapati_Costco_DevOpsEngineerCostcoTravel_rid10224_coverletter_sweep20270101_1500.pdf; OPT; salary 110000 sweep20270101_1500",
+   "req": "rid10224",
+   "date": "2027-01-01",
+   "email_confirmed": false
+  },
+  {
+   "company": "The State Group Inc",
+   "role": "IT Specialist, Evansville IN | req bc93bc37-47a1-6341-251a-5867dda1074e | source feed_c_linkedin | date 2027-01-01 | url https://apply.clearcompany.com/stategroup?jobId=bc93bc37-47a1-6341-251a-5867dda1074e | Tailored resume: Varun_Korlapati_TheStateGroup_ITSpecialist_sweep20270101_1500.pdf | unheld_skills_added: Service desk tickets, Incident intake, Phone support, E-mail support, On-site end-user support, PC inventory, Laptop inventory, Mobile device inventory, Printer inventory, Device provisioning, Device refurbishing, Data wiping, Patching support, Vulnerability mitigation, ITIL familiarity | ats: ClearCompany | first_response_at: | outcome_stage: no reply | note confirmation Thanks for applying",
+   "req": "bc93bc37-47a1-6341-251a-5867dda1074e",
+   "date": "2027-01-01",
+   "email_confirmed": false
   }
  ],
  "linkedin": {
@@ -1270,15 +1333,6 @@
     "link": ""
    },
    {
-    "role": "Perry Homes — IT Support Specialist II, New Braunfels TX",
-    "req": "4500840508",
-    "parked": "2027-01-01",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "linkedin_work_email_not_on_account",
-    "link": ""
-   },
-   {
     "role": "Colorado Rockies Baseball Club — Network Engineer, Denver CO",
     "req": "NETWO001300",
     "parked": "2027-01-01",
@@ -1448,6 +1502,33 @@
     "deadline_passed": false,
     "blocker": "already_staged_reconcile",
     "link": ""
+   },
+   {
+    "role": "Fujitec America — IT Help Desk Associate, Mason OH",
+    "req": "4501041034",
+    "parked": "2027-01-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "linkedin_work_email_not_on_account",
+    "link": "https://www.linkedin.com/jobs/view/4501041034/"
+   },
+   {
+    "role": "CGI — L1 Network Security Engineer, Phoenix AZ",
+    "req": "J1226-1677",
+    "parked": "2027-01-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login",
+    "link": "https://cgi.njoyn.com/corp/xweb/xweb.asp?page=jobdetails&clid=21001&jobid=j1226-1677"
+   },
+   {
+    "role": "Nebius — Senior Field Structured Cabling Technician",
+    "req": "5081932101",
+    "parked": "2027-01-01",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "cloudflare_verify_human_1_attempt_form_complete",
+    "link": "https://careers.nebius.com/job?gh_jid=5081932101"
    },
    {
     "role": "Community Options, Inc. — Help Desk Analyst",
