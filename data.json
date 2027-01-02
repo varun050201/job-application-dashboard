@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2027-01-02 13:21 ET",
+ "generated_at_et": "2027-01-02 13:39 ET",
  "summary": {
   "total_submitted_ledger": 2780,
   "today_submitted": 23,
@@ -19144,7 +19144,7 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T18:21:42.070704+00:00",
+  "generated_at": "2027-01-02T18:39:22.985447+00:00",
   "jobs_total": 16554,
   "by_status": {
    "ANALYSED": 31,
@@ -23961,7 +23961,7 @@
    "SYSTEM_RETRY:open": 965
   },
   "gate_events": {
-   "portal_gate:parked": 76
+   "portal_gate:parked": 80
   },
   "host_registry": {
    "green": 117
