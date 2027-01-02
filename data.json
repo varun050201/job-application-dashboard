@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2027-01-02 10:33 ET",
+ "generated_at_et": "2027-01-02 10:41 ET",
  "summary": {
   "total_submitted_ledger": 2761,
   "today_submitted": 4,
@@ -25779,7 +25779,7 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T15:33:44.786623+00:00",
+  "generated_at": "2027-01-02T15:41:54.189692+00:00",
   "jobs_total": 16552,
   "by_status": {
    "ANALYSED": 48,
@@ -25848,7 +25848,58 @@
    }
   },
   "windows_note": "event timestamps; pre-DB ledger-import rows carry import time, so historical windows are inexact until DB-native history accrues",
-  "source_runs": {},
+  "source_runs": {
+   "ApplyNxt": {
+    "scanned": 133,
+    "pulled": 14,
+    "exact": true
+   },
+   "BuiltIn/Wellfound/YC": {
+    "scanned": 109,
+    "pulled": 16,
+    "exact": true
+   },
+   "Dice": {
+    "scanned": 53,
+    "pulled": 8,
+    "exact": true
+   },
+   "GovernmentJobs": {
+    "scanned": 0,
+    "pulled": 0,
+    "exact": true
+   },
+   "Indeed": {
+    "scanned": 23,
+    "pulled": 4,
+    "exact": true
+   },
+   "LinkedIn": {
+    "scanned": 20,
+    "pulled": 14,
+    "exact": true
+   },
+   "Monster+CareerBuilder": {
+    "scanned": 10,
+    "pulled": 6,
+    "exact": true
+   },
+   "Staffing": {
+    "scanned": 90,
+    "pulled": 11,
+    "exact": true
+   },
+   "ZipRecruiter": {
+    "scanned": 77,
+    "pulled": 2,
+    "exact": true
+   },
+   "freehire": {
+    "scanned": 8,
+    "pulled": 8,
+    "exact": true
+   }
+  },
   "per_source": {
    "": {
     "KILLED": 13280,
@@ -26003,8 +26054,13 @@
    "not_network_role": 31,
    "offshore_staffing": 2
   },
-  "parks": {},
-  "gate_events": {},
+  "parks": {
+   "HUMAN_GATE:open": 13,
+   "SYSTEM_RETRY:open": 965
+  },
+  "gate_events": {
+   "portal_gate:parked": 13
+  },
   "email_index": {
    "rows": 522,
    "max_at": "2026-12-04T23:58:15+00:00"
@@ -26015,9 +26071,6 @@
   },
   "exact": false,
   "mismatches_red": [
-   "source_runs_empty: scanned/pulled per source not yet recorded in pipeline.db",
-   "parks_empty: human-gate/auto-retry split not yet recorded in pipeline.db",
-   "gate_events_empty: no card/gate telemetry yet",
    "jobs_missing_source:16396/16552 ledger-import rows have no source attribution"
   ]
  }
