@@ -849,8 +849,45 @@ def main():
         dict(_fw["last_7_days"], label="Last 7 days"),
         dict(_fw["last_30_days"], label="Last 30 days"),
         dict(_fw["this_month"], label="This month"),
-        dict(_fw["all_time"], label="All time (DB-native)"),
+        dict(_fw["all_time"], label="All time (all recorded jobs)"),
     ]
+    # 2027-01-02 queue fix: Needs-you badge/list = live open
+    # HUMAN_GATE parks from pipeline.db ONLY (was 679 = whole park
+    # registry history; live was 18, SYSTEM_RETRY 965 pipeline-owned).
+    # Registry rows stay available, clearly separated as historical,
+    # so summary.human_gate == len(queue.human_gate) exactly 1:1.
+    _q = _db["queue"]
+    data["queue"]["historical_human_gate"] = data["queue"]["human_gate"]
+    data["queue"]["human_gate"] = [{
+        "role": sanitize_today(
+            (f"{r['company']} — {r['title']}" if r["company"]
+             else f"New-host approval — req {r['req']}"))[:110],
+        "req": r["req"][:60],
+        "parked": parse_date(r["parked_at"]) or "",
+        "deadline": "", "deadline_passed": False,
+        "blocker": sanitize(
+            f"{r['blocker_code']}: waiting on you"
+            if r["blocker_code"] else "waiting on you")[:170],
+        "link": r["link"],
+    } for r in _q["needs_you"]]
+    data["summary"]["historical_human_gate_registry"] = \
+        data["summary"]["human_gate"]
+    data["summary"]["human_gate"] = len(data["queue"]["human_gate"])
+    data["summary"]["needs_you"] = data["summary"]["human_gate"]
+    data["summary"]["system_retry_open"] = _q["system_retry_open"]
+    data["queue_counts"] = {
+        "needs_you": _q["needs_you_count"],
+        "human_gate_open": _q["human_gate_open"],
+        "system_retry_open": _q["system_retry_open"],
+        "system_retry_by_code": _q["system_retry_by_code"],
+        "historical_registry": {
+            k: len(v) for k, v in data["queue"].items()
+            if k != "human_gate"},
+        "basis": _q["basis"] + "; historical_registry = park-registry "
+                 "file rows (history), never in the needs-you badge",
+    }
+    assert data["summary"]["human_gate"] == \
+        len(data["queue"]["human_gate"]) == _q["needs_you_count"]
     data["sources_today"] = _db["sources_today"]
     data["sources_last_7_days"] = _db["sources_last_7_days"]
     for _k in ("companies_today", "companies_last_7_days"):
