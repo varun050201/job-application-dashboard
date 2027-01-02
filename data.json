@@ -1,17 +1,17 @@
 {
- "generated_at_et": "2027-01-02 12:30 ET",
+ "generated_at_et": "2027-01-02 12:32 ET",
  "summary": {
-  "total_submitted_ledger": 2771,
-  "today_submitted": 14,
+  "total_submitted_ledger": 2772,
+  "today_submitted": 15,
   "backfill_count": 182,
-  "human_gate": 680,
+  "human_gate": 679,
   "watch_reset": 0,
   "pipeline_owned": 309,
   "quota": 6,
   "portal_limit": 1,
   "hold": 6,
   "resolved": 255,
-  "closed": 229,
+  "closed": 230,
   "registry_rows": 1487
  },
  "daily": [
@@ -705,7 +705,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 14
+   "count": 15
   }
  ],
  "funnel_today": {
@@ -718,7 +718,7 @@
   "verified": 31,
   "shortlisted": 31,
   "ready": 29,
-  "applied": 14,
+  "applied": 15,
   "scanned_recorded": 523,
   "cumulative": false,
   "recorded_only": true,
@@ -834,6 +834,22 @@
    "ready": 3,
    "applied": 1,
    "scanned": 23,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
+   "label": "sweep20270102_0900",
+   "key": "sweep20270102_0900",
+   "pulled": 0,
+   "analysed": 0,
+   "parked": 0,
+   "killed": 0,
+   "shortlisted": 0,
+   "ready": 0,
+   "applied": 1,
+   "scanned": 0,
    "cumulative": false,
    "recorded_only": true,
    "exact": true,
@@ -1162,6 +1178,22 @@
    "basis": "pipeline.db"
   },
   {
+   "label": "sweep20270102_0900",
+   "key": "sweep20270102_0900",
+   "pulled": 0,
+   "analysed": 0,
+   "parked": 0,
+   "killed": 0,
+   "shortlisted": 0,
+   "ready": 0,
+   "applied": 1,
+   "scanned": 0,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
    "label": "himalayas",
    "key": "himalayas",
    "pulled": 61,
@@ -1457,6 +1489,22 @@
    "pulled": 1,
    "analysed": 1,
    "parked": 0,
+   "killed": 0,
+   "shortlisted": 1,
+   "ready": 1,
+   "applied": 1,
+   "scanned": 0,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
+   "company": "MetLife",
+   "key": "MetLife",
+   "pulled": 1,
+   "analysed": 1,
+   "parked": 1,
    "killed": 0,
    "shortlisted": 1,
    "ready": 1,
@@ -2532,22 +2580,6 @@
    "killed": 1,
    "shortlisted": 0,
    "ready": 0,
-   "applied": 0,
-   "scanned": 0,
-   "cumulative": false,
-   "recorded_only": true,
-   "exact": true,
-   "basis": "pipeline.db"
-  },
-  {
-   "company": "MetLife",
-   "key": "MetLife",
-   "pulled": 1,
-   "analysed": 1,
-   "parked": 1,
-   "killed": 0,
-   "shortlisted": 1,
-   "ready": 1,
    "applied": 0,
    "scanned": 0,
    "cumulative": false,
@@ -3214,6 +3246,22 @@
    "basis": "pipeline.db"
   },
   {
+   "company": "MetLife",
+   "key": "MetLife",
+   "pulled": 1,
+   "analysed": 1,
+   "parked": 1,
+   "killed": 0,
+   "shortlisted": 1,
+   "ready": 1,
+   "applied": 1,
+   "scanned": 0,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
    "company": "Montage International",
    "key": "Montage International",
    "pulled": 1,
@@ -4286,22 +4334,6 @@
    "basis": "pipeline.db"
   },
   {
-   "company": "MetLife",
-   "key": "MetLife",
-   "pulled": 1,
-   "analysed": 1,
-   "parked": 1,
-   "killed": 0,
-   "shortlisted": 1,
-   "ready": 1,
-   "applied": 0,
-   "scanned": 0,
-   "cumulative": false,
-   "recorded_only": true,
-   "exact": true,
-   "basis": "pipeline.db"
-  },
-  {
    "company": "Metrea",
    "key": "Metrea",
    "pulled": 1,
@@ -4873,7 +4905,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 14,
+   "applied": 15,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4892,7 +4924,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 14,
+   "applied": 15,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4911,7 +4943,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 14,
+   "applied": 15,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4930,7 +4962,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 14,
+   "applied": 15,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4949,7 +4981,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 14,
+   "applied": 15,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4968,7 +5000,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 14,
+   "applied": 15,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4981,7 +5013,7 @@
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2771,
+  "total_submitted": 2772,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -5218,8 +5250,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 464,
-    "today_submitted": 2,
+    "submitted": 465,
+    "today_submitted": 3,
     "staged": 19
    },
    {
@@ -5327,6 +5359,13 @@
    "company": "Thomas J. Henry Law",
    "role": "System's Administrator | req 4501579523 | job_id 0fcb42a7161b250267b853a8 | source LinkedIn | date 2027-01-02 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=22448a9d-d557-43fb-8c16-728884fb275b&ccId=19000101_000001&jobId=639873&source=CC2&lang=en_US | Tailored resume: Varun_Korlapati_ThomasJHenryLaw_SystemSAdministrator.pdf | unheld_skills_added: SAN, CRM, dashboards, Excel, reporting, Salesforce, troubleshooting | ats: ADP | first_response_at: | outcome_stage: no reply | note Submitted via browser apply 2027-01-02; email confirmation ADP Your application for System's Administrator 12:29 ET | jan2-clear12",
    "req": "4501579523",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "MetLife",
+   "role": "Network Engineer | req [zip] | source sweep20270102_0900 | date 2027-01-02 | url https://www.metlifecareers.com/en_US/ml/JobDetail/Network-Engineer-Cisco-Arista/21444 | Tailored resume: Varun_Korlapati_Metlife_NetworkEngineer.pdf | unheld_skills_added: none | ats: metlifecareers | first_response_at: | outcome_stage: no reply | note Browser confirmation Application Submitted 12:29 ET Jan2, no confirmation number, email pending | sweep0900",
+   "req": "21444",
    "date": "2027-01-02",
    "email_confirmed": false
   }
@@ -6755,15 +6794,6 @@
     "deadline": "",
     "deadline_passed": false,
     "blocker": "bot_wall_blocked \\",
-    "link": ""
-   },
-   {
-    "role": "MetLife — Network Engineer",
-    "req": "21444",
-    "parked": "2026-12-25",
-    "deadline": "",
-    "deadline_passed": false,
-    "blocker": "no_saved_login \\",
     "link": ""
    },
    {
@@ -16815,6 +16845,15 @@
     "link": "https://nrpgroup.wd1.myworkdayjobs.com/en-US/NRP/details/IT-Support-Specialist_R4261"
    },
    {
+    "role": "MetLife — Network Engineer",
+    "req": "21444",
+    "parked": "2026-12-25",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "no_saved_login \\",
+    "link": ""
+   },
+   {
     "role": "VBeyond Corporation — Network Engineer (Meraki L2)",
     "req": "4505961368",
     "parked": "2026-12-23",
@@ -18829,19 +18868,19 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T17:30:36.426624+00:00",
-  "jobs_total": 16552,
+  "generated_at": "2027-01-02T17:32:46.245736+00:00",
+  "jobs_total": 16553,
   "by_status": {
    "ANALYSED": 31,
    "GATE_KILLED": 94,
-   "KILLED": 13281,
+   "KILLED": 13282,
    "PARKED": 965,
-   "READY_TO_APPLY": 14,
-   "SUBMITTED": 2165,
+   "READY_TO_APPLY": 13,
+   "SUBMITTED": 2166,
    "TAILOR_FAILED": 2
   },
   "shortlisted": 0,
-  "ready_to_apply": 14,
+  "ready_to_apply": 13,
   "events_distinct_jobs": {
    "ANALYSED": 48,
    "GATE_KILLED": 94,
@@ -18849,7 +18888,7 @@
    "PARKED": 1416,
    "READY_TO_APPLY": 29,
    "SHORTLISTED": 31,
-   "SUBMITTED": 2520,
+   "SUBMITTED": 2521,
    "TAILOR_FAILED": 19
   },
   "windows": {
@@ -18858,7 +18897,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 31,
     "READY_TO_APPLY": 29,
-    "SUBMITTED": 14,
+    "SUBMITTED": 15,
     "PARKED": 48,
     "TAILOR_FAILED": 19,
     "GATE_KILLED": 94,
@@ -18869,7 +18908,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 31,
     "READY_TO_APPLY": 29,
-    "SUBMITTED": 14,
+    "SUBMITTED": 15,
     "PARKED": 48,
     "TAILOR_FAILED": 19,
     "GATE_KILLED": 94,
@@ -18880,7 +18919,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 31,
     "READY_TO_APPLY": 29,
-    "SUBMITTED": 14,
+    "SUBMITTED": 15,
     "PARKED": 48,
     "TAILOR_FAILED": 19,
     "GATE_KILLED": 94,
@@ -18891,7 +18930,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 31,
     "READY_TO_APPLY": 29,
-    "SUBMITTED": 14,
+    "SUBMITTED": 15,
     "PARKED": 48,
     "TAILOR_FAILED": 19,
     "GATE_KILLED": 94,
@@ -18961,7 +19000,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 14,
+   "applied": 15,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -18980,7 +19019,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 14,
+    "applied": 15,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -18998,7 +19037,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 14,
+    "applied": 15,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19016,7 +19055,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 14,
+    "applied": 15,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19034,7 +19073,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 14,
+    "applied": 15,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19052,7 +19091,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 14,
+    "applied": 15,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19070,7 +19109,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 14,
+    "applied": 15,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19187,6 +19226,22 @@
     "ready": 3,
     "applied": 1,
     "scanned": 23,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
+    "label": "sweep20270102_0900",
+    "key": "sweep20270102_0900",
+    "pulled": 0,
+    "analysed": 0,
+    "parked": 0,
+    "killed": 0,
+    "shortlisted": 0,
+    "ready": 0,
+    "applied": 1,
+    "scanned": 0,
     "cumulative": false,
     "recorded_only": true,
     "exact": true,
@@ -19515,6 +19570,22 @@
     "basis": "pipeline.db"
    },
    {
+    "label": "sweep20270102_0900",
+    "key": "sweep20270102_0900",
+    "pulled": 0,
+    "analysed": 0,
+    "parked": 0,
+    "killed": 0,
+    "shortlisted": 0,
+    "ready": 0,
+    "applied": 1,
+    "scanned": 0,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
     "label": "himalayas",
     "key": "himalayas",
     "pulled": 61,
@@ -19810,6 +19881,22 @@
     "pulled": 1,
     "analysed": 1,
     "parked": 0,
+    "killed": 0,
+    "shortlisted": 1,
+    "ready": 1,
+    "applied": 1,
+    "scanned": 0,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
+    "company": "MetLife",
+    "key": "MetLife",
+    "pulled": 1,
+    "analysed": 1,
+    "parked": 1,
     "killed": 0,
     "shortlisted": 1,
     "ready": 1,
@@ -20885,22 +20972,6 @@
     "killed": 1,
     "shortlisted": 0,
     "ready": 0,
-    "applied": 0,
-    "scanned": 0,
-    "cumulative": false,
-    "recorded_only": true,
-    "exact": true,
-    "basis": "pipeline.db"
-   },
-   {
-    "company": "MetLife",
-    "key": "MetLife",
-    "pulled": 1,
-    "analysed": 1,
-    "parked": 1,
-    "killed": 0,
-    "shortlisted": 1,
-    "ready": 1,
     "applied": 0,
     "scanned": 0,
     "cumulative": false,
@@ -21567,6 +21638,22 @@
     "basis": "pipeline.db"
    },
    {
+    "company": "MetLife",
+    "key": "MetLife",
+    "pulled": 1,
+    "analysed": 1,
+    "parked": 1,
+    "killed": 0,
+    "shortlisted": 1,
+    "ready": 1,
+    "applied": 1,
+    "scanned": 0,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
     "company": "Montage International",
     "key": "Montage International",
     "pulled": 1,
@@ -22639,22 +22726,6 @@
     "basis": "pipeline.db"
    },
    {
-    "company": "MetLife",
-    "key": "MetLife",
-    "pulled": 1,
-    "analysed": 1,
-    "parked": 1,
-    "killed": 0,
-    "shortlisted": 1,
-    "ready": 1,
-    "applied": 0,
-    "scanned": 0,
-    "cumulative": false,
-    "recorded_only": true,
-    "exact": true,
-    "basis": "pipeline.db"
-   },
-   {
     "company": "Metrea",
     "key": "Metrea",
     "pulled": 1,
@@ -23238,8 +23309,8 @@
    "BuiltIn": {
     "ANALYSED": 2,
     "GATE_KILLED": 1,
-    "KILLED": 1,
-    "READY_TO_APPLY": 2,
+    "KILLED": 2,
+    "READY_TO_APPLY": 1,
     "event_ANALYSED": 4,
     "event_GATE_KILLED": 1,
     "event_READY_TO_APPLY": 3,
@@ -23366,6 +23437,10 @@
     "GATE_KILLED": 1,
     "event_GATE_KILLED": 1
    },
+   "sweep20270102_0900": {
+    "SUBMITTED": 1,
+    "event_SUBMITTED": 1
+   },
    "w2staffing": {
     "GATE_KILLED": 1,
     "event_GATE_KILLED": 1
@@ -23424,7 +23499,7 @@
   },
   "jd_path_coverage": {
    "with_jd_path": 14,
-   "jobs_total": 16552
+   "jobs_total": 16553
   },
   "tailoring": {
    "jd_skill_match": "maximize",
@@ -23434,7 +23509,7 @@
   },
   "exact": false,
   "mismatches_red": [
-   "jobs_missing_source:16396/16552 ledger-import rows have no source attribution"
+   "jobs_missing_source:16396/16553 ledger-import rows have no source attribution"
   ]
  }
 }
