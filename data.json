@@ -25779,7 +25779,7 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T15:33:11.550865+00:00",
+  "generated_at": "2027-01-02T15:33:44.786623+00:00",
   "jobs_total": 16552,
   "by_status": {
    "ANALYSED": 48,
