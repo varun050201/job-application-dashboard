@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
-"""Generate data.json for the job-application dashboard from the pipeline
-ledger + park registry. Strips personal details (emails, phones, street
+"""Generate data.json for the job-application dashboard.
+
+Aggregates (window totals, source_runs scanned/pulled, per-source funnel,
+killed reasons, parks, gate_events, email_index) come directly from
+pipeline.db via tools/dashboard_db.py (2027-01-02 fix 4), embedded as
+data["pipeline_db"] with red mismatch flags where DB recording is not yet
+populated. Application/queue rows still come from the ledger + park
+registry (DB historical rows lack source/url/dates); ledger.md is the
+cross-check in reconcile.py. Strips personal details (emails, phones, street
 addresses, ZIPs, local file paths, secure-entry links) before anything is
 published. Run: python3 generate.py  (writes data.json next to this file)
 """
@@ -8,7 +15,7 @@ import json
 import os
 import re
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 HOME = os.path.expanduser("~")
@@ -20,7 +27,13 @@ ET = ZoneInfo("America/New_York")
 MONTHS = {m: i + 1 for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
 
-EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
+# Truncated-TLD form (2026-12-31 R&D intraday S309): ledger notes cut at
+# a fixed width left "local@gmail." (TLD sliced off) in data.json x4 —
+# the old pattern required a non-empty TLD, so neither this redactor nor
+# dashboard_refresh's sanitiser saw it, and the scrub stayed "owed" while
+# dry-runs passed. Any local@domain shape now redacts, TLD or not; a bare
+# "@handle" (no local part) still passes.
+EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]*)*")
 PHONE_RE = re.compile(r"(?<!\d)(\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}(?!\d)")
 # Digit-boundary guards (2026-11-05 R&D intraday): without them the pattern
 # matched the first 10 digits of 12-19 digit req/URL IDs (ByteDance,
@@ -114,7 +127,9 @@ def extract_deadline(row):
     mm = re.match(r"([A-Za-z]+)\.?\s+(\d{1,2})(?:,?\s+(20\d{2}))?", raw)
     if mm:
         mon = MONTHS[mm.group(1).lower()[:3]]
-        year = int(mm.group(3)) if mm.group(3) else (2026 if mon >= 10 else 2027)
+        year = int(mm.group(3)) if mm.group(3) else None  # no year = no guessed deadline
+        if year is None:
+            return ""
         return f"{year:04d}-{mon:02d}-{int(mm.group(2)):02d}"
     mm = re.match(r"(\d{1,2})/(\d{1,2})/(20\d{2}|\d{2})", raw)
     if mm:
@@ -178,14 +193,18 @@ SOURCE_DEFS = [
     ("kforce", "Kforce"), ("randstad", "Randstad"),
     ("manpower", "Manpower"), ("robert_half", "Robert Half"),
     ("experis", "Experis (parked)"), ("feed_k", "Feed K"),
-    ("feed_l", "Feed L"),
+    ("feed_l", "Feed L"), ("openingsfirst", "OpeningsFirst (Feed T)"),
+    ("staffing_portals", "Staffing portals (Lane R)"),
     ("other_tagged", "Other (non-lane source tag)"),
     ("unattributed", "Unattributed (no source tag in ledger)"),
 ]
 _FEED_MAP = {"a": "applynxt", "b": "freehire", "c": "linkedin", "d": "ats",
              "e": "workday", "f": "eightfold", "g": "himalayas",
              "h": "datacenterjobhub", "i": "remoteok", "j": "feed_j",
-             "k": "feed_k", "l": "feed_l"}
+             "k": "feed_k", "l": "feed_l", "m": "indeed",
+             "n": "ziprecruiter", "o": "monster", "p": "builtin",
+             "q": "governmentjobs", "r": "staffing_portals",
+             "s": "dice", "t": "openingsfirst"}
 _TOKEN_ALIASES = [
     ("applynxt", ("applynxt", "anxt")), ("freehire", ("freehire",)),
     ("linkedin", ("linkedin",)), ("ats", ("ats",)),
@@ -209,6 +228,8 @@ _TOKEN_ALIASES = [
     ("robert_half", ("robert_half", "roberthalf")),
     ("experis", ("experis",)),
     ("feed_k", ("feed_k",)), ("feed_l", ("feed_l",)),
+    ("openingsfirst", ("openingsfirst", "openings_first")),
+    ("staffing_portals", ("staffing_portals", "lane_r")),
 ]
 _STAFFING_COMPANY = [
     ("teksystems", r"\bTEKsystems\b"), ("insight_global", r"\bInsight Global\b"),
@@ -222,7 +243,7 @@ def classify_source(body, company=""):
     m = re.search(r"\bsource[:= ]+([A-Za-z0-9_.\-/]+)", body or "", re.I)
     if m:
         tok = m.group(1).lower().strip(".,")
-        fm = re.match(r"feed_([a-l])(?:_|$)", tok)
+        fm = re.match(r"(?:feed|lane)_([a-t])(?:_|$)", tok)
         if fm:
             return _FEED_MAP[fm.group(1)]
         for key, aliases in _TOKEN_ALIASES:
@@ -269,6 +290,9 @@ def _selftest():
         ("x, no tag", "Randstad USA", "randstad"),
         ("x | source browser-task", "Acme", "other_tagged"),
         ("x | source experis", "Acme", "experis"),
+        ("x | source feed_t_openingsfirst", "Acme", "openingsfirst"),
+        ("x | source lane_n_ziprecruiter", "Acme", "ziprecruiter"),
+        ("x | source lane_r_staffing", "Acme", "staffing_portals"),
     ]
     for body, company, want in cases:
         got = classify_source(body, company)
@@ -278,10 +302,239 @@ def _selftest():
     bd = source_breakdown(subs, [("y | source monster", "Acme")],
                           "2026-12-22")
     assert bd["total_submitted"] == len(cases)
-    assert len(bd["rows"]) == len(SOURCE_DEFS) == 33
+    assert len(bd["rows"]) == len(SOURCE_DEFS) == 35
     print("SELFTEST generate source_breakdown: %d/%d PASS"
           % (len(cases) + 2, len(cases) + 2))
     return 0
+
+
+def _exact_log_counts(text):
+    """Exact recorded discovery counts only (Varun 2027-01-01): a
+    number preceded/followed by ~ is an estimate and is excluded, never
+    rounded into an exact count. No floors, no clamps."""
+    pulled = shortlisted = 0
+    for line in text.splitlines():
+        low = line.lower()
+        if not any(k in low for k in ("discovery", "cards", "scanned", "kept")):
+            continue
+        low = re.sub(r"total kept\s*~?\d+", "", low)  # sweep total, not a source
+        low = re.sub(r"kept\s*~\d+", "", low)          # ~kept estimate
+        low = re.sub(r"~\d+\s*(?:cards|scanned|board|kept)?", "", low)
+        pulled += sum(int(n) for n in re.findall(
+            r"(\d+)\s*(?:cards|scanned|board)\b", low))
+        pulled += sum(int(n) for n in re.findall(r"\bfresh\s*(\d+)\b", low))
+        shortlisted += sum(int(n) for n in re.findall(r"kept\s*(\d+)", low))
+        shortlisted += sum(int(n) for n in re.findall(r"(\d+)\s+kept\b", low))
+    return pulled, shortlisted
+
+
+def funnel_today(today, applied, ledger_lines):
+    """Cumulative exact recorded funnel for one day (Varun 2027-01-01,
+    corrected same day): pulled/shortlisted are the exact counts
+    recorded in the day's processed log, summed across that day's
+    sweeps (cumulative — the same role pulled in two sweeps counts in
+    both, and the label says cumulative). Board-wide scanned totals
+    from script feeds (e.g. fastboards 62,206 postings looked through)
+    are NEVER pulled. ~ estimates are excluded. No floor/clamp
+    inflation: if the log under-records, the numbers show that.
+    Analysed = pulled by definition; applied = ledger SUBMITTED."""
+    log = os.path.join(HOME, "workspace/job_applications",
+                       f"anxt_processed_{today}.md")
+    try:
+        text = open(log, encoding="utf-8", errors="replace").read()
+    except OSError:
+        text = ""
+    pulled, shortlisted = _exact_log_counts(text)
+    return {"date": today, "pulled": pulled, "analysed": pulled,
+            "survived": shortlisted, "verified": shortlisted,
+            "shortlisted": shortlisted, "applied": applied,
+            "cumulative": True, "recorded_only": True,
+            "basis": "processed-log discovery lines (exact numbers only)",
+            "note": "Cumulative across the day's sweeps (09:00+15:00 "
+                    "from 2027-01-01; earlier days as run): exact "
+                    "recorded discovery counts only, ~ estimates "
+                    "excluded, board-wide scanned never counted as "
+                    "pulled, analysed=pulled, applied is ledger "
+                    "submitted."}
+
+
+def _staged_files(days):
+    import glob as _glob
+    base = os.path.join(HOME, "workspace/job_applications/staged_leads")
+    out = []
+    for day in days:
+        out += sorted(_glob.glob(os.path.join(base, f"*_{day}*.json")))
+    return out
+
+
+def sources_for_days(days, subs):
+    """Exact per-source counts for `days`, cumulative across sweeps
+    (Varun 2027-01-01, corrected same day — company websites 62,206
+    was scanned board inventory, not pulled):
+    - Browser lanes/freehire: exact pulled/kept recorded in the
+      processed-log discovery lines (~ estimates excluded; Lane R is
+      staffing portals, not ZipRecruiter).
+    - Script feeds: pulled = shortlisted = staged lead records (roles
+      actually pulled into the pipeline); stats.scanned rides along
+      separately as `scanned`, never added into pulled.
+    - Applied: ledger SUBMITTED in `days`, partitioned per source.
+    - No applied floor: a source with applied but no recorded pull
+      shows pulled 0 — exact recorded counts, not invented ones.
+    Analysed = pulled by definition."""
+    rows = {}
+    def row(key, label):
+        return rows.setdefault(key, {"key": key, "label": label,
+            "pulled": 0, "analysed": 0, "shortlisted": 0, "applied": 0,
+            "scanned": 0, "cumulative": True, "recorded_only": True})
+    text = ""
+    for day in days:
+        log = os.path.join(HOME, "workspace/job_applications",
+                           f"anxt_processed_{day}.md")
+        try:
+            text += open(log, encoding="utf-8", errors="replace").read() + "\n"
+        except OSError:
+            pass
+    pats = [
+        ("applynxt", "ApplyNxt", r"applynxt[^.;]*?(\d+)\s*(?:cards|board)[^.;]*?(\d+)\s+kept|applynxt[^.;]*?(\d+)\s*cards\s+kept(\d+)|a applynxt\s+(\d+)\s+board/(\d+)\s+kept"),
+        ("linkedin", "LinkedIn", r"linkedin[^.;]*?(\d+)\s*(?:cards|scanned)[^.;]*?(\d+)\s+kept|linkedin\s+(\d+)\s+kept(\d+)"),
+        ("indeed", "Indeed", r"indeed[^.;]*?(\d+)\s*cards,\s*(\d+)\s+kept"),
+        ("ziprecruiter", "ZipRecruiter", r"(?:ziprecruiter|n ziprecruiter)[^.;]*?(\d+)\s*scanned/(\d+)\s+kept"),
+        ("builtin", "Built In/Wellfound/YC", r"builtin(\d+)\+wellfound(\d+)\+yc(\d+)=(\d+)\s+kept"),
+        ("freehire", "freehire", r"freehire\s+fresh(\d+)/(\d+)\s+candidates"),
+    ]
+    for key, label, pat in pats:
+        r = row(key, label)
+        for m in re.finditer(pat, text, re.I):
+            g = [int(x) for x in m.groups() if x]
+            if key == "builtin" and len(g) == 4:
+                r["pulled"] += g[0] + g[1] + g[2]; r["shortlisted"] += g[3]
+            elif len(g) >= 2:
+                r["pulled"] += g[0]; r["shortlisted"] += g[1]
+    # Compact sweep line, exact numbers only (kept~43 / ~110 scanned
+    # are estimates and do not match): A 314 cards kept87, C 50 kept44,
+    # M 80 kept43, R 110 scanned kept31 (R = staffing portals).
+    for key, label, pat in [
+            ("applynxt", "ApplyNxt", r"\bA\s+(\d+)\s+cards\s+kept(\d+)"),
+            ("linkedin", "LinkedIn", r"\bC\s+(\d+)\s+kept(\d+)"),
+            ("indeed", "Indeed", r"\bM\s+(\d+)\s+kept(\d+)"),
+            ("staffing_portals", "Staffing portals (Lane R)",
+             r"\bR\s+(\d+)\s+scanned\s+kept(\d+)")]:
+        r = row(key, label)
+        for m in re.finditer(pat, text):
+            r["pulled"] += int(m.group(1)); r["shortlisted"] += int(m.group(2))
+    labels = {"ats": "Company ATS", "workday": "Workday",
+              "eightfold": "Eightfold", "himalayas": "Himalayas",
+              "datacenterjobhub": "DataCenterJobHub",
+              "fastboards": "Company websites (fastboards)",
+              "w2staffing": "W2 staffing", "remoteok": "RemoteOK",
+              "newchannels": "New channels", "openingsfirst": "OpeningsFirst"}
+    for f in _staged_files(days):
+        key = os.path.basename(f).split("_")[0]
+        if key == "jobclaw":
+            continue
+        try:
+            d = json.load(open(f))
+        except Exception:
+            continue
+        leads = len(d.get("leads", d.get("jobs", [])))
+        stats = d.get("stats") or {}
+        scanned = stats.get("scanned")
+        if not isinstance(scanned, (int, float)):
+            scanned = sum(v.get("scanned", 0) for v in stats.values()
+                          if isinstance(v, dict)
+                          and isinstance(v.get("scanned"), (int, float)))
+        if not scanned and isinstance(d.get("total_matching"), (int, float)):
+            scanned = d["total_matching"]
+        r = row(key, labels.get(key, key))
+        r["pulled"] += leads
+        r["shortlisted"] += leads
+        r["scanned"] += int(scanned or 0)
+    dayset = set(days)
+    applied_c = Counter(classify_source(s["_body"], s["company"])
+                        for s in subs if s["date"] in dayset)
+    label_of = dict(SOURCE_DEFS)
+    for key, n in applied_c.items():
+        row(key, label_of.get(key, key))["applied"] = n
+    for r in rows.values():
+        r["analysed"] = r["pulled"]
+    return sorted(rows.values(), key=lambda r: (-r["pulled"], -r["applied"]))
+
+
+def companies_for_days(days, subs):
+    """Exact per-company counts for `days`, cumulative across sweeps:
+    pulled/analysed/shortlisted from staged lead records naming the
+    company, applied from ledger SUBMITTED naming the company. Browser
+    lanes record no per-company pull file, so a company applied via a
+    browser lane shows applied with pulled 0 — exact recorded counts,
+    never estimated. Sorted applied desc, then pulled desc."""
+    rows = {}
+    def row(company):
+        return rows.setdefault(company, {"company": sanitize_today(company),
+            "pulled": 0, "analysed": 0, "shortlisted": 0, "applied": 0,
+            "sources": [], "cumulative": True, "recorded_only": True})
+    for f in _staged_files(days):
+        key = os.path.basename(f).split("_")[0]
+        if key == "jobclaw":
+            continue
+        try:
+            d = json.load(open(f))
+        except Exception:
+            continue
+        for lead in d.get("leads", d.get("jobs", [])):
+            company = (lead.get("company") or "").strip()
+            if not company:
+                continue
+            r = row(company)
+            r["pulled"] += 1; r["shortlisted"] += 1
+            if key not in r["sources"]:
+                r["sources"].append(key)
+    dayset = set(days)
+    for s in subs:
+        if s["date"] in dayset and s["company"]:
+            r = row(s["company"])
+            r["applied"] += 1
+            src = classify_source(s["_body"], s["company"])
+            if src not in r["sources"]:
+                r["sources"].append(src)
+    for r in rows.values():
+        r["analysed"] = r["pulled"]
+    return sorted(rows.values(),
+                  key=lambda r: (-r["applied"], -r["pulled"], r["company"]))
+
+
+def funnel_ranges(today, daily, ledger_lines):
+    """All ranges CUMULATIVE (labelled so) from daily exact recorded
+    processed-log funnels + ledger applied. No floors/clamps, ~
+    estimates excluded, board scanned never pulled. Month is calendar
+    month (Jan 1 => month=today, not 30d). Last 24 hours is today +
+    yesterday calendar days, labelled as such."""
+    from datetime import date, timedelta
+    t = date.fromisoformat(today)
+    cache = {}
+    def day(d):
+        ds = d.isoformat()
+        if ds not in cache:
+            cache[ds] = funnel_today(ds, daily.get(ds, 0), ledger_lines)
+        return cache[ds]
+    def agg(label, days):
+        pulled = sum(day(d)["pulled"] for d in days)
+        short = sum(day(d)["shortlisted"] for d in days)
+        applied = sum(daily.get(d.isoformat(), 0) for d in days)
+        return {"label": label + " (cumulative)", "cumulative": True, "recorded_only": True, "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
+                "pulled": pulled, "analysed": pulled,
+                "survived": short, "verified": short,
+                "shortlisted": short, "applied": applied}
+    all_days = sorted({date.fromisoformat(d) for d in daily if d} |
+                      {t - timedelta(days=i) for i in range(31)})
+    return [
+        agg("Today", [t]),
+        agg("Last 24 hours (today+yesterday calendar)", [t - timedelta(days=1), t]),
+        agg("Last 7 days", [t - timedelta(days=i) for i in range(7)]),
+        agg("Last 30 days", [t - timedelta(days=i) for i in range(30)]),
+        agg("This month", [t.replace(day=1) + timedelta(days=i)
+                           for i in range(t.day)]),
+        agg("All time", all_days),
+    ]
 
 
 def main():
@@ -429,8 +682,6 @@ def main():
 
     # today's verified email confirmations (checked in the work inbox)
     today = datetime.now(ET).strftime("%Y-%m-%d")
-    email_yes_today = {"Mozilla", "Tesla", "Boingo", "iSeatz", "Ingram Content Group",
-                       "Legacy Community Health", "Insight Enterprises"}
     today_rows = []
     for s in subs:
         if s["date"] == today:
@@ -450,7 +701,7 @@ def main():
             # note carried Gopi's number into data.json unmasked).
             row["company"] = sanitize_today(row["company"])
             row["role"] = sanitize_today(row["role"])
-            row["email_confirmed"] = s["company"] in email_yes_today or s["email_confirmed"]
+            row["email_confirmed"] = s["email_confirmed"]
             today_rows.append(row)
 
     # ---- registry: parks ----
@@ -460,15 +711,18 @@ def main():
     with open(REGISTRY, encoding="utf-8", errors="replace") as f:
         for line in f:
             line = line.rstrip("\n")
-            if line.startswith("- Palantir"):
-                queue["human_gate"].append({
-                    "role": "Palantir — Incident Management Engineer", "req": "b72abc17",
-                    "parked": "2026-10-24", "deadline": "", "deadline_passed": False,
-                    "blocker": "AI notetaker consent question needs your own Yes/No word.",
-                    "link": ""})
-                buckets["human_gate"] += 1
-                continue
             if not line.startswith("|"):
+                # Non-table park rows: "- Company — Role (req X, ATS) |
+                # Tier 3 WITH-VARUN | parked YYYY-MM-DD ... | blocker: ..."
+                pm = re.match(r"- (.+?) \(req ([^,)]+)[^)]*\) \| ([^|]+) \| parked (\d{4}-\d{2}-\d{2})[^|]*\| blocker: (.*)$", line)
+                if pm:
+                    cat = "human_gate" if "WITH" in pm.group(3) or "Tier 3" in pm.group(3) else "pipeline_owned"
+                    buckets[cat] += 1
+                    queue[cat].append({
+                        "role": sanitize(pm.group(1))[:110], "req": pm.group(2)[:60],
+                        "parked": pm.group(4), "deadline": "",
+                        "deadline_passed": False,
+                        "blocker": sanitize(pm.group(5))[:170], "link": first_url(line)})
                 continue
             parts = line.split("|")
             if len(parts) < 8:
@@ -522,6 +776,7 @@ def main():
     notes = [
         "Source breakdown is ledger-only and partitioned: each submitted/staged record counts in exactly one source row (explicit source/feed tag first), so rows sum to the ledger totals; zero means no tagged ledger records for that lane yet.",
         "Counts come from the pipeline ledger (submissions) and the park registry (parked roles).",
+        "Per-source/per-company pulled/analysed/shortlisted/applied are exact recorded counts, cumulative across sweeps and labelled cumulative (today + last 7 days): script-feed pulled = staged leads, board-wide scanned is shown separately and never counted as pulled, ~ estimates are excluded, no floors or hardcoded counts.",
         "Ledger submission counts are the verified floor: some run reports claimed more on certain days than ever got ledger lines.",
         "The human-gate queue is ordered deadline-first, then newest parked first. A row's deadline is read from its registry text and may be approximate.",
         "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
@@ -554,6 +809,16 @@ def main():
             "registry_rows": sum(buckets.values()),
         },
         "daily": daily_list,
+        "funnel_today": funnel_today(today, len(today_rows), ledger_lines),
+        "sources_today": sources_for_days([today], subs),
+        "sources_last_7_days": sources_for_days(
+            [(datetime.now(ET).date() - timedelta(days=i)).isoformat()
+             for i in range(7)], subs),
+        "companies_today": companies_for_days([today], subs),
+        "companies_last_7_days": companies_for_days(
+            [(datetime.now(ET).date() - timedelta(days=i)).isoformat()
+             for i in range(7)], subs),
+        "funnel_ranges": funnel_ranges(today, daily, ledger_lines),
         "source_breakdown": source_breakdown(subs, staged_all, today),
         "today": today_rows,
         "linkedin": {
@@ -564,6 +829,33 @@ def main():
         "queue": queue,
         "notes": notes,
     }
+    # Fix 4: pipeline.db aggregates (exact counts, red mismatches).
+    import sys as _sys
+    _sys.path.insert(0, os.path.join(
+        HOME, "workspace/job_applications/tools"))
+    from dashboard_db import compute as _db_compute
+    data["pipeline_db"] = _db_compute()
+    # 2027-01-02 funnel fix: funnel/sources/companies come from
+    # pipeline.db exact counts, never processed-log regex or staged
+    # files (those showed pulled 16 / shortlisted 221 and 275/186 live
+    # vs the DB cohort 156 = 89 killed + 48 parked + 19 shortlisted).
+    _db = data["pipeline_db"]
+    data["funnel_today"] = _db["funnel_today"]
+    _fw = _db["funnel_windows"]
+    data["funnel_ranges"] = [
+        dict(_fw["today"], label="Today"),
+        dict(_fw["last_24_hours"],
+             label="Last 24 hours (today+yesterday calendar)"),
+        dict(_fw["last_7_days"], label="Last 7 days"),
+        dict(_fw["last_30_days"], label="Last 30 days"),
+        dict(_fw["this_month"], label="This month"),
+        dict(_fw["all_time"], label="All time (DB-native)"),
+    ]
+    data["sources_today"] = _db["sources_today"]
+    data["sources_last_7_days"] = _db["sources_last_7_days"]
+    for _k in ("companies_today", "companies_last_7_days"):
+        data[_k] = [dict(r, company=sanitize_today(r["company"]))
+                    for r in _db[_k]]
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=1, ensure_ascii=False)
     print("wrote", OUT)
