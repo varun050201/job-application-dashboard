@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2027-01-02 10:41 ET",
+ "generated_at_et": "2027-01-02 10:53 ET",
  "summary": {
   "total_submitted_ledger": 2761,
   "today_submitted": 4,
@@ -25779,7 +25779,7 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T15:41:54.189692+00:00",
+  "generated_at": "2027-01-02T15:53:44.802854+00:00",
   "jobs_total": 16552,
   "by_status": {
    "ANALYSED": 48,
@@ -26068,6 +26068,12 @@
   "jd_path_coverage": {
    "with_jd_path": 2,
    "jobs_total": 16552
+  },
+  "tailoring": {
+   "jd_skill_match": "maximize",
+   "jd_skill_share_rejection": false,
+   "study_list_required": true,
+   "jobs_with_study_list": 0
   },
   "exact": false,
   "mismatches_red": [
