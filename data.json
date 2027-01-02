@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2027-01-02 10:32 ET",
+ "generated_at_et": "2027-01-02 10:33 ET",
  "summary": {
-  "total_submitted_ledger": 2760,
-  "today_submitted": 3,
+  "total_submitted_ledger": 2761,
+  "today_submitted": 4,
   "backfill_count": 182,
   "human_gate": 680,
   "watch_reset": 0,
@@ -705,7 +705,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 3
+   "count": 4
   }
  ],
  "funnel_today": {
@@ -715,7 +715,7 @@
   "survived": 221,
   "verified": 221,
   "shortlisted": 221,
-  "applied": 3,
+  "applied": 4,
   "cumulative": true,
   "recorded_only": true,
   "basis": "processed-log discovery lines (exact numbers only)",
@@ -811,19 +811,19 @@
    "recorded_only": true
   },
   {
-   "key": "linkedin",
-   "label": "LinkedIn",
+   "key": "other_tagged",
+   "label": "Other (non-lane source tag)",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 1,
+   "applied": 2,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "key": "other_tagged",
-   "label": "Other (non-lane source tag)",
+   "key": "linkedin",
+   "label": "LinkedIn",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -1104,7 +1104,7 @@
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 51,
+   "applied": 52,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -1201,6 +1201,19 @@
  "companies_today": [
   {
    "company": "CloudSEK",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 1,
+   "sources": [
+    "newchannels",
+    "other_tagged"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Hudl",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -1895,18 +1908,6 @@
    "applied": 0,
    "sources": [
     "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Hudl",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "newchannels"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3140,6 +3141,19 @@
    "applied": 1,
    "sources": [
     "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Hudl",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 1,
+   "sources": [
+    "newchannels",
+    "other_tagged"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11046,18 +11060,6 @@
    "recorded_only": true
   },
   {
-   "company": "Hudl",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "newchannels"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "IFF",
    "pulled": 1,
    "analysed": 1,
@@ -11933,7 +11935,7 @@
    "survived": 221,
    "verified": 221,
    "shortlisted": 221,
-   "applied": 3
+   "applied": 4
   },
   {
    "label": "Last 24 hours (today+yesterday calendar) (cumulative)",
@@ -11945,7 +11947,7 @@
    "survived": 709,
    "verified": 709,
    "shortlisted": 709,
-   "applied": 49
+   "applied": 50
   },
   {
    "label": "Last 7 days (cumulative)",
@@ -11957,7 +11959,7 @@
    "survived": 1148,
    "verified": 1148,
    "shortlisted": 1148,
-   "applied": 313
+   "applied": 314
   },
   {
    "label": "Last 30 days (cumulative)",
@@ -11969,7 +11971,7 @@
    "survived": 34661,
    "verified": 34661,
    "shortlisted": 34661,
-   "applied": 1351
+   "applied": 1352
   },
   {
    "label": "This month (cumulative)",
@@ -11981,7 +11983,7 @@
    "survived": 709,
    "verified": 709,
    "shortlisted": 709,
-   "applied": 49
+   "applied": 50
   },
   {
    "label": "All time (cumulative)",
@@ -11993,13 +11995,13 @@
    "survived": 59689,
    "verified": 59689,
    "shortlisted": 59689,
-   "applied": 2760
+   "applied": 2761
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2760,
+  "total_submitted": 2761,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -12236,8 +12238,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 463,
-    "today_submitted": 1,
+    "submitted": 464,
+    "today_submitted": 2,
     "staged": 19
    },
    {
@@ -12268,6 +12270,13 @@
    "company": "Munich Re / ERGO NEXT Insurance",
    "role": "IT Help Desk Specialist | req 8234589003 | source CareerBuilder | date 2027-01-02 | url https://job-boards.greenhouse.io/nextinsurance66/jobs/8234589003 | Tailored resume: Varun_Korlapati_MunichReERGONEXTInsurance_ITHelpDeskSpecialist_8234589003.pdf | unheld_skills_added: macOS support, Google Workspace, Okta, Slack, Zoom, Freshservice, Jamf, Intune, Kandji, CrowdStrike, MDM administration, Endpoint protection, MFA support, Patch management, Hardware provisioning, Onboarding support, Offboarding support, Asset inventory, Conference room AV, Zoom Rooms, Google Meet hardware, Printer support, Laptop provisioning, Mobile device support, SaaS application support, Knowledge base documentation, Account access requests, SaaS provisioning, Identity access management, Endpoint monitoring | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted 2027-01-02 per parent applier report; confirmation evidence as reported by applier. | sweep20270102_0900",
    "req": "8234589003",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Hudl",
+   "role": "Order Management System Administrator | req 8444974 | source jobicy | date 2027-01-02 | url https://job-boards.greenhouse.io/hudl/jobs/8444974 | Tailored resume: Varun_Korlapati_Hudl_OrderManagementSystemAdministrator_8444974.pdf | unheld_skills_added: JD-tailored 40-60% per rules.yaml | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted via browser apply 2027-01-02; recorded by post_submit | sweep20270102_0900",
+   "req": "8444974",
    "date": "2027-01-02",
    "email_confirmed": false
   }
@@ -25770,7 +25779,7 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T15:32:39.774962+00:00",
+  "generated_at": "2027-01-02T15:33:11.550865+00:00",
   "jobs_total": 16552,
   "by_status": {
    "ANALYSED": 48,
