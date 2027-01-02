@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2027-01-02 13:53 ET",
+ "generated_at_et": "2027-01-02 14:13 ET",
  "summary": {
-  "total_submitted_ledger": 2780,
-  "today_submitted": 23,
+  "total_submitted_ledger": 2783,
+  "today_submitted": 26,
   "backfill_count": 182,
-  "human_gate": 18,
+  "human_gate": 19,
   "watch_reset": 0,
   "pipeline_owned": 309,
   "quota": 6,
@@ -14,7 +14,7 @@
   "closed": 230,
   "registry_rows": 1487,
   "historical_human_gate_registry": 679,
-  "needs_you": 18,
+  "needs_you": 19,
   "system_retry_open": 974
  },
  "daily": [
@@ -708,7 +708,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 23
+   "count": 26
   }
  ],
  "funnel_today": {
@@ -723,7 +723,7 @@
   "verified": 37,
   "shortlisted": 37,
   "ready": 35,
-  "applied": 23,
+  "applied": 26,
   "tailor_failed": 20,
   "scanned_recorded": 523,
   "cumulative": false,
@@ -776,6 +776,22 @@
    "ready": 3,
    "applied": 3,
    "scanned": 23,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
+   "label": "Robert Half",
+   "key": "robert_half",
+   "pulled": 4,
+   "analysed": 4,
+   "parked": 4,
+   "killed": 0,
+   "shortlisted": 4,
+   "ready": 4,
+   "applied": 3,
+   "scanned": 0,
    "cumulative": false,
    "recorded_only": true,
    "exact": true,
@@ -950,22 +966,6 @@
    "killed": 3,
    "shortlisted": 1,
    "ready": 0,
-   "applied": 0,
-   "scanned": 0,
-   "cumulative": false,
-   "recorded_only": true,
-   "exact": true,
-   "basis": "pipeline.db"
-  },
-  {
-   "label": "Robert Half",
-   "key": "robert_half",
-   "pulled": 4,
-   "analysed": 4,
-   "parked": 4,
-   "killed": 0,
-   "shortlisted": 4,
-   "ready": 4,
    "applied": 0,
    "scanned": 0,
    "cumulative": false,
@@ -1120,6 +1120,22 @@
    "basis": "pipeline.db"
   },
   {
+   "label": "Robert Half",
+   "key": "robert_half",
+   "pulled": 4,
+   "analysed": 4,
+   "parked": 4,
+   "killed": 0,
+   "shortlisted": 4,
+   "ready": 4,
+   "applied": 3,
+   "scanned": 0,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
    "label": "Wellfound",
    "key": "wellfound",
    "pulled": 10,
@@ -1296,22 +1312,6 @@
    "basis": "pipeline.db"
   },
   {
-   "label": "Robert Half",
-   "key": "robert_half",
-   "pulled": 4,
-   "analysed": 4,
-   "parked": 4,
-   "killed": 0,
-   "shortlisted": 4,
-   "ready": 4,
-   "applied": 0,
-   "scanned": 0,
-   "cumulative": false,
-   "recorded_only": true,
-   "exact": true,
-   "basis": "pipeline.db"
-  },
-  {
    "label": "openingsfirst",
    "key": "openingsfirst",
    "pulled": 2,
@@ -1409,6 +1409,22 @@
   }
  ],
  "companies_today": [
+  {
+   "company": "Robert Half",
+   "key": "Robert Half",
+   "pulled": 4,
+   "analysed": 4,
+   "parked": 4,
+   "killed": 0,
+   "shortlisted": 4,
+   "ready": 4,
+   "applied": 3,
+   "scanned": 0,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
   {
    "company": "Randstad",
    "key": "Randstad",
@@ -1818,22 +1834,6 @@
    "killed": 3,
    "shortlisted": 1,
    "ready": 0,
-   "applied": 0,
-   "scanned": 0,
-   "cumulative": false,
-   "recorded_only": true,
-   "exact": true,
-   "basis": "pipeline.db"
-  },
-  {
-   "company": "Robert Half",
-   "key": "Robert Half",
-   "pulled": 4,
-   "analysed": 4,
-   "parked": 4,
-   "killed": 0,
-   "shortlisted": 4,
-   "ready": 4,
    "applied": 0,
    "scanned": 0,
    "cumulative": false,
@@ -3172,6 +3172,22 @@
  ],
  "companies_last_7_days": [
   {
+   "company": "Robert Half",
+   "key": "Robert Half",
+   "pulled": 4,
+   "analysed": 4,
+   "parked": 4,
+   "killed": 0,
+   "shortlisted": 4,
+   "ready": 4,
+   "applied": 3,
+   "scanned": 0,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
    "company": "Randstad",
    "key": "Randstad",
    "pulled": 3,
@@ -3580,22 +3596,6 @@
    "killed": 3,
    "shortlisted": 1,
    "ready": 0,
-   "applied": 0,
-   "scanned": 0,
-   "cumulative": false,
-   "recorded_only": true,
-   "exact": true,
-   "basis": "pipeline.db"
-  },
-  {
-   "company": "Robert Half",
-   "key": "Robert Half",
-   "pulled": 4,
-   "analysed": 4,
-   "parked": 4,
-   "killed": 0,
-   "shortlisted": 4,
-   "ready": 4,
    "applied": 0,
    "scanned": 0,
    "cumulative": false,
@@ -4945,7 +4945,7 @@
    "verified": 37,
    "shortlisted": 37,
    "ready": 35,
-   "applied": 23,
+   "applied": 26,
    "tailor_failed": 20,
    "scanned_recorded": 523,
    "cumulative": false,
@@ -4967,7 +4967,7 @@
    "verified": 37,
    "shortlisted": 37,
    "ready": 35,
-   "applied": 23,
+   "applied": 26,
    "tailor_failed": 20,
    "scanned_recorded": 523,
    "cumulative": false,
@@ -4989,7 +4989,7 @@
    "verified": 37,
    "shortlisted": 37,
    "ready": 35,
-   "applied": 23,
+   "applied": 26,
    "tailor_failed": 20,
    "scanned_recorded": 523,
    "cumulative": false,
@@ -5011,7 +5011,7 @@
    "verified": 37,
    "shortlisted": 37,
    "ready": 35,
-   "applied": 23,
+   "applied": 26,
    "tailor_failed": 20,
    "scanned_recorded": 523,
    "cumulative": false,
@@ -5033,7 +5033,7 @@
    "verified": 37,
    "shortlisted": 37,
    "ready": 35,
-   "applied": 23,
+   "applied": 26,
    "tailor_failed": 20,
    "scanned_recorded": 523,
    "cumulative": false,
@@ -5047,7 +5047,7 @@
    "date": "2027-01-02",
    "pulled": 16554,
    "analysed": 16554,
-   "parked": 1425,
+   "parked": 1426,
    "killed": 13699,
    "gate_killed": 94,
    "killed_event": 13605,
@@ -5055,7 +5055,7 @@
    "verified": 37,
    "shortlisted": 37,
    "ready": 35,
-   "applied": 2529,
+   "applied": 2532,
    "tailor_failed": 20,
    "scanned_recorded": 523,
    "cumulative": true,
@@ -5069,7 +5069,7 @@
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2780,
+  "total_submitted": 2783,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -5306,8 +5306,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 465,
-    "today_submitted": 3,
+    "submitted": 468,
+    "today_submitted": 6,
     "staged": 19
    },
    {
@@ -5478,6 +5478,27 @@
    "company": "TEKsystems",
    "role": "Network Engineer | req 899ef0a4204d7c495da3482c354ae489 | job_id d0e71673ba87fe7bab1bb1f9 | source Dice | date 2027-01-02 | url https://www.dice.com/job-detail/9dc25fef-cc9f-470d-a22b-4238c66faadd | Tailored resume: Varun_Korlapati_Teksystems_NetworkEngineer.pdf | unheld_skills_added: access points, documentation, network documentation, switching, troubleshooting, 802.1X, access control, Catalyst switches, Cisco Catalyst Center, SAN, wireless networking, change management, deployment, firmware upgrades, license compliance, patching, VLAN, VXLAN, WLAN, Cisco Nexus, data center networking, EVPN, Kubernetes, port security, RF troubleshooting, security policies, VXLAN, WPA2, WPA2 | ats: Dice | first_response_at: | outcome_stage: no reply | note Contract W2 40-45 on-site Marshall MI; browser submitted 2027-01-02 ~13:20 ET per coordinator; Dice email confirmation pending at record time, Gmail checked no TEKsystems confirmation yet | continuous20270102",
    "req": "899ef0a4204d7c495da3482c354ae489",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Robert Half",
+   "role": "Network Engineer | req [zip]-[phone]-usen | source Robert Half | date 2027-01-02 | url https://www.roberthalf.com/us/en/job/fort-lauderdale-fl/network-engineer/01000-9504445255-usen | Tailored resume: Varun_Korlapati_RobertHalf_NetworkEngineer.pdf | unheld_skills_added: Fortinet SD-WAN, IDS, IPS, Palo Alto firewalls, Zero Trust | ats: Robert Half | first_response_at: | outcome_stage: no reply | note Browser confirmation Application has been successfully submitted APPLIED badge Fort Lauderdale FL watchdog 1355 | watchdog1355",
+   "req": "01000-9504445255-usen",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Robert Half",
+   "role": "Network Administrator | req [zip]-[phone]-usen | source Robert Half | date 2027-01-02 | url https://www.roberthalf.com/us/en/job/columbus-oh/networksystems-administrator/03410-0013550926-usen | Tailored resume: Varun_Korlapati_RobertHalf_NetworkSystemsAdministrator.pdf | unheld_skills_added: Active Directory, Hyper-V, Windows Server, server administration | ats: Robert Half | first_response_at: | outcome_stage: no reply | note Browser confirmation Application has been successfully submitted APPLIED badge Columbus OH watchdog 1355 | watchdog1355",
+   "req": "03410-0013550926-usen",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Robert Half",
+   "role": "Network Engineer - pharma client | req [zip]-[phone]-usen | source Robert Half | date 2027-01-02 | url https://www.roberthalf.com/us/en/job/bridgewater-nj/network-engineer/02720-0013520461-usen | Tailored resume: Varun_Korlapati_RobertHalf_NetworkEngineerPharmaClient.pdf | unheld_skills_added: SD-WAN, Aruba, HPE Aruba wireless, Meraki, Palo Alto firewalls | ats: Robert Half | first_response_at: | outcome_stage: no reply | note Browser confirmation Application has been successfully submitted APPLIED badge Bridgewater NJ Temporary Contract 38-44 watchdog 1355 | watchdog1355",
+   "req": "02720-0013520461-usen",
    "date": "2027-01-02",
    "email_confirmed": false
   }
@@ -5728,6 +5749,15 @@
     "deadline_passed": false,
     "blocker": "NEW_HOST_BATCH: waiting on you",
     "link": "https://www.metlifecareers.com/en_US/ml/JobDetail/Network-Engineer-Cisco-Arista/21444"
+   },
+   {
+    "role": "Robert Half — Network Engineer",
+    "req": "01120-9504444618-usen",
+    "parked": "2027-01-02",
+    "deadline": "",
+    "deadline_passed": false,
+    "blocker": "code_step: waiting on you",
+    "link": "https://www.roberthalf.com/us/en/job/jacksonville-fl/network-engineer/01120-9504444618-usen"
    }
   ],
   "pipeline_owned": [
@@ -19144,26 +19174,26 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T18:53:51.569041+00:00",
+  "generated_at": "2027-01-02T19:13:34.717624+00:00",
   "jobs_total": 16554,
   "by_status": {
    "GATE_KILLED": 94,
    "KILLED": 13295,
-   "PARKED": 979,
-   "READY_TO_APPLY": 9,
-   "SUBMITTED": 2174,
+   "PARKED": 980,
+   "READY_TO_APPLY": 5,
+   "SUBMITTED": 2177,
    "TAILOR_FAILED": 3
   },
   "shortlisted": 0,
-  "ready_to_apply": 9,
+  "ready_to_apply": 5,
   "events_distinct_jobs": {
    "ANALYSED": 48,
    "GATE_KILLED": 94,
    "KILLED": 13605,
-   "PARKED": 1425,
+   "PARKED": 1426,
    "READY_TO_APPLY": 35,
    "SHORTLISTED": 37,
-   "SUBMITTED": 2529,
+   "SUBMITTED": 2532,
    "TAILOR_FAILED": 20,
    "VERIFYING": 5
   },
@@ -19173,7 +19203,7 @@
     "ANALYSED": 156,
     "SHORTLISTED": 37,
     "READY_TO_APPLY": 35,
-    "SUBMITTED": 23,
+    "SUBMITTED": 26,
     "PARKED": 48,
     "TAILOR_FAILED": 20,
     "GATE_KILLED": 94,
@@ -19184,7 +19214,7 @@
     "ANALYSED": 156,
     "SHORTLISTED": 37,
     "READY_TO_APPLY": 35,
-    "SUBMITTED": 23,
+    "SUBMITTED": 26,
     "PARKED": 48,
     "TAILOR_FAILED": 20,
     "GATE_KILLED": 94,
@@ -19195,7 +19225,7 @@
     "ANALYSED": 156,
     "SHORTLISTED": 37,
     "READY_TO_APPLY": 35,
-    "SUBMITTED": 23,
+    "SUBMITTED": 26,
     "PARKED": 48,
     "TAILOR_FAILED": 20,
     "GATE_KILLED": 94,
@@ -19206,8 +19236,8 @@
     "ANALYSED": 16554,
     "SHORTLISTED": 37,
     "READY_TO_APPLY": 35,
-    "SUBMITTED": 2529,
-    "PARKED": 1425,
+    "SUBMITTED": 2532,
+    "PARKED": 1426,
     "TAILOR_FAILED": 20,
     "GATE_KILLED": 94,
     "KILLED": 13605
@@ -19360,10 +19390,18 @@
      "blocker_code": "NEW_HOST_BATCH",
      "parked_at": "2027-01-02 17:28:03",
      "link": "https://www.metlifecareers.com/en_US/ml/JobDetail/Network-Engineer-Cisco-Arista/21444"
+    },
+    {
+     "company": "Robert Half",
+     "title": "Network Engineer",
+     "req": "01120-9504444618-usen",
+     "blocker_code": "code_step",
+     "parked_at": "2027-01-02T19:13:18.011787+00:00",
+     "link": "https://www.roberthalf.com/us/en/job/jacksonville-fl/network-engineer/01120-9504444618-usen"
     }
    ],
-   "needs_you_count": 18,
-   "human_gate_open": 18,
+   "needs_you_count": 19,
+   "human_gate_open": 19,
    "system_retry_open": 974,
    "system_retry_by_code": {
     "PARKED": 965,
@@ -19435,7 +19473,7 @@
    "verified": 37,
    "shortlisted": 37,
    "ready": 35,
-   "applied": 23,
+   "applied": 26,
    "tailor_failed": 20,
    "scanned_recorded": 523,
    "cumulative": false,
@@ -19457,7 +19495,7 @@
     "verified": 37,
     "shortlisted": 37,
     "ready": 35,
-    "applied": 23,
+    "applied": 26,
     "tailor_failed": 20,
     "scanned_recorded": 523,
     "cumulative": false,
@@ -19478,7 +19516,7 @@
     "verified": 37,
     "shortlisted": 37,
     "ready": 35,
-    "applied": 23,
+    "applied": 26,
     "tailor_failed": 20,
     "scanned_recorded": 523,
     "cumulative": false,
@@ -19499,7 +19537,7 @@
     "verified": 37,
     "shortlisted": 37,
     "ready": 35,
-    "applied": 23,
+    "applied": 26,
     "tailor_failed": 20,
     "scanned_recorded": 523,
     "cumulative": false,
@@ -19520,7 +19558,7 @@
     "verified": 37,
     "shortlisted": 37,
     "ready": 35,
-    "applied": 23,
+    "applied": 26,
     "tailor_failed": 20,
     "scanned_recorded": 523,
     "cumulative": false,
@@ -19541,7 +19579,7 @@
     "verified": 37,
     "shortlisted": 37,
     "ready": 35,
-    "applied": 23,
+    "applied": 26,
     "tailor_failed": 20,
     "scanned_recorded": 523,
     "cumulative": false,
@@ -19554,7 +19592,7 @@
     "date": "2027-01-02",
     "pulled": 16554,
     "analysed": 16554,
-    "parked": 1425,
+    "parked": 1426,
     "killed": 13699,
     "gate_killed": 94,
     "killed_event": 13605,
@@ -19562,7 +19600,7 @@
     "verified": 37,
     "shortlisted": 37,
     "ready": 35,
-    "applied": 2529,
+    "applied": 2532,
     "tailor_failed": 20,
     "scanned_recorded": 523,
     "cumulative": true,
@@ -19616,6 +19654,22 @@
     "ready": 3,
     "applied": 3,
     "scanned": 23,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
+    "label": "Robert Half",
+    "key": "robert_half",
+    "pulled": 4,
+    "analysed": 4,
+    "parked": 4,
+    "killed": 0,
+    "shortlisted": 4,
+    "ready": 4,
+    "applied": 3,
+    "scanned": 0,
     "cumulative": false,
     "recorded_only": true,
     "exact": true,
@@ -19790,22 +19844,6 @@
     "killed": 3,
     "shortlisted": 1,
     "ready": 0,
-    "applied": 0,
-    "scanned": 0,
-    "cumulative": false,
-    "recorded_only": true,
-    "exact": true,
-    "basis": "pipeline.db"
-   },
-   {
-    "label": "Robert Half",
-    "key": "robert_half",
-    "pulled": 4,
-    "analysed": 4,
-    "parked": 4,
-    "killed": 0,
-    "shortlisted": 4,
-    "ready": 4,
     "applied": 0,
     "scanned": 0,
     "cumulative": false,
@@ -19960,6 +19998,22 @@
     "basis": "pipeline.db"
    },
    {
+    "label": "Robert Half",
+    "key": "robert_half",
+    "pulled": 4,
+    "analysed": 4,
+    "parked": 4,
+    "killed": 0,
+    "shortlisted": 4,
+    "ready": 4,
+    "applied": 3,
+    "scanned": 0,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
     "label": "Wellfound",
     "key": "wellfound",
     "pulled": 10,
@@ -20136,22 +20190,6 @@
     "basis": "pipeline.db"
    },
    {
-    "label": "Robert Half",
-    "key": "robert_half",
-    "pulled": 4,
-    "analysed": 4,
-    "parked": 4,
-    "killed": 0,
-    "shortlisted": 4,
-    "ready": 4,
-    "applied": 0,
-    "scanned": 0,
-    "cumulative": false,
-    "recorded_only": true,
-    "exact": true,
-    "basis": "pipeline.db"
-   },
-   {
     "label": "openingsfirst",
     "key": "openingsfirst",
     "pulled": 2,
@@ -20249,6 +20287,22 @@
    }
   ],
   "companies_today": [
+   {
+    "company": "Robert Half",
+    "key": "Robert Half",
+    "pulled": 4,
+    "analysed": 4,
+    "parked": 4,
+    "killed": 0,
+    "shortlisted": 4,
+    "ready": 4,
+    "applied": 3,
+    "scanned": 0,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
    {
     "company": "Randstad",
     "key": "Randstad",
@@ -20658,22 +20712,6 @@
     "killed": 3,
     "shortlisted": 1,
     "ready": 0,
-    "applied": 0,
-    "scanned": 0,
-    "cumulative": false,
-    "recorded_only": true,
-    "exact": true,
-    "basis": "pipeline.db"
-   },
-   {
-    "company": "Robert Half",
-    "key": "Robert Half",
-    "pulled": 4,
-    "analysed": 4,
-    "parked": 4,
-    "killed": 0,
-    "shortlisted": 4,
-    "ready": 4,
     "applied": 0,
     "scanned": 0,
     "cumulative": false,
@@ -22012,6 +22050,22 @@
   ],
   "companies_last_7_days": [
    {
+    "company": "Robert Half",
+    "key": "Robert Half",
+    "pulled": 4,
+    "analysed": 4,
+    "parked": 4,
+    "killed": 0,
+    "shortlisted": 4,
+    "ready": 4,
+    "applied": 3,
+    "scanned": 0,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
     "company": "Randstad",
     "key": "Randstad",
     "pulled": 3,
@@ -22420,22 +22474,6 @@
     "killed": 3,
     "shortlisted": 1,
     "ready": 0,
-    "applied": 0,
-    "scanned": 0,
-    "cumulative": false,
-    "recorded_only": true,
-    "exact": true,
-    "basis": "pipeline.db"
-   },
-   {
-    "company": "Robert Half",
-    "key": "Robert Half",
-    "pulled": 4,
-    "analysed": 4,
-    "parked": 4,
-    "killed": 0,
-    "shortlisted": 4,
-    "ready": 4,
     "applied": 0,
     "scanned": 0,
     "cumulative": false,
@@ -23882,10 +23920,13 @@
     "event_SUBMITTED": 1
    },
    "Robert Half": {
-    "READY_TO_APPLY": 4,
+    "PARKED": 1,
+    "SUBMITTED": 3,
     "event_ANALYSED": 4,
+    "event_PARKED": 1,
     "event_READY_TO_APPLY": 4,
-    "event_SHORTLISTED": 4
+    "event_SHORTLISTED": 4,
+    "event_SUBMITTED": 3
    },
    "Wellfound": {
     "GATE_KILLED": 3,
@@ -23986,11 +24027,11 @@
    "years_gt4_as_stated_official_dead": 1
   },
   "parks": {
-   "HUMAN_GATE:open": 18,
+   "HUMAN_GATE:open": 19,
    "SYSTEM_RETRY:open": 974
   },
   "gate_events": {
-   "portal_gate:parked": 81
+   "portal_gate:parked": 84
   },
   "host_registry": {
    "green": 117
@@ -24013,8 +24054,8 @@
    "never_drop_tier": true
   },
   "email_index": {
-   "rows": 1315,
-   "max_at": "2026-12-22T23:46:39+00:00"
+   "rows": 1703,
+   "max_at": "2026-12-28T22:38:27+00:00"
   },
   "jd_path_coverage": {
    "with_jd_path": 23,
@@ -24032,8 +24073,8 @@
   ]
  },
  "queue_counts": {
-  "needs_you": 18,
-  "human_gate_open": 18,
+  "needs_you": 19,
+  "human_gate_open": 19,
   "system_retry_open": 974,
   "system_retry_by_code": {
    "PARKED": 965,
