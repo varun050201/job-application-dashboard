@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2027-01-02 10:10 ET",
+ "generated_at_et": "2027-01-02 10:32 ET",
  "summary": {
-  "total_submitted_ledger": 2757,
-  "today_submitted": 0,
+  "total_submitted_ledger": 2760,
+  "today_submitted": 3,
   "backfill_count": 182,
   "human_gate": 680,
   "watch_reset": 0,
@@ -702,16 +702,20 @@
   {
    "date": "2027-01-01",
    "count": 46
+  },
+  {
+   "date": "2027-01-02",
+   "count": 3
   }
  ],
  "funnel_today": {
   "date": "2027-01-02",
   "pulled": 16,
   "analysed": 16,
-  "survived": 148,
-  "verified": 148,
-  "shortlisted": 148,
-  "applied": 0,
+  "survived": 221,
+  "verified": 221,
+  "shortlisted": 221,
+  "applied": 3,
   "cumulative": true,
   "recorded_only": true,
   "basis": "processed-log discovery lines (exact numbers only)",
@@ -737,6 +741,17 @@
    "shortlisted": 19,
    "applied": 0,
    "scanned": 3687,
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "key": "fastboards",
+   "label": "Company websites (fastboards)",
+   "pulled": 9,
+   "analysed": 9,
+   "shortlisted": 9,
+   "applied": 0,
+   "scanned": 61930,
    "cumulative": true,
    "recorded_only": true
   },
@@ -796,19 +811,41 @@
    "recorded_only": true
   },
   {
-   "key": "applynxt",
-   "label": "ApplyNxt",
+   "key": "linkedin",
+   "label": "LinkedIn",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 0,
+   "applied": 1,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "key": "linkedin",
-   "label": "LinkedIn",
+   "key": "other_tagged",
+   "label": "Other (non-lane source tag)",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "scanned": 0,
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "key": "careerbuilder",
+   "label": "CareerBuilder",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "scanned": 0,
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "key": "applynxt",
+   "label": "ApplyNxt",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -913,7 +950,7 @@
    "pulled": 340,
    "analysed": 340,
    "shortlisted": 139,
-   "applied": 73,
+   "applied": 74,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -932,11 +969,11 @@
   {
    "key": "fastboards",
    "label": "Company websites (fastboards)",
-   "pulled": 188,
-   "analysed": 188,
-   "shortlisted": 188,
+   "pulled": 197,
+   "analysed": 197,
+   "shortlisted": 197,
    "applied": 0,
-   "scanned": 370772,
+   "scanned": 432702,
    "cumulative": true,
    "recorded_only": true
   },
@@ -1067,7 +1104,7 @@
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 50,
+   "applied": 51,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -1148,9 +1185,57 @@
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
+  },
+  {
+   "key": "careerbuilder",
+   "label": "CareerBuilder",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "scanned": 0,
+   "cumulative": true,
+   "recorded_only": true
   }
  ],
  "companies_today": [
+  {
+   "company": "CloudSEK",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 1,
+   "sources": [
+    "newchannels",
+    "other_tagged"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Munich Re / ERGO NEXT Insurance",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "sources": [
+    "careerbuilder"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Ohalo",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "sources": [
+    "linkedin"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
   {
    "company": "Career Launch",
    "pulled": 26,
@@ -1275,6 +1360,18 @@
    "recorded_only": true
   },
   {
+   "company": "Cityofnewyork",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Crowdstrike",
    "pulled": 2,
    "analysed": 2,
@@ -1294,6 +1391,18 @@
    "applied": 0,
    "sources": [
     "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "EliseAI",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -1354,6 +1463,18 @@
    "applied": 0,
    "sources": [
     "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "AEG Worldwide",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -1534,18 +1655,6 @@
    "applied": 0,
    "sources": [
     "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "CloudSEK",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "newchannels"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -1863,6 +1972,18 @@
    "recorded_only": true
   },
   {
+   "company": "Justworks",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Lanteris Space LLC",
    "pulled": 1,
    "analysed": 1,
@@ -1911,6 +2032,18 @@
    "recorded_only": true
   },
   {
+   "company": "Lucidcomputing",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Lyft",
    "pulled": 1,
    "analysed": 1,
@@ -1954,6 +2087,18 @@
    "applied": 0,
    "sources": [
     "datacenterjobhub"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Massedcompute",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -2158,6 +2303,18 @@
    "applied": 0,
    "sources": [
     "datacenterjobhub"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Spacex",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -2796,6 +2953,19 @@
    "recorded_only": true
   },
   {
+   "company": "AEG Worldwide",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 1,
+   "sources": [
+    "fastboards",
+    "linkedin"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "AI ASAP LLC",
    "pulled": 1,
    "analysed": 1,
@@ -2869,6 +3039,19 @@
    "sources": [
     "w2staffing",
     "feed_j"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "CloudSEK",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 1,
+   "sources": [
+    "newchannels",
+    "other_tagged"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3103,18 +3286,6 @@
   },
   {
    "company": "ADMA Biologics",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "AEG Worldwide",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -4770,6 +4941,18 @@
    "recorded_only": true
   },
   {
+   "company": "Munich Re / ERGO NEXT Insurance",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "sources": [
+    "careerbuilder"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Ncontracts",
    "pulled": 0,
    "analysed": 0,
@@ -4837,6 +5020,18 @@
    "applied": 1,
    "sources": [
     "applynxt"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Ohalo",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "sources": [
+    "linkedin"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -5851,13 +6046,13 @@
   },
   {
    "company": "Spacex",
-   "pulled": 50,
-   "analysed": 50,
-   "shortlisted": 50,
+   "pulled": 51,
+   "analysed": 51,
+   "shortlisted": 51,
    "applied": 0,
    "sources": [
-    "ats",
-    "fastboards"
+    "fastboards",
+    "ats"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -6163,6 +6358,18 @@
    "recorded_only": true
   },
   {
+   "company": "Cityofnewyork",
+   "pulled": 8,
+   "analysed": 8,
+   "shortlisted": 8,
+   "applied": 0,
+   "sources": [
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Defenseunicorns",
    "pulled": 8,
    "analysed": 8,
@@ -6268,18 +6475,6 @@
    "applied": 0,
    "sources": [
     "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Cityofnewyork",
-   "pulled": 6,
-   "analysed": 6,
-   "shortlisted": 6,
-   "applied": 0,
-   "sources": [
-    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -6513,6 +6708,19 @@
    "applied": 0,
    "sources": [
     "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Lucidcomputing",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "fastboards",
+    "ats"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -6825,6 +7033,19 @@
    "recorded_only": true
   },
   {
+   "company": "EliseAI",
+   "pulled": 4,
+   "analysed": 4,
+   "shortlisted": 4,
+   "applied": 0,
+   "sources": [
+    "fastboards",
+    "ats"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Ensemble Health Partners",
    "pulled": 4,
    "analysed": 4,
@@ -6929,18 +7150,6 @@
    "applied": 0,
    "sources": [
     "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Lucidcomputing",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 0,
-   "sources": [
-    "ats"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7346,6 +7555,19 @@
    "applied": 0,
    "sources": [
     "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Massedcompute",
+   "pulled": 3,
+   "analysed": 3,
+   "shortlisted": 3,
+   "applied": 0,
+   "sources": [
+    "fastboards",
+    "ats"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8243,18 +8465,6 @@
    "recorded_only": true
   },
   {
-   "company": "EliseAI",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Engine",
    "pulled": 2,
    "analysed": 2,
@@ -8748,6 +8958,18 @@
    "recorded_only": true
   },
   {
+   "company": "Justworks",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "KSN Technologies, Inc.",
    "pulled": 2,
    "analysed": 2,
@@ -8923,19 +9145,6 @@
    "applied": 0,
    "sources": [
     "datacenterjobhub"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Massedcompute",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "fastboards",
-    "ats"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -10513,18 +10722,6 @@
    "recorded_only": true
   },
   {
-   "company": "CloudSEK",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "newchannels"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Coretek Services",
    "pulled": 1,
    "analysed": 1,
@@ -10892,18 +11089,6 @@
    "applied": 0,
    "sources": [
     "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Justworks",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11745,10 +11930,10 @@
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
    "pulled": 16,
    "analysed": 16,
-   "survived": 148,
-   "verified": 148,
-   "shortlisted": 148,
-   "applied": 0
+   "survived": 221,
+   "verified": 221,
+   "shortlisted": 221,
+   "applied": 3
   },
   {
    "label": "Last 24 hours (today+yesterday calendar) (cumulative)",
@@ -11757,10 +11942,10 @@
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
    "pulled": 1853,
    "analysed": 1853,
-   "survived": 636,
-   "verified": 636,
-   "shortlisted": 636,
-   "applied": 46
+   "survived": 709,
+   "verified": 709,
+   "shortlisted": 709,
+   "applied": 49
   },
   {
    "label": "Last 7 days (cumulative)",
@@ -11769,10 +11954,10 @@
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
    "pulled": 5571,
    "analysed": 5571,
-   "survived": 1075,
-   "verified": 1075,
-   "shortlisted": 1075,
-   "applied": 310
+   "survived": 1148,
+   "verified": 1148,
+   "shortlisted": 1148,
+   "applied": 313
   },
   {
    "label": "Last 30 days (cumulative)",
@@ -11781,10 +11966,10 @@
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
    "pulled": 28081,
    "analysed": 28081,
-   "survived": 34588,
-   "verified": 34588,
-   "shortlisted": 34588,
-   "applied": 1348
+   "survived": 34661,
+   "verified": 34661,
+   "shortlisted": 34661,
+   "applied": 1351
   },
   {
    "label": "This month (cumulative)",
@@ -11793,10 +11978,10 @@
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
    "pulled": 1853,
    "analysed": 1853,
-   "survived": 636,
-   "verified": 636,
-   "shortlisted": 636,
-   "applied": 46
+   "survived": 709,
+   "verified": 709,
+   "shortlisted": 709,
+   "applied": 49
   },
   {
    "label": "All time (cumulative)",
@@ -11805,16 +11990,16 @@
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
    "pulled": 392675,
    "analysed": 392675,
-   "survived": 59616,
-   "verified": 59616,
-   "shortlisted": 59616,
-   "applied": 2757
+   "survived": 59689,
+   "verified": 59689,
+   "shortlisted": 59689,
+   "applied": 2760
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2757,
+  "total_submitted": 2760,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -11834,8 +12019,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 357,
-    "today_submitted": 0,
+    "submitted": 358,
+    "today_submitted": 1,
     "staged": 56
    },
    {
@@ -11925,8 +12110,8 @@
    {
     "key": "careerbuilder",
     "label": "CareerBuilder",
-    "submitted": 0,
-    "today_submitted": 0,
+    "submitted": 1,
+    "today_submitted": 1,
     "staged": 0
    },
    {
@@ -12051,8 +12236,8 @@
    {
     "key": "other_tagged",
     "label": "Other (non-lane source tag)",
-    "submitted": 462,
-    "today_submitted": 0,
+    "submitted": 463,
+    "today_submitted": 1,
     "staged": 19
    },
    {
@@ -12064,7 +12249,29 @@
    }
   ]
  },
- "today": [],
+ "today": [
+  {
+   "company": "CloudSEK",
+   "role": "Cybersecurity Consultant - USA | req 6241868004 | source jobicy | date 2027-01-02 | url https://job-boards.greenhouse.io/cloudsek/jobs/6241868004 | Tailored resume: Varun_Korlapati_CloudSEK_CybersecurityConsultantUSA_6241868004.pdf | unheld_skills_added: JD-tailored 40-60% per rules.yaml | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted via browser apply 2027-01-02; recorded by post_submit | sweep20270102_0900",
+   "req": "6241868004",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Ohalo",
+   "role": "IT Support Associate | req 4747658005 | source LinkedIn | date 2027-01-02 | url https://job-boards.greenhouse.io/ohalogenetics/jobs/4747658005 | Tailored resume: Varun_Korlapati_Ohalo_IT_Support_Associate_4747658005.pdf | unheld_skills_added: JD-tailored 40-60% per rules.yaml | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted via browser apply 2027-01-02; recorded by post_submit | sweep20270102_0900",
+   "req": "4747658005",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Munich Re / ERGO NEXT Insurance",
+   "role": "IT Help Desk Specialist | req 8234589003 | source CareerBuilder | date 2027-01-02 | url https://job-boards.greenhouse.io/nextinsurance66/jobs/8234589003 | Tailored resume: Varun_Korlapati_MunichReERGONEXTInsurance_ITHelpDeskSpecialist_8234589003.pdf | unheld_skills_added: macOS support, Google Workspace, Okta, Slack, Zoom, Freshservice, Jamf, Intune, Kandji, CrowdStrike, MDM administration, Endpoint protection, MFA support, Patch management, Hardware provisioning, Onboarding support, Offboarding support, Asset inventory, Conference room AV, Zoom Rooms, Google Meet hardware, Printer support, Laptop provisioning, Mobile device support, SaaS application support, Knowledge base documentation, Account access requests, SaaS provisioning, Identity access management, Endpoint monitoring | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted 2027-01-02 per parent applier report; confirmation evidence as reported by applier. | sweep20270102_0900",
+   "req": "8234589003",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  }
+ ],
  "linkedin": {
   "batch_date": "2026-12-10",
   "staged_count": 11,
@@ -25560,5 +25767,249 @@
   "No personal details are published here: no email addresses, phone numbers, street addresses, or resume file paths.",
   "LinkedIn (Feed C) is live as a second apply channel since 2026-12-10 — Easy Apply and general Apply under the same gates. 11 roles staged from the latest batch, applies start one at a time.",
   "Total counts live pipeline submissions under the strict counter (bold, bare, and backfill record lines with an explicit date). Another 182 older external confirmations are logged in the ledger under '- BACKFILL **SUBMITTED:' with their own confirmation dates and are counted separately, not in the total."
- ]
+ ],
+ "pipeline_db": {
+  "source": "pipeline.db",
+  "generated_at": "2027-01-02T15:32:39.774962+00:00",
+  "jobs_total": 16552,
+  "by_status": {
+   "ANALYSED": 48,
+   "GATE_KILLED": 89,
+   "KILLED": 13280,
+   "PARKED": 965,
+   "READY_TO_APPLY": 15,
+   "SUBMITTED": 2155
+  },
+  "shortlisted": 0,
+  "ready_to_apply": 15,
+  "events_distinct_jobs": {
+   "ANALYSED": 48,
+   "GATE_KILLED": 89,
+   "KILLED": 13596,
+   "PARKED": 1416,
+   "READY_TO_APPLY": 19,
+   "SHORTLISTED": 19,
+   "SUBMITTED": 2510,
+   "TAILOR_FAILED": 17
+  },
+  "windows": {
+   "today": {
+    "PULLED": 0,
+    "ANALYSED": 48,
+    "SHORTLISTED": 19,
+    "READY_TO_APPLY": 19,
+    "SUBMITTED": 2510,
+    "PARKED": 1416,
+    "TAILOR_FAILED": 17,
+    "GATE_KILLED": 89,
+    "KILLED": 13596
+   },
+   "last_7_days": {
+    "PULLED": 0,
+    "ANALYSED": 48,
+    "SHORTLISTED": 19,
+    "READY_TO_APPLY": 19,
+    "SUBMITTED": 2510,
+    "PARKED": 1416,
+    "TAILOR_FAILED": 17,
+    "GATE_KILLED": 89,
+    "KILLED": 13596
+   },
+   "last_30_days": {
+    "PULLED": 0,
+    "ANALYSED": 48,
+    "SHORTLISTED": 19,
+    "READY_TO_APPLY": 19,
+    "SUBMITTED": 2510,
+    "PARKED": 1416,
+    "TAILOR_FAILED": 17,
+    "GATE_KILLED": 89,
+    "KILLED": 13596
+   },
+   "all_time": {
+    "PULLED": 0,
+    "ANALYSED": 48,
+    "SHORTLISTED": 19,
+    "READY_TO_APPLY": 19,
+    "SUBMITTED": 2510,
+    "PARKED": 1416,
+    "TAILOR_FAILED": 17,
+    "GATE_KILLED": 89,
+    "KILLED": 13596
+   }
+  },
+  "windows_note": "event timestamps; pre-DB ledger-import rows carry import time, so historical windows are inexact until DB-native history accrues",
+  "source_runs": {},
+  "per_source": {
+   "": {
+    "KILLED": 13280,
+    "PARKED": 965,
+    "SUBMITTED": 2151,
+    "event_KILLED": 13596,
+    "event_PARKED": 1416,
+    "event_SUBMITTED": 2506
+   },
+   "ApplyNxt": {
+    "ANALYSED": 7,
+    "GATE_KILLED": 6,
+    "READY_TO_APPLY": 1,
+    "event_ANALYSED": 7,
+    "event_GATE_KILLED": 6,
+    "event_READY_TO_APPLY": 1,
+    "event_SHORTLISTED": 1,
+    "event_TAILOR_FAILED": 1
+   },
+   "BuiltIn": {
+    "ANALYSED": 4,
+    "GATE_KILLED": 1,
+    "READY_TO_APPLY": 1,
+    "event_ANALYSED": 4,
+    "event_GATE_KILLED": 1,
+    "event_READY_TO_APPLY": 1,
+    "event_SHORTLISTED": 1,
+    "event_TAILOR_FAILED": 1
+   },
+   "CareerBuilder": {
+    "ANALYSED": 3,
+    "READY_TO_APPLY": 1,
+    "SUBMITTED": 1,
+    "event_ANALYSED": 3,
+    "event_READY_TO_APPLY": 2,
+    "event_SHORTLISTED": 2,
+    "event_SUBMITTED": 1,
+    "event_TAILOR_FAILED": 2
+   },
+   "Dice": {
+    "ANALYSED": 1,
+    "GATE_KILLED": 2,
+    "READY_TO_APPLY": 5,
+    "event_ANALYSED": 1,
+    "event_GATE_KILLED": 2,
+    "event_READY_TO_APPLY": 5,
+    "event_SHORTLISTED": 5,
+    "event_TAILOR_FAILED": 4
+   },
+   "Indeed": {
+    "ANALYSED": 1,
+    "READY_TO_APPLY": 3,
+    "event_ANALYSED": 1,
+    "event_READY_TO_APPLY": 3,
+    "event_SHORTLISTED": 3,
+    "event_TAILOR_FAILED": 2
+   },
+   "Kforce": {
+    "ANALYSED": 4,
+    "event_ANALYSED": 4
+   },
+   "LinkedIn": {
+    "ANALYSED": 5,
+    "GATE_KILLED": 5,
+    "READY_TO_APPLY": 3,
+    "SUBMITTED": 1,
+    "event_ANALYSED": 5,
+    "event_GATE_KILLED": 5,
+    "event_READY_TO_APPLY": 4,
+    "event_SHORTLISTED": 4,
+    "event_SUBMITTED": 1,
+    "event_TAILOR_FAILED": 4
+   },
+   "Monster": {
+    "GATE_KILLED": 1,
+    "event_GATE_KILLED": 1
+   },
+   "Randstad": {
+    "ANALYSED": 3,
+    "event_ANALYSED": 3
+   },
+   "Robert Half": {
+    "ANALYSED": 4,
+    "event_ANALYSED": 4
+   },
+   "Wellfound": {
+    "ANALYSED": 10,
+    "event_ANALYSED": 10
+   },
+   "ZipRecruiter": {
+    "ANALYSED": 2,
+    "event_ANALYSED": 2
+   },
+   "datacenterjobhub": {
+    "GATE_KILLED": 1,
+    "event_GATE_KILLED": 1
+   },
+   "freehire": {
+    "ANALYSED": 1,
+    "GATE_KILLED": 7,
+    "event_ANALYSED": 1,
+    "event_GATE_KILLED": 7
+   },
+   "himalayas": {
+    "ANALYSED": 1,
+    "GATE_KILLED": 59,
+    "READY_TO_APPLY": 1,
+    "event_ANALYSED": 1,
+    "event_GATE_KILLED": 59,
+    "event_READY_TO_APPLY": 1,
+    "event_SHORTLISTED": 1,
+    "event_TAILOR_FAILED": 1
+   },
+   "jobicy": {
+    "GATE_KILLED": 4,
+    "SUBMITTED": 2,
+    "event_GATE_KILLED": 4,
+    "event_READY_TO_APPLY": 2,
+    "event_SHORTLISTED": 2,
+    "event_SUBMITTED": 2,
+    "event_TAILOR_FAILED": 2
+   },
+   "openingsfirst": {
+    "ANALYSED": 2,
+    "event_ANALYSED": 2
+   },
+   "remoteok": {
+    "GATE_KILLED": 1,
+    "event_GATE_KILLED": 1
+   },
+   "w2staffing": {
+    "GATE_KILLED": 1,
+    "event_GATE_KILLED": 1
+   },
+   "workday": {
+    "GATE_KILLED": 1,
+    "event_GATE_KILLED": 1
+   }
+  },
+  "killed_reasons": {
+   "blocklist": 1,
+   "c2c_1099": 1,
+   "citizenship": 1,
+   "clearance": 4,
+   "dead_posting": 1,
+   "dupe:already-applied": 4,
+   "dupe_gmail_confirmation": 1,
+   "dupe_submitted": 3,
+   "exp_gt_4y": 37,
+   "intern": 1,
+   "non_us_location": 2,
+   "not_network_role": 31,
+   "offshore_staffing": 2
+  },
+  "parks": {},
+  "gate_events": {},
+  "email_index": {
+   "rows": 522,
+   "max_at": "2026-12-04T23:58:15+00:00"
+  },
+  "jd_path_coverage": {
+   "with_jd_path": 2,
+   "jobs_total": 16552
+  },
+  "exact": false,
+  "mismatches_red": [
+   "source_runs_empty: scanned/pulled per source not yet recorded in pipeline.db",
+   "parks_empty: human-gate/auto-retry split not yet recorded in pipeline.db",
+   "gate_events_empty: no card/gate telemetry yet",
+   "jobs_missing_source:16396/16552 ledger-import rows have no source attribution"
+  ]
+ }
 }
