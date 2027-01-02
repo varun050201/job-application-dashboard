@@ -1,8 +1,8 @@
 {
  "generated_at_et": "2027-01-02 12:44 ET",
  "summary": {
-  "total_submitted_ledger": 2776,
-  "today_submitted": 19,
+  "total_submitted_ledger": 2777,
+  "today_submitted": 20,
   "backfill_count": 182,
   "human_gate": 679,
   "watch_reset": 0,
@@ -705,7 +705,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 19
+   "count": 20
   }
  ],
  "funnel_today": {
@@ -718,7 +718,7 @@
   "verified": 31,
   "shortlisted": 31,
   "ready": 29,
-  "applied": 19,
+  "applied": 20,
   "scanned_recorded": 523,
   "cumulative": false,
   "recorded_only": true,
@@ -752,7 +752,7 @@
    "killed": 2,
    "shortlisted": 6,
    "ready": 6,
-   "applied": 3,
+   "applied": 4,
    "scanned": 53,
    "cumulative": false,
    "recorded_only": true,
@@ -1090,7 +1090,7 @@
    "killed": 2,
    "shortlisted": 6,
    "ready": 6,
-   "applied": 3,
+   "applied": 4,
    "scanned": 53,
    "cumulative": false,
    "recorded_only": true,
@@ -1700,6 +1700,22 @@
    "killed": 0,
    "shortlisted": 1,
    "ready": 1,
+   "applied": 1,
+   "scanned": 0,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
+   "company": "Irvine Technology Corporation",
+   "key": "Irvine Technology Corporation",
+   "pulled": 0,
+   "analysed": 0,
+   "parked": 0,
+   "killed": 0,
+   "shortlisted": 0,
+   "ready": 0,
    "applied": 1,
    "scanned": 0,
    "cumulative": false,
@@ -3454,6 +3470,22 @@
    "basis": "pipeline.db"
   },
   {
+   "company": "Irvine Technology Corporation",
+   "key": "Irvine Technology Corporation",
+   "pulled": 0,
+   "analysed": 0,
+   "parked": 0,
+   "killed": 0,
+   "shortlisted": 0,
+   "ready": 0,
+   "applied": 1,
+   "scanned": 0,
+   "cumulative": false,
+   "recorded_only": true,
+   "exact": true,
+   "basis": "pipeline.db"
+  },
+  {
    "company": "Career Launch",
    "key": "Career Launch",
    "pulled": 26,
@@ -4905,7 +4937,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 19,
+   "applied": 20,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4924,7 +4956,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 19,
+   "applied": 20,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4943,7 +4975,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 19,
+   "applied": 20,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4962,7 +4994,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 19,
+   "applied": 20,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -4981,7 +5013,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 19,
+   "applied": 20,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -5000,7 +5032,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 19,
+   "applied": 20,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -5013,7 +5045,7 @@
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2776,
+  "total_submitted": 2777,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -5089,8 +5121,8 @@
    {
     "key": "dice",
     "label": "Dice",
-    "submitted": 19,
-    "today_submitted": 3,
+    "submitted": 20,
+    "today_submitted": 4,
     "staged": 0
    },
    {
@@ -5394,6 +5426,13 @@
    "company": "Ledgent Technology",
    "role": "IT System Administrator II | req 2c274476-6c41-451f-9e0c-3889d42364b7 | source Dice | date 2027-01-02 | url https://www.dice.com/job-detail/2c274476-6c41-451f-9e0c-3889d42364b7 | Tailored resume: Varun_Korlapati_LedgentTechnology_ITSystemAdministratorII_2c274476-6c41-451f-9e0c-3889d42364b7.pdf | unheld_skills_added: none | ats: Dice | first_response_at: | outcome_stage: no reply | note Contract W2 65-75 Atwater CA; browser confirmation Excellent Your application is on its way 2027-01-02 12:43 PM ET; email confirmation [email] Gmail 1a2d77f71429172d | continuous20270102",
    "req": "2c274476-6c41-451f-9e0c-3889d42364b7",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "Irvine Technology Corporation",
+   "role": "IT Support Specialist | req 742dd969-6ff2-43dd-ac3c-3fbc9b2ff2e4 | source Dice | date 2027-01-02 | url https://www.dice.com/job-detail/742dd969-6ff2-43dd-ac3c-3fbc9b2ff2e4 | Tailored resume: Varun_Korlapati_IrvineTechnologyCorporationITC_ITSupportSpecialist_742dd969-6ff2-43dd-ac3c-3fbc9b2ff2e4.pdf | unheld_skills_added: Active Directory, AWS, desktop support, service-desk support | ats: Dice | first_response_at: | outcome_stage: no reply | note Contract W2 33-38 Irvine CA on-site Dice ID 91113513, posting stated No Visa Sponsorship Available; browser confirmation Excellent Your application is on its way 2027-01-02 12:43 PM ET; email confirmation [email] Gmail 1a2d7803fc146f08 12:43 ET. Work Authorization Employment Auth Document, location Nashua NH [zip], no EEO questions presented. | continuous20270102",
+   "req": "742dd969-6ff2-43dd-ac3c-3fbc9b2ff2e4",
    "date": "2027-01-02",
    "email_confirmed": false
   }
@@ -18896,15 +18935,15 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T17:44:07.438962+00:00",
-  "jobs_total": 16553,
+  "generated_at": "2027-01-02T17:44:42.801215+00:00",
+  "jobs_total": 16554,
   "by_status": {
    "ANALYSED": 31,
    "GATE_KILLED": 94,
    "KILLED": 13284,
    "PARKED": 965,
    "READY_TO_APPLY": 7,
-   "SUBMITTED": 2170,
+   "SUBMITTED": 2171,
    "TAILOR_FAILED": 2
   },
   "shortlisted": 0,
@@ -18916,7 +18955,7 @@
    "PARKED": 1416,
    "READY_TO_APPLY": 29,
    "SHORTLISTED": 31,
-   "SUBMITTED": 2525,
+   "SUBMITTED": 2526,
    "TAILOR_FAILED": 19
   },
   "windows": {
@@ -18925,7 +18964,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 31,
     "READY_TO_APPLY": 29,
-    "SUBMITTED": 19,
+    "SUBMITTED": 20,
     "PARKED": 48,
     "TAILOR_FAILED": 19,
     "GATE_KILLED": 96,
@@ -18936,7 +18975,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 31,
     "READY_TO_APPLY": 29,
-    "SUBMITTED": 19,
+    "SUBMITTED": 20,
     "PARKED": 48,
     "TAILOR_FAILED": 19,
     "GATE_KILLED": 96,
@@ -18947,7 +18986,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 31,
     "READY_TO_APPLY": 29,
-    "SUBMITTED": 19,
+    "SUBMITTED": 20,
     "PARKED": 48,
     "TAILOR_FAILED": 19,
     "GATE_KILLED": 96,
@@ -18958,7 +18997,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 31,
     "READY_TO_APPLY": 29,
-    "SUBMITTED": 19,
+    "SUBMITTED": 20,
     "PARKED": 48,
     "TAILOR_FAILED": 19,
     "GATE_KILLED": 96,
@@ -19028,7 +19067,7 @@
    "verified": 31,
    "shortlisted": 31,
    "ready": 29,
-   "applied": 19,
+   "applied": 20,
    "scanned_recorded": 523,
    "cumulative": false,
    "recorded_only": true,
@@ -19047,7 +19086,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 19,
+    "applied": 20,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19065,7 +19104,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 19,
+    "applied": 20,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19083,7 +19122,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 19,
+    "applied": 20,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19101,7 +19140,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 19,
+    "applied": 20,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19119,7 +19158,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 19,
+    "applied": 20,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19137,7 +19176,7 @@
     "verified": 31,
     "shortlisted": 31,
     "ready": 29,
-    "applied": 19,
+    "applied": 20,
     "scanned_recorded": 523,
     "cumulative": false,
     "recorded_only": true,
@@ -19172,7 +19211,7 @@
     "killed": 2,
     "shortlisted": 6,
     "ready": 6,
-    "applied": 3,
+    "applied": 4,
     "scanned": 53,
     "cumulative": false,
     "recorded_only": true,
@@ -19510,7 +19549,7 @@
     "killed": 2,
     "shortlisted": 6,
     "ready": 6,
-    "applied": 3,
+    "applied": 4,
     "scanned": 53,
     "cumulative": false,
     "recorded_only": true,
@@ -20120,6 +20159,22 @@
     "killed": 0,
     "shortlisted": 1,
     "ready": 1,
+    "applied": 1,
+    "scanned": 0,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
+    "company": "Irvine Technology Corporation",
+    "key": "Irvine Technology Corporation",
+    "pulled": 0,
+    "analysed": 0,
+    "parked": 0,
+    "killed": 0,
+    "shortlisted": 0,
+    "ready": 0,
     "applied": 1,
     "scanned": 0,
     "cumulative": false,
@@ -21874,6 +21929,22 @@
     "basis": "pipeline.db"
    },
    {
+    "company": "Irvine Technology Corporation",
+    "key": "Irvine Technology Corporation",
+    "pulled": 0,
+    "analysed": 0,
+    "parked": 0,
+    "killed": 0,
+    "shortlisted": 0,
+    "ready": 0,
+    "applied": 1,
+    "scanned": 0,
+    "cumulative": false,
+    "recorded_only": true,
+    "exact": true,
+    "basis": "pipeline.db"
+   },
+   {
     "company": "Career Launch",
     "key": "Career Launch",
     "pulled": 26,
@@ -23358,12 +23429,12 @@
    "Dice": {
     "GATE_KILLED": 2,
     "READY_TO_APPLY": 3,
-    "SUBMITTED": 3,
+    "SUBMITTED": 4,
     "event_ANALYSED": 1,
     "event_GATE_KILLED": 2,
     "event_READY_TO_APPLY": 6,
     "event_SHORTLISTED": 6,
-    "event_SUBMITTED": 3,
+    "event_SUBMITTED": 4,
     "event_TAILOR_FAILED": 4
    },
    "Indeed": {
@@ -23530,7 +23601,7 @@
   },
   "jd_path_coverage": {
    "with_jd_path": 14,
-   "jobs_total": 16553
+   "jobs_total": 16554
   },
   "tailoring": {
    "jd_skill_match": "maximize",
@@ -23540,7 +23611,7 @@
   },
   "exact": false,
   "mismatches_red": [
-   "jobs_missing_source:16396/16553 ledger-import rows have no source attribution"
+   "jobs_missing_source:16396/16554 ledger-import rows have no source attribution"
   ]
  }
 }
