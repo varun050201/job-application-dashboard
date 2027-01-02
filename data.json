@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2027-01-02 10:53 ET",
+ "generated_at_et": "2027-01-02 11:10 ET",
  "summary": {
-  "total_submitted_ledger": 2761,
-  "today_submitted": 4,
+  "total_submitted_ledger": 2762,
+  "today_submitted": 5,
   "backfill_count": 182,
   "human_gate": 680,
   "watch_reset": 0,
@@ -705,7 +705,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 4
+   "count": 5
   }
  ],
  "funnel_today": {
@@ -715,7 +715,7 @@
   "survived": 221,
   "verified": 221,
   "shortlisted": 221,
-  "applied": 4,
+  "applied": 5,
   "cumulative": true,
   "recorded_only": true,
   "basis": "processed-log discovery lines (exact numbers only)",
@@ -811,8 +811,8 @@
    "recorded_only": true
   },
   {
-   "key": "other_tagged",
-   "label": "Other (non-lane source tag)",
+   "key": "linkedin",
+   "label": "LinkedIn",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -822,12 +822,12 @@
    "recorded_only": true
   },
   {
-   "key": "linkedin",
-   "label": "LinkedIn",
+   "key": "other_tagged",
+   "label": "Other (non-lane source tag)",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 1,
+   "applied": 2,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -950,7 +950,7 @@
    "pulled": 340,
    "analysed": 340,
    "shortlisted": 139,
-   "applied": 74,
+   "applied": 75,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -1221,6 +1221,18 @@
    "sources": [
     "newchannels",
     "other_tagged"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "American Public Education, Inc.",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "sources": [
+    "linkedin"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3462,6 +3474,18 @@
    "applied": 1,
    "sources": [
     "indeed"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "American Public Education, Inc.",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 1,
+   "sources": [
+    "linkedin"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11935,7 +11959,7 @@
    "survived": 221,
    "verified": 221,
    "shortlisted": 221,
-   "applied": 4
+   "applied": 5
   },
   {
    "label": "Last 24 hours (today+yesterday calendar) (cumulative)",
@@ -11947,7 +11971,7 @@
    "survived": 709,
    "verified": 709,
    "shortlisted": 709,
-   "applied": 50
+   "applied": 51
   },
   {
    "label": "Last 7 days (cumulative)",
@@ -11959,7 +11983,7 @@
    "survived": 1148,
    "verified": 1148,
    "shortlisted": 1148,
-   "applied": 314
+   "applied": 315
   },
   {
    "label": "Last 30 days (cumulative)",
@@ -11971,7 +11995,7 @@
    "survived": 34661,
    "verified": 34661,
    "shortlisted": 34661,
-   "applied": 1352
+   "applied": 1353
   },
   {
    "label": "This month (cumulative)",
@@ -11983,7 +12007,7 @@
    "survived": 709,
    "verified": 709,
    "shortlisted": 709,
-   "applied": 50
+   "applied": 51
   },
   {
    "label": "All time (cumulative)",
@@ -11995,13 +12019,13 @@
    "survived": 59689,
    "verified": 59689,
    "shortlisted": 59689,
-   "applied": 2761
+   "applied": 2762
   }
  ],
  "source_breakdown": {
   "basis": "Ledger only: strict SUBMITTED records + STAGED lines, each partitioned into exactly one source row.",
   "precedence": "Explicit source/feed tag first; staffing-firm company field only when no lane tag exists; platform mentions never attribute.",
-  "total_submitted": 2761,
+  "total_submitted": 2762,
   "total_staged_lines": 1346,
   "rows": [
    {
@@ -12021,8 +12045,8 @@
    {
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
-    "submitted": 358,
-    "today_submitted": 1,
+    "submitted": 359,
+    "today_submitted": 2,
     "staged": 56
    },
    {
@@ -12277,6 +12301,13 @@
    "company": "Hudl",
    "role": "Order Management System Administrator | req 8444974 | source jobicy | date 2027-01-02 | url https://job-boards.greenhouse.io/hudl/jobs/8444974 | Tailored resume: Varun_Korlapati_Hudl_OrderManagementSystemAdministrator_8444974.pdf | unheld_skills_added: JD-tailored 40-60% per rules.yaml | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note Submitted via browser apply 2027-01-02; recorded by post_submit | sweep20270102_0900",
    "req": "8444974",
+   "date": "2027-01-02",
+   "email_confirmed": false
+  },
+  {
+   "company": "American Public Education, Inc.",
+   "role": "Technical Support Specialist | req efd08934-8aa0-40fc-a299-4badfc8302ca | source LinkedIn | date 2027-01-02 | url https://recruiting.ultipro.com/ame1070/JobBoard/b66d4325-6be5-4691-ab44-c96532dee1ff/OpportunityDetail?opportunityId=efd08934-8aa0-40fc-a299-4badfc8302ca | Tailored resume: Varun_Korlapati_American_Public_Education_Inc_Technical_Support_Specialist_efd08934-8aa0-40fc-a299-4badfc8302ca.pdf | unheld_skills_added: none | ats: UltiPro | first_response_at: | outcome_stage: no reply | note Email confirmation [email] 2027-01-02 Thank You for Applying | jan2-ready19",
+   "req": "efd08934-8aa0-40fc-a299-4badfc8302ca",
    "date": "2027-01-02",
    "email_confirmed": false
   }
@@ -25779,18 +25810,18 @@
  ],
  "pipeline_db": {
   "source": "pipeline.db",
-  "generated_at": "2027-01-02T15:53:44.802854+00:00",
+  "generated_at": "2027-01-02T16:10:19.731102+00:00",
   "jobs_total": 16552,
   "by_status": {
    "ANALYSED": 48,
    "GATE_KILLED": 89,
    "KILLED": 13280,
    "PARKED": 965,
-   "READY_TO_APPLY": 15,
-   "SUBMITTED": 2155
+   "READY_TO_APPLY": 14,
+   "SUBMITTED": 2156
   },
   "shortlisted": 0,
-  "ready_to_apply": 15,
+  "ready_to_apply": 14,
   "events_distinct_jobs": {
    "ANALYSED": 48,
    "GATE_KILLED": 89,
@@ -25798,7 +25829,7 @@
    "PARKED": 1416,
    "READY_TO_APPLY": 19,
    "SHORTLISTED": 19,
-   "SUBMITTED": 2510,
+   "SUBMITTED": 2511,
    "TAILOR_FAILED": 17
   },
   "windows": {
@@ -25807,7 +25838,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 19,
     "READY_TO_APPLY": 19,
-    "SUBMITTED": 2510,
+    "SUBMITTED": 2511,
     "PARKED": 1416,
     "TAILOR_FAILED": 17,
     "GATE_KILLED": 89,
@@ -25818,7 +25849,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 19,
     "READY_TO_APPLY": 19,
-    "SUBMITTED": 2510,
+    "SUBMITTED": 2511,
     "PARKED": 1416,
     "TAILOR_FAILED": 17,
     "GATE_KILLED": 89,
@@ -25829,7 +25860,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 19,
     "READY_TO_APPLY": 19,
-    "SUBMITTED": 2510,
+    "SUBMITTED": 2511,
     "PARKED": 1416,
     "TAILOR_FAILED": 17,
     "GATE_KILLED": 89,
@@ -25840,7 +25871,7 @@
     "ANALYSED": 48,
     "SHORTLISTED": 19,
     "READY_TO_APPLY": 19,
-    "SUBMITTED": 2510,
+    "SUBMITTED": 2511,
     "PARKED": 1416,
     "TAILOR_FAILED": 17,
     "GATE_KILLED": 89,
@@ -25964,13 +25995,13 @@
    "LinkedIn": {
     "ANALYSED": 5,
     "GATE_KILLED": 5,
-    "READY_TO_APPLY": 3,
-    "SUBMITTED": 1,
+    "READY_TO_APPLY": 2,
+    "SUBMITTED": 2,
     "event_ANALYSED": 5,
     "event_GATE_KILLED": 5,
     "event_READY_TO_APPLY": 4,
     "event_SHORTLISTED": 4,
-    "event_SUBMITTED": 1,
+    "event_SUBMITTED": 2,
     "event_TAILOR_FAILED": 4
    },
    "Monster": {
@@ -26055,15 +26086,15 @@
    "offshore_staffing": 2
   },
   "parks": {
-   "HUMAN_GATE:open": 13,
+   "HUMAN_GATE:open": 14,
    "SYSTEM_RETRY:open": 965
   },
   "gate_events": {
-   "portal_gate:parked": 13
+   "portal_gate:parked": 27
   },
   "email_index": {
-   "rows": 522,
-   "max_at": "2026-12-04T23:58:15+00:00"
+   "rows": 760,
+   "max_at": "2026-12-10T23:14:09+00:00"
   },
   "jd_path_coverage": {
    "with_jd_path": 2,
