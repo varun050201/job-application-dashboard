@@ -1,8 +1,8 @@
 {
- "generated_at_et": "2027-01-01 20:40 ET",
+ "generated_at_et": "2027-01-02 10:10 ET",
  "summary": {
   "total_submitted_ledger": 2757,
-  "today_submitted": 46,
+  "today_submitted": 0,
   "backfill_count": 182,
   "human_gate": 680,
   "watch_reset": 0,
@@ -705,13 +705,13 @@
   }
  ],
  "funnel_today": {
-  "date": "2027-01-01",
-  "pulled": 1837,
-  "analysed": 1837,
-  "survived": 488,
-  "verified": 488,
-  "shortlisted": 488,
-  "applied": 46,
+  "date": "2027-01-02",
+  "pulled": 16,
+  "analysed": 16,
+  "survived": 148,
+  "verified": 148,
+  "shortlisted": 148,
+  "applied": 0,
   "cumulative": true,
   "recorded_only": true,
   "basis": "processed-log discovery lines (exact numbers only)",
@@ -719,123 +719,35 @@
  },
  "sources_today": [
   {
-   "key": "applynxt",
-   "label": "ApplyNxt",
-   "pulled": 1366,
-   "analysed": 1366,
-   "shortlisted": 260,
-   "applied": 14,
-   "scanned": 0,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "key": "linkedin",
-   "label": "LinkedIn",
-   "pulled": 340,
-   "analysed": 340,
-   "shortlisted": 139,
-   "applied": 11,
-   "scanned": 0,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "key": "himalayas",
    "label": "Himalayas",
-   "pulled": 130,
-   "analysed": 130,
-   "shortlisted": 130,
+   "pulled": 127,
+   "analysed": 127,
+   "shortlisted": 127,
    "applied": 0,
-   "scanned": 5520,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "key": "ziprecruiter",
-   "label": "ZipRecruiter",
-   "pulled": 80,
-   "analysed": 80,
-   "shortlisted": 14,
-   "applied": 8,
-   "scanned": 0,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "key": "indeed",
-   "label": "Indeed",
-   "pulled": 80,
-   "analysed": 80,
-   "shortlisted": 6,
-   "applied": 1,
-   "scanned": 0,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "key": "builtin",
-   "label": "Built In/Wellfound/YC",
-   "pulled": 27,
-   "analysed": 27,
-   "shortlisted": 27,
-   "applied": 6,
-   "scanned": 0,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "key": "fastboards",
-   "label": "Company websites (fastboards)",
-   "pulled": 24,
-   "analysed": 24,
-   "shortlisted": 24,
-   "applied": 0,
-   "scanned": 62206,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "key": "freehire",
-   "label": "freehire",
-   "pulled": 23,
-   "analysed": 23,
-   "shortlisted": 8,
-   "applied": 0,
-   "scanned": 0,
+   "scanned": 4700,
    "cumulative": true,
    "recorded_only": true
   },
   {
    "key": "datacenterjobhub",
    "label": "DataCenterJobHub",
-   "pulled": 20,
-   "analysed": 20,
-   "shortlisted": 20,
+   "pulled": 19,
+   "analysed": 19,
+   "shortlisted": 19,
    "applied": 0,
-   "scanned": 3691,
+   "scanned": 3687,
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "key": "w2staffing",
-   "label": "W2 staffing",
+   "key": "newchannels",
+   "label": "New channels",
    "pulled": 6,
    "analysed": 6,
    "shortlisted": 6,
    "applied": 0,
-   "scanned": 5227,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "key": "ats",
-   "label": "Company ATS",
-   "pulled": 5,
-   "analysed": 5,
-   "shortlisted": 5,
-   "applied": 0,
-   "scanned": 29543,
+   "scanned": 439,
    "cumulative": true,
    "recorded_only": true
   },
@@ -846,29 +758,18 @@
    "analysed": 3,
    "shortlisted": 3,
    "applied": 0,
-   "scanned": 189,
+   "scanned": 193,
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "key": "newchannels",
-   "label": "New channels",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
+   "key": "w2staffing",
+   "label": "W2 staffing",
+   "pulled": 3,
+   "analysed": 3,
+   "shortlisted": 3,
    "applied": 0,
-   "scanned": 445,
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "key": "eightfold",
-   "label": "Eightfold",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "scanned": 662,
+   "scanned": 2539,
    "cumulative": true,
    "recorded_only": true
   },
@@ -884,34 +785,78 @@
    "recorded_only": true
   },
   {
-   "key": "unattributed",
-   "label": "Unattributed (no source tag in ledger)",
+   "key": "workday",
+   "label": "Workday",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "scanned": 839,
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "key": "applynxt",
+   "label": "ApplyNxt",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 4,
+   "applied": 0,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "key": "monster",
-   "label": "Monster",
+   "key": "linkedin",
+   "label": "LinkedIn",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 1,
+   "applied": 0,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "key": "dice",
-   "label": "Dice",
+   "key": "indeed",
+   "label": "Indeed",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 1,
+   "applied": 0,
+   "scanned": 0,
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "key": "ziprecruiter",
+   "label": "ZipRecruiter",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 0,
+   "scanned": 0,
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "key": "builtin",
+   "label": "Built In/Wellfound/YC",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 0,
+   "scanned": 0,
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "key": "freehire",
+   "label": "freehire",
+   "pulled": 0,
+   "analysed": 0,
+   "shortlisted": 0,
+   "applied": 0,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -928,13 +873,13 @@
    "recorded_only": true
   },
   {
-   "key": "workday",
-   "label": "Workday",
+   "key": "ats",
+   "label": "Company ATS",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
    "applied": 0,
-   "scanned": 1678,
+   "scanned": 8565,
    "cumulative": true,
    "recorded_only": true
   }
@@ -946,7 +891,7 @@
    "pulled": 1366,
    "analysed": 1366,
    "shortlisted": 260,
-   "applied": 55,
+   "applied": 46,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -954,11 +899,11 @@
   {
    "key": "himalayas",
    "label": "Himalayas",
-   "pulled": 569,
-   "analysed": 569,
-   "shortlisted": 569,
+   "pulled": 696,
+   "analysed": 696,
+   "shortlisted": 696,
    "applied": 5,
-   "scanned": 25720,
+   "scanned": 30420,
    "cumulative": true,
    "recorded_only": true
   },
@@ -968,7 +913,7 @@
    "pulled": 340,
    "analysed": 340,
    "shortlisted": 139,
-   "applied": 86,
+   "applied": 73,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -980,40 +925,40 @@
    "analysed": 325,
    "shortlisted": 325,
    "applied": 1,
-   "scanned": 190423,
+   "scanned": 181471,
    "cumulative": true,
    "recorded_only": true
   },
   {
    "key": "fastboards",
    "label": "Company websites (fastboards)",
-   "pulled": 233,
-   "analysed": 233,
-   "shortlisted": 233,
+   "pulled": 188,
+   "analysed": 188,
+   "shortlisted": 188,
    "applied": 0,
-   "scanned": 434113,
+   "scanned": 370772,
    "cumulative": true,
    "recorded_only": true
   },
   {
    "key": "w2staffing",
    "label": "W2 staffing",
-   "pulled": 184,
-   "analysed": 184,
-   "shortlisted": 184,
+   "pulled": 174,
+   "analysed": 174,
+   "shortlisted": 174,
    "applied": 0,
-   "scanned": 36638,
+   "scanned": 33911,
    "cumulative": true,
    "recorded_only": true
   },
   {
    "key": "datacenterjobhub",
    "label": "DataCenterJobHub",
-   "pulled": 121,
-   "analysed": 121,
-   "shortlisted": 121,
+   "pulled": 140,
+   "analysed": 140,
+   "shortlisted": 140,
    "applied": 3,
-   "scanned": 18733,
+   "scanned": 22420,
    "cumulative": true,
    "recorded_only": true
   },
@@ -1023,7 +968,7 @@
    "pulled": 80,
    "analysed": 80,
    "shortlisted": 6,
-   "applied": 52,
+   "applied": 46,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -1034,7 +979,7 @@
    "pulled": 80,
    "analysed": 80,
    "shortlisted": 14,
-   "applied": 26,
+   "applied": 21,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -1042,11 +987,11 @@
   {
    "key": "newchannels",
    "label": "New channels",
-   "pulled": 32,
-   "analysed": 32,
-   "shortlisted": 32,
+   "pulled": 35,
+   "analysed": 35,
+   "shortlisted": 35,
    "applied": 0,
-   "scanned": 3240,
+   "scanned": 3196,
    "cumulative": true,
    "recorded_only": true
   },
@@ -1056,7 +1001,7 @@
    "pulled": 27,
    "analysed": 27,
    "shortlisted": 27,
-   "applied": 14,
+   "applied": 10,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -1079,27 +1024,27 @@
    "analysed": 18,
    "shortlisted": 18,
    "applied": 0,
-   "scanned": 1132,
+   "scanned": 1137,
    "cumulative": true,
    "recorded_only": true
   },
   {
    "key": "workday",
    "label": "Workday",
-   "pulled": 12,
-   "analysed": 12,
-   "shortlisted": 12,
+   "pulled": 13,
+   "analysed": 13,
+   "shortlisted": 13,
    "applied": 0,
-   "scanned": 11805,
+   "scanned": 10953,
    "cumulative": true,
    "recorded_only": true
   },
   {
    "key": "remoteok",
    "label": "RemoteOK",
-   "pulled": 6,
-   "analysed": 6,
-   "shortlisted": 6,
+   "pulled": 7,
+   "analysed": 7,
+   "shortlisted": 7,
    "applied": 0,
    "scanned": 707,
    "cumulative": true,
@@ -1112,7 +1057,7 @@
    "analysed": 5,
    "shortlisted": 5,
    "applied": 0,
-   "scanned": 3689,
+   "scanned": 3095,
    "cumulative": true,
    "recorded_only": true
   },
@@ -1122,7 +1067,7 @@
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 51,
+   "applied": 50,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -1133,7 +1078,7 @@
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 32,
+   "applied": 30,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
@@ -1161,19 +1106,19 @@
    "recorded_only": true
   },
   {
-   "key": "monster",
-   "label": "Monster",
+   "key": "dice",
+   "label": "Dice",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
-   "applied": 3,
+   "applied": 2,
    "scanned": 0,
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "key": "dice",
-   "label": "Dice",
+   "key": "monster",
+   "label": "Monster",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -1207,557 +1152,27 @@
  ],
  "companies_today": [
   {
-   "company": "Kaiser Permanente",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 2,
+   "company": "Career Launch",
+   "pulled": 26,
+   "analysed": 26,
+   "shortlisted": 26,
+   "applied": 0,
    "sources": [
-    "linkedin",
-    "dice"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "State of Vermont",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 2,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Apetan Consulting",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 1,
-   "sources": [
-    "w2staffing",
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Abacus Insights",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Alibaba Cloud",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Arkansas Children's",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "unattributed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Aspire Dermatology",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "unattributed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Beth Israel Lahey Health",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Boyd Gaming",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Brite",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Briviant Inc",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "indeed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "CROM LLC",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "CareSource",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "CaseGuard",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "ChenMed",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Communication Technology Services (CTS)",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "monster"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Costco Wholesale",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Darktrace",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Elevance Health",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Endsight",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Energy Access Innovations",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Fujitec America",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Fuse Technical Group",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Gavin de Becker & Associates",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Gilmer Warehouse and Logistics",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "HappyRobot",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Highmark Health / enGen",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "unattributed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Horizon3.ai",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "IEM",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Intelligence Security Laboratories",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Intelligent Technical Solutions",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Ironstead Industrial",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "LINX",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "MUSC",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "unattributed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Mobile Communications America",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Pace Analytical",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Revance",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Saddle Creek Logistics",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Sappi",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "TECHNICAL SOLUTIONS",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Tenneco",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "The State Group Inc",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Transformations Care Network",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Verizon",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
   },
   {
    "company": "NVIDIA",
-   "pulled": 8,
-   "analysed": 8,
-   "shortlisted": 8,
+   "pulled": 12,
+   "analysed": 12,
+   "shortlisted": 12,
    "applied": 0,
    "sources": [
     "himalayas",
-    "newchannels"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Network Connex",
-   "pulled": 6,
-   "analysed": 6,
-   "shortlisted": 6,
-   "applied": 0,
-   "sources": [
-    "fastboards",
-    "himalayas"
+    "remoteok",
+    "workday"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -1777,24 +1192,12 @@
   },
   {
    "company": "DMI",
-   "pulled": 5,
-   "analysed": 5,
-   "shortlisted": 5,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Cityofnewyork",
    "pulled": 4,
    "analysed": 4,
    "shortlisted": 4,
    "applied": 0,
    "sources": [
-    "fastboards"
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -1812,44 +1215,7 @@
    "recorded_only": true
   },
   {
-   "company": "Spacex",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 0,
-   "sources": [
-    "ats",
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Armada",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Arootah",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Ferguson",
    "pulled": 3,
    "analysed": 3,
    "shortlisted": 3,
@@ -1873,113 +1239,12 @@
    "recorded_only": true
   },
   {
-   "company": "Agecareers",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
+   "company": "Network Connex",
+   "pulled": 3,
+   "analysed": 3,
+   "shortlisted": 3,
    "applied": 0,
    "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Bland AI",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "ats",
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Dropbox",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "ats",
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Ensemble Health Partners",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "EvalLabs",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Horizon Industries",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "ats",
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Humana",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Motorola Solutions",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "himalayas",
-    "remoteok"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Nebius",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "fastboards",
     "himalayas"
    ],
    "cumulative": true,
@@ -1987,6 +1252,18 @@
   },
   {
    "company": "Olsson",
+   "pulled": 3,
+   "analysed": 3,
+   "shortlisted": 3,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "AECOM",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -1998,20 +1275,7 @@
    "recorded_only": true
   },
   {
-   "company": "Serverfarm",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub",
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Shield Technology Partners",
+   "company": "Crowdstrike",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -2023,7 +1287,7 @@
    "recorded_only": true
   },
   {
-   "company": "VivSoft Technologies",
+   "company": "DecisionPoint Corporation",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -2035,7 +1299,7 @@
    "recorded_only": true
   },
   {
-   "company": "Wintermeyer Ventures",
+   "company": "Ferguson",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -2047,7 +1311,31 @@
    "recorded_only": true
   },
   {
-   "company": "Zayo Group",
+   "company": "Quest Defense Systems &#038; Solutions, Inc.",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "newchannels"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "SentinelOne",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Softgic",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -2071,19 +1359,7 @@
    "recorded_only": true
   },
   {
-   "company": "AECOM",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "AHEAD",
+   "company": "AGCO",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2119,54 +1395,6 @@
    "recorded_only": true
   },
   {
-   "company": "Aechelon Technology",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Agero",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Air Methods",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Amazon Data Services",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Ambry Genetics",
    "pulled": 1,
    "analysed": 1,
@@ -2191,7 +1419,7 @@
    "recorded_only": true
   },
   {
-   "company": "Aon",
+   "company": "Armada",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2203,31 +1431,7 @@
    "recorded_only": true
   },
   {
-   "company": "Apex Systems",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "w2staffing"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Aquila Software Group",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Ascend Technologies",
+   "company": "Aviso Edge, Inc.",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2287,6 +1491,18 @@
    "recorded_only": true
   },
   {
+   "company": "CDE Lightband",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "openingsfirst"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Capital Technology Group",
    "pulled": 1,
    "analysed": 1,
@@ -2311,6 +1527,30 @@
    "recorded_only": true
   },
   {
+   "company": "Clark Creative Solutions",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "CloudSEK",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "newchannels"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Cologix",
    "pulled": 1,
    "analysed": 1,
@@ -2323,7 +1563,7 @@
    "recorded_only": true
   },
   {
-   "company": "Comgent",
+   "company": "Computacenter",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2335,7 +1575,19 @@
    "recorded_only": true
   },
   {
-   "company": "Compass Group",
+   "company": "CoreWeave",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "datacenterjobhub"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Dexcom",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2347,7 +1599,7 @@
    "recorded_only": true
   },
   {
-   "company": "Consensys",
+   "company": "Dragonfli Group",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2359,43 +1611,7 @@
    "recorded_only": true
   },
   {
-   "company": "Courser",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "D-Wave Systems",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "DLH Corporation",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "DecisionPoint Corporation",
+   "company": "Dropbox",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2419,55 +1635,19 @@
    "recorded_only": true
   },
   {
-   "company": "Egisgroup",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Engine",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Esri",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
     "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "company": "Ethos",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Executive Human Resource Service",
+   "company": "Ensemble Health Partners",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2503,18 +1683,6 @@
    "recorded_only": true
   },
   {
-   "company": "Fidus Systems",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Fika",
    "pulled": 1,
    "analysed": 1,
@@ -2528,66 +1696,6 @@
   },
   {
    "company": "FlexGen",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Flexport",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Ford",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Forrester Research, Inc. (US)",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Fortuna",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Fullsight",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2623,19 +1731,19 @@
    "recorded_only": true
   },
   {
-   "company": "Galaxy i Technologies, Inc.",
+   "company": "Gartner",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "w2staffing"
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "company": "Gartner",
+   "company": "Glint Tech Solutions LLC",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2671,42 +1779,6 @@
    "recorded_only": true
   },
   {
-   "company": "HOME DEPOT U.S.A., INC.",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Hanna Interpreting Services LLC",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Harness",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "newchannels"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Homecomfort",
    "pulled": 1,
    "analysed": 1,
@@ -2719,7 +1791,19 @@
    "recorded_only": true
   },
   {
-   "company": "Hupo",
+   "company": "Hudl",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "newchannels"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Humana",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2743,18 +1827,6 @@
    "recorded_only": true
   },
   {
-   "company": "Insight Enterprises, Inc.",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Intellum",
    "pulled": 1,
    "analysed": 1,
@@ -2767,7 +1839,7 @@
    "recorded_only": true
   },
   {
-   "company": "Invicta Software",
+   "company": "Intertek",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2791,19 +1863,7 @@
    "recorded_only": true
   },
   {
-   "company": "Justworks",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Kids Creek Childrens Clinic",
+   "company": "Lanteris Space LLC",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2815,7 +1875,7 @@
    "recorded_only": true
   },
   {
-   "company": "Koniag Government Services",
+   "company": "Lightning AI",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2851,18 +1911,6 @@
    "recorded_only": true
   },
   {
-   "company": "Lumos",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "openingsfirst"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Lyft",
    "pulled": 1,
    "analysed": 1,
@@ -2887,6 +1935,18 @@
    "recorded_only": true
   },
   {
+   "company": "MORI Associates",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Massed Compute",
    "pulled": 1,
    "analysed": 1,
@@ -2899,19 +1959,7 @@
    "recorded_only": true
   },
   {
-   "company": "Massedcompute",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Michael Baker International",
+   "company": "Metrea",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2923,31 +1971,7 @@
    "recorded_only": true
   },
   {
-   "company": "Microsoft",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "eightfold"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Mindray",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "openingsfirst"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "NASA Federal Credit Union",
+   "company": "Mutual Of Omaha",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -2971,31 +1995,7 @@
    "recorded_only": true
   },
   {
-   "company": "NVS Consulting",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Navitus Health Solutions",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Netomi",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3043,7 +2043,7 @@
    "recorded_only": true
   },
   {
-   "company": "Payabli",
+   "company": "Pipeline Health",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3055,7 +2055,7 @@
    "recorded_only": true
   },
   {
-   "company": "Ping Identity",
+   "company": "Premium Brands Opco LLC",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3067,7 +2067,7 @@
    "recorded_only": true
   },
   {
-   "company": "Quest Defense Systems & Solutions Inc.",
+   "company": "Purple Squirrel Enterprises",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3079,19 +2079,7 @@
    "recorded_only": true
   },
   {
-   "company": "RDR, Inc.",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "openingsfirst"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Rezilient Health",
+   "company": "PushPress",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3115,31 +2103,31 @@
    "recorded_only": true
   },
   {
-   "company": "SCA Health",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Salesforce",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "fastboards"
+    "openingsfirst"
    ],
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "company": "Sherpa 6",
+   "company": "Salsify",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "newchannels"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "SambaNova Systems",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3151,49 +2139,13 @@
    "recorded_only": true
   },
   {
-   "company": "Shield",
+   "company": "Serverfarm",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Softgic",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Solera",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Sourcewell",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
+    "datacenterjobhub"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3211,25 +2163,13 @@
    "recorded_only": true
   },
   {
-   "company": "Sparq",
+   "company": "TRM Labs",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "SteerBridge",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "fastboards"
+    "newchannels"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3259,6 +2199,18 @@
    "recorded_only": true
   },
   {
+   "company": "Temenos",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "openingsfirst"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "TherapyNotes.com",
    "pulled": 1,
    "analysed": 1,
@@ -3272,18 +2224,6 @@
   },
   {
    "company": "Tier One Technologies",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Tlingit Haida Tribal Business Corporation",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3331,7 +2271,7 @@
    "recorded_only": true
   },
   {
-   "company": "Viking Range",
+   "company": "VetsEZ",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3343,7 +2283,7 @@
    "recorded_only": true
   },
   {
-   "company": "VivoSense, Inc.",
+   "company": "Viking Range",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3367,7 +2307,7 @@
    "recorded_only": true
   },
   {
-   "company": "Xentity",
+   "company": "equivant",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -3392,19 +2332,6 @@
   }
  ],
  "companies_last_7_days": [
-  {
-   "company": "Verizon",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 3,
-   "sources": [
-    "fastboards",
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
   {
    "company": "NTT Global Data Centers",
    "pulled": 3,
@@ -3459,13 +2386,26 @@
   },
   {
    "company": "Robert Half",
-   "pulled": 5,
-   "analysed": 5,
-   "shortlisted": 5,
+   "pulled": 6,
+   "analysed": 6,
+   "shortlisted": 6,
    "applied": 2,
    "sources": [
     "w2staffing",
     "feed_j"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Verizon",
+   "pulled": 4,
+   "analysed": 4,
+   "shortlisted": 4,
+   "applied": 2,
+   "sources": [
+    "fastboards",
+    "applynxt"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3620,30 +2560,14 @@
    "recorded_only": true
   },
   {
-   "company": "CoreWeave",
+   "company": "Network Connex",
    "pulled": 11,
    "analysed": 11,
    "shortlisted": 11,
    "applied": 1,
    "sources": [
-    "ats",
-    "fastboards",
-    "datacenterjobhub",
-    "newchannels",
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Network Connex",
-   "pulled": 8,
-   "analysed": 8,
-   "shortlisted": 8,
-   "applied": 1,
-   "sources": [
-    "fastboards",
     "himalayas",
+    "fastboards",
     "feed_l"
    ],
    "cumulative": true,
@@ -3663,6 +2587,19 @@
    "recorded_only": true
   },
   {
+   "company": "Cologix",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 1,
+   "sources": [
+    "datacenterjobhub",
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Arctiq",
    "pulled": 4,
    "analysed": 4,
@@ -3671,19 +2608,6 @@
    "sources": [
     "himalayas",
     "other_tagged"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Cologix",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 1,
-   "sources": [
-    "datacenterjobhub",
-    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3716,7 +2640,7 @@
    "recorded_only": true
   },
   {
-   "company": "INSPYR Solutions",
+   "company": "Bright Sol",
    "pulled": 3,
    "analysed": 3,
    "shortlisted": 3,
@@ -3729,14 +2653,14 @@
    "recorded_only": true
   },
   {
-   "company": "Rain",
+   "company": "INSPYR Solutions",
    "pulled": 3,
    "analysed": 3,
    "shortlisted": 3,
    "applied": 1,
    "sources": [
-    "ats",
-    "applynxt"
+    "w2staffing",
+    "feed_j"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3776,19 +2700,6 @@
    "sources": [
     "himalayas",
     "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Bright Sol",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 1,
-   "sources": [
-    "w2staffing",
-    "feed_j"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -3963,19 +2874,6 @@
    "recorded_only": true
   },
   {
-   "company": "Collaborate Solutions, Inc.",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 1,
-   "sources": [
-    "w2staffing",
-    "feed_j"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "DAS Health",
    "pulled": 1,
    "analysed": 1,
@@ -4059,19 +2957,6 @@
    "applied": 1,
    "sources": [
     "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Kforce Technology Staffing",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 1,
-   "sources": [
-    "w2staffing",
-    "feed_j"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -4265,18 +3150,6 @@
    "recorded_only": true
   },
   {
-   "company": "APLA Health",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "indeed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Accord Asset Partners",
    "pulled": 0,
    "analysed": 0,
@@ -4313,18 +3186,6 @@
    "recorded_only": true
   },
   {
-   "company": "Advantage Healthcare Services",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Aeroflow Health",
    "pulled": 0,
    "analysed": 0,
@@ -4344,18 +3205,6 @@
    "applied": 1,
    "sources": [
     "indeed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Agate Software",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -4386,18 +3235,6 @@
   },
   {
    "company": "Air Hygiene International",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "indeed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Alliance for Nonprofit Resources",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -4440,18 +3277,6 @@
    "applied": 1,
    "sources": [
     "indeed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Amrize",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -4608,18 +3433,6 @@
    "applied": 1,
    "sources": [
     "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Beam",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -4841,18 +3654,6 @@
    "recorded_only": true
   },
   {
-   "company": "Calian",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Capgemini",
    "pulled": 0,
    "analysed": 0,
@@ -4944,18 +3745,6 @@
    "applied": 1,
    "sources": [
     "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "City of Amarillo",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "monster"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -5297,18 +4086,6 @@
    "recorded_only": true
   },
   {
-   "company": "Epistle",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Etched",
    "pulled": 0,
    "analysed": 0,
@@ -5322,18 +4099,6 @@
   },
   {
    "company": "Ezee Fiber",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "FBT Gibbons",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -5417,18 +4182,6 @@
    "recorded_only": true
   },
   {
-   "company": "Foxconn Industrial Internet",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Freeman Mathis & Gary, LLP",
    "pulled": 0,
    "analysed": 0,
@@ -5478,18 +4231,6 @@
   },
   {
    "company": "Gavin de Becker & Associates",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Georgia Crown Distributing Co.",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -5562,18 +4303,6 @@
   },
   {
    "company": "Grit PPO",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Gulf Distributing Holdings",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -5669,18 +4398,6 @@
    "recorded_only": true
   },
   {
-   "company": "Husco",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "IAC Group",
    "pulled": 0,
    "analysed": 0,
@@ -5718,18 +4435,6 @@
   },
   {
    "company": "IT for Scrubs",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "indeed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Imagine Schools",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -5801,18 +4506,6 @@
    "recorded_only": true
   },
   {
-   "company": "Isle of Capri Casino Hotel Boonville",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "indeed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "JSI",
    "pulled": 0,
    "analysed": 0,
@@ -5826,18 +4519,6 @@
   },
   {
    "company": "KMS Lighthouse",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "ziprecruiter"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Keating Muething and Klekamp PLL",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -5933,18 +4614,6 @@
    "recorded_only": true
   },
   {
-   "company": "Liberty Software",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Lindmark",
    "pulled": 0,
    "analysed": 0,
@@ -6029,42 +4698,6 @@
    "recorded_only": true
   },
   {
-   "company": "Managed Solution LLC",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Michels Power, Inc.",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Milliken & Company",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Million Dollar Baby Co",
    "pulled": 0,
    "analysed": 0,
@@ -6137,18 +4770,6 @@
    "recorded_only": true
   },
   {
-   "company": "NRP Group",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "other_tagged"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Ncontracts",
    "pulled": 0,
    "analysed": 0,
@@ -6180,30 +4801,6 @@
    "applied": 1,
    "sources": [
     "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Nissha Medical Technologies",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "NoTraffic",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "indeed"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -6377,30 +4974,6 @@
    "recorded_only": true
   },
   {
-   "company": "Planet",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Presque Isle Downs",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Prime Controls",
    "pulled": 0,
    "analysed": 0,
@@ -6504,18 +5077,6 @@
    "applied": 1,
    "sources": [
     "indeed"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "River AI",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -6629,18 +5190,6 @@
    "recorded_only": true
   },
   {
-   "company": "San Francisco Bay University",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "San Francisco Campus for Jewish Living",
    "pulled": 0,
    "analysed": 0,
@@ -6701,18 +5250,6 @@
    "recorded_only": true
   },
   {
-   "company": "ServiceMaster Brands",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Shiro Technologies",
    "pulled": 0,
    "analysed": 0,
@@ -6756,18 +5293,6 @@
    "applied": 1,
    "sources": [
     "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Southern Hobby Distribution",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -6893,18 +5418,6 @@
    "recorded_only": true
   },
   {
-   "company": "TeamViewer",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "TechSpace",
    "pulled": 0,
    "analysed": 0,
@@ -6912,18 +5425,6 @@
    "applied": 1,
    "sources": [
     "other_tagged"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Technology Services LLC",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "indeed"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -6942,18 +5443,6 @@
   },
   {
    "company": "Tecknomic",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "linkedin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Tenable",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -7086,18 +5575,6 @@
   },
   {
    "company": "Transformations Care Network",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "builtin"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Transfr",
    "pulled": 0,
    "analysed": 0,
    "shortlisted": 0,
@@ -7265,18 +5742,6 @@
    "recorded_only": true
   },
   {
-   "company": "Vast",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Washington United Terminals",
    "pulled": 0,
    "analysed": 0,
@@ -7361,18 +5826,6 @@
    "recorded_only": true
   },
   {
-   "company": "fairlife",
-   "pulled": 0,
-   "analysed": 0,
-   "shortlisted": 0,
-   "applied": 1,
-   "sources": [
-    "applynxt"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "iTek People",
    "pulled": 0,
    "analysed": 0,
@@ -7411,9 +5864,9 @@
   },
   {
    "company": "Apex Systems",
-   "pulled": 41,
-   "analysed": 41,
-   "shortlisted": 41,
+   "pulled": 35,
+   "analysed": 35,
+   "shortlisted": 35,
    "applied": 0,
    "sources": [
     "w2staffing"
@@ -7422,10 +5875,26 @@
    "recorded_only": true
   },
   {
+   "company": "NVIDIA",
+   "pulled": 35,
+   "analysed": 35,
+   "shortlisted": 35,
+   "applied": 0,
+   "sources": [
+    "himalayas",
+    "remoteok",
+    "workday",
+    "newchannels",
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Turner & Townsend",
-   "pulled": 25,
-   "analysed": 25,
-   "shortlisted": 25,
+   "pulled": 31,
+   "analysed": 31,
+   "shortlisted": 31,
    "applied": 0,
    "sources": [
     "datacenterjobhub",
@@ -7435,16 +5904,25 @@
    "recorded_only": true
   },
   {
-   "company": "NVIDIA",
-   "pulled": 23,
-   "analysed": 23,
-   "shortlisted": 23,
+   "company": "Career Launch",
+   "pulled": 26,
+   "analysed": 26,
+   "shortlisted": 26,
    "applied": 0,
    "sources": [
-    "himalayas",
-    "newchannels",
-    "fastboards",
-    "workday"
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "JLL Data Centre Solutions",
+   "pulled": 19,
+   "analysed": 19,
+   "shortlisted": 19,
+   "applied": 0,
+   "sources": [
+    "datacenterjobhub"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7476,18 +5954,6 @@
    "recorded_only": true
   },
   {
-   "company": "JLL Data Centre Solutions",
-   "pulled": 16,
-   "analysed": 16,
-   "shortlisted": 16,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Link Solutions, Inc.",
    "pulled": 16,
    "analysed": 16,
@@ -7512,32 +5978,6 @@
    "recorded_only": true
   },
   {
-   "company": "Microsoft",
-   "pulled": 14,
-   "analysed": 14,
-   "shortlisted": 14,
-   "applied": 0,
-   "sources": [
-    "eightfold",
-    "datacenterjobhub",
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Qualcomm",
-   "pulled": 14,
-   "analysed": 14,
-   "shortlisted": 14,
-   "applied": 0,
-   "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Radiant Industries",
    "pulled": 14,
    "analysed": 14,
@@ -7546,6 +5986,33 @@
    "sources": [
     "fastboards",
     "ats"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "DecisionPoint Corporation",
+   "pulled": 13,
+   "analysed": 13,
+   "shortlisted": 13,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "CoreWeave",
+   "pulled": 12,
+   "analysed": 12,
+   "shortlisted": 12,
+   "applied": 0,
+   "sources": [
+    "datacenterjobhub",
+    "ats",
+    "fastboards",
+    "newchannels"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7583,18 +6050,6 @@
    "sources": [
     "fastboards",
     "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "DecisionPoint Corporation",
-   "pulled": 11,
-   "analysed": 11,
-   "shortlisted": 11,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7648,13 +6103,37 @@
    "recorded_only": true
   },
   {
-   "company": "Morgan Stanley",
+   "company": "DMI",
    "pulled": 10,
    "analysed": 10,
    "shortlisted": 10,
    "applied": 0,
    "sources": [
-    "fastboards"
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "NetworkConnex",
+   "pulled": 10,
+   "analysed": 10,
+   "shortlisted": 10,
+   "applied": 0,
+   "sources": [
+    "datacenterjobhub"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Humana",
+   "pulled": 9,
+   "analysed": 9,
+   "shortlisted": 9,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7672,14 +6151,13 @@
    "recorded_only": true
   },
   {
-   "company": "Comcast",
+   "company": "Armada",
    "pulled": 8,
    "analysed": 8,
    "shortlisted": 8,
    "applied": 0,
    "sources": [
-    "fastboards",
-    "workday"
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7710,18 +6188,6 @@
    "recorded_only": true
   },
   {
-   "company": "Humana",
-   "pulled": 8,
-   "analysed": 8,
-   "shortlisted": 8,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Istari Digital",
    "pulled": 8,
    "analysed": 8,
@@ -7746,7 +6212,7 @@
    "recorded_only": true
   },
   {
-   "company": "Armada",
+   "company": "AECOM",
    "pulled": 7,
    "analysed": 7,
    "shortlisted": 7,
@@ -7758,13 +6224,14 @@
    "recorded_only": true
   },
   {
-   "company": "Cityofnewyork",
+   "company": "Comcast",
    "pulled": 7,
    "analysed": 7,
    "shortlisted": 7,
    "applied": 0,
    "sources": [
-    "fastboards"
+    "fastboards",
+    "workday"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7782,33 +6249,6 @@
    "recorded_only": true
   },
   {
-   "company": "Nebius",
-   "pulled": 7,
-   "analysed": 7,
-   "shortlisted": 7,
-   "applied": 0,
-   "sources": [
-    "fastboards",
-    "himalayas",
-    "newchannels"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Starbucks",
-   "pulled": 7,
-   "analysed": 7,
-   "shortlisted": 7,
-   "applied": 0,
-   "sources": [
-    "eightfold",
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "VERIFIED Etched",
    "pulled": 7,
    "analysed": 7,
@@ -7816,6 +6256,30 @@
    "applied": 0,
    "sources": [
     "ats"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Arootah",
+   "pulled": 6,
+   "analysed": 6,
+   "shortlisted": 6,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Cityofnewyork",
+   "pulled": 6,
+   "analysed": 6,
+   "shortlisted": 6,
+   "applied": 0,
+   "sources": [
+    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7833,7 +6297,7 @@
    "recorded_only": true
   },
   {
-   "company": "DMI",
+   "company": "Crowdstrike",
    "pulled": 6,
    "analysed": 6,
    "shortlisted": 6,
@@ -7852,6 +6316,30 @@
    "applied": 0,
    "sources": [
     "ats"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Ferguson",
+   "pulled": 6,
+   "analysed": 6,
+   "shortlisted": 6,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "GE Vernova",
+   "pulled": 6,
+   "analysed": 6,
+   "shortlisted": 6,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7905,25 +6393,15 @@
    "recorded_only": true
   },
   {
-   "company": "Lumos",
+   "company": "Nebius",
    "pulled": 6,
    "analysed": 6,
    "shortlisted": 6,
    "applied": 0,
    "sources": [
-    "openingsfirst"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "NetworkConnex",
-   "pulled": 6,
-   "analysed": 6,
-   "shortlisted": 6,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub"
+    "fastboards",
+    "himalayas",
+    "newchannels"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7941,26 +6419,14 @@
    "recorded_only": true
   },
   {
-   "company": "RDR, Inc.",
+   "company": "Serverfarm",
    "pulled": 6,
    "analysed": 6,
    "shortlisted": 6,
    "applied": 0,
    "sources": [
-    "openingsfirst"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Teleport",
-   "pulled": 6,
-   "analysed": 6,
-   "shortlisted": 6,
-   "applied": 0,
-   "sources": [
-    "ats",
-    "newchannels"
+    "datacenterjobhub",
+    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -7974,18 +6440,6 @@
    "sources": [
     "fastboards",
     "datacenterjobhub"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "AECOM",
-   "pulled": 5,
-   "analysed": 5,
-   "shortlisted": 5,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8040,18 +6494,6 @@
    "recorded_only": true
   },
   {
-   "company": "GE Vernova",
-   "pulled": 5,
-   "analysed": 5,
-   "shortlisted": 5,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Google",
    "pulled": 5,
    "analysed": 5,
@@ -8076,6 +6518,68 @@
    "recorded_only": true
   },
   {
+   "company": "Lumos",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "openingsfirst"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Microsoft",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "eightfold",
+    "datacenterjobhub",
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Mutual Of Omaha",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Olsson",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "RDR, Inc.",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "openingsfirst"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Robinhood",
    "pulled": 5,
    "analysed": 5,
@@ -8085,19 +6589,6 @@
     "ats",
     "fastboards",
     "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Serverfarm",
-   "pulled": 5,
-   "analysed": 5,
-   "shortlisted": 5,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub",
-    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8115,6 +6606,18 @@
    "recorded_only": true
   },
   {
+   "company": "SpaceX",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "datacenterjobhub"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "TEKsystems c Allegis Group",
    "pulled": 5,
    "analysed": 5,
@@ -8122,6 +6625,30 @@
    "applied": 0,
    "sources": [
     "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Teleport",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "ats"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Trane Technologies",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "datacenterjobhub"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8139,7 +6666,31 @@
    "recorded_only": true
   },
   {
+   "company": "micro1",
+   "pulled": 5,
+   "analysed": 5,
+   "shortlisted": 5,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "AHEAD",
+   "pulled": 4,
+   "analysed": 4,
+   "shortlisted": 4,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Accenture",
    "pulled": 4,
    "analysed": 4,
    "shortlisted": 4,
@@ -8213,6 +6764,18 @@
    "recorded_only": true
   },
   {
+   "company": "Capital Technology Group",
+   "pulled": 4,
+   "analysed": 4,
+   "shortlisted": 4,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Cloudflare",
    "pulled": 4,
    "analysed": 4,
@@ -8227,18 +6790,6 @@
   },
   {
    "company": "Consensus Cloud Solutions, Inc.",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Crowdstrike",
    "pulled": 4,
    "analysed": 4,
    "shortlisted": 4,
@@ -8274,6 +6825,18 @@
    "recorded_only": true
   },
   {
+   "company": "Ensemble Health Partners",
+   "pulled": 4,
+   "analysed": 4,
+   "shortlisted": 4,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "EvalLabs",
    "pulled": 4,
    "analysed": 4,
@@ -8286,13 +6849,13 @@
    "recorded_only": true
   },
   {
-   "company": "Ferguson",
+   "company": "F6 Data Solutions",
    "pulled": 4,
    "analysed": 4,
    "shortlisted": 4,
    "applied": 0,
    "sources": [
-    "himalayas"
+    "datacenterjobhub"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8346,6 +6909,31 @@
    "recorded_only": true
   },
   {
+   "company": "Inabia Software & Consulting Inc.",
+   "pulled": 4,
+   "analysed": 4,
+   "shortlisted": 4,
+   "applied": 0,
+   "sources": [
+    "himalayas",
+    "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Lincoln Financial",
+   "pulled": 4,
+   "analysed": 4,
+   "shortlisted": 4,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Lucidcomputing",
    "pulled": 4,
    "analysed": 4,
@@ -8370,18 +6958,6 @@
    "recorded_only": true
   },
   {
-   "company": "Mutual Of Omaha",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Netflix",
    "pulled": 4,
    "analysed": 4,
@@ -8389,18 +6965,6 @@
    "applied": 0,
    "sources": [
     "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "PayPal",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 0,
-   "sources": [
-    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8455,6 +7019,20 @@
    "recorded_only": true
   },
   {
+   "company": "Salsify",
+   "pulled": 4,
+   "analysed": 4,
+   "shortlisted": 4,
+   "applied": 0,
+   "sources": [
+    "newchannels",
+    "himalayas",
+    "remoteok"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Sherpa 6",
    "pulled": 4,
    "analysed": 4,
@@ -8486,30 +7064,6 @@
    "applied": 0,
    "sources": [
     "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "SpaceX",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Trane Technologies",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8565,30 +7119,6 @@
    "recorded_only": true
   },
   {
-   "company": "micro1",
-   "pulled": 4,
-   "analysed": 4,
-   "shortlisted": 4,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Accenture",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Armadin",
    "pulled": 3,
    "analysed": 3,
@@ -8596,18 +7126,6 @@
    "applied": 0,
    "sources": [
     "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Arootah",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8656,18 +7174,6 @@
    "applied": 0,
    "sources": [
     "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Capital Technology Group",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8733,6 +7239,20 @@
    "recorded_only": true
   },
   {
+   "company": "Dropbox",
+   "pulled": 3,
+   "analysed": 3,
+   "shortlisted": 3,
+   "applied": 0,
+   "sources": [
+    "himalayas",
+    "ats",
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Ekarobotics",
    "pulled": 3,
    "analysed": 3,
@@ -8758,18 +7278,6 @@
    "recorded_only": true
   },
   {
-   "company": "Ensemble Health Partners",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Exa",
    "pulled": 3,
    "analysed": 3,
@@ -8777,18 +7285,6 @@
    "applied": 0,
    "sources": [
     "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "F6 Data Solutions",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8843,32 +7339,7 @@
    "recorded_only": true
   },
   {
-   "company": "Inabia Software & Consulting Inc.",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "himalayas",
-    "w2staffing"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Koniag Government Services",
-   "pulled": 3,
-   "analysed": 3,
-   "shortlisted": 3,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Lincoln Financial",
    "pulled": 3,
    "analysed": 3,
    "shortlisted": 3,
@@ -8931,6 +7402,18 @@
    "recorded_only": true
   },
   {
+   "company": "Rain",
+   "pulled": 3,
+   "analysed": 3,
+   "shortlisted": 3,
+   "applied": 0,
+   "sources": [
+    "ats"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Random Trees",
    "pulled": 3,
    "analysed": 3,
@@ -8967,14 +7450,14 @@
    "recorded_only": true
   },
   {
-   "company": "Salsify",
+   "company": "Salesforce",
    "pulled": 3,
    "analysed": 3,
    "shortlisted": 3,
    "applied": 0,
    "sources": [
-    "himalayas",
-    "remoteok"
+    "openingsfirst",
+    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -8987,6 +7470,18 @@
    "applied": 0,
    "sources": [
     "datacenterjobhub"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Softgic",
+   "pulled": 3,
+   "analysed": 3,
+   "shortlisted": 3,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -9016,6 +7511,18 @@
    "recorded_only": true
   },
   {
+   "company": "650 Industries, Inc.",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Acronis",
    "pulled": 2,
    "analysed": 2,
@@ -9023,6 +7530,18 @@
    "applied": 0,
    "sources": [
     "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Actalent",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "w2staffing"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -9100,6 +7619,18 @@
    "recorded_only": true
   },
   {
+   "company": "Ambry Genetics",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Amer Technology, Inc",
    "pulled": 2,
    "analysed": 2,
@@ -9107,6 +7638,18 @@
    "applied": 0,
    "sources": [
     "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "American Express Company",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -9292,6 +7835,42 @@
    "recorded_only": true
   },
   {
+   "company": "BlockTXM Inc",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Blue Cross NC",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Blue Origin",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Booz Allen Hamilton",
    "pulled": 2,
    "analysed": 2,
@@ -9341,6 +7920,18 @@
   },
   {
    "company": "Centene Corporation",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "CenturyLink",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -9413,6 +8004,18 @@
   },
   {
    "company": "Compex Legal Services",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Computacenter",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -9568,20 +8171,19 @@
    "recorded_only": true
   },
   {
-   "company": "Dropbox",
+   "company": "ESO",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
    "applied": 0,
    "sources": [
-    "ats",
-    "fastboards"
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "company": "ESO",
+   "company": "EXOL",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -9653,6 +8255,19 @@
    "recorded_only": true
   },
   {
+   "company": "Engine",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas",
+    "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Enver Studio",
    "pulled": 2,
    "analysed": 2,
@@ -9689,6 +8304,18 @@
    "recorded_only": true
   },
   {
+   "company": "Farmer Mac (Federal Agricultural Mortgage Corporation)",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Fidus Systems",
    "pulled": 2,
    "analysed": 2,
@@ -9713,13 +8340,25 @@
    "recorded_only": true
   },
   {
-   "company": "First Rate",
+   "company": "Fika",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
    "applied": 0,
    "sources": [
-    "openingsfirst"
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "FlexGen",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -9809,6 +8448,18 @@
    "recorded_only": true
   },
   {
+   "company": "GE HealthCare",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Galaxy i Technologies, Inc.",
    "pulled": 2,
    "analysed": 2,
@@ -9816,6 +8467,18 @@
    "applied": 0,
    "sources": [
     "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Gartner",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -9833,7 +8496,31 @@
    "recorded_only": true
   },
   {
+   "company": "GoHealth Urgent Care",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "GoingClear Interactive",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Gradle",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -9888,6 +8575,18 @@
    "applied": 0,
    "sources": [
     "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Homecomfort",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -9965,6 +8664,18 @@
    "recorded_only": true
   },
   {
+   "company": "Intellum",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Intersect Power",
    "pulled": 2,
    "analysed": 2,
@@ -10008,6 +8719,18 @@
    "applied": 0,
    "sources": [
     "ats"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "J-Mack Technologies",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -10085,6 +8808,18 @@
    "recorded_only": true
   },
   {
+   "company": "Lithia & Driveway",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Logicalis Spain",
    "pulled": 2,
    "analysed": 2,
@@ -10121,7 +8856,31 @@
    "recorded_only": true
   },
   {
+   "company": "Lyft",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Lyra Health",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "MGIC",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -10152,6 +8911,18 @@
    "applied": 0,
    "sources": [
     "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Massed Compute",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "datacenterjobhub"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -10218,7 +8989,31 @@
    "recorded_only": true
   },
   {
+   "company": "NTT DATA",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "NVS Consulting",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Navitus Health Solutions",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -10242,7 +9037,31 @@
    "recorded_only": true
   },
   {
-   "company": "Olsson",
+   "company": "Nordic Global",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "North American Bancard",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Octane",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -10446,6 +9265,18 @@
    "recorded_only": true
   },
   {
+   "company": "Quest Defense Systems &#038; Solutions, Inc.",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "newchannels"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Qureos Inc",
    "pulled": 2,
    "analysed": 2,
@@ -10614,18 +9445,6 @@
    "recorded_only": true
   },
   {
-   "company": "Salesforce",
-   "pulled": 2,
-   "analysed": 2,
-   "shortlisted": 2,
-   "applied": 0,
-   "sources": [
-    "fastboards"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Sana",
    "pulled": 2,
    "analysed": 2,
@@ -10663,6 +9482,18 @@
   },
   {
    "company": "Self Financial",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "SentinelOne",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -10782,6 +9613,18 @@
    "recorded_only": true
   },
   {
+   "company": "Starbucks",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "eightfold"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "SteerBridge",
    "pulled": 2,
    "analysed": 2,
@@ -10890,19 +9733,31 @@
    "recorded_only": true
   },
   {
-   "company": "Tech Tandem Inc",
+   "company": "Teaching Strategies, LLC",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
    "applied": 0,
    "sources": [
-    "w2staffing"
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "company": "TechSpace Solutions Inc.",
+   "company": "Team Green Marketing",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Tech Tandem Inc",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -10926,6 +9781,18 @@
    "recorded_only": true
   },
   {
+   "company": "TherapyNotes.com",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Thtbc",
    "pulled": 2,
    "analysed": 2,
@@ -10933,6 +9800,18 @@
    "applied": 0,
    "sources": [
     "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Tier One Technologies",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -10957,6 +9836,18 @@
    "applied": 0,
    "sources": [
     "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Trinzic",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -10998,13 +9889,13 @@
    "recorded_only": true
   },
   {
-   "company": "VDart, Inc.",
+   "company": "VSolvit",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
    "applied": 0,
    "sources": [
-    "w2staffing"
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11058,7 +9949,31 @@
    "recorded_only": true
   },
   {
+   "company": "Viking Range",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "VivoSense, Inc.",
+   "pulled": 2,
+   "analysed": 2,
+   "shortlisted": 2,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Walmart - Internal",
    "pulled": 2,
    "analysed": 2,
    "shortlisted": 2,
@@ -11238,7 +10153,7 @@
    "recorded_only": true
   },
   {
-   "company": "650 Industries, Inc.",
+   "company": "AGCO",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -11251,18 +10166,6 @@
   },
   {
    "company": "AKSHAR IT SOLUTIONS LLC",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "w2staffing"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Actalent",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -11305,30 +10208,6 @@
    "applied": 0,
    "sources": [
     "datacenterjobhub"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Ambry Genetics",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "American Express Company",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11394,6 +10273,18 @@
    "recorded_only": true
   },
   {
+   "company": "Aviso Edge, Inc.",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "BAMKO",
    "pulled": 1,
    "analysed": 1,
@@ -11442,42 +10333,6 @@
    "recorded_only": true
   },
   {
-   "company": "BlockTXM Inc",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Blue Cross NC",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Blue Origin",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Brain Co.",
    "pulled": 1,
    "analysed": 1,
@@ -11497,6 +10352,18 @@
    "applied": 0,
    "sources": [
     "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "CDE Lightband",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "openingsfirst"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11562,18 +10429,6 @@
    "recorded_only": true
   },
   {
-   "company": "CenturyLink",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "CertiK",
    "pulled": 1,
    "analysed": 1,
@@ -11634,6 +10489,18 @@
    "recorded_only": true
   },
   {
+   "company": "Clark Creative Solutions",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Cloud Destinations LLC",
    "pulled": 1,
    "analysed": 1,
@@ -11646,13 +10513,13 @@
    "recorded_only": true
   },
   {
-   "company": "Computacenter",
+   "company": "CloudSEK",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "himalayas"
+    "newchannels"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11694,6 +10561,18 @@
    "recorded_only": true
   },
   {
+   "company": "Dexcom",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "DivIHN Integration Inc.",
    "pulled": 1,
    "analysed": 1,
@@ -11706,6 +10585,18 @@
    "recorded_only": true
   },
   {
+   "company": "Dragonfli Group",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "E-Solutions, Inc.",
    "pulled": 1,
    "analysed": 1,
@@ -11713,18 +10604,6 @@
    "applied": 0,
    "sources": [
     "w2staffing"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "EXOL",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11773,18 +10652,6 @@
    "applied": 0,
    "sources": [
     "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Engine",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "fastboards"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11850,25 +10717,13 @@
    "recorded_only": true
   },
   {
-   "company": "Farmer Mac (Federal Agricultural Mortgage Corporation)",
+   "company": "First Rate",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Fika",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
+    "openingsfirst"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11881,30 +10736,6 @@
    "applied": 0,
    "sources": [
     "newchannels"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Flex",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "newchannels"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "FlexGen",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -11934,30 +10765,6 @@
    "recorded_only": true
   },
   {
-   "company": "GE HealthCare",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Gartner",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Gigaml",
    "pulled": 1,
    "analysed": 1,
@@ -11970,19 +10777,7 @@
    "recorded_only": true
   },
   {
-   "company": "GoHealth Urgent Care",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Gradle",
+   "company": "Glint Tech Solutions LLC",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -12042,18 +10837,6 @@
    "recorded_only": true
   },
   {
-   "company": "Homecomfort",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "HonorVet Technologies",
    "pulled": 1,
    "analysed": 1,
@@ -12061,6 +10844,18 @@
    "applied": 0,
    "sources": [
     "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Hudl",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "newchannels"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12090,19 +10885,7 @@
    "recorded_only": true
   },
   {
-   "company": "Intellum",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "J-Mack Technologies",
+   "company": "Intertek",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -12121,6 +10904,18 @@
    "applied": 0,
    "sources": [
     "fastboards"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Lanteris Space LLC",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12150,7 +10945,7 @@
    "recorded_only": true
   },
   {
-   "company": "Lithia & Driveway",
+   "company": "Lightning AI",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -12162,19 +10957,7 @@
    "recorded_only": true
   },
   {
-   "company": "Lyft",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "MGIC",
+   "company": "MORI Associates",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -12193,18 +10976,6 @@
    "applied": 0,
    "sources": [
     "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Massed Compute",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "datacenterjobhub"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12246,6 +11017,18 @@
    "recorded_only": true
   },
   {
+   "company": "Metrea",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Mindlance",
    "pulled": 1,
    "analysed": 1,
@@ -12265,18 +11048,6 @@
    "applied": 0,
    "sources": [
     "datacenterjobhub"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Motion Recruitment Partners, LLC",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "w2staffing"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12306,18 +11077,6 @@
    "recorded_only": true
   },
   {
-   "company": "NTT DATA",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Namespace Labs",
    "pulled": 1,
    "analysed": 1,
@@ -12342,18 +11101,6 @@
    "recorded_only": true
   },
   {
-   "company": "Navitus Health Solutions",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Nexxen",
    "pulled": 1,
    "analysed": 1,
@@ -12361,30 +11108,6 @@
    "applied": 0,
    "sources": [
     "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Nordic Global",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "North American Bancard",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12421,18 +11144,6 @@
    "applied": 0,
    "sources": [
     "ats"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Octane",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12510,6 +11221,18 @@
    "recorded_only": true
   },
   {
+   "company": "Pipeline Health",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Playlab",
    "pulled": 1,
    "analysed": 1,
@@ -12517,6 +11240,18 @@
    "applied": 0,
    "sources": [
     "newchannels"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Premium Brands Opco LLC",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12570,7 +11305,31 @@
    "recorded_only": true
   },
   {
+   "company": "Purple Squirrel Enterprises",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "PurpleBox, Inc.",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "PushPress",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -12678,6 +11437,18 @@
    "recorded_only": true
   },
   {
+   "company": "SambaNova Systems",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
    "company": "Saronic",
    "pulled": 1,
    "analysed": 1,
@@ -12738,18 +11509,6 @@
    "recorded_only": true
   },
   {
-   "company": "Softgic",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Sparq",
    "pulled": 1,
    "analysed": 1,
@@ -12774,25 +11533,37 @@
    "recorded_only": true
   },
   {
-   "company": "Teaching Strategies, LLC",
+   "company": "TRM Labs",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "himalayas"
+    "newchannels"
    ],
    "cumulative": true,
    "recorded_only": true
   },
   {
-   "company": "Team Green Marketing",
+   "company": "TechSpace Solutions Inc.",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
    "applied": 0,
    "sources": [
-    "himalayas"
+    "w2staffing"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "Temenos",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "openingsfirst"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12822,43 +11593,7 @@
    "recorded_only": true
   },
   {
-   "company": "TherapyNotes.com",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Tier One Technologies",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "Topgolf",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Trinzic",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -12877,18 +11612,6 @@
    "applied": 0,
    "sources": [
     "w2staffing"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "VSolvit",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
    ],
    "cumulative": true,
    "recorded_only": true
@@ -12930,7 +11653,7 @@
    "recorded_only": true
   },
   {
-   "company": "Viking Range",
+   "company": "VetsEZ",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -12954,42 +11677,6 @@
    "recorded_only": true
   },
   {
-   "company": "Walmart - Internal",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "himalayas"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Wellth",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "newchannels"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
-   "company": "Yochana IT Solutions",
-   "pulled": 1,
-   "analysed": 1,
-   "shortlisted": 1,
-   "applied": 0,
-   "sources": [
-    "w2staffing"
-   ],
-   "cumulative": true,
-   "recorded_only": true
-  },
-  {
    "company": "York Solutions, LLC",
    "pulled": 1,
    "analysed": 1,
@@ -13003,6 +11690,18 @@
   },
   {
    "company": "eSimplicity",
+   "pulled": 1,
+   "analysed": 1,
+   "shortlisted": 1,
+   "applied": 0,
+   "sources": [
+    "himalayas"
+   ],
+   "cumulative": true,
+   "recorded_only": true
+  },
+  {
+   "company": "equivant",
    "pulled": 1,
    "analysed": 1,
    "shortlisted": 1,
@@ -13044,59 +11743,59 @@
    "cumulative": true,
    "recorded_only": true,
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
-   "pulled": 1837,
-   "analysed": 1837,
-   "survived": 488,
-   "verified": 488,
-   "shortlisted": 488,
-   "applied": 46
+   "pulled": 16,
+   "analysed": 16,
+   "survived": 148,
+   "verified": 148,
+   "shortlisted": 148,
+   "applied": 0
   },
   {
    "label": "Last 24 hours (today+yesterday calendar) (cumulative)",
    "cumulative": true,
    "recorded_only": true,
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
-   "pulled": 2178,
-   "analysed": 2178,
-   "survived": 488,
-   "verified": 488,
-   "shortlisted": 488,
-   "applied": 92
+   "pulled": 1853,
+   "analysed": 1853,
+   "survived": 636,
+   "verified": 636,
+   "shortlisted": 636,
+   "applied": 46
   },
   {
    "label": "Last 7 days (cumulative)",
    "cumulative": true,
    "recorded_only": true,
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
-   "pulled": 5742,
-   "analysed": 5742,
-   "survived": 927,
-   "verified": 927,
-   "shortlisted": 927,
-   "applied": 351
+   "pulled": 5571,
+   "analysed": 5571,
+   "survived": 1075,
+   "verified": 1075,
+   "shortlisted": 1075,
+   "applied": 310
   },
   {
    "label": "Last 30 days (cumulative)",
    "cumulative": true,
    "recorded_only": true,
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
-   "pulled": 31134,
-   "analysed": 31134,
-   "survived": 35144,
-   "verified": 35144,
-   "shortlisted": 35144,
-   "applied": 1376
+   "pulled": 28081,
+   "analysed": 28081,
+   "survived": 34588,
+   "verified": 34588,
+   "shortlisted": 34588,
+   "applied": 1348
   },
   {
    "label": "This month (cumulative)",
    "cumulative": true,
    "recorded_only": true,
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
-   "pulled": 1837,
-   "analysed": 1837,
-   "survived": 488,
-   "verified": 488,
-   "shortlisted": 488,
+   "pulled": 1853,
+   "analysed": 1853,
+   "survived": 636,
+   "verified": 636,
+   "shortlisted": 636,
    "applied": 46
   },
   {
@@ -13104,11 +11803,11 @@
    "cumulative": true,
    "recorded_only": true,
    "basis": "daily processed-log exact discovery counts; older logs recorded kept/pull in varying formats, so long ranges are recorded-only, not reconstructed",
-   "pulled": 392659,
-   "analysed": 392659,
-   "survived": 59468,
-   "verified": 59468,
-   "shortlisted": 59468,
+   "pulled": 392675,
+   "analysed": 392675,
+   "survived": 59616,
+   "verified": 59616,
+   "shortlisted": 59616,
    "applied": 2757
   }
  ],
@@ -13122,7 +11821,7 @@
     "key": "applynxt",
     "label": "ApplyNxt (Feed A)",
     "submitted": 279,
-    "today_submitted": 14,
+    "today_submitted": 0,
     "staged": 88
    },
    {
@@ -13136,7 +11835,7 @@
     "key": "linkedin",
     "label": "LinkedIn (Feed C)",
     "submitted": 357,
-    "today_submitted": 11,
+    "today_submitted": 0,
     "staged": 56
    },
    {
@@ -13192,7 +11891,7 @@
     "key": "dice",
     "label": "Dice",
     "submitted": 16,
-    "today_submitted": 1,
+    "today_submitted": 0,
     "staged": 0
    },
    {
@@ -13206,21 +11905,21 @@
     "key": "indeed",
     "label": "Indeed",
     "submitted": 68,
-    "today_submitted": 1,
+    "today_submitted": 0,
     "staged": 0
    },
    {
     "key": "ziprecruiter",
     "label": "ZipRecruiter",
     "submitted": 27,
-    "today_submitted": 8,
+    "today_submitted": 0,
     "staged": 0
    },
    {
     "key": "monster",
     "label": "Monster",
     "submitted": 3,
-    "today_submitted": 1,
+    "today_submitted": 0,
     "staged": 0
    },
    {
@@ -13248,7 +11947,7 @@
     "key": "builtin",
     "label": "Built In",
     "submitted": 15,
-    "today_submitted": 6,
+    "today_submitted": 0,
     "staged": 0
    },
    {
@@ -13360,335 +12059,12 @@
     "key": "unattributed",
     "label": "Unattributed (no source tag in ledger)",
     "submitted": 1237,
-    "today_submitted": 4,
+    "today_submitted": 0,
     "staged": 1126
    }
   ]
  },
- "today": [
-  {
-   "company": "Communication Technology Services (CTS)",
-   "role": "NOC Network Engineer II, Greenville SC | req n | source lane_o_monster_careerbuilder | date 2027-01-01 | url https://www.careerbuilder.com | Tailored resume: none | unheld_skills_added: none | ats: CareerBuilder | first_response_at: | outcome_stage: no reply | note BACKFILL submitted 12:02 ET via CareerBuilder Gmail 1a2d2345590d5760 body-read; resume unknown, reconcile owed; do not re-apply ClearCompany sweep20270101_1200",
-   "req": "n",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Beth Israel Lahey Health",
-   "role": "Network Engineer, Northern MA NH | req JR109806 | source feed_c_linkedin | date 2027-01-01 | url https://jobs.bilh.org/jobs/network-engineer-charlestown-ma-jr109806/ | Tailored resume: Varun_Korlapati_BethIsraelLaheyHealth_NetworkEngineer_sweep20261231_0900.pdf | unheld_skills_added: EIGRP, Metropolitan Ethernet, Multi-homed ISP environment, DWDM, sFlow, WCCP, Brocade equipment, Cat 5E cabling, Cat 6 cabling, Riser cable, Patch panels, Fiber optics, CiscoWorks, Brocade Network Advisor, Intermapper, Microsoft Visio | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Application Submitted Congratulations You have successfully submitted; caveat parsed dates CVS 02 HCL 04 vs true 06 and 05 sweep20270101_1200",
-   "req": "JR109806",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Highmark Health / enGen",
-   "role": "Associate Technical Engineer | req J293124 | source unknown | date 2027-01-01 | url https://careers.highmarkhealth.org/associate-technical-engineer/job/J293124 | Tailored resume: Highmark_AssociateTechnicalEngineer_J293124_sweep20261228_2000.pdf | unheld_skills_added: Clinical application lifecycle, Application onboarding, Production monitoring, Production support, Incident resolution, System reliability, Technical analysis, Requirements gathering, HIPAA compliance, Healthcare technology, Software development life cycle, System architecture, Technical governance, Fault-tolerant design, AWS, Azure, GCP | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Application Submitted Thank you for applying You have no more tasks; pay [zip] sweep20270101_1200",
-   "req": "J293124",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Saddle Creek Logistics",
-   "role": "Technical Services Analyst, Joliet IL | req 4491348042 | source feed_c_linkedin | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4491348042/ | Tailored resume: Varun_Korlapati_SaddleCreekLogistics_TechnicalServicesAnalyst_sweep20270101_1200.pdf | unheld_skills_added: desktop support, endpoint security, voice systems support, network documentation, WPA2, 802.11 wireless, Active Directory, compliance frameworks, firmware upgrades, license compliance, packet capture analysis, patch management, PowerShell, PRTG, security incident review, server maintenance | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation Easy Apply submitted; DISCLOSURE email field only [email], work email not offered sweep20270101_1200",
-   "req": "4491348042",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "TECHNICAL SOLUTIONS",
-   "role": "IT Technician, Amarillo TX | req 01a2d232-0cd9-74fd-bdb1-2cbc20474c3c | source lane_n_ziprecruiter | date 2027-01-01 | url https://www.ziprecruiter.com | Tailored resume: none | unheld_skills_added: none | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note confirmation Your application was submitted; DISCLOSURE profile-exception tailored PDF NOT uploaded, Zip profile resume used; note generic-exception: profile resume submitted sweep20270101_1200",
-   "req": "01a2d232-0cd9-74fd-bdb1-2cbc20474c3c",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "HappyRobot",
-   "role": "IT Engineer, San Francisco CA | req f0971f8a-abca-47e2-9d56-10c15b9979d0 | source feed_c_linkedin | date 2027-01-01 | url https://jobs.ashbyhq.com/happyrobot.ai/f0971f8a-abca-47e2-9d56-10c15b9979d0 | Tailored resume: Varun_Korlapati_HappyRobot_ITEngineer_sweep20270101_1200.pdf | unheld_skills_added: endpoint security, voice systems support, desktop support, Bash scripting, compliance frameworks, PowerShell, 802.11 wireless, Active Directory, firmware upgrades, license compliance, network documentation, packet capture analysis, patch management, security incident review, server maintenance | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation Success Your application was successfully submitted sweep20270101_1200",
-   "req": "f0971f8a-abca-47e2-9d56-10c15b9979d0",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Endsight",
-   "role": "IT Help Desk & Field Engineer, Napa CA | req n | source lane_n_ziprecruiter | date 2027-01-01 | url https://www.ziprecruiter.com | Tailored resume: Varun_Korlapati_Endsight_ITHelpDeskFieldEngineer_sweep20270101_1200.pdf | unheld_skills_added: Field engineering support, Onsite IT support, Onsite dispatch coordination, Desktop support, Windows desktop support, Printer support, MSP client support, Managed services support, Service level targets, Ticket management, Incident intake, Phone support, Microsoft Office applications, Laptop support, Application support | ats: ZipRecruiter | first_response_at: | outcome_stage: no reply | note confirmation Applied Today; pay 30; DISCLOSURE written answers mentioned Microsoft 365 Online against never-claim rule sweep20270101_1200",
-   "req": "n",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Brite",
-   "role": "NOC Technician Level 1 B Shift, Victor NY | req 8a78839ea2397fdc010a2cdb55d45100 | source lane_n_ziprecruiter | date 2027-01-01 | url https://www.brite.com | Tailored resume: Varun_Korlapati_Brite_NOCTechnicianLevel1_sweep20270101_1200.pdf | unheld_skills_added: ITIL service management, Service desk support, Ticket management, SLA management, Incident intake, Phone support, E-mail support, Desktop support, Windows desktop support, Microsoft Office applications, Printer support, Password resets, User account support, Workstation setup, Customer network support | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Your information has been uploaded successfully Thank you for applying; pay [zip] in comments sweep20270101_1200",
-   "req": "8a78839ea2397fdc010a2cdb55d45100",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Energy Access Innovations",
-   "role": "IT Specialist, Sulphur Springs TX | req 600612 | source lane_n_ziprecruiter | date 2027-01-01 | url https://workforcenow.adp.com | Tailored resume: Varun_Korlapati_EnergyAccessInnovations_ITSpecialist_sweep20270101_1200.pdf | unheld_skills_added: Service desk support, Desktop support, Incident intake, Phone support, E-mail support, Windows desktop support, Microsoft Office applications, Laptop support, Desktop hardware, Printer support, Application support, Workstation setup, User account support, Password resets, Inventory records | ats: ADP | first_response_at: | outcome_stage: no reply | note ADP req 2059; confirmation Thank you for applying, My Applications Submitted 01; pay [zip]; WOTC incomplete sweep20270101_1200",
-   "req": "600612",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Tenneco",
-   "role": "IT Specialist, Manitowoc WI | req [zip] | source feed_c_linkedin | date 2027-01-01 | url https://jobs.tenneco.com | Tailored resume: Varun_Korlapati_Tenneco_ITSpecialist_sweep20270101_1200.pdf | unheld_skills_added: desktop support, endpoint security, voice systems support, network documentation, 802.11 wireless, Active Directory, compliance frameworks, firmware upgrades, license compliance, packet capture analysis, patch management, PowerShell, security incident review, server maintenance | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Your application has been sent Thank you; ITIL not claimed sweep20270101_1200",
-   "req": "19275",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Pace Analytical",
-   "role": "Systems Administrator 1, Lenexa KS | req JR262253 | source feed_c_linkedin | date 2027-01-01 | url https://pacelabs.wd1.myworkdayjobs.com | Tailored resume: Varun_Korlapati_PaceAnalytical_SystemsAdministrator1_sweep20270101_1200.pdf | unheld_skills_added: desktop support, endpoint security, server maintenance, Active Directory, network documentation, voice systems support, 802.11 wireless, compliance frameworks, firmware upgrades, license compliance, packet capture analysis, patch management, PowerShell, security incident review, Windows Server administration | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Application Submitted Thank you for applying You have no more tasks; pay [zip] start 01 sweep20270101_1200",
-   "req": "JR262253",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "MUSC",
-   "role": "UNIV Parking Systems Administrator, Charleston SC | req R-[phone] | source unknown | date 2027-01-01 | url https://musc.career-pages.com/jobs/univ-parking-systems-administrator-parking-and-transportation-services-charleston-south-carolina-united-states | Tailored resume: Varun_Korlapati_MUSC_UNIVParkingSystemsAdministrator_sweep20261231_2000.pdf | unheld_skills_added: none | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Application Submitted Thank you for your interest You have no more tasks; pay [zip]; caveat certifications No Response, CCNA not in picklist sweep20270101_1200",
-   "req": "R-0000073420",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Arkansas Children's",
-   "role": "Systems Support Analyst II, Little Rock AR | req R0025128 | source unknown | date 2027-01-01 | url https://archildrens.wd5.myworkdayjobs.com | Tailored resume: ArkansasChildrens_SystemsSupportAnalystII_sweep20261228_2000.pdf | unheld_skills_added: Windows 10, Windows 11, Active Directory, Group Policy, SCCM, desktop imaging, Epic EHR, Citrix, mobile device management, printer support | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Application Submitted Your application has successfully been submitted You have no more tasks; pay [zip]-[zip] sweep20270101_1200",
-   "req": "R0025128",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Revance",
-   "role": "IT Services Analyst, Nashville TN | req 8929001002 | source feed_a_applynxt | date 2027-01-01 | url https://job-boards.greenhouse.io/revance/jobs/8929001002 | Tailored resume: Varun_Korlapati_Revance_ITServicesAnalyst_sweep20270101_1200.pdf | unheld_skills_added: service-desk support, end-user support, ticket prioritization, desktop support, workstation maintenance, printer support, hardware installation, software upgrades, asset inventory, after-hours support, VoIP phone systems, Active Directory, Windows desktop support, laptop support | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation Thank you for applying Your application has been received; pay [zip] sweep20270101_1200",
-   "req": "8929001002",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Abacus Insights",
-   "role": "Principal DevOps Engineer, Remote | req 8990890002 | source feed_a_applynxt | date 2027-01-01 | url https://job-boards.greenhouse.io/abacusinsights/jobs/8990890002 | Tailored resume: Varun_Korlapati_AbacusInsights_PrincipalDevOpsEngineer_sweep20270101_1200.pdf | unheld_skills_added: CI pipelines, Docker, Kubernetes, Terraform, AWS, Azure, Bash scripting, compliance frameworks, Grafana, HPE Aruba wireless, observability, Splunk | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation Thank you for your interest in Abacus Insights We have received your application sweep20270101_1200",
-   "req": "8990890002",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "LINX",
-   "role": "Network Cabling Estimator, Salt Lake City UT | req 960789 | source feed_a_applynxt | date 2027-01-01 | url https://teamlinx.com/career/network-cabling-estimator/ | Tailored resume: Varun_Korlapati_LINX_NetworkCablingEstimator_sweep20270101_1200.pdf | unheld_skills_added: structured cabling, low-voltage estimating, cost estimation, bid proposals, scope of work, copper cabling, fiber cabling, cable pathways, data center cabling, materials estimation, labor estimation, bill of materials, construction drawings, project specifications | ats: ADP | first_response_at: | outcome_stage: no reply | note Req 2497; confirmation Your application has been submitted successfully; pay [zip]; WOTC incomplete sweep20270101_1200",
-   "req": "960789",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "CaseGuard",
-   "role": "DevOps Engineer, Arlington VA | req 5522411008 | source feed_a_applynxt | date 2027-01-01 | url https://job-boards.greenhouse.io/caseguard/jobs/5522411008 | Tailored resume: Varun_Korlapati_CaseGuard_DevOpsEngineer_sweep20270101_1200.pdf | unheld_skills_added: AWS, CI pipelines, C#, Docker, Kubernetes, SQL, Aruba controllers, Bash scripting, compliance frameworks, HPE Aruba wireless, network capacity planning, PowerShell, server maintenance, Terraform | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation Thank you for applying Your application has been received; pay 110000 entered; AWS cert not claimed sweep20270101_1200",
-   "req": "5522411008",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Mobile Communications America",
-   "role": "Communication Systems Technician II, Charlotte NC | req 550322 | source feed_a_applynxt | date 2027-01-01 | url https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=71562ff3-8368-4253-b712-0c0c15bc181b&jobId=550322&lang=en_US | Tailored resume: Varun_Korlapati_MobileCommunicationsAmerica_CommunicationSystemsTechnicianII_sweep20270101_1200.pdf | unheld_skills_added: digital trunking systems, MOTOTRBO, land mobile radio, two-way radio, subscriber programming, radio theory, RF propagation, wireless communications systems, BDA systems, mobile communications equipment, communications system installation, complex equipment troubleshooting, field service support, preventive maintenance | ats: ADP | first_response_at: | outcome_stage: no reply | note Req 6466; confirmation Application Submitted Thank you for applying; pay [zip]; WOTC incomplete sweep20270101_1200",
-   "req": "550322",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "CareSource",
-   "role": "Systems Engineer II, Remote | req R14757 | source feed_a_applynxt | date 2027-01-01 | url https://careers.caresource.com/job/united-states/systems-engineer-ii/51136/104771302000 | Tailored resume: Varun_Korlapati_CareSource_SystemsEngineerII_sweep20270101_1200.pdf | unheld_skills_added: server maintenance, compliance frameworks, SQL, Windows Server administration, backup and recovery, endpoint security, network documentation, Active Directory, authentication and authorization, Bash scripting, CI pipelines, configuration backups, data security, desktop support, disaster recovery, firmware upgrades, integration platforms, license compliance | ats: Workday | first_response_at: | outcome_stage: no reply | note park-reuse resolved; confirmation Application Submitted Your application was submitted successfully Thank you for applying You have no more tasks; pay [zip] sweep20270101_1200",
-   "req": "R14757",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Elevance Health",
-   "role": "Security Analyst Senior, Indianapolis IN hybrid | req JR212502 | source feed_a_applynxt | date 2027-01-01 | url https://careers.elevancehealth.com/security-analyst-senior/job/77A6117FC104F0C70 | Tailored resume: Varun_Korlapati_ElevanceHealth_SecurityAnalystSenior_sweep20270101_1200.pdf | unheld_skills_added: disaster recovery, endpoint security, network capacity planning, server maintenance, compliance frameworks, cryptography, data security, desktop support, integration platforms, authentication and authorization, security incident review, security monitoring, email security, incident response | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Application Submitted Thank you for your interest in career opportunities at Elevance Health We have received your application You have no more tasks; no pay field sweep20270101_1200",
-   "req": "JR212502",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Briviant Inc",
-   "role": "Mac System Administrator, Irvine CA hybrid | req cd81f2c1c8819884 | source lane_m_indeed | date 2027-01-01 | url https://www.indeed.com/viewjob?jk=cd81f2c1c8819884 | Tailored resume: Varun_Korlapati_Briviant_MacSystemAdministrator_sweep20270101_1500.pdf | unheld_skills_added: macOS administration, Mac system administration, Mac MDM administration, Bash scripting, Remote Mac administration, Mac cloud hosting, Apple device management, macOS troubleshooting, Endpoint device enrollment, Software deployment to Macs, Mac user support, System imaging and provisioning, Apple hardware support | ats: Indeed | first_response_at: | outcome_stage: no reply | note confirmation Your application has been submitted! email to [email]; assigned listing expired, applied identical active listing vjk cd81f2c1c8819884",
-   "req": "cd81f2c1c8819884",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Kaiser Permanente",
-   "role": "IT Support & Operations Consultant III, Napa CA | req 1460833 | source feed_c_linkedin | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4506747230/ | Tailored resume: Varun_Korlapati_KaiserPermanente_ITSupportOperationsConsultantIII_sweep20270101_1500.pdf | unheld_skills_added: Data center operations, Physical equipment installation, Equipment decommissioning, Raised-floor support, Hands-and-eyes support, Power distribution monitoring, Data center continuity, BERT testing, Rack and stack support, Asset tracking, Equipment receipt tracking, Install tracking, Decommission tracking, Large-scale computing support, Evening shift operations | ats: LinkedIn | first_response_at: | outcome_stage: no reply | note confirmation Application submitted",
-   "req": "1460833",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Alibaba Cloud",
-   "role": "Office Network Operations and Maintenance Engineer, Sunnyvale CA | req 100037420001 | source feed_a_applynxt | date 2027-01-01 | url https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=100037420001 | Tailored resume: Varun_Korlapati_AlibabaCloud_OfficeNetworkOperationsMaintenanceEngineer_100037420001_sweep20270101_1500.pdf | unheld_skills_added: Office network planning, Network architecture design, System commissioning, Office relocation support, Capacity expansion, Cabling planning, Network policy optimization, VXLAN, Network visualization, Go programming, Disaster-recovery drills, Operations standardization, Routine inspections, Network access admission, Security policy management | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Application submitted successfully; comp 120000; sponsorship now No future Yes sweep20270101_1500",
-   "req": "100037420001",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Verizon",
-   "role": "Technician- Business, Wall Township NJ | req R-1104493 | source feed_a_applynxt | date 2027-01-01 | url https://verizon.wd12.myworkdayjobs.com/ | Tailored resume: Varun_Korlapati_Verizon_TechnicianBusinessGovernment_R1104493_sweep20270101_1500.pdf | unheld_skills_added: Telecom equipment installation, Transmission equipment, Service turn-up coordination, Equipment commissioning, Technical facility support, Customer premises support, Equipment testing, Preventive maintenance, Carrier circuit testing, Loop-test coordination, Circuit ID tracking, Last-known-good tracking, Fault isolation, Circuit troubleshooting, Field documentation | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Candidate Home Applied Jan 1 2027; sponsorship now No future Yes; exact detail URL unindexed, host+req anchor sweep20270101_1500",
-   "req": "R-1104493",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Sappi",
-   "role": "SAP Administrator",
-   "req": "1463121733",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "State of Vermont",
-   "role": "IT Network Administrator I, Montpelier VT | req [zip] | source feed_a_applynxt | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4505793907/ | Tailored resume: Varun_Korlapati_StateOfVermont_ITNetworkAdministratorI_req56409_sweep20270101_1500.pdf | unheld_skills_added: State government network support, Network administration, LAN administration, Switch administration, Router administration, Network monitoring tools, Field network support, In-state site travel, End-user network support, Network device installation, Cabling and connectivity checks, Ticket queue management, Public sector IT support | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Successfully Applied / application sent sweep20270101_1500",
-   "req": "56409",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "State of Vermont",
-   "role": "IT Network Administrator II, Montpelier VT | req [zip] | source feed_a_applynxt | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4506007368/ | Tailored resume: Varun_Korlapati_StateOfVermont_ITNetworkAdministratorII_req56410_sweep20270101_1500.pdf | unheld_skills_added: Senior network administration, Enterprise network administration, Advanced LAN support, Network design support, Routing protocol administration, Network performance analysis, Capacity and reliability support, Change implementation lead, Vendor and carrier coordination, Network security administration, Infrastructure project support, Mentoring junior technicians, Public sector network operations | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Successfully Applied; FLAG profile education shows Kalinga University Bachelor",
-   "req": "56410",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Costco Wholesale",
-   "role": "DevOps Engineer - Costco Travel, Issaquah WA | req rid10224 | source feed_a_applynxt | date 2027-01-01 | url https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=51&rid=10224 | Tailored resume: Varun_Korlapati_Costco_DevOpsEngineerCostcoTravel_rid10224_sweep20270101_1500.pdf | unheld_skills_added: Jenkins, Travis CI, Puppet, Chef, Azure cloud infrastructure, Microsoft Server OS, PCI compliance, SOX compliance, Release management, Staging environments, Merge conflict resolution, Data refresh, Backup management, Shell scripting, E-commerce support | ats: Taleo | first_response_at: | outcome_stage: no reply | note confirmation Application Complete; tailored cover letter Varun_Korlapati_Costco_DevOpsEngineerCostcoTravel_rid10224_coverletter_sweep20270101_1500.pdf; OPT; salary 110000 sweep20270101_1500",
-   "req": "rid10224",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "The State Group Inc",
-   "role": "IT Specialist, Evansville IN | req bc93bc37-47a1-6341-251a-5867dda1074e | source feed_c_linkedin | date 2027-01-01 | url https://apply.clearcompany.com/stategroup?jobId=bc93bc37-47a1-6341-251a-5867dda1074e | Tailored resume: Varun_Korlapati_TheStateGroup_ITSpecialist_sweep20270101_1500.pdf | unheld_skills_added: Service desk tickets, Incident intake, Phone support, E-mail support, On-site end-user support, PC inventory, Laptop inventory, Mobile device inventory, Printer inventory, Device provisioning, Device refurbishing, Data wiping, Patching support, Vulnerability mitigation, ITIL familiarity | ats: ClearCompany | first_response_at: | outcome_stage: no reply | note confirmation Thanks for applying",
-   "req": "bc93bc37-47a1-6341-251a-5867dda1074e",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Fuse Technical Group",
-   "role": "IT Support Specialist, Goodlettsville TN | req 4506012320 | source feed_c_linkedin | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4506012320/ | Tailored resume: Fuse_Technical_Group_IT_Support_Specialist_sweep1700_20270101.pdf | unheld_skills_added: Windows support, macOS support, employee onboarding, employee offboarding, device deployment, mobile device management, automated enrollment, SSO, SAML, SCIM, identity providers, PowerShell, Bash scripting | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation Application submitted EasyApply LI[phone]; DISCLOSURE email-exception [email] only option, not work email sweep20270101_1700",
-   "req": "4506012320",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Fujitec America",
-   "role": "IT Help Desk Associate, Mason OH | req 4501041034 | source feed_c_linkedin | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4501041034/ | Tailored resume: Fujitec_America_IT_Help_Desk_Associate_sweep1700_20270101.pdf | unheld_skills_added: PC administration, cloud technologies, end-user devices, SharePoint, MS Teams, hardware troubleshooting, software troubleshooting, cybersecurity fundamentals, business applications, first point of contact, customer service, configuration documentation | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation Application submitted EasyApply LI[phone]; DISCLOSURE email-exception [email]; resolves 15:00 park linkedin_work_email_not_on_account sweep20270101_1700",
-   "req": "4501041034",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Gilmer Warehouse and Logistics",
-   "role": "IT Technician, Vandalia OH | req n | source lane_n_ziprecruiter | date 2027-01-01 | url n | Tailored resume: none | unheld_skills_added: none | ats: ZipRecruiter 1-Click | first_response_at: | outcome_stage: no reply | note confirmation ZipRecruiter 1-Click submitted; note generic-exception: profile resume submitted, tailored PDF GilmerWarehouse_ITTechnician_sweep1700_20270101.pdf NOT uploaded sweep20270101_1700",
-   "req": "n",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Gavin de Becker & Associates",
-   "role": "IT Helpdesk Support Specialist, San Antonio TX | req n | source lane_n_ziprecruiter | date 2027-01-01 | url n | Tailored resume: none | unheld_skills_added: none | ats: ZipRecruiter 1-Click | first_response_at: | outcome_stage: no reply | note confirmation ZipRecruiter 1-Click submitted; note generic-exception: profile resume submitted, tailored PDF GavinDeBecker_ITHelpdeskSupportSpecialist_sweep1700_20270101.pdf NOT uploaded sweep20270101_1700",
-   "req": "n",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Intelligent Technical Solutions",
-   "role": "IT Technician II, Reno NV | req 8248007003 | source lane_n_ziprecruiter | date 2027-01-01 | url n | Tailored resume: IntelligentTechnicalSolutions_ITTechnicianII_sweep1700_20270101.pdf | unheld_skills_added: onsite support, SLA awareness, Active Directory, password resets, account provisioning, user onboarding, user offboarding, laptop imaging, endpoint patching, RMM monitoring, PSA ticketing, backup checks, patch compliance | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation Greenhouse [phone] submitted, tailored uploaded first sweep20270101_1700",
-   "req": "8248007003",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Ironstead Industrial",
-   "role": "IT Generalist, Denver CO | req ce51026d | source lane_p_builtin_wellfound_yc | date 2027-01-01 | url n | Tailored resume: Ironstead_ITGeneralist_sweep1700_20270101.pdf | unheld_skills_added: onsite support, vendor coordination, Windows Server, Active Directory, user onboarding, user offboarding, password resets, account provisioning, backup administration, patch management, endpoint patching, laptop imaging, printer support | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation Ashby ce51026d submitted, tailored uploaded first sweep20270101_1700",
-   "req": "ce51026d",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Boyd Gaming",
-   "role": "IT Operations Center Specialist I, Las Vegas NV | req n | source lane_n_ziprecruiter | date 2027-01-01 | url n | Tailored resume: BoydGaming_ITOperationsCenterSpecialistI_sweep1700_20270101.pdf | unheld_skills_added: operations center support, status communication, gaming systems support, point-of-sale support, property systems support, workstation support, printer support, peripherals, Windows support, password resets, onsite support, customer service | ats: ZipRecruiter 1-Click | first_response_at: | outcome_stage: no reply | note confirmation ZipRecruiter 1-Click submitted, tailored via profile swap sweep20270101_1700",
-   "req": "n",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Intelligence Security Laboratories",
-   "role": "Infrastructure Engineer, Washington DC | req 28b30132-ea74-4230-b9ea-eaa9131ba96a | source lane_p_builtin_wellfound_yc | date 2027-01-01 | url https://jobs.ashbyhq.com/Intelligence-Security-Laboratories/28b30132-ea74-4230-b9ea-eaa9131ba96a | Tailored resume: IntelligenceSecurityLaboratories_InfrastructureEngineer_sweep1700_20270101.pdf | unheld_skills_added: Docker containerization, Podman, LXC containers, Proxmox virtualization, Libvirt, Hardened workstations, Custom LAN design, Containerized services, Kernel modules, Airgapped networks, Secure workstation deployment, SSL configuration, Backup infrastructure | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation Ashby 28b30132 submitted, tailored uploaded first sweep20270101_1700",
-   "req": "28b30132-ea74-4230-b9ea-eaa9131ba96a",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "IEM",
-   "role": "Systems Administrator, Remote | req 4565994009 | source lane_p_builtin_wellfound_yc | date 2027-01-01 | url n | Tailored resume: IEM_SystemsAdministrator_sweep1700_20270101.pdf | unheld_skills_added: Windows Server administration, SCALE HCI, Hyper-V virtualization, Active Directory administration, Group Policy Objects, Veeam backup, ConnectWise patching, Hybrid server patching, Print server administration, Patch compliance reporting, PowerShell scripting, Vulnerability remediation, Server lifecycle management | ats: Greenhouse | first_response_at: | outcome_stage: no reply | note confirmation Greenhouse [phone] submitted, tailored uploaded first; salary [zip] sweep20270101_1700",
-   "req": "4565994009",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "CROM LLC",
-   "role": "Associate Systems Administrator, Gainesville FL | req 1227 | source lane_p_builtin_wellfound_yc | date 2027-01-01 | url n | Tailored resume: CROM_AssociateSystemsAdministrator_sweep1700_20270101.pdf | unheld_skills_added: Windows Server administration, Active Directory administration, VMware virtualization, Hyper-V virtualization, Microsoft Intune, PowerShell scripting, Endpoint patching, Workstation provisioning, Hardware inventory management, Backup and disaster recovery, Vulnerability remediation, Endpoint security administration, Manufacturing IT support | ats: ADP | first_response_at: | outcome_stage: no reply | note confirmation ADP job 601413 req 1227 submitted, tailored uploaded first sweep20270101_1700",
-   "req": "1227",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Horizon3.ai",
-   "role": "AI Administrator, Business Applications, Remote US | req 83cf7deb | source feed_a_applynxt | date 2027-01-01 | url n | Tailored resume: Horizon3_AIAdministratorBusinessApplications_sweep1700_20270101.pdf | unheld_skills_added: Glean administration, Rovo administration, Claude Projects and Skills, Gemini Gems, Bedrock agents, AI platform governance, Data source connectors, Role-based access control, Least-privilege access, AI agent configuration, License utilization reporting, Permission drift monitoring, Atlassian administration | ats: Ashby | first_response_at: | outcome_stage: no reply | note confirmation Ashby 83cf7deb submitted, tailored uploaded first; distinct from IT Administrator submitted 2026-12-09 sweep20270101_1700",
-   "req": "83cf7deb",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Transformations Care Network",
-   "role": "IT Support Specialist, Remote US | req 2605 | source lane_p_builtin_wellfound_yc | date 2027-01-01 | url https://careers.transformationsnetwork.com/job/it-support-specialist/remote/2605/ | Tailored resume: TransformationsCareNetwork_ITSupportSpecialist_sweep1700_20270101.pdf | unheld_skills_added: Tier 2 technical support, VoIP phone systems, Zendesk ticketing, ConnectWise ticketing, Windows 10 support, Windows Server administration, Active Directory administration, Exchange administration, Antivirus administration, Spam filtering, SOC alert response, Clinic IT installations, User onboarding and offboarding | ats: other | first_response_at: | outcome_stage: no reply | note confirmation req 2605 submitted, tailored uploaded first; salary [zip] sweep20270101_1700",
-   "req": "2605",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "ChenMed",
-   "role": "Associate Systems Administrator, Miami FL | req R0051236 | source feed_c_linkedin | date 2027-01-01 | url https://careers.chenmed.com/us/en/job/R0051236/Associate-Systems-Administrator | Tailored resume: ChenMed_Associate_Systems_Administrator_sweep1700_20270101.pdf | unheld_skills_added: server maintenance, Active Directory, endpoint security, network capacity planning, service-desk support, Windows Server administration | ats: other | first_response_at: | outcome_stage: no reply | note confirmation jobApplicationId 13b9c214606890020904ae62086c0002 submitted, tailored uploaded first sweep20270101_1700",
-   "req": "R0051236",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Darktrace",
-   "role": "Cyber Infrastructure Engineer 2, New York NY | req JR102775-1 | source lane_p_builtin_wellfound_yc | date 2027-01-01 | url https://darktrace.wd3.myworkdayjobs.com/en-US/DarktaceExternal/job/Cyber-Infrastructure-Engineer-2_JR102775-1 | Tailored resume: Darktrace_CyberInfrastructureEngineer2_sweep1700_20270101.pdf | unheld_skills_added: Darktrace deployment, AI cybersecurity platform, OT network security, Purdue model, Email security deployment, Autonomous Response, Security infrastructure design, Customer deployment projects, Service Level Objectives, Palo Alto Networks, Cloud security architecture, SOC engineering, Professional Services delivery | ats: Workday | first_response_at: | outcome_stage: no reply | note confirmation Application Submitted",
-   "req": "JR102775-1",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Kaiser Permanente",
-   "role": "IT Consultant III - Technology Lifecycle Management TLM, Pleasanton CA | req 1468885 | source lane_s_dice | date 2027-01-01 | url https://www.kaiserpermanentejobs.org/job/pleasanton/it-consultant-iii-technology-lifecycle-management-tlm/641/105278819504 | Tailored resume: Varun_Korlapati_Kaiser_TLM_ITConsultantIII_1468885.pdf | unheld_skills_added: Technology lifecycle management, IT asset management, Application wellness roadmaps, Technical debt management, Infrastructure modernization, Business case development, Total cost of ownership, Requirements elicitation, SMART requirements, Current-state mapping, Future-state mapping, Vendor evaluation, Process validation | ats: other | first_response_at: | outcome_stage: no reply | note confirmation Thank You resume received, no confirmation number; tailored uploaded first; sponsorship now No future Yes; pay 54.51-70.49 sweep20270101_2000 | sweep20270101_2000",
-   "req": "1468885",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Apetan Consulting",
-   "role": "Network Systems Engineer, Remote | req 4507891362 | source feed_c_linkedin | date 2027-01-01 | url https://www.linkedin.com/jobs/view/4507891362/ | Tailored resume: Varun_Korlapati_ApetanConsulting_NetworkSystemsEngineer_LI4507891362_sweep20270101_2000.pdf | unheld_skills_added: Fortinet SD-WAN, HPE Aruba wireless, incident response, Juniper routing, network documentation, packet capture analysis, Palo Alto firewalls | ats: LinkedIn Easy Apply | first_response_at: | outcome_stage: no reply | note confirmation Application submitted EasyApply LI[phone], tailored uploaded first; W2 contract; DISCLOSURE email-exception [email], not work email sweep20270101_2000 | sweep20270101_2000",
-   "req": "4507891362",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  },
-  {
-   "company": "Aspire Dermatology",
-   "role": "IT Technician Level 1, Middletown RI | req cd61f151-92cd-42e1-a536-72c12612d190 | source unknown | date 2027-01-01 | url n | Tailored resume: Varun_Korlapati_AspireDermatology_ITTechnicianLevel1_sweep20270101_2000.pdf | unheld_skills_added: Help desk tickets, Workstation setup, User account setup, Printer support, Scanner support, Peripheral devices, Password resets, MFA resets, Duo, LastPass, EHR systems support, EMA / ModMed, KnowBe4, HIPAA awareness, Hardware inventory records | ats: other | first_response_at: | outcome_stage: no reply | note confirmation submitted guid cd61f151-92cd-42e1-a536-72c12612d190, tailored uploaded first; pay 26 sweep20270101_2000 | sweep20270101_2000",
-   "req": "cd61f151-92cd-42e1-a536-72c12612d190",
-   "date": "2027-01-01",
-   "email_confirmed": false
-  }
- ],
+ "today": [],
  "linkedin": {
   "batch_date": "2026-12-10",
   "staged_count": 11,
